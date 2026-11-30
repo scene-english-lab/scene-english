@@ -1,0 +1,367 @@
+{
+  "id": "meeting-notes",
+  "titleZh": "会议纪要跟进",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "mn-notes",
+      "phrase": "meeting notes",
+      "glossZh": "会议纪要",
+      "example": "I'll send the meeting notes today."
+    },
+    {
+      "id": "mn-summary",
+      "phrase": "summary",
+      "glossZh": "摘要",
+      "example": "Here's a short summary of what we decided."
+    },
+    {
+      "id": "mn-decided",
+      "phrase": "we decided to...",
+      "glossZh": "我们决定……",
+      "example": "We decided to ship on Friday."
+    },
+    {
+      "id": "mn-action-items",
+      "phrase": "action items",
+      "glossZh": "待办列表",
+      "example": "Please review the action items below."
+    },
+    {
+      "id": "mn-owner",
+      "phrase": "owner",
+      "glossZh": "负责人",
+      "example": "Owner: Alex."
+    },
+    {
+      "id": "mn-due",
+      "phrase": "due by",
+      "glossZh": "截止到",
+      "example": "Due by Thursday noon."
+    },
+    {
+      "id": "mn-follow-up",
+      "phrase": "follow up",
+      "glossZh": "跟进",
+      "example": "I'll follow up with the vendor."
+    },
+    {
+      "id": "mn-status",
+      "phrase": "status update",
+      "glossZh": "状态更新",
+      "example": "Any status update on your action item?"
+    },
+    {
+      "id": "mn-done",
+      "phrase": "marked as done",
+      "glossZh": "已标完成",
+      "example": "I've marked mine as done."
+    },
+    {
+      "id": "mn-progress",
+      "phrase": "in progress",
+      "glossZh": "进行中",
+      "example": "Still in progress — 80% done."
+    },
+    {
+      "id": "mn-blocked",
+      "phrase": "still blocked",
+      "glossZh": "仍被阻塞",
+      "example": "I'm still blocked on access."
+    },
+    {
+      "id": "mn-need-input",
+      "phrase": "I need your input",
+      "glossZh": "需要你的意见",
+      "example": "I need your input on the wording."
+    },
+    {
+      "id": "mn-attach",
+      "phrase": "attached",
+      "glossZh": "已附件",
+      "example": "Notes are attached / linked below."
+    },
+    {
+      "id": "mn-correct",
+      "phrase": "Please correct me if I'm wrong",
+      "glossZh": "若有误请指正",
+      "example": "Please correct me if I'm wrong."
+    },
+    {
+      "id": "mn-missed",
+      "phrase": "Did I miss anything?",
+      "glossZh": "我有遗漏吗？",
+      "example": "Did I miss anything?"
+    },
+    {
+      "id": "mn-thread",
+      "phrase": "reply in this thread",
+      "glossZh": "在此回复",
+      "example": "Please reply in this thread."
+    },
+    {
+      "id": "mn-cc",
+      "phrase": "I CC'd the team",
+      "glossZh": "我抄送了团队",
+      "example": "I CC'd the team on the notes."
+    },
+    {
+      "id": "mn-reminder-n",
+      "phrase": "friendly reminder",
+      "glossZh": "友情提醒",
+      "example": "Friendly reminder about tomorrow's due date."
+    },
+    {
+      "id": "mn-escalate",
+      "phrase": "escalate",
+      "glossZh": "升级处理",
+      "example": "We may need to escalate this."
+    },
+    {
+      "id": "mn-close-loop",
+      "phrase": "close the loop",
+      "glossZh": "闭环",
+      "example": "Let's close the loop by EOD."
+    },
+    {
+      "id": "mn-eod",
+      "phrase": "by end of day",
+      "glossZh": "在今天结束前",
+      "example": "Please send it by end of day."
+    },
+    {
+      "id": "mn-confirm-notes",
+      "phrase": "Can you confirm?",
+      "glossZh": "能确认一下吗？",
+      "example": "Can you confirm these next steps?"
+    },
+    {
+      "id": "mn-edit",
+      "phrase": "I made a small edit",
+      "glossZh": "我做了小修改",
+      "example": "I made a small edit to the summary."
+    },
+    {
+      "id": "mn-share-link",
+      "phrase": "shared a link",
+      "glossZh": "分享了链接",
+      "example": "I shared a link to the doc."
+    },
+    {
+      "id": "mn-version",
+      "phrase": "latest version",
+      "glossZh": "最新版本",
+      "example": "Please use the latest version."
+    },
+    {
+      "id": "mn-thanks-update",
+      "phrase": "Thanks for the update",
+      "glossZh": "谢谢更新",
+      "example": "Thanks for the update."
+    },
+    {
+      "id": "mn-on-me",
+      "phrase": "That's on me",
+      "glossZh": "这是我的责任",
+      "example": "The delay is on me — sorry."
+    },
+    {
+      "id": "mn-next-meeting",
+      "phrase": "agenda for next meeting",
+      "glossZh": "下次会议程",
+      "example": "I'll draft the agenda for next meeting."
+    },
+    {
+      "id": "mn-parked",
+      "phrase": "parked items",
+      "glossZh": "暂挂事项",
+      "example": "Parked items are at the bottom."
+    },
+    {
+      "id": "mn-send",
+      "phrase": "Sending now",
+      "glossZh": "现在发送",
+      "example": "Sending the notes now."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "text": "Thanks for the meeting. I'll send the meeting notes within an hour.",
+      "glossZh": "谢谢开会。我会在一小时内发纪要。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Great. Please include action items with owners and due dates.",
+      "glossZh": "好。请写上待办、负责人和截止日期。"
+    },
+    {
+      "speaker": "You",
+      "text": "Will do. Here's a short summary: we decided to ship Friday if the API is fixed.",
+      "glossZh": "好。摘要：若 API 修好，我们决定周五上线。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Please correct me if I'm wrong — Alex owns QA, you own vendor follow-up.",
+      "glossZh": "若有误请指正——Alex 负责 QA，你负责供应商跟进。"
+    },
+    {
+      "speaker": "You",
+      "text": "That's right. Due by Thursday noon for the vendor reply.",
+      "glossZh": "对。供应商回复截止周四中午。"
+    },
+    {
+      "speaker": "You",
+      "text": "Notes are attached, and I CC'd the team. Did I miss anything?",
+      "glossZh": "纪要已附上，并抄送团队。有遗漏吗？"
+    },
+    {
+      "speaker": "Priya",
+      "text": "Add the parked item about legal review at the bottom.",
+      "glossZh": "把法务评审的暂挂项加在底部。"
+    },
+    {
+      "speaker": "You",
+      "text": "I made a small edit and shared a link to the latest version.",
+      "glossZh": "我做了小修改，并分享了最新版链接。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Any status update on your action item?",
+      "glossZh": "你的待办有状态更新吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Still in progress — I pinged the vendor. Not blocked, just waiting.",
+      "glossZh": "进行中——已联系供应商。没被卡死，只是在等。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Friendly reminder: please close the loop by end of day if you can.",
+      "glossZh": "友情提醒：尽量今天结束前闭环。"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks for the reminder. If there's no reply, we may need to escalate.",
+      "glossZh": "谢谢提醒。若无回复，可能要升级。"
+    },
+    {
+      "speaker": "Priya",
+      "text": "I need your input on the customer email wording.",
+      "glossZh": "客户邮件措辞需要你的意见。"
+    },
+    {
+      "speaker": "You",
+      "text": "Please reply in this thread — I'll comment before EOD.",
+      "glossZh": "请在此回复——我今天下班前批注。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "QA checklist is marked as done. Please confirm next steps.",
+      "glossZh": "QA 清单已标完成。请确认下一步。"
+    },
+    {
+      "speaker": "You",
+      "text": "Confirmed. Can you confirm the Friday go/no-go still holds?",
+      "glossZh": "确认。周五是否上线的决定还作数吗？"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Yes — dependent on vendor. That's on me to brief marketing either way.",
+      "glossZh": "是——取决于供应商。不管怎样跟市场部同步算我的。"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks for the update. I'll draft the agenda for next meeting.",
+      "glossZh": "谢谢更新。我来起草下次会议程。"
+    },
+    {
+      "speaker": "Priya",
+      "text": "Please use the latest version of the notes doc.",
+      "glossZh": "请用纪要文档的最新版本。"
+    },
+    {
+      "speaker": "You",
+      "text": "Sending a final reminder with the link now.",
+      "glossZh": "现在发带链接的最终提醒。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Perfect. Let's close the loop tomorrow morning if needed.",
+      "glossZh": "很好。需要的话明天早上再闭环。"
+    },
+    {
+      "speaker": "You",
+      "text": "Sounds good. Talk tomorrow.",
+      "glossZh": "好。明天见。"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a colleague following up after a meeting: notes, action items, owners, due dates, status, reminders. Stay professional and concise. Prefer pack vocabulary.",
+    "successChecklist": [
+      "Send or discuss meeting notes / summary",
+      "Clarify an action item owner or due date",
+      "Give or ask for a status update"
+    ],
+    "hintPhrases": [
+      "I'll send the meeting notes today.",
+      "Please review the action items.",
+      "Owner: me. Due by Thursday.",
+      "Any status update on your action item?",
+      "Did I miss anything?",
+      "Friendly reminder about the due date."
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "mn-lc1",
+      "promptZh": "上线决定取决于什么？",
+      "options": [
+        "天气",
+        "API/供应商",
+        "办公室装修"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mn-lc2",
+      "promptZh": "供应商回复截止？",
+      "options": [
+        "周一",
+        "周四中午",
+        "下月"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mn-lc3",
+      "promptZh": "Priya 提醒补什么？",
+      "options": [
+        "预算",
+        "法务暂挂项",
+        "午餐订单"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mn-lc4",
+      "promptZh": "QA 清单状态？",
+      "options": [
+        "未开始",
+        "已标完成",
+        "取消"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mn-lc5",
+      "promptZh": "跟市场部同步谁负责？",
+      "options": [
+        "You",
+        "Sam",
+        "Priya"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "id": "lunch-chat",
+  "titleZh": "午饭闲聊",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "lc-lunch",
+      "phrase": "Want to grab lunch?",
+      "glossZh": "一起去吃午饭吗？",
+      "example": "Want to grab lunch?"
+    },
+    {
+      "id": "lc-cafeteria",
+      "phrase": "cafeteria / canteen",
+      "glossZh": "食堂",
+      "example": "I'll meet you in the cafeteria."
+    },
+    {
+      "id": "lc-nearby",
+      "phrase": "somewhere nearby",
+      "glossZh": "附近某处",
+      "example": "Let's find somewhere nearby."
+    },
+    {
+      "id": "lc-hungry-l",
+      "phrase": "I'm starving",
+      "glossZh": "我饿坏了",
+      "example": "I'm starving — let's go."
+    },
+    {
+      "id": "lc-recommend-l",
+      "phrase": "Any recommendations?",
+      "glossZh": "有推荐吗？",
+      "example": "Any recommendations around here?"
+    },
+    {
+      "id": "lc-spicy-ok",
+      "phrase": "I can do mild spice",
+      "glossZh": "微辣可以",
+      "example": "I can do mild spice."
+    },
+    {
+      "id": "lc-vegetarian-l",
+      "phrase": "vegetarian option",
+      "glossZh": "素食选择",
+      "example": "Do they have a vegetarian option?"
+    },
+    {
+      "id": "lc-split-l",
+      "phrase": "Want to split something?",
+      "glossZh": "要不要拼一份？",
+      "example": "Want to split an appetizer?"
+    },
+    {
+      "id": "lc-my-treat",
+      "phrase": "It's my treat",
+      "glossZh": "我请客",
+      "example": "It's my treat today."
+    },
+    {
+      "id": "lc-next-time",
+      "phrase": "Next time it's on me",
+      "glossZh": "下次我请",
+      "example": "Next time it's on me."
+    },
+    {
+      "id": "lc-weekend",
+      "phrase": "How was your weekend?",
+      "glossZh": "周末过得怎样？",
+      "example": "How was your weekend?"
+    },
+    {
+      "id": "lc-busy-week",
+      "phrase": "It's been a busy week",
+      "glossZh": "这周很忙",
+      "example": "It's been a busy week."
+    },
+    {
+      "id": "lc-project",
+      "phrase": "How's the project going?",
+      "glossZh": "项目进展如何？",
+      "example": "How's the project going?"
+    },
+    {
+      "id": "lc-weather-l",
+      "phrase": "Nice weather today",
+      "glossZh": "今天天气不错",
+      "example": "Nice weather today."
+    },
+    {
+      "id": "lc-show",
+      "phrase": "Did you watch...?",
+      "glossZh": "你看了……吗？",
+      "example": "Did you watch the game last night?"
+    },
+    {
+      "id": "lc-hobby",
+      "phrase": "I've been into...",
+      "glossZh": "我最近迷上……",
+      "example": "I've been into hiking lately."
+    },
+    {
+      "id": "lc-commute-chat",
+      "phrase": "Long commute today?",
+      "glossZh": "今天通勤很久吗？",
+      "example": "Long commute today?"
+    },
+    {
+      "id": "lc-new-on-team",
+      "phrase": "Welcome to the team",
+      "glossZh": "欢迎加入团队",
+      "example": "Welcome to the team!"
+    },
+    {
+      "id": "lc-from",
+      "phrase": "Where are you from originally?",
+      "glossZh": "你老家是哪里？",
+      "example": "Where are you from originally?"
+    },
+    {
+      "id": "lc-family",
+      "phrase": "How's your family?",
+      "glossZh": "家人好吗？",
+      "example": "How's your family?"
+    },
+    {
+      "id": "lc-plans",
+      "phrase": "Any plans after work?",
+      "glossZh": "下班有安排吗？",
+      "example": "Any plans after work?"
+    },
+    {
+      "id": "lc-coffee-after",
+      "phrase": "Coffee after lunch?",
+      "glossZh": "午饭后喝咖啡？",
+      "example": "Coffee after lunch?"
+    },
+    {
+      "id": "lc-back",
+      "phrase": "I should head back",
+      "glossZh": "我该回去了",
+      "example": "I should head back soon."
+    },
+    {
+      "id": "lc-catch-up",
+      "phrase": "We should catch up more often",
+      "glossZh": "我们应该多聚聚",
+      "example": "We should catch up more often."
+    },
+    {
+      "id": "lc-funny",
+      "phrase": "That's hilarious",
+      "glossZh": "太好笑了",
+      "example": "That's hilarious!"
+    },
+    {
+      "id": "lc-same",
+      "phrase": "Same here",
+      "glossZh": "彼此彼此",
+      "example": "Same here."
+    },
+    {
+      "id": "lc-honest",
+      "phrase": "To be honest...",
+      "glossZh": "说实话……",
+      "example": "To be honest, I needed a break."
+    },
+    {
+      "id": "lc-taste",
+      "phrase": "This is really good",
+      "glossZh": "这个真好吃",
+      "example": "This is really good."
+    },
+    {
+      "id": "lc-too-salty",
+      "phrase": "A bit too salty for me",
+      "glossZh": "对我来说有点咸",
+      "example": "A bit too salty for me."
+    },
+    {
+      "id": "lc-thanks-lunch",
+      "phrase": "Thanks for lunch",
+      "glossZh": "谢谢午饭",
+      "example": "Thanks for lunch — that was nice."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Colleague",
+      "text": "Hey — want to grab lunch? I'm starving.",
+      "glossZh": "嘿——一起吃午饭？我饿坏了。"
+    },
+    {
+      "speaker": "You",
+      "text": "Yes! Somewhere nearby? Cafeteria or outside?",
+      "glossZh": "好！附近？食堂还是出去？"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "There's a new noodle place. Any recommendations from you?",
+      "glossZh": "有家新开的面馆。你有别的推荐吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Noodles sound good. Do they have a vegetarian option? I can do mild spice.",
+      "glossZh": "面不错。有素食吗？微辣可以。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "They do. Want to split an appetizer?",
+      "glossZh": "有。要不要拼个开胃菜？"
+    },
+    {
+      "speaker": "You",
+      "text": "Sure. How was your weekend?",
+      "glossZh": "好。你周末怎样？"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Pretty quiet. I went hiking. You?",
+      "glossZh": "挺安静。我去徒步了。你呢？"
+    },
+    {
+      "speaker": "You",
+      "text": "I've been into cooking lately. It's been a busy week though.",
+      "glossZh": "我最近迷上做饭。不过这周很忙。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Same here. How's the project going on your side?",
+      "glossZh": "彼此彼此。你那边项目怎样？"
+    },
+    {
+      "speaker": "You",
+      "text": "To be honest, I needed this break. We're on track, just tired.",
+      "glossZh": "说实话我需要喘口气。进度还行，就是累。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Long commute today?",
+      "glossZh": "今天通勤久吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "A bit. Nice weather today at least.",
+      "glossZh": "有点。至少今天天气不错。"
+    },
+    {
+      "speaker": "Waiter",
+      "text": "Ready to order?",
+      "glossZh": "可以点了吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "I'll have the veggie noodles, mild. This menu looks great.",
+      "glossZh": "我要蔬菜面，微辣。菜单看起来不错。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Same for me, but with chicken. It's my treat today.",
+      "glossZh": "我也一样，加鸡肉。今天我请客。"
+    },
+    {
+      "speaker": "You",
+      "text": "Oh — thanks! Next time it's on me.",
+      "glossZh": "哇——谢谢！下次我请。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Deal. Did you watch the game last night?",
+      "glossZh": "说定了。昨晚比赛看了吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "I caught the highlights. That last goal was hilarious… in a good way.",
+      "glossZh": "看了集锦。最后那个球太戏剧了……挺好玩。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "That's hilarious. We should catch up more often.",
+      "glossZh": "太好笑了。我们应该多聚聚。"
+    },
+    {
+      "speaker": "You",
+      "text": "Agreed. Coffee after lunch? Then I should head back.",
+      "glossZh": "同意。午饭后喝咖啡？然后我该回去了。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Quick coffee, then back. Thanks for lunch chat!",
+      "glossZh": "喝杯就走。谢谢一起吃！"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks for lunch — that was nice.",
+      "glossZh": "谢谢午饭——挺开心的。"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a friendly coworker at lunch: choosing food, light small talk (weekend, project, commute, hobbies). Keep it natural and short. Stay in a lunch/break scene, not a formal meeting.",
+    "successChecklist": [
+      "Accept or suggest lunch",
+      "Make small talk (weekend/project/hobby)",
+      "Order or thank / head back"
+    ],
+    "hintPhrases": [
+      "Want to grab lunch?",
+      "How was your weekend?",
+      "How's the project going?",
+      "Do they have a vegetarian option?",
+      "Next time it's on me.",
+      "I should head back soon."
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "lch-lc1",
+      "promptZh": "同事周末做什么了？",
+      "options": [
+        "加班",
+        "徒步",
+        "搬家"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "lch-lc2",
+      "promptZh": "学习者最近的爱好？",
+      "options": [
+        "潜水",
+        "做饭",
+        "滑雪"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "lch-lc3",
+      "promptZh": "谁请客？",
+      "options": [
+        "学习者",
+        "同事",
+        "各付各的"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "lch-lc4",
+      "promptZh": "面要什么辣度？",
+      "options": [
+        "特辣",
+        "微辣",
+        "不吃面"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "lch-lc5",
+      "promptZh": "午饭后计划？",
+      "options": [
+        "回家",
+        "喝杯咖啡再回去",
+        "开会到晚"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

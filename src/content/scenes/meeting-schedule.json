@@ -1,0 +1,367 @@
+{
+  "id": "meeting-schedule",
+  "titleZh": "订会议与邀请",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "ms-schedule",
+      "phrase": "schedule a meeting",
+      "glossZh": "安排会议",
+      "example": "Can we schedule a meeting this week?"
+    },
+    {
+      "id": "ms-invite",
+      "phrase": "send a calendar invite",
+      "glossZh": "发日历邀请",
+      "example": "I'll send a calendar invite."
+    },
+    {
+      "id": "ms-availability",
+      "phrase": "What's your availability?",
+      "glossZh": "你什么时候有空？",
+      "example": "What's your availability on Thursday?"
+    },
+    {
+      "id": "ms-free",
+      "phrase": "I'm free after 3",
+      "glossZh": "我三点后有空",
+      "example": "I'm free after 3 p.m."
+    },
+    {
+      "id": "ms-busy",
+      "phrase": "I'm tied up until noon",
+      "glossZh": "我中午之前都有事",
+      "example": "I'm tied up until noon."
+    },
+    {
+      "id": "ms-propose",
+      "phrase": "How about Tuesday at 10?",
+      "glossZh": "周二十点怎么样？",
+      "example": "How about Tuesday at 10?"
+    },
+    {
+      "id": "ms-works",
+      "phrase": "That works for me",
+      "glossZh": "我可以",
+      "example": "That works for me."
+    },
+    {
+      "id": "ms-conflict",
+      "phrase": "I have a conflict",
+      "glossZh": "我时间冲突了",
+      "example": "I have a conflict at that time."
+    },
+    {
+      "id": "ms-reschedule",
+      "phrase": "Can we reschedule?",
+      "glossZh": "能改期吗？",
+      "example": "Can we reschedule to Wednesday?"
+    },
+    {
+      "id": "ms-move",
+      "phrase": "move the meeting",
+      "glossZh": "改会议时间",
+      "example": "Let's move the meeting to 2 p.m."
+    },
+    {
+      "id": "ms-duration",
+      "phrase": "It should take 30 minutes",
+      "glossZh": "大概三十分钟",
+      "example": "It should take about 30 minutes."
+    },
+    {
+      "id": "ms-agenda",
+      "phrase": "agenda",
+      "glossZh": "议程",
+      "example": "I'll share an agenda beforehand."
+    },
+    {
+      "id": "ms-attendees",
+      "phrase": "attendees",
+      "glossZh": "参会人",
+      "example": "Who are the attendees?"
+    },
+    {
+      "id": "ms-optional",
+      "phrase": "optional attendees",
+      "glossZh": "可选参会人",
+      "example": "Add Mia as optional."
+    },
+    {
+      "id": "ms-zoom",
+      "phrase": "video call / Zoom link",
+      "glossZh": "视频会议链接",
+      "example": "I'll include the Zoom link in the invite."
+    },
+    {
+      "id": "ms-room",
+      "phrase": "book a meeting room",
+      "glossZh": "订会议室",
+      "example": "Can you book a meeting room?"
+    },
+    {
+      "id": "ms-timezone",
+      "phrase": "timezone",
+      "glossZh": "时区",
+      "example": "Please note the timezone — 10 a.m. PT."
+    },
+    {
+      "id": "ms-accept",
+      "phrase": "I'll accept the invite",
+      "glossZh": "我会接受邀请",
+      "example": "I'll accept the invite now."
+    },
+    {
+      "id": "ms-decline",
+      "phrase": "I need to decline",
+      "glossZh": "我得婉拒",
+      "example": "I need to decline — sorry."
+    },
+    {
+      "id": "ms-tentative",
+      "phrase": "mark as tentative",
+      "glossZh": "标为待定",
+      "example": "I'll mark it as tentative for now."
+    },
+    {
+      "id": "ms-reminder",
+      "phrase": "send a reminder",
+      "glossZh": "发提醒",
+      "example": "Please send a reminder an hour before."
+    },
+    {
+      "id": "ms-prep",
+      "phrase": "prep materials",
+      "glossZh": "准备材料",
+      "example": "I'll prep materials tonight."
+    },
+    {
+      "id": "ms-follow-invite",
+      "phrase": "Did you get my invite?",
+      "glossZh": "你收到我的邀请了吗？",
+      "example": "Did you get my invite?"
+    },
+    {
+      "id": "ms-update",
+      "phrase": "I updated the invite",
+      "glossZh": "我更新了邀请",
+      "example": "I updated the invite with a new time."
+    },
+    {
+      "id": "ms-cancel",
+      "phrase": "cancel the meeting",
+      "glossZh": "取消会议",
+      "example": "We may need to cancel the meeting."
+    },
+    {
+      "id": "ms-asap",
+      "phrase": "as soon as possible",
+      "glossZh": "尽快",
+      "example": "Please reply as soon as possible."
+    },
+    {
+      "id": "ms-sync",
+      "phrase": "quick sync",
+      "glossZh": "快速同步会",
+      "example": "Can we do a quick sync tomorrow?"
+    },
+    {
+      "id": "ms-owner",
+      "phrase": "meeting owner",
+      "glossZh": "会议组织者",
+      "example": "I'm the meeting owner."
+    },
+    {
+      "id": "ms-confirm",
+      "phrase": "Please confirm",
+      "glossZh": "请确认",
+      "example": "Please confirm if you can join."
+    },
+    {
+      "id": "ms-thanks",
+      "phrase": "Thanks for coordinating",
+      "glossZh": "谢谢协调",
+      "example": "Thanks for coordinating this."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "text": "Hi Sam — can we schedule a meeting this week about the launch?",
+      "glossZh": "嗨 Sam——这周能约个会讨论上线吗？"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Sure. What's your availability on Tuesday or Wednesday?",
+      "glossZh": "可以。你周二或周三什么时候有空？"
+    },
+    {
+      "speaker": "You",
+      "text": "I'm free after 3 on Tuesday. Wednesday morning is open too.",
+      "glossZh": "周二三点后有空。周三上午也可以。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "How about Tuesday at 3:30? It should take 30 minutes.",
+      "glossZh": "周二 3:30 怎么样？大概三十分钟。"
+    },
+    {
+      "speaker": "You",
+      "text": "That works for me. Who are the attendees?",
+      "glossZh": "可以。参会人有谁？"
+    },
+    {
+      "speaker": "Sam",
+      "text": "You, me, and Priya. Add Alex as optional.",
+      "glossZh": "你、我，还有 Priya。Alex 标可选。"
+    },
+    {
+      "speaker": "You",
+      "text": "Got it. I'll send a calendar invite with an agenda.",
+      "glossZh": "好。我发日历邀请，并附上议程。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Please include the Zoom link and note the timezone.",
+      "glossZh": "请带上 Zoom 链接并注明时区。"
+    },
+    {
+      "speaker": "You",
+      "text": "Will do. Can you book a meeting room as backup if we're in office?",
+      "glossZh": "好。如果我们在公司，你能订个备用会议室吗？"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Yes — Room B is free. I'll confirm shortly.",
+      "glossZh": "行——B 会议室空着。我很快确认。"
+    },
+    {
+      "speaker": "You",
+      "text": "Did you get my invite?",
+      "glossZh": "你收到我的邀请了吗？"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Yes — I'll accept now. Priya marked tentative.",
+      "glossZh": "收到了——我现在接受。Priya 标了待定。"
+    },
+    {
+      "speaker": "You",
+      "text": "Okay. If she has a conflict, can we reschedule?",
+      "glossZh": "好。如果她冲突，我们能改期吗？"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Let's move it to Wednesday at 10 if needed.",
+      "glossZh": "需要的话改到周三 10 点。"
+    },
+    {
+      "speaker": "You",
+      "text": "I updated the invite with that option in the notes.",
+      "glossZh": "我在邀请备注里更新了这个备选。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Thanks for coordinating. Please send a reminder an hour before.",
+      "glossZh": "谢谢协调。请提前一小时发提醒。"
+    },
+    {
+      "speaker": "You",
+      "text": "Sure. I'll prep materials tonight.",
+      "glossZh": "好。我今晚准备材料。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Quick sync only — keep the agenda tight.",
+      "glossZh": "就快速同步——议程紧凑点。"
+    },
+    {
+      "speaker": "You",
+      "text": "Agreed. Please confirm Room B when you can.",
+      "glossZh": "同意。会议室 B 确认后告诉我。"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Confirmed. See you Tuesday at 3:30.",
+      "glossZh": "确认了。周二 3:30 见。"
+    },
+    {
+      "speaker": "You",
+      "text": "Perfect. Thanks!",
+      "glossZh": "完美。谢谢！"
+    },
+    {
+      "speaker": "Sam",
+      "text": "Talk soon.",
+      "glossZh": "回头聊。"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a colleague helping schedule a work meeting: availability, invites, rescheduling, Zoom/room, attendees. Stay in scheduling scene. Keep turns short and professional but friendly.",
+    "successChecklist": [
+      "Propose or accept a meeting time",
+      "Mention invite, agenda, or attendees",
+      "Handle a conflict or confirmation"
+    ],
+    "hintPhrases": [
+      "Can we schedule a meeting this week?",
+      "What's your availability on Thursday?",
+      "How about Tuesday at 10?",
+      "I'll send a calendar invite.",
+      "Can we reschedule?",
+      "Did you get my invite?"
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "ms-lc1",
+      "promptZh": "初步定在周几几点？",
+      "options": [
+        "周一早上",
+        "周二 3:30",
+        "周五晚上"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ms-lc2",
+      "promptZh": "谁是可选参会人？",
+      "options": [
+        "Priya",
+        "Alex",
+        "Sam"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ms-lc3",
+      "promptZh": "备用会议室？",
+      "options": [
+        "Room A",
+        "Room B",
+        "大厅"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ms-lc4",
+      "promptZh": "若冲突改到何时？",
+      "options": [
+        "周四",
+        "周三 10 点",
+        "取消"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ms-lc5",
+      "promptZh": "提醒何时发？",
+      "options": [
+        "前一天",
+        "提前一小时",
+        "会后"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

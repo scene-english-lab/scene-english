@@ -1,0 +1,367 @@
+{
+  "id": "meeting-run",
+  "titleZh": "开会发言",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "mr-start",
+      "phrase": "Let's get started",
+      "glossZh": "我们开始吧",
+      "example": "Let's get started."
+    },
+    {
+      "id": "mr-agenda-run",
+      "phrase": "Here's the agenda",
+      "glossZh": "这是议程",
+      "example": "Here's the agenda for today."
+    },
+    {
+      "id": "mr-update",
+      "phrase": "I'll give a quick update",
+      "glossZh": "我简单同步一下",
+      "example": "I'll give a quick status update."
+    },
+    {
+      "id": "mr-on-track",
+      "phrase": "We're on track",
+      "glossZh": "我们进度正常",
+      "example": "We're on track for Friday."
+    },
+    {
+      "id": "mr-behind",
+      "phrase": "We're a bit behind",
+      "glossZh": "我们有点落后",
+      "example": "We're a bit behind on testing."
+    },
+    {
+      "id": "mr-blocker",
+      "phrase": "There's a blocker",
+      "glossZh": "有个阻塞项",
+      "example": "There's a blocker with the API."
+    },
+    {
+      "id": "mr-clarify",
+      "phrase": "Could you clarify...?",
+      "glossZh": "能澄清一下……吗？",
+      "example": "Could you clarify the deadline?"
+    },
+    {
+      "id": "mr-catch",
+      "phrase": "Sorry, I didn't catch that",
+      "glossZh": "抱歉，我没听清",
+      "example": "Sorry, I didn't catch that."
+    },
+    {
+      "id": "mr-slower-m",
+      "phrase": "Could you slow down a little?",
+      "glossZh": "能稍慢一点吗？",
+      "example": "Could you slow down a little?"
+    },
+    {
+      "id": "mr-mean",
+      "phrase": "What do you mean by...?",
+      "glossZh": "你说的……是什么意思？",
+      "example": "What do you mean by 'phase two'?"
+    },
+    {
+      "id": "mr-suggest",
+      "phrase": "I'd suggest...",
+      "glossZh": "我建议……",
+      "example": "I'd suggest we prioritize login."
+    },
+    {
+      "id": "mr-agree",
+      "phrase": "I agree",
+      "glossZh": "我同意",
+      "example": "I agree with that plan."
+    },
+    {
+      "id": "mr-concern",
+      "phrase": "I have a concern",
+      "glossZh": "我有个顾虑",
+      "example": "I have a concern about the timeline."
+    },
+    {
+      "id": "mr-polite-no",
+      "phrase": "I see your point, but...",
+      "glossZh": "我理解你的意思，但是……",
+      "example": "I see your point, but we need more time."
+    },
+    {
+      "id": "mr-need-time",
+      "phrase": "I need more time",
+      "glossZh": "我需要更多时间",
+      "example": "I need more time to review this."
+    },
+    {
+      "id": "mr-action",
+      "phrase": "action item",
+      "glossZh": "待办事项",
+      "example": "What's the action item for me?"
+    },
+    {
+      "id": "mr-owner-task",
+      "phrase": "I'll take that",
+      "glossZh": "我来负责",
+      "example": "I'll take that action item."
+    },
+    {
+      "id": "mr-deadline",
+      "phrase": "What's the deadline?",
+      "glossZh": "截止日期是？",
+      "example": "What's the deadline?"
+    },
+    {
+      "id": "mr-follow-up-m",
+      "phrase": "Let's follow up offline",
+      "glossZh": "会后线下跟进",
+      "example": "Let's follow up offline."
+    },
+    {
+      "id": "mr-share-screen",
+      "phrase": "Can everyone see my screen?",
+      "glossZh": "大家能看到我的屏幕吗？",
+      "example": "Can everyone see my screen?"
+    },
+    {
+      "id": "mr-mute",
+      "phrase": "You're on mute",
+      "glossZh": "你静音了",
+      "example": "You're on mute."
+    },
+    {
+      "id": "mr-question",
+      "phrase": "I have a question",
+      "glossZh": "我有个问题",
+      "example": "I have a quick question."
+    },
+    {
+      "id": "mr-parking",
+      "phrase": "Let's park that for now",
+      "glossZh": "这个先放一放",
+      "example": "Let's park that for now."
+    },
+    {
+      "id": "mr-wrap",
+      "phrase": "To wrap up",
+      "glossZh": "总结一下",
+      "example": "To wrap up, here are the next steps."
+    },
+    {
+      "id": "mr-next-steps",
+      "phrase": "next steps",
+      "glossZh": "下一步",
+      "example": "What are the next steps?"
+    },
+    {
+      "id": "mr-thanks-all",
+      "phrase": "Thanks everyone",
+      "glossZh": "谢谢大家",
+      "example": "Thanks everyone for your time."
+    },
+    {
+      "id": "mr-any-else",
+      "phrase": "Anything else before we close?",
+      "glossZh": "结束前还有别的吗？",
+      "example": "Anything else before we close?"
+    },
+    {
+      "id": "mr-recap",
+      "phrase": "Just to recap",
+      "glossZh": "简单复述一下",
+      "example": "Just to recap what we decided."
+    },
+    {
+      "id": "mr-numbers",
+      "phrase": "According to the numbers...",
+      "glossZh": "根据数据……",
+      "example": "According to the numbers, conversion is up."
+    },
+    {
+      "id": "mr-dependent",
+      "phrase": "We're dependent on...",
+      "glossZh": "我们依赖……",
+      "example": "We're dependent on the vendor reply."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Lead",
+      "text": "Alright — let's get started. Here's the agenda.",
+      "glossZh": "好——我们开始。这是今天的议程。"
+    },
+    {
+      "speaker": "You",
+      "text": "Sounds good. I'll give a quick update on the app launch.",
+      "glossZh": "好。我简单同步一下 App 上线。"
+    },
+    {
+      "speaker": "Lead",
+      "text": "Go ahead. Can everyone see the screen?",
+      "glossZh": "请说。大家能看到屏幕吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Yes. We're on track for Friday, but testing is a bit behind.",
+      "glossZh": "能。周五进度正常，但测试有点落后。"
+    },
+    {
+      "speaker": "Priya",
+      "text": "What's the blocker?",
+      "glossZh": "阻塞是什么？"
+    },
+    {
+      "speaker": "You",
+      "text": "There's a blocker with the payment API. We're dependent on the vendor.",
+      "glossZh": "支付 API 有阻塞。我们在等供应商。"
+    },
+    {
+      "speaker": "Lead",
+      "text": "Could you clarify the deadline they gave you?",
+      "glossZh": "能澄清一下他们给的截止日期吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Sorry, I didn't catch the last part — could you slow down a little?",
+      "glossZh": "抱歉最后一句没听清——能稍慢一点吗？"
+    },
+    {
+      "speaker": "Lead",
+      "text": "Sure. What deadline did the vendor give?",
+      "glossZh": "好。供应商给的截止日期是？"
+    },
+    {
+      "speaker": "You",
+      "text": "Thursday noon. I have a concern about our buffer.",
+      "glossZh": "周四中午。我对缓冲时间有点顾虑。"
+    },
+    {
+      "speaker": "Alex",
+      "text": "I see your point, but marketing wants Friday.",
+      "glossZh": "理解，但市场部希望周五。"
+    },
+    {
+      "speaker": "You",
+      "text": "I agree we should ship soon. I'd suggest we prioritize login and pay later if needed.",
+      "glossZh": "我也同意尽快上线。我建议先保登录，支付必要时延后。"
+    },
+    {
+      "speaker": "Lead",
+      "text": "Okay. Action item — you ping the vendor today. What's your deadline for that?",
+      "glossZh": "行。待办——你今天联系供应商。你的完成时限？"
+    },
+    {
+      "speaker": "You",
+      "text": "I'll take that. End of day today. If no reply, let's follow up offline tomorrow morning.",
+      "glossZh": "我来负责。今天下班前。若无回复，明天早上线下跟进。"
+    },
+    {
+      "speaker": "Priya",
+      "text": "I have a question — do we need legal on the call?",
+      "glossZh": "我有个问题——要法务一起开吗？"
+    },
+    {
+      "speaker": "Lead",
+      "text": "Let's park that for now. Next steps: vendor ping, then reassess Thursday.",
+      "glossZh": "这个先放一放。下一步：联系供应商，周四再评估。"
+    },
+    {
+      "speaker": "You",
+      "text": "Just to recap: on track overall, payment risk, I own the vendor follow-up.",
+      "glossZh": "复述一下：整体正常，支付有风险，供应商跟进我负责。"
+    },
+    {
+      "speaker": "Lead",
+      "text": "Perfect. Anything else before we close?",
+      "glossZh": "很好。结束前还有吗？"
+    },
+    {
+      "speaker": "Alex",
+      "text": "No. Thanks everyone.",
+      "glossZh": "没有。谢谢大家。"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks everyone for your time.",
+      "glossZh": "谢谢大家抽时间。"
+    },
+    {
+      "speaker": "Lead",
+      "text": "We'll send notes after the call. Good discussion.",
+      "glossZh": "会后发纪要。讨论得不错。"
+    },
+    {
+      "speaker": "You",
+      "text": "Talk soon.",
+      "glossZh": "回头聊。"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a meeting lead or colleague in a work status meeting. Stay in-meeting: updates, blockers, clarifying questions, polite disagreement, action items. Keep turns short. Prefer pack vocabulary.",
+    "successChecklist": [
+      "Give or respond to a status update",
+      "Clarify something or raise a concern",
+      "Accept an action item or next step"
+    ],
+    "hintPhrases": [
+      "I'll give a quick update.",
+      "We're on track, but...",
+      "There's a blocker with...",
+      "Could you clarify...?",
+      "I have a concern about the timeline.",
+      "I'll take that action item."
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "mrun-lc1",
+      "promptZh": "整体上线目标日？",
+      "options": [
+        "周三",
+        "周五",
+        "下月"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mrun-lc2",
+      "promptZh": "阻塞在哪？",
+      "options": [
+        "设计",
+        "支付 API",
+        "招聘"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mrun-lc3",
+      "promptZh": "供应商回复截止？",
+      "options": [
+        "周一",
+        "周四中午",
+        "周日"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mrun-lc4",
+      "promptZh": "学习者的待办？",
+      "options": [
+        "改文案",
+        "今天联系供应商",
+        "取消上线"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mrun-lc5",
+      "promptZh": "法务议题怎么处理？",
+      "options": [
+        "立刻拉进会",
+        "先放一放",
+        "忽略"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}
