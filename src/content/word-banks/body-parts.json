@@ -7,271 +7,271 @@
       "id": "bank-body-parts-head",
       "phrase": "head",
       "glossZh": "头",
-      "example": "I'd like a head."
+      "example": "This is my head."
     },
     {
       "id": "bank-body-parts-hair",
       "phrase": "hair",
       "glossZh": "头发",
-      "example": "I'd like a hair."
+      "example": "This is my hair."
     },
     {
       "id": "bank-body-parts-forehead",
       "phrase": "forehead",
       "glossZh": "额头",
-      "example": "I'd like a forehead."
+      "example": "This is my forehead."
     },
     {
       "id": "bank-body-parts-eyebrow",
       "phrase": "eyebrow",
       "glossZh": "眉毛",
-      "example": "I'd like an eyebrow."
+      "example": "This is my eyebrow."
     },
     {
       "id": "bank-body-parts-eye",
       "phrase": "eye",
       "glossZh": "眼睛",
-      "example": "I'd like an eye."
+      "example": "This is my eye."
     },
     {
       "id": "bank-body-parts-eyelash",
       "phrase": "eyelash",
       "glossZh": "睫毛",
-      "example": "I'd like an eyelash."
+      "example": "This is my eyelash."
     },
     {
       "id": "bank-body-parts-ear",
       "phrase": "ear",
       "glossZh": "耳朵",
-      "example": "I'd like an ear."
+      "example": "This is my ear."
     },
     {
       "id": "bank-body-parts-nose",
       "phrase": "nose",
       "glossZh": "鼻子",
-      "example": "I'd like a nose."
+      "example": "This is my nose."
     },
     {
       "id": "bank-body-parts-mouth",
       "phrase": "mouth",
       "glossZh": "嘴巴",
-      "example": "I'd like a mouth."
+      "example": "This is my mouth."
     },
     {
       "id": "bank-body-parts-lip",
       "phrase": "lip",
       "glossZh": "嘴唇",
-      "example": "I'd like a lip."
+      "example": "This is my lip."
     },
     {
       "id": "bank-body-parts-tooth",
       "phrase": "tooth",
       "glossZh": "牙齿",
-      "example": "I'd like a tooth."
+      "example": "This is my tooth."
     },
     {
       "id": "bank-body-parts-tongue",
       "phrase": "tongue",
       "glossZh": "舌头",
-      "example": "I'd like a tongue."
+      "example": "This is my tongue."
     },
     {
       "id": "bank-body-parts-cheek",
       "phrase": "cheek",
       "glossZh": "脸颊",
-      "example": "I'd like a cheek."
+      "example": "This is my cheek."
     },
     {
       "id": "bank-body-parts-chin",
       "phrase": "chin",
       "glossZh": "下巴",
-      "example": "I'd like a chin."
+      "example": "This is my chin."
     },
     {
       "id": "bank-body-parts-neck",
       "phrase": "neck",
       "glossZh": "脖子",
-      "example": "I'd like a neck."
+      "example": "This is my neck."
     },
     {
       "id": "bank-body-parts-shoulder",
       "phrase": "shoulder",
       "glossZh": "肩膀",
-      "example": "I'd like a shoulder."
+      "example": "This is my shoulder."
     },
     {
       "id": "bank-body-parts-arm",
       "phrase": "arm",
       "glossZh": "手臂",
-      "example": "I'd like an arm."
+      "example": "This is my arm."
     },
     {
       "id": "bank-body-parts-elbow",
       "phrase": "elbow",
       "glossZh": "肘",
-      "example": "I'd like an elbow."
+      "example": "This is my elbow."
     },
     {
       "id": "bank-body-parts-wrist",
       "phrase": "wrist",
       "glossZh": "手腕",
-      "example": "I'd like a wrist."
+      "example": "This is my wrist."
     },
     {
       "id": "bank-body-parts-hand",
       "phrase": "hand",
       "glossZh": "手",
-      "example": "I'd like a hand."
+      "example": "This is my hand."
     },
     {
       "id": "bank-body-parts-finger",
       "phrase": "finger",
       "glossZh": "手指",
-      "example": "I'd like a finger."
+      "example": "This is my finger."
     },
     {
       "id": "bank-body-parts-thumb",
       "phrase": "thumb",
       "glossZh": "拇指",
-      "example": "I'd like a thumb."
+      "example": "This is my thumb."
     },
     {
       "id": "bank-body-parts-nail",
       "phrase": "nail",
       "glossZh": "指甲",
-      "example": "I'd like a nail."
+      "example": "This is my nail."
     },
     {
       "id": "bank-body-parts-chest",
       "phrase": "chest",
       "glossZh": "胸部",
-      "example": "I'd like a chest."
+      "example": "This is my chest."
     },
     {
       "id": "bank-body-parts-back",
       "phrase": "back",
       "glossZh": "背",
-      "example": "I'd like a back."
+      "example": "This is my back."
     },
     {
       "id": "bank-body-parts-waist",
       "phrase": "waist",
       "glossZh": "腰",
-      "example": "I'd like a waist."
+      "example": "This is my waist."
     },
     {
       "id": "bank-body-parts-stomach",
       "phrase": "stomach / belly",
       "glossZh": "肚子",
-      "example": "I'd like a stomach / belly."
+      "example": "This is my stomach / belly."
     },
     {
       "id": "bank-body-parts-hip",
       "phrase": "hip",
       "glossZh": "髋",
-      "example": "I'd like a hip."
+      "example": "This is my hip."
     },
     {
       "id": "bank-body-parts-leg",
       "phrase": "leg",
       "glossZh": "腿",
-      "example": "I'd like a leg."
+      "example": "This is my leg."
     },
     {
       "id": "bank-body-parts-thigh",
       "phrase": "thigh",
       "glossZh": "大腿",
-      "example": "I'd like a thigh."
+      "example": "This is my thigh."
     },
     {
       "id": "bank-body-parts-knee",
       "phrase": "knee",
       "glossZh": "膝盖",
-      "example": "I'd like a knee."
+      "example": "This is my knee."
     },
     {
       "id": "bank-body-parts-calf",
       "phrase": "calf",
       "glossZh": "小腿",
-      "example": "I'd like a calf."
+      "example": "This is my calf."
     },
     {
       "id": "bank-body-parts-ankle",
       "phrase": "ankle",
       "glossZh": "脚踝",
-      "example": "I'd like an ankle."
+      "example": "This is my ankle."
     },
     {
       "id": "bank-body-parts-foot",
       "phrase": "foot",
       "glossZh": "脚",
-      "example": "I'd like a foot."
+      "example": "This is my foot."
     },
     {
       "id": "bank-body-parts-toe",
       "phrase": "toe",
       "glossZh": "脚趾",
-      "example": "I'd like a toe."
+      "example": "This is my toe."
     },
     {
       "id": "bank-body-parts-heel",
       "phrase": "heel",
       "glossZh": "脚跟",
-      "example": "I'd like a heel."
+      "example": "This is my heel."
     },
     {
       "id": "bank-body-parts-skin",
       "phrase": "skin",
       "glossZh": "皮肤",
-      "example": "I'd like a skin."
+      "example": "This is my skin."
     },
     {
       "id": "bank-body-parts-bone",
       "phrase": "bone",
       "glossZh": "骨头",
-      "example": "I'd like a bone."
+      "example": "This is my bone."
     },
     {
       "id": "bank-body-parts-muscle",
       "phrase": "muscle",
       "glossZh": "肌肉",
-      "example": "I'd like a muscle."
+      "example": "This is my muscle."
     },
     {
       "id": "bank-body-parts-heart",
       "phrase": "heart",
       "glossZh": "心脏",
-      "example": "I'd like a heart."
+      "example": "This is my heart."
     },
     {
       "id": "bank-body-parts-lung",
       "phrase": "lung",
       "glossZh": "肺",
-      "example": "I'd like a lung."
+      "example": "This is my lung."
     },
     {
       "id": "bank-body-parts-liver",
       "phrase": "liver",
       "glossZh": "肝",
-      "example": "I'd like a liver."
+      "example": "This is my liver."
     },
     {
       "id": "bank-body-parts-kidney",
       "phrase": "kidney",
       "glossZh": "肾",
-      "example": "I'd like a kidney."
+      "example": "This is my kidney."
     },
     {
       "id": "bank-body-parts-brain",
       "phrase": "brain",
       "glossZh": "大脑",
-      "example": "I'd like a brain."
+      "example": "This is my brain."
     },
     {
       "id": "bank-body-parts-throat",
       "phrase": "throat",
       "glossZh": "喉咙",
-      "example": "I'd like a throat."
+      "example": "This is my throat."
     }
   ]
 }

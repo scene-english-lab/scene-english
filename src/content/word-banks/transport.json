@@ -7,301 +7,301 @@
       "id": "bank-transport-bus",
       "phrase": "bus",
       "glossZh": "公交",
-      "example": "I'd like a bus."
+      "example": "This is a bus."
     },
     {
       "id": "bank-transport-coach",
       "phrase": "coach",
       "glossZh": "长途客车",
-      "example": "I'd like a coach."
+      "example": "This is a coach."
     },
     {
       "id": "bank-transport-tram",
       "phrase": "tram",
       "glossZh": "有轨电车",
-      "example": "I'd like a tram."
+      "example": "This is a tram."
     },
     {
       "id": "bank-transport-subway",
       "phrase": "subway / metro",
       "glossZh": "地铁",
-      "example": "I'd like a subway / metro."
+      "example": "This is a subway / metro."
     },
     {
       "id": "bank-transport-train",
       "phrase": "train",
       "glossZh": "火车",
-      "example": "I'd like a train."
+      "example": "This is a train."
     },
     {
       "id": "bank-transport-high-speed-rail",
       "phrase": "high-speed train",
       "glossZh": "高铁",
-      "example": "I'd like a high-speed train."
+      "example": "This is a high-speed train."
     },
     {
       "id": "bank-transport-taxi",
       "phrase": "taxi / cab",
       "glossZh": "出租车",
-      "example": "I'd like a taxi / cab."
+      "example": "This is a taxi / cab."
     },
     {
       "id": "bank-transport-rideshare",
       "phrase": "rideshare",
       "glossZh": "网约车",
-      "example": "I'd like a rideshare."
+      "example": "This is a rideshare."
     },
     {
       "id": "bank-transport-car",
       "phrase": "car",
       "glossZh": "汽车",
-      "example": "I'd like a car."
+      "example": "This is a car."
     },
     {
       "id": "bank-transport-SUV",
       "phrase": "SUV",
       "glossZh": "SUV",
-      "example": "I'd like a SUV."
+      "example": "This is a SUV."
     },
     {
       "id": "bank-transport-van",
       "phrase": "van",
       "glossZh": "面包车",
-      "example": "I'd like a van."
+      "example": "This is a van."
     },
     {
       "id": "bank-transport-truck",
       "phrase": "truck",
       "glossZh": "卡车",
-      "example": "I'd like a truck."
+      "example": "This is a truck."
     },
     {
       "id": "bank-transport-motorcycle",
       "phrase": "motorcycle",
       "glossZh": "摩托车",
-      "example": "I'd like a motorcycle."
+      "example": "This is a motorcycle."
     },
     {
       "id": "bank-transport-scooter",
       "phrase": "scooter",
       "glossZh": "滑板车/小绵羊",
-      "example": "I'd like a scooter."
+      "example": "This is a scooter."
     },
     {
       "id": "bank-transport-bike",
       "phrase": "bicycle",
       "glossZh": "自行车",
-      "example": "I'd like a bicycle."
+      "example": "This is a bicycle."
     },
     {
       "id": "bank-transport-e-bike",
       "phrase": "e-bike",
       "glossZh": "电动车",
-      "example": "I'd like an e-bike."
+      "example": "This is an e-bike."
     },
     {
       "id": "bank-transport-skateboard",
       "phrase": "skateboard",
       "glossZh": "滑板",
-      "example": "I'd like a skateboard."
+      "example": "This is a skateboard."
     },
     {
       "id": "bank-transport-boat",
       "phrase": "boat",
       "glossZh": "船",
-      "example": "I'd like a boat."
+      "example": "This is a boat."
     },
     {
       "id": "bank-transport-ferry",
       "phrase": "ferry",
       "glossZh": "渡轮",
-      "example": "I'd like a ferry."
+      "example": "This is a ferry."
     },
     {
       "id": "bank-transport-ship",
       "phrase": "ship",
       "glossZh": "轮船",
-      "example": "I'd like a ship."
+      "example": "This is a ship."
     },
     {
       "id": "bank-transport-plane",
       "phrase": "airplane / plane",
       "glossZh": "飞机",
-      "example": "I'd like an airplane / plane."
+      "example": "This is an airplane / plane."
     },
     {
       "id": "bank-transport-helicopter",
       "phrase": "helicopter",
       "glossZh": "直升机",
-      "example": "I'd like a helicopter."
+      "example": "This is a helicopter."
     },
     {
       "id": "bank-transport-hot-air-balloon",
       "phrase": "hot-air balloon",
       "glossZh": "热气球",
-      "example": "I'd like a hot-air balloon."
+      "example": "This is a hot-air balloon."
     },
     {
       "id": "bank-transport-wheelchair-t",
       "phrase": "wheelchair",
       "glossZh": "轮椅",
-      "example": "I'd like a wheelchair."
+      "example": "This is a wheelchair."
     },
     {
       "id": "bank-transport-stroller",
       "phrase": "stroller",
       "glossZh": "婴儿车",
-      "example": "I'd like a stroller."
+      "example": "This is a stroller."
     },
     {
       "id": "bank-transport-ticket",
       "phrase": "ticket",
       "glossZh": "票",
-      "example": "I'd like a ticket."
+      "example": "This is a ticket."
     },
     {
       "id": "bank-transport-boarding-pass",
       "phrase": "boarding pass",
       "glossZh": "登机牌",
-      "example": "I'd like a boarding pass."
+      "example": "This is a boarding pass."
     },
     {
       "id": "bank-transport-passport-t",
       "phrase": "passport",
       "glossZh": "护照",
-      "example": "I'd like a passport."
+      "example": "This is a passport."
     },
     {
       "id": "bank-transport-visa",
       "phrase": "visa",
       "glossZh": "签证",
-      "example": "I'd like a visa."
+      "example": "This is a visa."
     },
     {
       "id": "bank-transport-luggage",
       "phrase": "luggage",
       "glossZh": "行李",
-      "example": "I'd like a luggage."
+      "example": "This is a luggage."
     },
     {
       "id": "bank-transport-suitcase",
       "phrase": "suitcase",
       "glossZh": "行李箱",
-      "example": "I'd like a suitcase."
+      "example": "This is a suitcase."
     },
     {
       "id": "bank-transport-backpack-t",
       "phrase": "backpack",
       "glossZh": "背包",
-      "example": "I'd like a backpack."
+      "example": "This is a backpack."
     },
     {
       "id": "bank-transport-platform",
       "phrase": "platform",
       "glossZh": "站台",
-      "example": "I'd like a platform."
+      "example": "This is a platform."
     },
     {
       "id": "bank-transport-station",
       "phrase": "station",
       "glossZh": "车站",
-      "example": "I'd like a station."
+      "example": "This is a station."
     },
     {
       "id": "bank-transport-airport",
       "phrase": "airport",
       "glossZh": "机场",
-      "example": "I'd like an airport."
+      "example": "This is an airport."
     },
     {
       "id": "bank-transport-terminal",
       "phrase": "terminal",
       "glossZh": "航站楼",
-      "example": "I'd like a terminal."
+      "example": "This is a terminal."
     },
     {
       "id": "bank-transport-gate",
       "phrase": "gate",
       "glossZh": "登机口",
-      "example": "I'd like a gate."
+      "example": "This is a gate."
     },
     {
       "id": "bank-transport-runway",
       "phrase": "runway",
       "glossZh": "跑道",
-      "example": "I'd like a runway."
+      "example": "This is a runway."
     },
     {
       "id": "bank-transport-highway",
       "phrase": "highway",
       "glossZh": "高速",
-      "example": "I'd like a highway."
+      "example": "This is a highway."
     },
     {
       "id": "bank-transport-bridge",
       "phrase": "bridge",
       "glossZh": "桥",
-      "example": "I'd like a bridge."
+      "example": "This is a bridge."
     },
     {
       "id": "bank-transport-tunnel",
       "phrase": "tunnel",
       "glossZh": "隧道",
-      "example": "I'd like a tunnel."
+      "example": "This is a tunnel."
     },
     {
       "id": "bank-transport-traffic-light",
       "phrase": "traffic light",
       "glossZh": "红绿灯",
-      "example": "I'd like a traffic light."
+      "example": "This is a traffic light."
     },
     {
       "id": "bank-transport-crosswalk",
       "phrase": "crosswalk",
       "glossZh": "人行横道",
-      "example": "I'd like a crosswalk."
+      "example": "This is a crosswalk."
     },
     {
       "id": "bank-transport-parking-lot",
       "phrase": "parking lot",
       "glossZh": "停车场",
-      "example": "I'd like a parking lot."
+      "example": "This is a parking lot."
     },
     {
       "id": "bank-transport-gas-station",
       "phrase": "gas station",
       "glossZh": "加油站",
-      "example": "I'd like a gas station."
+      "example": "This is a gas station."
     },
     {
       "id": "bank-transport-charging-station",
       "phrase": "charging station",
       "glossZh": "充电桩",
-      "example": "I'd like a charging station."
+      "example": "This is a charging station."
     },
     {
       "id": "bank-transport-seatbelt",
       "phrase": "seatbelt",
       "glossZh": "安全带",
-      "example": "I'd like a seatbelt."
+      "example": "This is a seatbelt."
     },
     {
       "id": "bank-transport-helmet-t",
       "phrase": "helmet",
       "glossZh": "头盔",
-      "example": "I'd like a helmet."
+      "example": "This is a helmet."
     },
     {
       "id": "bank-transport-map-t",
       "phrase": "map",
       "glossZh": "地图",
-      "example": "I'd like a map."
+      "example": "This is a map."
     },
     {
       "id": "bank-transport-gps",
       "phrase": "GPS",
       "glossZh": "导航",
-      "example": "I'd like a GPS."
+      "example": "This is a GPS."
     }
   ]
 }

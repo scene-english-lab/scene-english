@@ -7,271 +7,271 @@
       "id": "bank-books-book",
       "phrase": "book",
       "glossZh": "书",
-      "example": "I'd like a book."
+      "example": "This is a book."
     },
     {
       "id": "bank-books-novel",
       "phrase": "novel",
       "glossZh": "小说",
-      "example": "I'd like a novel."
+      "example": "This is a novel."
     },
     {
       "id": "bank-books-textbook",
       "phrase": "textbook",
       "glossZh": "课本",
-      "example": "I'd like a textbook."
+      "example": "This is a textbook."
     },
     {
       "id": "bank-books-workbook",
       "phrase": "workbook",
       "glossZh": "练习册",
-      "example": "I'd like a workbook."
+      "example": "This is a workbook."
     },
     {
       "id": "bank-books-dictionary",
       "phrase": "dictionary",
       "glossZh": "词典",
-      "example": "I'd like a dictionary."
+      "example": "This is a dictionary."
     },
     {
       "id": "bank-books-encyclopedia",
       "phrase": "encyclopedia",
       "glossZh": "百科全书",
-      "example": "I'd like an encyclopedia."
+      "example": "This is an encyclopedia."
     },
     {
       "id": "bank-books-magazine",
       "phrase": "magazine",
       "glossZh": "杂志",
-      "example": "I'd like a magazine."
+      "example": "This is a magazine."
     },
     {
       "id": "bank-books-newspaper",
       "phrase": "newspaper",
       "glossZh": "报纸",
-      "example": "I'd like a newspaper."
+      "example": "This is a newspaper."
     },
     {
       "id": "bank-books-comic",
       "phrase": "comic book",
       "glossZh": "漫画",
-      "example": "I'd like a comic book."
+      "example": "This is a comic book."
     },
     {
       "id": "bank-books-manga",
       "phrase": "manga",
       "glossZh": "日式漫画",
-      "example": "I'd like a manga."
+      "example": "This is a manga."
     },
     {
       "id": "bank-books-manual",
       "phrase": "manual",
       "glossZh": "说明书",
-      "example": "I'd like a manual."
+      "example": "This is a manual."
     },
     {
       "id": "bank-books-guidebook",
       "phrase": "guidebook",
       "glossZh": "指南",
-      "example": "I'd like a guidebook."
+      "example": "This is a guidebook."
     },
     {
       "id": "bank-books-cookbook",
       "phrase": "cookbook",
       "glossZh": "食谱",
-      "example": "I'd like a cookbook."
+      "example": "This is a cookbook."
     },
     {
       "id": "bank-books-atlas",
       "phrase": "atlas",
       "glossZh": "地图集",
-      "example": "I'd like an atlas."
+      "example": "This is an atlas."
     },
     {
       "id": "bank-books-map-b",
       "phrase": "map",
       "glossZh": "地图",
-      "example": "I'd like a map."
+      "example": "This is a map."
     },
     {
       "id": "bank-books-report",
       "phrase": "report",
       "glossZh": "报告",
-      "example": "I'd like a report."
+      "example": "This is a report."
     },
     {
       "id": "bank-books-essay",
       "phrase": "essay",
       "glossZh": "论文/作文",
-      "example": "I'd like an essay."
+      "example": "This is an essay."
     },
     {
       "id": "bank-books-thesis",
       "phrase": "thesis",
       "glossZh": "学位论文",
-      "example": "I'd like a thesis."
+      "example": "This is a thesis."
     },
     {
       "id": "bank-books-article",
       "phrase": "article",
       "glossZh": "文章",
-      "example": "I'd like an article."
+      "example": "This is an article."
     },
     {
       "id": "bank-books-blog",
       "phrase": "blog post",
       "glossZh": "博客",
-      "example": "I'd like a blog post."
+      "example": "This is a blog post."
     },
     {
       "id": "bank-books-pdf",
       "phrase": "PDF",
       "glossZh": "PDF文件",
-      "example": "I'd like a PDF."
+      "example": "This is a PDF."
     },
     {
       "id": "bank-books-ebook",
       "phrase": "e-book",
       "glossZh": "电子书",
-      "example": "I'd like an e-book."
+      "example": "This is an e-book."
     },
     {
       "id": "bank-books-audiobook",
       "phrase": "audiobook",
       "glossZh": "有声书",
-      "example": "I'd like an audiobook."
+      "example": "This is an audiobook."
     },
     {
       "id": "bank-books-notebook-b",
       "phrase": "notebook",
       "glossZh": "笔记本",
-      "example": "I'd like a notebook."
+      "example": "This is a notebook."
     },
     {
       "id": "bank-books-journal",
       "phrase": "journal",
       "glossZh": "日记本",
-      "example": "I'd like a journal."
+      "example": "This is a journal."
     },
     {
       "id": "bank-books-planner",
       "phrase": "planner",
       "glossZh": "计划本",
-      "example": "I'd like a planner."
+      "example": "This is a planner."
     },
     {
       "id": "bank-books-calendar-b",
       "phrase": "calendar",
       "glossZh": "日历",
-      "example": "I'd like a calendar."
+      "example": "This is a calendar."
     },
     {
       "id": "bank-books-resume",
       "phrase": "resume / CV",
       "glossZh": "简历",
-      "example": "I'd like a resume / CV."
+      "example": "This is a resume / CV."
     },
     {
       "id": "bank-books-invoice",
       "phrase": "invoice",
       "glossZh": "发票",
-      "example": "I'd like an invoice."
+      "example": "This is an invoice."
     },
     {
       "id": "bank-books-receipt-b",
       "phrase": "receipt",
       "glossZh": "收据",
-      "example": "I'd like a receipt."
+      "example": "This is a receipt."
     },
     {
       "id": "bank-books-contract",
       "phrase": "contract",
       "glossZh": "合同",
-      "example": "I'd like a contract."
+      "example": "This is a contract."
     },
     {
       "id": "bank-books-form",
       "phrase": "form",
       "glossZh": "表格",
-      "example": "I'd like a form."
+      "example": "This is a form."
     },
     {
       "id": "bank-books-checklist",
       "phrase": "checklist",
       "glossZh": "清单",
-      "example": "I'd like a checklist."
+      "example": "This is a checklist."
     },
     {
       "id": "bank-books-flashcard",
       "phrase": "flashcard",
       "glossZh": "闪卡",
-      "example": "I'd like a flashcard."
+      "example": "This is a flashcard."
     },
     {
       "id": "bank-books-handout",
       "phrase": "handout",
       "glossZh": "讲义",
-      "example": "I'd like a handout."
+      "example": "This is a handout."
     },
     {
       "id": "bank-books-slide",
       "phrase": "slide deck",
       "glossZh": "幻灯片",
-      "example": "I'd like a slide deck."
+      "example": "This is a slide deck."
     },
     {
       "id": "bank-books-spreadsheet",
       "phrase": "spreadsheet",
       "glossZh": "电子表格",
-      "example": "I'd like a spreadsheet."
+      "example": "This is a spreadsheet."
     },
     {
       "id": "bank-books-presentation",
       "phrase": "presentation",
       "glossZh": "演示文稿",
-      "example": "I'd like a presentation."
+      "example": "This is a presentation."
     },
     {
       "id": "bank-books-reference",
       "phrase": "reference book",
       "glossZh": "参考书",
-      "example": "I'd like a reference book."
+      "example": "This is a reference book."
     },
     {
       "id": "bank-books-paperback",
       "phrase": "paperback",
       "glossZh": "平装书",
-      "example": "I'd like a paperback."
+      "example": "This is a paperback."
     },
     {
       "id": "bank-books-hardcover",
       "phrase": "hardcover",
       "glossZh": "精装书",
-      "example": "I'd like a hardcover."
+      "example": "This is a hardcover."
     },
     {
       "id": "bank-books-bookmark",
       "phrase": "bookmark",
       "glossZh": "书签",
-      "example": "I'd like a bookmark."
+      "example": "This is a bookmark."
     },
     {
       "id": "bank-books-library-card",
       "phrase": "library card",
       "glossZh": "借书证",
-      "example": "I'd like a library card."
+      "example": "This is a library card."
     },
     {
       "id": "bank-books-bookshelf-b",
       "phrase": "bookshelf",
       "glossZh": "书架",
-      "example": "I'd like a bookshelf."
+      "example": "This is a bookshelf."
     },
     {
       "id": "bank-books-reading-light",
       "phrase": "reading light",
       "glossZh": "阅读灯",
-      "example": "I'd like a reading light."
+      "example": "This is a reading light."
     }
   ]
 }

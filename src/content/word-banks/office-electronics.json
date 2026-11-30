@@ -7,241 +7,241 @@
       "id": "bank-office-electronics-laptop",
       "phrase": "laptop",
       "glossZh": "笔记本电脑",
-      "example": "I'd like a laptop."
+      "example": "This is a laptop."
     },
     {
       "id": "bank-office-electronics-desktop",
       "phrase": "desktop computer",
       "glossZh": "台式机",
-      "example": "I'd like a desktop computer."
+      "example": "This is a desktop computer."
     },
     {
       "id": "bank-office-electronics-monitor",
       "phrase": "monitor",
       "glossZh": "显示器",
-      "example": "I'd like a monitor."
+      "example": "This is a monitor."
     },
     {
       "id": "bank-office-electronics-keyboard",
       "phrase": "keyboard",
       "glossZh": "键盘",
-      "example": "I'd like a keyboard."
+      "example": "This is a keyboard."
     },
     {
       "id": "bank-office-electronics-mouse-e",
       "phrase": "mouse",
       "glossZh": "鼠标",
-      "example": "I'd like a mouse."
+      "example": "This is a mouse."
     },
     {
       "id": "bank-office-electronics-trackpad",
       "phrase": "trackpad",
       "glossZh": "触控板",
-      "example": "I'd like a trackpad."
+      "example": "This is a trackpad."
     },
     {
       "id": "bank-office-electronics-webcam",
       "phrase": "webcam",
       "glossZh": "摄像头",
-      "example": "I'd like a webcam."
+      "example": "This is a webcam."
     },
     {
       "id": "bank-office-electronics-headset",
       "phrase": "headset",
       "glossZh": "耳机麦",
-      "example": "I'd like a headset."
+      "example": "This is a headset."
     },
     {
       "id": "bank-office-electronics-earbuds",
       "phrase": "earbuds",
       "glossZh": "耳塞式耳机",
-      "example": "I'd like an earbuds."
+      "example": "This is an earbuds."
     },
     {
       "id": "bank-office-electronics-speaker-e",
       "phrase": "speaker",
       "glossZh": "音箱",
-      "example": "I'd like a speaker."
+      "example": "This is a speaker."
     },
     {
       "id": "bank-office-electronics-microphone",
       "phrase": "microphone",
       "glossZh": "麦克风",
-      "example": "I'd like a microphone."
+      "example": "This is a microphone."
     },
     {
       "id": "bank-office-electronics-printer",
       "phrase": "printer",
       "glossZh": "打印机",
-      "example": "I'd like a printer."
+      "example": "This is a printer."
     },
     {
       "id": "bank-office-electronics-scanner",
       "phrase": "scanner",
       "glossZh": "扫描仪",
-      "example": "I'd like a scanner."
+      "example": "This is a scanner."
     },
     {
       "id": "bank-office-electronics-copier",
       "phrase": "copier",
       "glossZh": "复印机",
-      "example": "I'd like a copier."
+      "example": "This is a copier."
     },
     {
       "id": "bank-office-electronics-projector",
       "phrase": "projector",
       "glossZh": "投影仪",
-      "example": "I'd like a projector."
+      "example": "This is a projector."
     },
     {
       "id": "bank-office-electronics-tablet",
       "phrase": "tablet",
       "glossZh": "平板电脑",
-      "example": "I'd like a tablet."
+      "example": "This is a tablet."
     },
     {
       "id": "bank-office-electronics-phone-e",
       "phrase": "phone",
       "glossZh": "手机",
-      "example": "I'd like a phone."
+      "example": "This is a phone."
     },
     {
       "id": "bank-office-electronics-charger-e",
       "phrase": "charger",
       "glossZh": "充电器",
-      "example": "I'd like a charger."
+      "example": "This is a charger."
     },
     {
       "id": "bank-office-electronics-usb-cable",
       "phrase": "USB cable",
       "glossZh": "USB线",
-      "example": "I'd like an USB cable."
+      "example": "This is an USB cable."
     },
     {
       "id": "bank-office-electronics-hdmi",
       "phrase": "HDMI cable",
       "glossZh": "HDMI线",
-      "example": "I'd like a HDMI cable."
+      "example": "This is a HDMI cable."
     },
     {
       "id": "bank-office-electronics-usb-drive",
       "phrase": "USB drive",
       "glossZh": "U盘",
-      "example": "I'd like an USB drive."
+      "example": "This is an USB drive."
     },
     {
       "id": "bank-office-electronics-hard-drive",
       "phrase": "external hard drive",
       "glossZh": "移动硬盘",
-      "example": "I'd like an external hard drive."
+      "example": "This is an external hard drive."
     },
     {
       "id": "bank-office-electronics-ssd",
       "phrase": "SSD",
       "glossZh": "固态硬盘",
-      "example": "I'd like a SSD."
+      "example": "This is a SSD."
     },
     {
       "id": "bank-office-electronics-router-e",
       "phrase": "router",
       "glossZh": "路由器",
-      "example": "I'd like a router."
+      "example": "This is a router."
     },
     {
       "id": "bank-office-electronics-modem",
       "phrase": "modem",
       "glossZh": "调制解调器",
-      "example": "I'd like a modem."
+      "example": "This is a modem."
     },
     {
       "id": "bank-office-electronics-wifi",
       "phrase": "Wi‑Fi",
       "glossZh": "无线网络",
-      "example": "I'd like a Wi‑Fi."
+      "example": "This is a Wi‑Fi."
     },
     {
       "id": "bank-office-electronics-ethernet",
       "phrase": "ethernet cable",
       "glossZh": "网线",
-      "example": "I'd like an ethernet cable."
+      "example": "This is an ethernet cable."
     },
     {
       "id": "bank-office-electronics-power-bank-e",
       "phrase": "power bank",
       "glossZh": "充电宝",
-      "example": "I'd like a power bank."
+      "example": "This is a power bank."
     },
     {
       "id": "bank-office-electronics-dock",
       "phrase": "docking station",
       "glossZh": "扩展坞",
-      "example": "I'd like a docking station."
+      "example": "This is a docking station."
     },
     {
       "id": "bank-office-electronics-adapter",
       "phrase": "adapter",
       "glossZh": "转接头",
-      "example": "I'd like an adapter."
+      "example": "This is an adapter."
     },
     {
       "id": "bank-office-electronics-webcam-light",
       "phrase": "ring light",
       "glossZh": "环形灯",
-      "example": "I'd like a ring light."
+      "example": "This is a ring light."
     },
     {
       "id": "bank-office-electronics-tripod",
       "phrase": "tripod",
       "glossZh": "三脚架",
-      "example": "I'd like a tripod."
+      "example": "This is a tripod."
     },
     {
       "id": "bank-office-electronics-smartboard",
       "phrase": "smartboard",
       "glossZh": "智能白板",
-      "example": "I'd like a smartboard."
+      "example": "This is a smartboard."
     },
     {
       "id": "bank-office-electronics-conference-phone",
       "phrase": "conference phone",
       "glossZh": "会议电话",
-      "example": "I'd like a conference phone."
+      "example": "This is a conference phone."
     },
     {
       "id": "bank-office-electronics-vr-headset",
       "phrase": "VR headset",
       "glossZh": "VR头显",
-      "example": "I'd like a VR headset."
+      "example": "This is a VR headset."
     },
     {
       "id": "bank-office-electronics-smartwatch-e",
       "phrase": "smartwatch",
       "glossZh": "智能手表",
-      "example": "I'd like a smartwatch."
+      "example": "This is a smartwatch."
     },
     {
       "id": "bank-office-electronics-e-reader",
       "phrase": "e-reader",
       "glossZh": "电子书",
-      "example": "I'd like an e-reader."
+      "example": "This is an e-reader."
     },
     {
       "id": "bank-office-electronics-calculator-e",
       "phrase": "scientific calculator",
       "glossZh": "科学计算器",
-      "example": "I'd like a scientific calculator."
+      "example": "This is a scientific calculator."
     },
     {
       "id": "bank-office-electronics-label-printer",
       "phrase": "label printer",
       "glossZh": "标签打印机",
-      "example": "I'd like a label printer."
+      "example": "This is a label printer."
     },
     {
       "id": "bank-office-electronics-shredder",
       "phrase": "shredder",
       "glossZh": "碎纸机",
-      "example": "I'd like a shredder."
+      "example": "This is a shredder."
     }
   ]
 }

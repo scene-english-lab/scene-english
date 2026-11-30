@@ -7,361 +7,361 @@
       "id": "bank-fruits-apple",
       "phrase": "apple",
       "glossZh": "苹果",
-      "example": "I'd like an apple."
+      "example": "This is an apple."
     },
     {
       "id": "bank-fruits-pear",
       "phrase": "pear",
       "glossZh": "梨",
-      "example": "I'd like a pear."
+      "example": "This is a pear."
     },
     {
       "id": "bank-fruits-banana",
       "phrase": "banana",
       "glossZh": "香蕉",
-      "example": "I'd like a banana."
+      "example": "This is a banana."
     },
     {
       "id": "bank-fruits-orange",
       "phrase": "orange",
       "glossZh": "橙子",
-      "example": "I'd like an orange."
+      "example": "This is an orange."
     },
     {
       "id": "bank-fruits-tangerine",
       "phrase": "tangerine",
       "glossZh": "橘子",
-      "example": "I'd like a tangerine."
+      "example": "This is a tangerine."
     },
     {
       "id": "bank-fruits-grape",
       "phrase": "grape",
       "glossZh": "葡萄",
-      "example": "I'd like a grape."
+      "example": "This is a grape."
     },
     {
       "id": "bank-fruits-watermelon",
       "phrase": "watermelon",
       "glossZh": "西瓜",
-      "example": "I'd like a watermelon."
+      "example": "This is a watermelon."
     },
     {
       "id": "bank-fruits-cantaloupe",
       "phrase": "cantaloupe",
       "glossZh": "哈密瓜",
-      "example": "I'd like a cantaloupe."
+      "example": "This is a cantaloupe."
     },
     {
       "id": "bank-fruits-honeydew",
       "phrase": "honeydew melon",
       "glossZh": "蜜瓜",
-      "example": "I'd like a honeydew melon."
+      "example": "This is a honeydew melon."
     },
     {
       "id": "bank-fruits-pineapple",
       "phrase": "pineapple",
       "glossZh": "菠萝",
-      "example": "I'd like a pineapple."
+      "example": "This is a pineapple."
     },
     {
       "id": "bank-fruits-mango",
       "phrase": "mango",
       "glossZh": "芒果",
-      "example": "I'd like a mango."
+      "example": "This is a mango."
     },
     {
       "id": "bank-fruits-papaya",
       "phrase": "papaya",
       "glossZh": "木瓜",
-      "example": "I'd like a papaya."
+      "example": "This is a papaya."
     },
     {
       "id": "bank-fruits-peach",
       "phrase": "peach",
       "glossZh": "桃子",
-      "example": "I'd like a peach."
+      "example": "This is a peach."
     },
     {
       "id": "bank-fruits-nectarine",
       "phrase": "nectarine",
       "glossZh": "油桃",
-      "example": "I'd like a nectarine."
+      "example": "This is a nectarine."
     },
     {
       "id": "bank-fruits-plum",
       "phrase": "plum",
       "glossZh": "李子",
-      "example": "I'd like a plum."
+      "example": "This is a plum."
     },
     {
       "id": "bank-fruits-apricot",
       "phrase": "apricot",
       "glossZh": "杏",
-      "example": "I'd like an apricot."
+      "example": "This is an apricot."
     },
     {
       "id": "bank-fruits-cherry",
       "phrase": "cherry",
       "glossZh": "樱桃",
-      "example": "I'd like a cherry."
+      "example": "This is a cherry."
     },
     {
       "id": "bank-fruits-strawberry",
       "phrase": "strawberry",
       "glossZh": "草莓",
-      "example": "I'd like a strawberry."
+      "example": "This is a strawberry."
     },
     {
       "id": "bank-fruits-blueberry",
       "phrase": "blueberry",
       "glossZh": "蓝莓",
-      "example": "I'd like a blueberry."
+      "example": "This is a blueberry."
     },
     {
       "id": "bank-fruits-raspberry",
       "phrase": "raspberry",
       "glossZh": "覆盆子",
-      "example": "I'd like a raspberry."
+      "example": "This is a raspberry."
     },
     {
       "id": "bank-fruits-blackberry",
       "phrase": "blackberry",
       "glossZh": "黑莓",
-      "example": "I'd like a blackberry."
+      "example": "This is a blackberry."
     },
     {
       "id": "bank-fruits-kiwi",
       "phrase": "kiwi",
       "glossZh": "猕猴桃",
-      "example": "I'd like a kiwi."
+      "example": "This is a kiwi."
     },
     {
       "id": "bank-fruits-lemon",
       "phrase": "lemon",
       "glossZh": "柠檬",
-      "example": "I'd like a lemon."
+      "example": "This is a lemon."
     },
     {
       "id": "bank-fruits-lime",
       "phrase": "lime",
       "glossZh": "青柠",
-      "example": "I'd like a lime."
+      "example": "This is a lime."
     },
     {
       "id": "bank-fruits-grapefruit",
       "phrase": "grapefruit",
       "glossZh": "葡萄柚",
-      "example": "I'd like a grapefruit."
+      "example": "This is a grapefruit."
     },
     {
       "id": "bank-fruits-coconut",
       "phrase": "coconut",
       "glossZh": "椰子",
-      "example": "I'd like a coconut."
+      "example": "This is a coconut."
     },
     {
       "id": "bank-fruits-pomegranate",
       "phrase": "pomegranate",
       "glossZh": "石榴",
-      "example": "I'd like a pomegranate."
+      "example": "This is a pomegranate."
     },
     {
       "id": "bank-fruits-fig",
       "phrase": "fig",
       "glossZh": "无花果",
-      "example": "I'd like a fig."
+      "example": "This is a fig."
     },
     {
       "id": "bank-fruits-date",
       "phrase": "date",
       "glossZh": "枣",
-      "example": "I'd like a date."
+      "example": "This is a date."
     },
     {
       "id": "bank-fruits-persimmon",
       "phrase": "persimmon",
       "glossZh": "柿子",
-      "example": "I'd like a persimmon."
+      "example": "This is a persimmon."
     },
     {
       "id": "bank-fruits-lychee",
       "phrase": "lychee",
       "glossZh": "荔枝",
-      "example": "I'd like a lychee."
+      "example": "This is a lychee."
     },
     {
       "id": "bank-fruits-longan",
       "phrase": "longan",
       "glossZh": "龙眼",
-      "example": "I'd like a longan."
+      "example": "This is a longan."
     },
     {
       "id": "bank-fruits-durian",
       "phrase": "durian",
       "glossZh": "榴莲",
-      "example": "I'd like a durian."
+      "example": "This is a durian."
     },
     {
       "id": "bank-fruits-jackfruit",
       "phrase": "jackfruit",
       "glossZh": "菠萝蜜",
-      "example": "I'd like a jackfruit."
+      "example": "This is a jackfruit."
     },
     {
       "id": "bank-fruits-dragonfruit",
       "phrase": "dragon fruit",
       "glossZh": "火龙果",
-      "example": "I'd like a dragon fruit."
+      "example": "This is a dragon fruit."
     },
     {
       "id": "bank-fruits-passionfruit",
       "phrase": "passion fruit",
       "glossZh": "百香果",
-      "example": "I'd like a passion fruit."
+      "example": "This is a passion fruit."
     },
     {
       "id": "bank-fruits-avocado",
       "phrase": "avocado",
       "glossZh": "牛油果",
-      "example": "I'd like an avocado."
+      "example": "This is an avocado."
     },
     {
       "id": "bank-fruits-guava",
       "phrase": "guava",
       "glossZh": "番石榴",
-      "example": "I'd like a guava."
+      "example": "This is a guava."
     },
     {
       "id": "bank-fruits-mulberry",
       "phrase": "mulberry",
       "glossZh": "桑葚",
-      "example": "I'd like a mulberry."
+      "example": "This is a mulberry."
     },
     {
       "id": "bank-fruits-cranberry",
       "phrase": "cranberry",
       "glossZh": "蔓越莓",
-      "example": "I'd like a cranberry."
+      "example": "This is a cranberry."
     },
     {
       "id": "bank-fruits-raisin",
       "phrase": "raisin",
       "glossZh": "葡萄干",
-      "example": "I'd like a raisin."
+      "example": "This is a raisin."
     },
     {
       "id": "bank-fruits-dried-mango",
       "phrase": "dried mango",
       "glossZh": "芒果干",
-      "example": "I'd like a dried mango."
+      "example": "This is a dried mango."
     },
     {
       "id": "bank-fruits-fruit-salad",
       "phrase": "fruit salad",
       "glossZh": "水果沙拉",
-      "example": "I'd like a fruit salad."
+      "example": "This is a fruit salad."
     },
     {
       "id": "bank-fruits-smoothie",
       "phrase": "fruit smoothie",
       "glossZh": "水果昔",
-      "example": "I'd like a fruit smoothie."
+      "example": "This is a fruit smoothie."
     },
     {
       "id": "bank-fruits-juice-orange",
       "phrase": "orange juice",
       "glossZh": "橙汁",
-      "example": "I'd like an orange juice."
+      "example": "This is an orange juice."
     },
     {
       "id": "bank-fruits-seedless",
       "phrase": "seedless grapes",
       "glossZh": "无籽葡萄",
-      "example": "I'd like a seedless grapes."
+      "example": "This is a seedless grapes."
     },
     {
       "id": "bank-fruits-ripe",
       "phrase": "ripe banana",
       "glossZh": "熟香蕉",
-      "example": "I'd like a ripe banana."
+      "example": "This is a ripe banana."
     },
     {
       "id": "bank-fruits-unripe",
       "phrase": "unripe fruit",
       "glossZh": "未熟的水果",
-      "example": "I'd like an unripe fruit."
+      "example": "This is an unripe fruit."
     },
     {
       "id": "bank-fruits-peel",
       "phrase": "fruit peel",
       "glossZh": "果皮",
-      "example": "I'd like a fruit peel."
+      "example": "This is a fruit peel."
     },
     {
       "id": "bank-fruits-pit",
       "phrase": "fruit pit / stone",
       "glossZh": "果核",
-      "example": "I'd like a fruit pit / stone."
+      "example": "This is a fruit pit / stone."
     },
     {
       "id": "bank-fruits-slice",
       "phrase": "fruit slice",
       "glossZh": "水果片",
-      "example": "I'd like a fruit slice."
+      "example": "This is a fruit slice."
     },
     {
       "id": "bank-fruits-bunch",
       "phrase": "a bunch of bananas",
       "glossZh": "一串香蕉",
-      "example": "I need a bunch of bananas."
+      "example": "This is a bunch of bananas."
     },
     {
       "id": "bank-fruits-basket",
       "phrase": "fruit basket",
       "glossZh": "水果篮",
-      "example": "I'd like a fruit basket."
+      "example": "This is a fruit basket."
     },
     {
       "id": "bank-fruits-organic-fruit",
       "phrase": "organic fruit",
       "glossZh": "有机水果",
-      "example": "I'd like an organic fruit."
+      "example": "This is an organic fruit."
     },
     {
       "id": "bank-fruits-seasonal",
       "phrase": "seasonal fruit",
       "glossZh": "时令水果",
-      "example": "I'd like a seasonal fruit."
+      "example": "This is a seasonal fruit."
     },
     {
       "id": "bank-fruits-sweet",
       "phrase": "sweet apple",
       "glossZh": "甜苹果",
-      "example": "I'd like a sweet apple."
+      "example": "This is a sweet apple."
     },
     {
       "id": "bank-fruits-sour",
       "phrase": "sour lemon",
       "glossZh": "酸柠檬",
-      "example": "I'd like a sour lemon."
+      "example": "This is a sour lemon."
     },
     {
       "id": "bank-fruits-juicy",
       "phrase": "juicy orange",
       "glossZh": "多汁的橙子",
-      "example": "I'd like a juicy orange."
+      "example": "This is a juicy orange."
     },
     {
       "id": "bank-fruits-fresh",
       "phrase": "fresh fruit",
       "glossZh": "新鲜水果",
-      "example": "I'd like a fresh fruit."
+      "example": "This is a fresh fruit."
     },
     {
       "id": "bank-fruits-frozen-berry",
       "phrase": "frozen berries",
       "glossZh": "冷冻浆果",
-      "example": "I'd like a frozen berries."
+      "example": "This is a frozen berries."
     }
   ]
 }

@@ -7,271 +7,271 @@
       "id": "bank-plants-flower",
       "phrase": "flower",
       "glossZh": "花",
-      "example": "I'd like a flower."
+      "example": "This is a flower."
     },
     {
       "id": "bank-plants-rose",
       "phrase": "rose",
       "glossZh": "玫瑰",
-      "example": "I'd like a rose."
+      "example": "This is a rose."
     },
     {
       "id": "bank-plants-tulip",
       "phrase": "tulip",
       "glossZh": "郁金香",
-      "example": "I'd like a tulip."
+      "example": "This is a tulip."
     },
     {
       "id": "bank-plants-sunflower",
       "phrase": "sunflower",
       "glossZh": "向日葵",
-      "example": "I'd like a sunflower."
+      "example": "This is a sunflower."
     },
     {
       "id": "bank-plants-lily",
       "phrase": "lily",
       "glossZh": "百合",
-      "example": "I'd like a lily."
+      "example": "This is a lily."
     },
     {
       "id": "bank-plants-orchid",
       "phrase": "orchid",
       "glossZh": "兰花",
-      "example": "I'd like an orchid."
+      "example": "This is an orchid."
     },
     {
       "id": "bank-plants-chrysanthemum",
       "phrase": "chrysanthemum",
       "glossZh": "菊花",
-      "example": "I'd like a chrysanthemum."
+      "example": "This is a chrysanthemum."
     },
     {
       "id": "bank-plants-carnation",
       "phrase": "carnation",
       "glossZh": "康乃馨",
-      "example": "I'd like a carnation."
+      "example": "This is a carnation."
     },
     {
       "id": "bank-plants-lavender",
       "phrase": "lavender",
       "glossZh": "薰衣草",
-      "example": "I'd like a lavender."
+      "example": "This is a lavender."
     },
     {
       "id": "bank-plants-daisy",
       "phrase": "daisy",
       "glossZh": "雏菊",
-      "example": "I'd like a daisy."
+      "example": "This is a daisy."
     },
     {
       "id": "bank-plants-tree",
       "phrase": "tree",
       "glossZh": "树",
-      "example": "I'd like a tree."
+      "example": "This is a tree."
     },
     {
       "id": "bank-plants-pine",
       "phrase": "pine",
       "glossZh": "松树",
-      "example": "I'd like a pine."
+      "example": "This is a pine."
     },
     {
       "id": "bank-plants-oak",
       "phrase": "oak",
       "glossZh": "橡树",
-      "example": "I'd like an oak."
+      "example": "This is an oak."
     },
     {
       "id": "bank-plants-willow",
       "phrase": "willow",
       "glossZh": "柳树",
-      "example": "I'd like a willow."
+      "example": "This is a willow."
     },
     {
       "id": "bank-plants-bamboo",
       "phrase": "bamboo",
       "glossZh": "竹子",
-      "example": "I'd like a bamboo."
+      "example": "This is a bamboo."
     },
     {
       "id": "bank-plants-palm",
       "phrase": "palm tree",
       "glossZh": "棕榈树",
-      "example": "I'd like a palm tree."
+      "example": "This is a palm tree."
     },
     {
       "id": "bank-plants-grass",
       "phrase": "grass",
       "glossZh": "草",
-      "example": "I'd like a grass."
+      "example": "This is a grass."
     },
     {
       "id": "bank-plants-lawn",
       "phrase": "lawn",
       "glossZh": "草坪",
-      "example": "I'd like a lawn."
+      "example": "This is a lawn."
     },
     {
       "id": "bank-plants-moss",
       "phrase": "moss",
       "glossZh": "苔藓",
-      "example": "I'd like a moss."
+      "example": "This is a moss."
     },
     {
       "id": "bank-plants-fern",
       "phrase": "fern",
       "glossZh": "蕨类",
-      "example": "I'd like a fern."
+      "example": "This is a fern."
     },
     {
       "id": "bank-plants-cactus",
       "phrase": "cactus",
       "glossZh": "仙人掌",
-      "example": "I'd like a cactus."
+      "example": "This is a cactus."
     },
     {
       "id": "bank-plants-succulent",
       "phrase": "succulent",
       "glossZh": "多肉",
-      "example": "I'd like a succulent."
+      "example": "This is a succulent."
     },
     {
       "id": "bank-plants-ivy",
       "phrase": "ivy",
       "glossZh": "常春藤",
-      "example": "I'd like an ivy."
+      "example": "This is an ivy."
     },
     {
       "id": "bank-plants-vine",
       "phrase": "vine",
       "glossZh": "藤蔓",
-      "example": "I'd like a vine."
+      "example": "This is a vine."
     },
     {
       "id": "bank-plants-herb",
       "phrase": "herb",
       "glossZh": "香草",
-      "example": "I'd like a herb."
+      "example": "This is a herb."
     },
     {
       "id": "bank-plants-basil-p",
       "phrase": "basil",
       "glossZh": "罗勒",
-      "example": "I'd like a basil."
+      "example": "This is a basil."
     },
     {
       "id": "bank-plants-mint-p",
       "phrase": "mint",
       "glossZh": "薄荷",
-      "example": "I'd like a mint."
+      "example": "This is a mint."
     },
     {
       "id": "bank-plants-rosemary-p",
       "phrase": "rosemary",
       "glossZh": "迷迭香",
-      "example": "I'd like a rosemary."
+      "example": "This is a rosemary."
     },
     {
       "id": "bank-plants-seed",
       "phrase": "seed",
       "glossZh": "种子",
-      "example": "I'd like a seed."
+      "example": "This is a seed."
     },
     {
       "id": "bank-plants-seedling",
       "phrase": "seedling",
       "glossZh": "幼苗",
-      "example": "I'd like a seedling."
+      "example": "This is a seedling."
     },
     {
       "id": "bank-plants-leaf",
       "phrase": "leaf",
       "glossZh": "叶子",
-      "example": "I'd like a leaf."
+      "example": "This is a leaf."
     },
     {
       "id": "bank-plants-branch",
       "phrase": "branch",
       "glossZh": "树枝",
-      "example": "I'd like a branch."
+      "example": "This is a branch."
     },
     {
       "id": "bank-plants-root",
       "phrase": "root",
       "glossZh": "根",
-      "example": "I'd like a root."
+      "example": "This is a root."
     },
     {
       "id": "bank-plants-petal",
       "phrase": "petal",
       "glossZh": "花瓣",
-      "example": "I'd like a petal."
+      "example": "This is a petal."
     },
     {
       "id": "bank-plants-pollen",
       "phrase": "pollen",
       "glossZh": "花粉",
-      "example": "I'd like a pollen."
+      "example": "This is a pollen."
     },
     {
       "id": "bank-plants-bouquet",
       "phrase": "bouquet",
       "glossZh": "花束",
-      "example": "I'd like a bouquet."
+      "example": "This is a bouquet."
     },
     {
       "id": "bank-plants-potted-plant",
       "phrase": "potted plant",
       "glossZh": "盆栽",
-      "example": "I'd like a potted plant."
+      "example": "This is a potted plant."
     },
     {
       "id": "bank-plants-garden",
       "phrase": "garden",
       "glossZh": "花园",
-      "example": "I'd like a garden."
+      "example": "This is a garden."
     },
     {
       "id": "bank-plants-park-p",
       "phrase": "park",
       "glossZh": "公园",
-      "example": "I'd like a park."
+      "example": "This is a park."
     },
     {
       "id": "bank-plants-forest",
       "phrase": "forest",
       "glossZh": "森林",
-      "example": "I'd like a forest."
+      "example": "This is a forest."
     },
     {
       "id": "bank-plants-jungle",
       "phrase": "jungle",
       "glossZh": "丛林",
-      "example": "I'd like a jungle."
+      "example": "This is a jungle."
     },
     {
       "id": "bank-plants-meadow",
       "phrase": "meadow",
       "glossZh": "草地",
-      "example": "I'd like a meadow."
+      "example": "This is a meadow."
     },
     {
       "id": "bank-plants-hedge",
       "phrase": "hedge",
       "glossZh": "树篱",
-      "example": "I'd like a hedge."
+      "example": "This is a hedge."
     },
     {
       "id": "bank-plants-weed",
       "phrase": "weed",
       "glossZh": "杂草",
-      "example": "I'd like a weed."
+      "example": "This is a weed."
     },
     {
       "id": "bank-plants-mushroom-p",
       "phrase": "mushroom",
       "glossZh": "蘑菇（野生）",
-      "example": "I'd like a mushroom."
+      "example": "This is a mushroom."
     }
   ]
 }

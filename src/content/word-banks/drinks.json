@@ -7,301 +7,301 @@
       "id": "bank-drinks-water",
       "phrase": "water",
       "glossZh": "水",
-      "example": "I'd like a water."
+      "example": "This is a water."
     },
     {
       "id": "bank-drinks-sparkling-water",
       "phrase": "sparkling water",
       "glossZh": "气泡水",
-      "example": "I'd like a sparkling water."
+      "example": "This is a sparkling water."
     },
     {
       "id": "bank-drinks-mineral-water",
       "phrase": "mineral water",
       "glossZh": "矿泉水",
-      "example": "I'd like a mineral water."
+      "example": "This is a mineral water."
     },
     {
       "id": "bank-drinks-tap-water",
       "phrase": "tap water",
       "glossZh": "自来水",
-      "example": "I'd like a tap water."
+      "example": "This is a tap water."
     },
     {
       "id": "bank-drinks-hot-water",
       "phrase": "hot water",
       "glossZh": "热水",
-      "example": "I'd like a hot water."
+      "example": "This is a hot water."
     },
     {
       "id": "bank-drinks-tea",
       "phrase": "tea",
       "glossZh": "茶",
-      "example": "I'd like a tea."
+      "example": "This is a tea."
     },
     {
       "id": "bank-drinks-green-tea",
       "phrase": "green tea",
       "glossZh": "绿茶",
-      "example": "I'd like a green tea."
+      "example": "This is a green tea."
     },
     {
       "id": "bank-drinks-black-tea",
       "phrase": "black tea",
       "glossZh": "红茶",
-      "example": "I'd like a black tea."
+      "example": "This is a black tea."
     },
     {
       "id": "bank-drinks-oolong",
       "phrase": "oolong tea",
       "glossZh": "乌龙茶",
-      "example": "I'd like an oolong tea."
+      "example": "This is an oolong tea."
     },
     {
       "id": "bank-drinks-herbal-tea",
       "phrase": "herbal tea",
       "glossZh": "花草茶",
-      "example": "I'd like a herbal tea."
+      "example": "This is a herbal tea."
     },
     {
       "id": "bank-drinks-coffee",
       "phrase": "coffee",
       "glossZh": "咖啡",
-      "example": "I'd like a coffee."
+      "example": "This is a coffee."
     },
     {
       "id": "bank-drinks-espresso",
       "phrase": "espresso",
       "glossZh": "意式浓缩",
-      "example": "I'd like an espresso."
+      "example": "This is an espresso."
     },
     {
       "id": "bank-drinks-americano",
       "phrase": "americano",
       "glossZh": "美式咖啡",
-      "example": "I'd like an americano."
+      "example": "This is an americano."
     },
     {
       "id": "bank-drinks-latte",
       "phrase": "latte",
       "glossZh": "拿铁",
-      "example": "I'd like a latte."
+      "example": "This is a latte."
     },
     {
       "id": "bank-drinks-cappuccino",
       "phrase": "cappuccino",
       "glossZh": "卡布奇诺",
-      "example": "I'd like a cappuccino."
+      "example": "This is a cappuccino."
     },
     {
       "id": "bank-drinks-mocha",
       "phrase": "mocha",
       "glossZh": "摩卡",
-      "example": "I'd like a mocha."
+      "example": "This is a mocha."
     },
     {
       "id": "bank-drinks-cold-brew",
       "phrase": "cold brew",
       "glossZh": "冷萃",
-      "example": "I'd like a cold brew."
+      "example": "This is a cold brew."
     },
     {
       "id": "bank-drinks-milk",
       "phrase": "milk",
       "glossZh": "牛奶",
-      "example": "I'd like a milk."
+      "example": "This is a milk."
     },
     {
       "id": "bank-drinks-soy-milk",
       "phrase": "soy milk",
       "glossZh": "豆浆",
-      "example": "I'd like a soy milk."
+      "example": "This is a soy milk."
     },
     {
       "id": "bank-drinks-oat-milk",
       "phrase": "oat milk",
       "glossZh": "燕麦奶",
-      "example": "I'd like an oat milk."
+      "example": "This is an oat milk."
     },
     {
       "id": "bank-drinks-almond-milk",
       "phrase": "almond milk",
       "glossZh": "杏仁奶",
-      "example": "I'd like an almond milk."
+      "example": "This is an almond milk."
     },
     {
       "id": "bank-drinks-yogurt-drink",
       "phrase": "yogurt drink",
       "glossZh": "乳酸菌饮料",
-      "example": "I'd like a yogurt drink."
+      "example": "This is a yogurt drink."
     },
     {
       "id": "bank-drinks-orange-juice",
       "phrase": "orange juice",
       "glossZh": "橙汁",
-      "example": "I'd like an orange juice."
+      "example": "This is an orange juice."
     },
     {
       "id": "bank-drinks-apple-juice",
       "phrase": "apple juice",
       "glossZh": "苹果汁",
-      "example": "I'd like an apple juice."
+      "example": "This is an apple juice."
     },
     {
       "id": "bank-drinks-lemonade",
       "phrase": "lemonade",
       "glossZh": "柠檬水",
-      "example": "I'd like a lemonade."
+      "example": "This is a lemonade."
     },
     {
       "id": "bank-drinks-smoothie-d",
       "phrase": "smoothie",
       "glossZh": "冰沙/果昔",
-      "example": "I'd like a smoothie."
+      "example": "This is a smoothie."
     },
     {
       "id": "bank-drinks-milkshake",
       "phrase": "milkshake",
       "glossZh": "奶昔",
-      "example": "I'd like a milkshake."
+      "example": "This is a milkshake."
     },
     {
       "id": "bank-drinks-soda",
       "phrase": "soda / soft drink",
       "glossZh": "汽水",
-      "example": "I'd like a soda / soft drink."
+      "example": "This is a soda / soft drink."
     },
     {
       "id": "bank-drinks-cola",
       "phrase": "cola",
       "glossZh": "可乐",
-      "example": "I'd like a cola."
+      "example": "This is a cola."
     },
     {
       "id": "bank-drinks-sprite",
       "phrase": "lemon-lime soda",
       "glossZh": "柠檬味汽水",
-      "example": "I'd like a lemon-lime soda."
+      "example": "This is a lemon-lime soda."
     },
     {
       "id": "bank-drinks-energy-drink",
       "phrase": "energy drink",
       "glossZh": "能量饮料",
-      "example": "I'd like an energy drink."
+      "example": "This is an energy drink."
     },
     {
       "id": "bank-drinks-sports-drink",
       "phrase": "sports drink",
       "glossZh": "运动饮料",
-      "example": "I'd like a sports drink."
+      "example": "This is a sports drink."
     },
     {
       "id": "bank-drinks-beer",
       "phrase": "beer",
       "glossZh": "啤酒",
-      "example": "I'd like a beer."
+      "example": "This is a beer."
     },
     {
       "id": "bank-drinks-wine",
       "phrase": "wine",
       "glossZh": "葡萄酒",
-      "example": "I'd like a wine."
+      "example": "This is a wine."
     },
     {
       "id": "bank-drinks-red-wine",
       "phrase": "red wine",
       "glossZh": "红酒",
-      "example": "I'd like a red wine."
+      "example": "This is a red wine."
     },
     {
       "id": "bank-drinks-white-wine",
       "phrase": "white wine",
       "glossZh": "白酒（葡萄酒）",
-      "example": "I'd like a white wine."
+      "example": "This is a white wine."
     },
     {
       "id": "bank-drinks-champagne",
       "phrase": "champagne",
       "glossZh": "香槟",
-      "example": "I'd like a champagne."
+      "example": "This is a champagne."
     },
     {
       "id": "bank-drinks-cocktail",
       "phrase": "cocktail",
       "glossZh": "鸡尾酒",
-      "example": "I'd like a cocktail."
+      "example": "This is a cocktail."
     },
     {
       "id": "bank-drinks-whiskey",
       "phrase": "whiskey",
       "glossZh": "威士忌",
-      "example": "I'd like a whiskey."
+      "example": "This is a whiskey."
     },
     {
       "id": "bank-drinks-bubble-tea",
       "phrase": "bubble tea",
       "glossZh": "奶茶",
-      "example": "I'd like a bubble tea."
+      "example": "This is a bubble tea."
     },
     {
       "id": "bank-drinks-milk-tea",
       "phrase": "milk tea",
       "glossZh": "奶茶",
-      "example": "I'd like a milk tea."
+      "example": "This is a milk tea."
     },
     {
       "id": "bank-drinks-coconut-water",
       "phrase": "coconut water",
       "glossZh": "椰汁",
-      "example": "I'd like a coconut water."
+      "example": "This is a coconut water."
     },
     {
       "id": "bank-drinks-hot-chocolate",
       "phrase": "hot chocolate",
       "glossZh": "热巧克力",
-      "example": "I'd like a hot chocolate."
+      "example": "This is a hot chocolate."
     },
     {
       "id": "bank-drinks-iced-coffee",
       "phrase": "iced coffee",
       "glossZh": "冰咖啡",
-      "example": "I'd like an iced coffee."
+      "example": "This is an iced coffee."
     },
     {
       "id": "bank-drinks-iced-tea",
       "phrase": "iced tea",
       "glossZh": "冰茶",
-      "example": "I'd like an iced tea."
+      "example": "This is an iced tea."
     },
     {
       "id": "bank-drinks-broth-drink",
       "phrase": "bone broth drink",
       "glossZh": "热汤饮",
-      "example": "I'd like a bone broth drink."
+      "example": "This is a bone broth drink."
     },
     {
       "id": "bank-drinks-protein-shake",
       "phrase": "protein shake",
       "glossZh": "蛋白粉奶昔",
-      "example": "I'd like a protein shake."
+      "example": "This is a protein shake."
     },
     {
       "id": "bank-drinks-kombucha",
       "phrase": "kombucha",
       "glossZh": "康普茶",
-      "example": "I'd like a kombucha."
+      "example": "This is a kombucha."
     },
     {
       "id": "bank-drinks-matcha",
       "phrase": "matcha latte",
       "glossZh": "抹茶拿铁",
-      "example": "I'd like a matcha latte."
+      "example": "This is a matcha latte."
     },
     {
       "id": "bank-drinks-chai",
       "phrase": "chai latte",
       "glossZh": "印度茶拿铁",
-      "example": "I'd like a chai latte."
+      "example": "This is a chai latte."
     }
   ]
 }

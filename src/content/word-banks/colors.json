@@ -7,211 +7,211 @@
       "id": "bank-colors-red",
       "phrase": "red",
       "glossZh": "红色",
-      "example": "I'd like a red."
+      "example": "This shirt is red."
     },
     {
       "id": "bank-colors-orange-c",
       "phrase": "orange",
       "glossZh": "橙色",
-      "example": "I'd like an orange."
+      "example": "This shirt is orange."
     },
     {
       "id": "bank-colors-yellow",
       "phrase": "yellow",
       "glossZh": "黄色",
-      "example": "I'd like a yellow."
+      "example": "This shirt is yellow."
     },
     {
       "id": "bank-colors-green",
       "phrase": "green",
       "glossZh": "绿色",
-      "example": "I'd like a green."
+      "example": "This shirt is green."
     },
     {
       "id": "bank-colors-blue",
       "phrase": "blue",
       "glossZh": "蓝色",
-      "example": "I'd like a blue."
+      "example": "This shirt is blue."
     },
     {
       "id": "bank-colors-purple",
       "phrase": "purple",
       "glossZh": "紫色",
-      "example": "I'd like a purple."
+      "example": "This shirt is purple."
     },
     {
       "id": "bank-colors-pink",
       "phrase": "pink",
       "glossZh": "粉色",
-      "example": "I'd like a pink."
+      "example": "This shirt is pink."
     },
     {
       "id": "bank-colors-brown",
       "phrase": "brown",
       "glossZh": "棕色",
-      "example": "I'd like a brown."
+      "example": "This shirt is brown."
     },
     {
       "id": "bank-colors-black",
       "phrase": "black",
       "glossZh": "黑色",
-      "example": "I'd like a black."
+      "example": "This shirt is black."
     },
     {
       "id": "bank-colors-white",
       "phrase": "white",
       "glossZh": "白色",
-      "example": "I'd like a white."
+      "example": "This shirt is white."
     },
     {
       "id": "bank-colors-gray",
       "phrase": "gray / grey",
       "glossZh": "灰色",
-      "example": "I'd like a gray / grey."
+      "example": "This shirt is gray / grey."
     },
     {
       "id": "bank-colors-beige",
       "phrase": "beige",
       "glossZh": "米色",
-      "example": "I'd like a beige."
+      "example": "This shirt is beige."
     },
     {
       "id": "bank-colors-gold",
       "phrase": "gold",
       "glossZh": "金色",
-      "example": "I'd like a gold."
+      "example": "This shirt is gold."
     },
     {
       "id": "bank-colors-silver",
       "phrase": "silver",
       "glossZh": "银色",
-      "example": "I'd like a silver."
+      "example": "This shirt is silver."
     },
     {
       "id": "bank-colors-navy",
       "phrase": "navy blue",
       "glossZh": "藏青色",
-      "example": "I'd like a navy blue."
+      "example": "This shirt is navy blue."
     },
     {
       "id": "bank-colors-sky-blue",
       "phrase": "sky blue",
       "glossZh": "天蓝色",
-      "example": "I'd like a sky blue."
+      "example": "This shirt is sky blue."
     },
     {
       "id": "bank-colors-light-blue",
       "phrase": "light blue",
       "glossZh": "浅蓝色",
-      "example": "I'd like a light blue."
+      "example": "This shirt is light blue."
     },
     {
       "id": "bank-colors-dark-blue",
       "phrase": "dark blue",
       "glossZh": "深蓝色",
-      "example": "I'd like a dark blue."
+      "example": "This shirt is dark blue."
     },
     {
       "id": "bank-colors-light-green",
       "phrase": "light green",
       "glossZh": "浅绿色",
-      "example": "I'd like a light green."
+      "example": "This shirt is light green."
     },
     {
       "id": "bank-colors-dark-green",
       "phrase": "dark green",
       "glossZh": "深绿色",
-      "example": "I'd like a dark green."
+      "example": "This shirt is dark green."
     },
     {
       "id": "bank-colors-light-pink",
       "phrase": "light pink",
       "glossZh": "浅粉色",
-      "example": "I'd like a light pink."
+      "example": "This shirt is light pink."
     },
     {
       "id": "bank-colors-maroon",
       "phrase": "maroon",
       "glossZh": "栗色",
-      "example": "I'd like a maroon."
+      "example": "This shirt is maroon."
     },
     {
       "id": "bank-colors-turquoise",
       "phrase": "turquoise",
       "glossZh": "青绿色",
-      "example": "I'd like a turquoise."
+      "example": "This shirt is turquoise."
     },
     {
       "id": "bank-colors-ivory",
       "phrase": "ivory",
       "glossZh": "象牙色",
-      "example": "I'd like an ivory."
+      "example": "This shirt is ivory."
     },
     {
       "id": "bank-colors-cream",
       "phrase": "cream",
       "glossZh": "奶油色",
-      "example": "I'd like a cream."
+      "example": "This shirt is cream."
     },
     {
       "id": "bank-colors-khaki",
       "phrase": "khaki",
       "glossZh": "卡其色",
-      "example": "I'd like a khaki."
+      "example": "This shirt is khaki."
     },
     {
       "id": "bank-colors-coral",
       "phrase": "coral",
       "glossZh": "珊瑚色",
-      "example": "I'd like a coral."
+      "example": "This shirt is coral."
     },
     {
       "id": "bank-colors-lavender-c",
       "phrase": "lavender",
       "glossZh": "淡紫色",
-      "example": "I'd like a lavender."
+      "example": "This shirt is lavender."
     },
     {
       "id": "bank-colors-magenta",
       "phrase": "magenta",
       "glossZh": "品红色",
-      "example": "I'd like a magenta."
+      "example": "This shirt is magenta."
     },
     {
       "id": "bank-colors-cyan",
       "phrase": "cyan",
       "glossZh": "青色",
-      "example": "I'd like a cyan."
+      "example": "This shirt is cyan."
     },
     {
       "id": "bank-colors-multicolor",
       "phrase": "multicolor",
       "glossZh": "彩色",
-      "example": "I'd like a multicolor."
+      "example": "This shirt is multicolor."
     },
     {
       "id": "bank-colors-transparent",
       "phrase": "transparent",
       "glossZh": "透明",
-      "example": "I'd like a transparent."
+      "example": "This shirt is transparent."
     },
     {
       "id": "bank-colors-neon",
       "phrase": "neon",
       "glossZh": "霓虹色",
-      "example": "I'd like a neon."
+      "example": "This shirt is neon."
     },
     {
       "id": "bank-colors-pastel",
       "phrase": "pastel",
       "glossZh": "马卡龙色",
-      "example": "I'd like a pastel."
+      "example": "This shirt is pastel."
     },
     {
       "id": "bank-colors-matte",
       "phrase": "matte",
       "glossZh": "哑光",
-      "example": "I'd like a matte."
+      "example": "This shirt is matte."
     }
   ]
 }

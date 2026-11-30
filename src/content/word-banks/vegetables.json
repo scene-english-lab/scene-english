@@ -7,331 +7,331 @@
       "id": "bank-vegetables-cabbage",
       "phrase": "cabbage",
       "glossZh": "卷心菜",
-      "example": "I'd like a cabbage."
+      "example": "This is a cabbage."
     },
     {
       "id": "bank-vegetables-chinese-cabbage",
       "phrase": "Chinese cabbage / bok choy",
       "glossZh": "大白菜/小白菜",
-      "example": "I'd like a Chinese cabbage / bok choy."
+      "example": "This is a Chinese cabbage / bok choy."
     },
     {
       "id": "bank-vegetables-spinach",
       "phrase": "spinach",
       "glossZh": "菠菜",
-      "example": "I'd like a spinach."
+      "example": "This is a spinach."
     },
     {
       "id": "bank-vegetables-lettuce",
       "phrase": "lettuce",
       "glossZh": "生菜",
-      "example": "I'd like a lettuce."
+      "example": "This is a lettuce."
     },
     {
       "id": "bank-vegetables-kale",
       "phrase": "kale",
       "glossZh": "羽衣甘蓝",
-      "example": "I'd like a kale."
+      "example": "This is a kale."
     },
     {
       "id": "bank-vegetables-broccoli",
       "phrase": "broccoli",
       "glossZh": "西兰花",
-      "example": "I'd like a broccoli."
+      "example": "This is a broccoli."
     },
     {
       "id": "bank-vegetables-cauliflower",
       "phrase": "cauliflower",
       "glossZh": "花菜",
-      "example": "I'd like a cauliflower."
+      "example": "This is a cauliflower."
     },
     {
       "id": "bank-vegetables-celery",
       "phrase": "celery",
       "glossZh": "芹菜",
-      "example": "I'd like a celery."
+      "example": "This is a celery."
     },
     {
       "id": "bank-vegetables-asparagus",
       "phrase": "asparagus",
       "glossZh": "芦笋",
-      "example": "I'd like an asparagus."
+      "example": "This is an asparagus."
     },
     {
       "id": "bank-vegetables-cucumber",
       "phrase": "cucumber",
       "glossZh": "黄瓜",
-      "example": "I'd like a cucumber."
+      "example": "This is a cucumber."
     },
     {
       "id": "bank-vegetables-tomato",
       "phrase": "tomato",
       "glossZh": "番茄",
-      "example": "I'd like a tomato."
+      "example": "This is a tomato."
     },
     {
       "id": "bank-vegetables-cherry-tomato",
       "phrase": "cherry tomato",
       "glossZh": "小番茄",
-      "example": "I'd like a cherry tomato."
+      "example": "This is a cherry tomato."
     },
     {
       "id": "bank-vegetables-eggplant",
       "phrase": "eggplant / aubergine",
       "glossZh": "茄子",
-      "example": "I'd like an eggplant / aubergine."
+      "example": "This is an eggplant / aubergine."
     },
     {
       "id": "bank-vegetables-zucchini",
       "phrase": "zucchini / courgette",
       "glossZh": "西葫芦",
-      "example": "I'd like a zucchini / courgette."
+      "example": "This is a zucchini / courgette."
     },
     {
       "id": "bank-vegetables-pumpkin",
       "phrase": "pumpkin",
       "glossZh": "南瓜",
-      "example": "I'd like a pumpkin."
+      "example": "This is a pumpkin."
     },
     {
       "id": "bank-vegetables-carrot",
       "phrase": "carrot",
       "glossZh": "胡萝卜",
-      "example": "I'd like a carrot."
+      "example": "This is a carrot."
     },
     {
       "id": "bank-vegetables-radish",
       "phrase": "radish",
       "glossZh": "萝卜",
-      "example": "I'd like a radish."
+      "example": "This is a radish."
     },
     {
       "id": "bank-vegetables-daikon",
       "phrase": "daikon",
       "glossZh": "白萝卜",
-      "example": "I'd like a daikon."
+      "example": "This is a daikon."
     },
     {
       "id": "bank-vegetables-beet",
       "phrase": "beet / beetroot",
       "glossZh": "甜菜根",
-      "example": "I'd like a beet / beetroot."
+      "example": "This is a beet / beetroot."
     },
     {
       "id": "bank-vegetables-potato",
       "phrase": "potato",
       "glossZh": "土豆",
-      "example": "I'd like a potato."
+      "example": "This is a potato."
     },
     {
       "id": "bank-vegetables-sweet-potato",
       "phrase": "sweet potato",
       "glossZh": "红薯",
-      "example": "I'd like a sweet potato."
+      "example": "This is a sweet potato."
     },
     {
       "id": "bank-vegetables-yam",
       "phrase": "yam",
       "glossZh": "山药",
-      "example": "I'd like a yam."
+      "example": "This is a yam."
     },
     {
       "id": "bank-vegetables-onion",
       "phrase": "onion",
       "glossZh": "洋葱",
-      "example": "I'd like an onion."
+      "example": "This is an onion."
     },
     {
       "id": "bank-vegetables-green-onion",
       "phrase": "green onion / scallion",
       "glossZh": "葱",
-      "example": "I'd like a green onion / scallion."
+      "example": "This is a green onion / scallion."
     },
     {
       "id": "bank-vegetables-garlic",
       "phrase": "garlic",
       "glossZh": "大蒜",
-      "example": "I'd like a garlic."
+      "example": "This is a garlic."
     },
     {
       "id": "bank-vegetables-ginger",
       "phrase": "ginger",
       "glossZh": "姜",
-      "example": "I'd like a ginger."
+      "example": "This is a ginger."
     },
     {
       "id": "bank-vegetables-pepper-bell",
       "phrase": "bell pepper",
       "glossZh": "甜椒",
-      "example": "I'd like a bell pepper."
+      "example": "This is a bell pepper."
     },
     {
       "id": "bank-vegetables-chili",
       "phrase": "chili pepper",
       "glossZh": "辣椒",
-      "example": "I'd like a chili pepper."
+      "example": "This is a chili pepper."
     },
     {
       "id": "bank-vegetables-corn",
       "phrase": "corn",
       "glossZh": "玉米",
-      "example": "I'd like a corn."
+      "example": "This is a corn."
     },
     {
       "id": "bank-vegetables-pea",
       "phrase": "pea",
       "glossZh": "豌豆",
-      "example": "I'd like a pea."
+      "example": "This is a pea."
     },
     {
       "id": "bank-vegetables-green-bean",
       "phrase": "green bean",
       "glossZh": "四季豆",
-      "example": "I'd like a green bean."
+      "example": "This is a green bean."
     },
     {
       "id": "bank-vegetables-soybean",
       "phrase": "soybean",
       "glossZh": "大豆",
-      "example": "I'd like a soybean."
+      "example": "This is a soybean."
     },
     {
       "id": "bank-vegetables-edamame",
       "phrase": "edamame",
       "glossZh": "毛豆",
-      "example": "I'd like an edamame."
+      "example": "This is an edamame."
     },
     {
       "id": "bank-vegetables-mushroom",
       "phrase": "mushroom",
       "glossZh": "蘑菇",
-      "example": "I'd like a mushroom."
+      "example": "This is a mushroom."
     },
     {
       "id": "bank-vegetables-shiitake",
       "phrase": "shiitake",
       "glossZh": "香菇",
-      "example": "I'd like a shiitake."
+      "example": "This is a shiitake."
     },
     {
       "id": "bank-vegetables-enoki",
       "phrase": "enoki mushroom",
       "glossZh": "金针菇",
-      "example": "I'd like an enoki mushroom."
+      "example": "This is an enoki mushroom."
     },
     {
       "id": "bank-vegetables-tofu-veg",
       "phrase": "tofu",
       "glossZh": "豆腐",
-      "example": "I'd like a tofu."
+      "example": "This is a tofu."
     },
     {
       "id": "bank-vegetables-bean-sprout",
       "phrase": "bean sprout",
       "glossZh": "豆芽",
-      "example": "I'd like a bean sprout."
+      "example": "This is a bean sprout."
     },
     {
       "id": "bank-vegetables-bamboo-shoot",
       "phrase": "bamboo shoot",
       "glossZh": "竹笋",
-      "example": "I'd like a bamboo shoot."
+      "example": "This is a bamboo shoot."
     },
     {
       "id": "bank-vegetables-lotus-root",
       "phrase": "lotus root",
       "glossZh": "莲藕",
-      "example": "I'd like a lotus root."
+      "example": "This is a lotus root."
     },
     {
       "id": "bank-vegetables-taro",
       "phrase": "taro",
       "glossZh": "芋头",
-      "example": "I'd like a taro."
+      "example": "This is a taro."
     },
     {
       "id": "bank-vegetables-okra",
       "phrase": "okra",
       "glossZh": "秋葵",
-      "example": "I'd like an okra."
+      "example": "This is an okra."
     },
     {
       "id": "bank-vegetables-artichoke",
       "phrase": "artichoke",
       "glossZh": "洋蓟",
-      "example": "I'd like an artichoke."
+      "example": "This is an artichoke."
     },
     {
       "id": "bank-vegetables-brussels",
       "phrase": "Brussels sprout",
       "glossZh": "球芽甘蓝",
-      "example": "I'd like a Brussels sprout."
+      "example": "This is a Brussels sprout."
     },
     {
       "id": "bank-vegetables-leek",
       "phrase": "leek",
       "glossZh": "韭葱",
-      "example": "I'd like a leek."
+      "example": "This is a leek."
     },
     {
       "id": "bank-vegetables-shallot",
       "phrase": "shallot",
       "glossZh": "青葱/红葱",
-      "example": "I'd like a shallot."
+      "example": "This is a shallot."
     },
     {
       "id": "bank-vegetables-water-spinach",
       "phrase": "water spinach",
       "glossZh": "空心菜",
-      "example": "I'd like a water spinach."
+      "example": "This is a water spinach."
     },
     {
       "id": "bank-vegetables-mustard-greens",
       "phrase": "mustard greens",
       "glossZh": "芥菜",
-      "example": "I'd like a mustard greens."
+      "example": "This is a mustard greens."
     },
     {
       "id": "bank-vegetables-cilantro",
       "phrase": "cilantro / coriander",
       "glossZh": "香菜",
-      "example": "I'd like a cilantro / coriander."
+      "example": "This is a cilantro / coriander."
     },
     {
       "id": "bank-vegetables-parsley",
       "phrase": "parsley",
       "glossZh": "欧芹",
-      "example": "I'd like a parsley."
+      "example": "This is a parsley."
     },
     {
       "id": "bank-vegetables-basil-leaf",
       "phrase": "basil",
       "glossZh": "罗勒",
-      "example": "I'd like a basil."
+      "example": "This is a basil."
     },
     {
       "id": "bank-vegetables-mint",
       "phrase": "mint",
       "glossZh": "薄荷",
-      "example": "I'd like a mint."
+      "example": "This is a mint."
     },
     {
       "id": "bank-vegetables-salad-mix",
       "phrase": "salad mix",
       "glossZh": "沙拉菜",
-      "example": "I'd like a salad mix."
+      "example": "This is a salad mix."
     },
     {
       "id": "bank-vegetables-pickled-veg",
       "phrase": "pickled vegetables",
       "glossZh": "腌菜",
-      "example": "I'd like a pickled vegetables."
+      "example": "This is a pickled vegetables."
     },
     {
       "id": "bank-vegetables-frozen-veg",
       "phrase": "frozen vegetables",
       "glossZh": "冷冻蔬菜",
-      "example": "I'd like a frozen vegetables."
+      "example": "This is a frozen vegetables."
     }
   ]
 }

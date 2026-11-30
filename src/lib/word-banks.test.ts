@@ -53,4 +53,16 @@ describe("word-banks", () => {
     const second = enrollBankItems(first.progress, bank);
     expect(second.added).toBe(0);
   });
+
+  it("examples are not dominated by I'd-like template", () => {
+    let likeCount = 0;
+    let total = 0;
+    for (const id of BANK_INVENTORY) {
+      for (const item of loadWordBank(id).items) {
+        total += 1;
+        if (/^I'd like an?\s/i.test(item.example)) likeCount += 1;
+      }
+    }
+    expect(likeCount / total).toBeLessThan(0.05);
+  });
 });

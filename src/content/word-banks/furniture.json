@@ -7,271 +7,271 @@
       "id": "bank-furniture-sofa",
       "phrase": "sofa / couch",
       "glossZh": "沙发",
-      "example": "I'd like a sofa / couch."
+      "example": "This is a sofa / couch."
     },
     {
       "id": "bank-furniture-armchair",
       "phrase": "armchair",
       "glossZh": "单人沙发",
-      "example": "I'd like an armchair."
+      "example": "This is an armchair."
     },
     {
       "id": "bank-furniture-coffee-table",
       "phrase": "coffee table",
       "glossZh": "茶几",
-      "example": "I'd like a coffee table."
+      "example": "This is a coffee table."
     },
     {
       "id": "bank-furniture-dining-table",
       "phrase": "dining table",
       "glossZh": "餐桌",
-      "example": "I'd like a dining table."
+      "example": "This is a dining table."
     },
     {
       "id": "bank-furniture-chair",
       "phrase": "chair",
       "glossZh": "椅子",
-      "example": "I'd like a chair."
+      "example": "This is a chair."
     },
     {
       "id": "bank-furniture-stool",
       "phrase": "stool",
       "glossZh": "凳子",
-      "example": "I'd like a stool."
+      "example": "This is a stool."
     },
     {
       "id": "bank-furniture-bench",
       "phrase": "bench",
       "glossZh": "长凳",
-      "example": "I'd like a bench."
+      "example": "This is a bench."
     },
     {
       "id": "bank-furniture-bed",
       "phrase": "bed",
       "glossZh": "床",
-      "example": "I'd like a bed."
+      "example": "This is a bed."
     },
     {
       "id": "bank-furniture-mattress",
       "phrase": "mattress",
       "glossZh": "床垫",
-      "example": "I'd like a mattress."
+      "example": "This is a mattress."
     },
     {
       "id": "bank-furniture-wardrobe",
       "phrase": "wardrobe",
       "glossZh": "衣柜",
-      "example": "I'd like a wardrobe."
+      "example": "This is a wardrobe."
     },
     {
       "id": "bank-furniture-dresser",
       "phrase": "dresser",
       "glossZh": "梳妆台/斗柜",
-      "example": "I'd like a dresser."
+      "example": "This is a dresser."
     },
     {
       "id": "bank-furniture-nightstand",
       "phrase": "nightstand",
       "glossZh": "床头柜",
-      "example": "I'd like a nightstand."
+      "example": "This is a nightstand."
     },
     {
       "id": "bank-furniture-bookshelf",
       "phrase": "bookshelf",
       "glossZh": "书架",
-      "example": "I'd like a bookshelf."
+      "example": "This is a bookshelf."
     },
     {
       "id": "bank-furniture-desk",
       "phrase": "desk",
       "glossZh": "书桌",
-      "example": "I'd like a desk."
+      "example": "This is a desk."
     },
     {
       "id": "bank-furniture-office-chair",
       "phrase": "office chair",
       "glossZh": "办公椅",
-      "example": "I'd like an office chair."
+      "example": "This is an office chair."
     },
     {
       "id": "bank-furniture-cabinet",
       "phrase": "cabinet",
       "glossZh": "柜子",
-      "example": "I'd like a cabinet."
+      "example": "This is a cabinet."
     },
     {
       "id": "bank-furniture-sideboard",
       "phrase": "sideboard",
       "glossZh": "餐边柜",
-      "example": "I'd like a sideboard."
+      "example": "This is a sideboard."
     },
     {
       "id": "bank-furniture-tv-stand",
       "phrase": "TV stand",
       "glossZh": "电视柜",
-      "example": "I'd like a TV stand."
+      "example": "This is a TV stand."
     },
     {
       "id": "bank-furniture-shelf",
       "phrase": "shelf",
       "glossZh": "搁架",
-      "example": "I'd like a shelf."
+      "example": "This is a shelf."
     },
     {
       "id": "bank-furniture-shoe-rack",
       "phrase": "shoe rack",
       "glossZh": "鞋架",
-      "example": "I'd like a shoe rack."
+      "example": "This is a shoe rack."
     },
     {
       "id": "bank-furniture-coat-rack",
       "phrase": "coat rack",
       "glossZh": "衣帽架",
-      "example": "I'd like a coat rack."
+      "example": "This is a coat rack."
     },
     {
       "id": "bank-furniture-mirror-f",
       "phrase": "mirror",
       "glossZh": "镜子",
-      "example": "I'd like a mirror."
+      "example": "This is a mirror."
     },
     {
       "id": "bank-furniture-lamp",
       "phrase": "lamp",
       "glossZh": "灯",
-      "example": "I'd like a lamp."
+      "example": "This is a lamp."
     },
     {
       "id": "bank-furniture-floor-lamp",
       "phrase": "floor lamp",
       "glossZh": "落地灯",
-      "example": "I'd like a floor lamp."
+      "example": "This is a floor lamp."
     },
     {
       "id": "bank-furniture-ceiling-light",
       "phrase": "ceiling light",
       "glossZh": "吊灯",
-      "example": "I'd like a ceiling light."
+      "example": "This is a ceiling light."
     },
     {
       "id": "bank-furniture-curtain",
       "phrase": "curtain",
       "glossZh": "窗帘",
-      "example": "I'd like a curtain."
+      "example": "This is a curtain."
     },
     {
       "id": "bank-furniture-blinds",
       "phrase": "blinds",
       "glossZh": "百叶窗",
-      "example": "I'd like a blinds."
+      "example": "This is a blinds."
     },
     {
       "id": "bank-furniture-rug",
       "phrase": "rug / carpet",
       "glossZh": "地毯",
-      "example": "I'd like a rug / carpet."
+      "example": "This is a rug / carpet."
     },
     {
       "id": "bank-furniture-cushion",
       "phrase": "cushion",
       "glossZh": "靠垫",
-      "example": "I'd like a cushion."
+      "example": "This is a cushion."
     },
     {
       "id": "bank-furniture-pillow-f",
       "phrase": "pillow",
       "glossZh": "枕头",
-      "example": "I'd like a pillow."
+      "example": "This is a pillow."
     },
     {
       "id": "bank-furniture-blanket",
       "phrase": "blanket",
       "glossZh": "毯子",
-      "example": "I'd like a blanket."
+      "example": "This is a blanket."
     },
     {
       "id": "bank-furniture-duvet",
       "phrase": "duvet",
       "glossZh": "羽绒被",
-      "example": "I'd like a duvet."
+      "example": "This is a duvet."
     },
     {
       "id": "bank-furniture-drawer",
       "phrase": "drawer",
       "glossZh": "抽屉",
-      "example": "I'd like a drawer."
+      "example": "This is a drawer."
     },
     {
       "id": "bank-furniture-closet",
       "phrase": "closet",
       "glossZh": "壁橱",
-      "example": "I'd like a closet."
+      "example": "This is a closet."
     },
     {
       "id": "bank-furniture-partition",
       "phrase": "room divider",
       "glossZh": "屏风",
-      "example": "I'd like a room divider."
+      "example": "This is a room divider."
     },
     {
       "id": "bank-furniture-beanbag",
       "phrase": "beanbag",
       "glossZh": "懒人沙发",
-      "example": "I'd like a beanbag."
+      "example": "This is a beanbag."
     },
     {
       "id": "bank-furniture-rocking-chair",
       "phrase": "rocking chair",
       "glossZh": "摇椅",
-      "example": "I'd like a rocking chair."
+      "example": "This is a rocking chair."
     },
     {
       "id": "bank-furniture-bar-stool",
       "phrase": "bar stool",
       "glossZh": "吧台凳",
-      "example": "I'd like a bar stool."
+      "example": "This is a bar stool."
     },
     {
       "id": "bank-furniture-ottoman",
       "phrase": "ottoman",
       "glossZh": "脚凳",
-      "example": "I'd like an ottoman."
+      "example": "This is an ottoman."
     },
     {
       "id": "bank-furniture-console-table",
       "phrase": "console table",
       "glossZh": "玄关桌",
-      "example": "I'd like a console table."
+      "example": "This is a console table."
     },
     {
       "id": "bank-furniture-vanity",
       "phrase": "vanity",
       "glossZh": "梳妆台",
-      "example": "I'd like a vanity."
+      "example": "This is a vanity."
     },
     {
       "id": "bank-furniture-crib",
       "phrase": "crib",
       "glossZh": "婴儿床",
-      "example": "I'd like a crib."
+      "example": "This is a crib."
     },
     {
       "id": "bank-furniture-bunk-bed",
       "phrase": "bunk bed",
       "glossZh": "双层床",
-      "example": "I'd like a bunk bed."
+      "example": "This is a bunk bed."
     },
     {
       "id": "bank-furniture-folding-chair",
       "phrase": "folding chair",
       "glossZh": "折叠椅",
-      "example": "I'd like a folding chair."
+      "example": "This is a folding chair."
     },
     {
       "id": "bank-furniture-storage-box",
       "phrase": "storage box",
       "glossZh": "收纳箱",
-      "example": "I'd like a storage box."
+      "example": "This is a storage box."
     }
   ]
 }

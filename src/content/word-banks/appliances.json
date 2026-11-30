@@ -7,241 +7,241 @@
       "id": "bank-appliances-fridge",
       "phrase": "refrigerator",
       "glossZh": "冰箱",
-      "example": "I'd like a refrigerator."
+      "example": "This is a refrigerator."
     },
     {
       "id": "bank-appliances-freezer",
       "phrase": "freezer",
       "glossZh": "冰柜",
-      "example": "I'd like a freezer."
+      "example": "This is a freezer."
     },
     {
       "id": "bank-appliances-microwave",
       "phrase": "microwave",
       "glossZh": "微波炉",
-      "example": "I'd like a microwave."
+      "example": "This is a microwave."
     },
     {
       "id": "bank-appliances-oven",
       "phrase": "oven",
       "glossZh": "烤箱",
-      "example": "I'd like an oven."
+      "example": "This is an oven."
     },
     {
       "id": "bank-appliances-toaster",
       "phrase": "toaster",
       "glossZh": "烤面包机",
-      "example": "I'd like a toaster."
+      "example": "This is a toaster."
     },
     {
       "id": "bank-appliances-rice-cooker",
       "phrase": "rice cooker",
       "glossZh": "电饭煲",
-      "example": "I'd like a rice cooker."
+      "example": "This is a rice cooker."
     },
     {
       "id": "bank-appliances-electric-kettle",
       "phrase": "electric kettle",
       "glossZh": "电热水壶",
-      "example": "I'd like an electric kettle."
+      "example": "This is an electric kettle."
     },
     {
       "id": "bank-appliances-blender",
       "phrase": "blender",
       "glossZh": "搅拌机",
-      "example": "I'd like a blender."
+      "example": "This is a blender."
     },
     {
       "id": "bank-appliances-food-processor",
       "phrase": "food processor",
       "glossZh": "料理机",
-      "example": "I'd like a food processor."
+      "example": "This is a food processor."
     },
     {
       "id": "bank-appliances-juicer",
       "phrase": "juicer",
       "glossZh": "榨汁机",
-      "example": "I'd like a juicer."
+      "example": "This is a juicer."
     },
     {
       "id": "bank-appliances-coffee-maker",
       "phrase": "coffee maker",
       "glossZh": "咖啡机",
-      "example": "I'd like a coffee maker."
+      "example": "This is a coffee maker."
     },
     {
       "id": "bank-appliances-dishwasher",
       "phrase": "dishwasher",
       "glossZh": "洗碗机",
-      "example": "I'd like a dishwasher."
+      "example": "This is a dishwasher."
     },
     {
       "id": "bank-appliances-washing-machine",
       "phrase": "washing machine",
       "glossZh": "洗衣机",
-      "example": "I'd like a washing machine."
+      "example": "This is a washing machine."
     },
     {
       "id": "bank-appliances-dryer",
       "phrase": "dryer",
       "glossZh": "干衣机",
-      "example": "I'd like a dryer."
+      "example": "This is a dryer."
     },
     {
       "id": "bank-appliances-air-conditioner",
       "phrase": "air conditioner",
       "glossZh": "空调",
-      "example": "I'd like an air conditioner."
+      "example": "This is an air conditioner."
     },
     {
       "id": "bank-appliances-heater",
       "phrase": "heater",
       "glossZh": "暖气/取暖器",
-      "example": "I'd like a heater."
+      "example": "This is a heater."
     },
     {
       "id": "bank-appliances-fan",
       "phrase": "fan",
       "glossZh": "风扇",
-      "example": "I'd like a fan."
+      "example": "This is a fan."
     },
     {
       "id": "bank-appliances-air-purifier",
       "phrase": "air purifier",
       "glossZh": "空气净化器",
-      "example": "I'd like an air purifier."
+      "example": "This is an air purifier."
     },
     {
       "id": "bank-appliances-humidifier",
       "phrase": "humidifier",
       "glossZh": "加湿器",
-      "example": "I'd like a humidifier."
+      "example": "This is a humidifier."
     },
     {
       "id": "bank-appliances-dehumidifier",
       "phrase": "dehumidifier",
       "glossZh": "除湿机",
-      "example": "I'd like a dehumidifier."
+      "example": "This is a dehumidifier."
     },
     {
       "id": "bank-appliances-tv",
       "phrase": "TV",
       "glossZh": "电视",
-      "example": "I'd like a TV."
+      "example": "This is a TV."
     },
     {
       "id": "bank-appliances-speaker",
       "phrase": "speaker",
       "glossZh": "音箱",
-      "example": "I'd like a speaker."
+      "example": "This is a speaker."
     },
     {
       "id": "bank-appliances-router",
       "phrase": "router",
       "glossZh": "路由器",
-      "example": "I'd like a router."
+      "example": "This is a router."
     },
     {
       "id": "bank-appliances-vacuum-robot",
       "phrase": "robot vacuum",
       "glossZh": "扫地机器人",
-      "example": "I'd like a robot vacuum."
+      "example": "This is a robot vacuum."
     },
     {
       "id": "bank-appliances-water-heater",
       "phrase": "water heater",
       "glossZh": "热水器",
-      "example": "I'd like a water heater."
+      "example": "This is a water heater."
     },
     {
       "id": "bank-appliances-induction-cooker",
       "phrase": "induction cooker",
       "glossZh": "电磁炉",
-      "example": "I'd like an induction cooker."
+      "example": "This is an induction cooker."
     },
     {
       "id": "bank-appliances-gas-stove",
       "phrase": "gas stove",
       "glossZh": "燃气灶",
-      "example": "I'd like a gas stove."
+      "example": "This is a gas stove."
     },
     {
       "id": "bank-appliances-range-hood",
       "phrase": "range hood",
       "glossZh": "油烟机",
-      "example": "I'd like a range hood."
+      "example": "This is a range hood."
     },
     {
       "id": "bank-appliances-pressure-cooker",
       "phrase": "pressure cooker",
       "glossZh": "高压锅",
-      "example": "I'd like a pressure cooker."
+      "example": "This is a pressure cooker."
     },
     {
       "id": "bank-appliances-slow-cooker",
       "phrase": "slow cooker",
       "glossZh": "慢炖锅",
-      "example": "I'd like a slow cooker."
+      "example": "This is a slow cooker."
     },
     {
       "id": "bank-appliances-air-fryer",
       "phrase": "air fryer",
       "glossZh": "空气炸锅",
-      "example": "I'd like an air fryer."
+      "example": "This is an air fryer."
     },
     {
       "id": "bank-appliances-iron-ap",
       "phrase": "steam iron",
       "glossZh": "蒸汽熨斗",
-      "example": "I'd like a steam iron."
+      "example": "This is a steam iron."
     },
     {
       "id": "bank-appliances-hair-dryer-ap",
       "phrase": "hair dryer",
       "glossZh": "电吹风",
-      "example": "I'd like a hair dryer."
+      "example": "This is a hair dryer."
     },
     {
       "id": "bank-appliances-electric-toothbrush",
       "phrase": "electric toothbrush",
       "glossZh": "电动牙刷",
-      "example": "I'd like an electric toothbrush."
+      "example": "This is an electric toothbrush."
     },
     {
       "id": "bank-appliances-shaver",
       "phrase": "electric shaver",
       "glossZh": "电动剃须刀",
-      "example": "I'd like an electric shaver."
+      "example": "This is an electric shaver."
     },
     {
       "id": "bank-appliances-lamp-ap",
       "phrase": "desk lamp",
       "glossZh": "台灯",
-      "example": "I'd like a desk lamp."
+      "example": "This is a desk lamp."
     },
     {
       "id": "bank-appliances-power-strip",
       "phrase": "power strip",
       "glossZh": "插线板",
-      "example": "I'd like a power strip."
+      "example": "This is a power strip."
     },
     {
       "id": "bank-appliances-extension-cord",
       "phrase": "extension cord",
       "glossZh": "延长线",
-      "example": "I'd like an extension cord."
+      "example": "This is an extension cord."
     },
     {
       "id": "bank-appliances-battery-charger",
       "phrase": "battery charger",
       "glossZh": "充电器",
-      "example": "I'd like a battery charger."
+      "example": "This is a battery charger."
     },
     {
       "id": "bank-appliances-smart-speaker",
       "phrase": "smart speaker",
       "glossZh": "智能音箱",
-      "example": "I'd like a smart speaker."
+      "example": "This is a smart speaker."
     }
   ]
 }

@@ -7,271 +7,271 @@
       "id": "bank-cosmetics-moisturizer",
       "phrase": "moisturizer",
       "glossZh": "润肤霜",
-      "example": "I'd like a moisturizer."
+      "example": "This is a moisturizer."
     },
     {
       "id": "bank-cosmetics-cleanser",
       "phrase": "facial cleanser",
       "glossZh": "洁面乳",
-      "example": "I'd like a facial cleanser."
+      "example": "This is a facial cleanser."
     },
     {
       "id": "bank-cosmetics-toner",
       "phrase": "toner",
       "glossZh": "爽肤水",
-      "example": "I'd like a toner."
+      "example": "This is a toner."
     },
     {
       "id": "bank-cosmetics-serum",
       "phrase": "serum",
       "glossZh": "精华",
-      "example": "I'd like a serum."
+      "example": "This is a serum."
     },
     {
       "id": "bank-cosmetics-sunscreen",
       "phrase": "sunscreen",
       "glossZh": "防晒霜",
-      "example": "I'd like a sunscreen."
+      "example": "This is a sunscreen."
     },
     {
       "id": "bank-cosmetics-face-mask",
       "phrase": "face mask",
       "glossZh": "面膜",
-      "example": "I'd like a face mask."
+      "example": "This is a face mask."
     },
     {
       "id": "bank-cosmetics-eye-cream",
       "phrase": "eye cream",
       "glossZh": "眼霜",
-      "example": "I'd like an eye cream."
+      "example": "This is an eye cream."
     },
     {
       "id": "bank-cosmetics-lip-balm",
       "phrase": "lip balm",
       "glossZh": "润唇膏",
-      "example": "I'd like a lip balm."
+      "example": "This is a lip balm."
     },
     {
       "id": "bank-cosmetics-lipstick",
       "phrase": "lipstick",
       "glossZh": "口红",
-      "example": "I'd like a lipstick."
+      "example": "This is a lipstick."
     },
     {
       "id": "bank-cosmetics-lip-gloss",
       "phrase": "lip gloss",
       "glossZh": "唇彩",
-      "example": "I'd like a lip gloss."
+      "example": "This is a lip gloss."
     },
     {
       "id": "bank-cosmetics-foundation",
       "phrase": "foundation",
       "glossZh": "粉底",
-      "example": "I'd like a foundation."
+      "example": "This is a foundation."
     },
     {
       "id": "bank-cosmetics-concealer",
       "phrase": "concealer",
       "glossZh": "遮瑕",
-      "example": "I'd like a concealer."
+      "example": "This is a concealer."
     },
     {
       "id": "bank-cosmetics-powder",
       "phrase": "powder",
       "glossZh": "散粉",
-      "example": "I'd like a powder."
+      "example": "This is a powder."
     },
     {
       "id": "bank-cosmetics-blush",
       "phrase": "blush",
       "glossZh": "腮红",
-      "example": "I'd like a blush."
+      "example": "This is a blush."
     },
     {
       "id": "bank-cosmetics-highlighter",
       "phrase": "highlighter",
       "glossZh": "高光",
-      "example": "I'd like a highlighter."
+      "example": "This is a highlighter."
     },
     {
       "id": "bank-cosmetics-eyeshadow",
       "phrase": "eyeshadow",
       "glossZh": "眼影",
-      "example": "I'd like an eyeshadow."
+      "example": "This is an eyeshadow."
     },
     {
       "id": "bank-cosmetics-eyeliner",
       "phrase": "eyeliner",
       "glossZh": "眼线",
-      "example": "I'd like an eyeliner."
+      "example": "This is an eyeliner."
     },
     {
       "id": "bank-cosmetics-mascara",
       "phrase": "mascara",
       "glossZh": "睫毛膏",
-      "example": "I'd like a mascara."
+      "example": "This is a mascara."
     },
     {
       "id": "bank-cosmetics-eyebrow-pencil",
       "phrase": "eyebrow pencil",
       "glossZh": "眉笔",
-      "example": "I'd like an eyebrow pencil."
+      "example": "This is an eyebrow pencil."
     },
     {
       "id": "bank-cosmetics-makeup-remover",
       "phrase": "makeup remover",
       "glossZh": "卸妆水",
-      "example": "I'd like a makeup remover."
+      "example": "This is a makeup remover."
     },
     {
       "id": "bank-cosmetics-cotton-pad",
       "phrase": "cotton pad",
       "glossZh": "化妆棉",
-      "example": "I'd like a cotton pad."
+      "example": "This is a cotton pad."
     },
     {
       "id": "bank-cosmetics-makeup-brush",
       "phrase": "makeup brush",
       "glossZh": "化妆刷",
-      "example": "I'd like a makeup brush."
+      "example": "This is a makeup brush."
     },
     {
       "id": "bank-cosmetics-beauty-blender",
       "phrase": "beauty blender",
       "glossZh": "美妆蛋",
-      "example": "I'd like a beauty blender."
+      "example": "This is a beauty blender."
     },
     {
       "id": "bank-cosmetics-nail-polish",
       "phrase": "nail polish",
       "glossZh": "指甲油",
-      "example": "I'd like a nail polish."
+      "example": "This is a nail polish."
     },
     {
       "id": "bank-cosmetics-nail-polish-remover",
       "phrase": "nail polish remover",
       "glossZh": "洗甲水",
-      "example": "I'd like a nail polish remover."
+      "example": "This is a nail polish remover."
     },
     {
       "id": "bank-cosmetics-perfume-c",
       "phrase": "perfume",
       "glossZh": "香水",
-      "example": "I'd like a perfume."
+      "example": "This is a perfume."
     },
     {
       "id": "bank-cosmetics-body-lotion",
       "phrase": "body lotion",
       "glossZh": "身体乳",
-      "example": "I'd like a body lotion."
+      "example": "This is a body lotion."
     },
     {
       "id": "bank-cosmetics-hand-cream",
       "phrase": "hand cream",
       "glossZh": "护手霜",
-      "example": "I'd like a hand cream."
+      "example": "This is a hand cream."
     },
     {
       "id": "bank-cosmetics-hair-oil",
       "phrase": "hair oil",
       "glossZh": "护发精油",
-      "example": "I'd like a hair oil."
+      "example": "This is a hair oil."
     },
     {
       "id": "bank-cosmetics-hair-spray",
       "phrase": "hair spray",
       "glossZh": "发胶",
-      "example": "I'd like a hair spray."
+      "example": "This is a hair spray."
     },
     {
       "id": "bank-cosmetics-gel",
       "phrase": "hair gel",
       "glossZh": "发蜡/发胶",
-      "example": "I'd like a hair gel."
+      "example": "This is a hair gel."
     },
     {
       "id": "bank-cosmetics-shampoo-c",
       "phrase": "shampoo",
       "glossZh": "洗发水",
-      "example": "I'd like a shampoo."
+      "example": "This is a shampoo."
     },
     {
       "id": "bank-cosmetics-conditioner-c",
       "phrase": "conditioner",
       "glossZh": "护发素",
-      "example": "I'd like a conditioner."
+      "example": "This is a conditioner."
     },
     {
       "id": "bank-cosmetics-hair-dye",
       "phrase": "hair dye",
       "glossZh": "染发剂",
-      "example": "I'd like a hair dye."
+      "example": "This is a hair dye."
     },
     {
       "id": "bank-cosmetics-tweezers",
       "phrase": "tweezers",
       "glossZh": "镊子",
-      "example": "I'd like a tweezers."
+      "example": "This is a tweezers."
     },
     {
       "id": "bank-cosmetics-eyelash-curler",
       "phrase": "eyelash curler",
       "glossZh": "睫毛夹",
-      "example": "I'd like an eyelash curler."
+      "example": "This is an eyelash curler."
     },
     {
       "id": "bank-cosmetics-facial-roller",
       "phrase": "facial roller",
       "glossZh": "美容滚轮",
-      "example": "I'd like a facial roller."
+      "example": "This is a facial roller."
     },
     {
       "id": "bank-cosmetics-sheet-mask",
       "phrase": "sheet mask",
       "glossZh": "贴片面膜",
-      "example": "I'd like a sheet mask."
+      "example": "This is a sheet mask."
     },
     {
       "id": "bank-cosmetics-acne-cream",
       "phrase": "acne cream",
       "glossZh": "祛痘膏",
-      "example": "I'd like an acne cream."
+      "example": "This is an acne cream."
     },
     {
       "id": "bank-cosmetics-toner-pad",
       "phrase": "toner pad",
       "glossZh": "化妆棉爽肤",
-      "example": "I'd like a toner pad."
+      "example": "This is a toner pad."
     },
     {
       "id": "bank-cosmetics-primer",
       "phrase": "primer",
       "glossZh": "妆前乳",
-      "example": "I'd like a primer."
+      "example": "This is a primer."
     },
     {
       "id": "bank-cosmetics-setting-spray",
       "phrase": "setting spray",
       "glossZh": "定妆喷雾",
-      "example": "I'd like a setting spray."
+      "example": "This is a setting spray."
     },
     {
       "id": "bank-cosmetics-bb-cream",
       "phrase": "BB cream",
       "glossZh": "BB霜",
-      "example": "I'd like a BB cream."
+      "example": "This is a BB cream."
     },
     {
       "id": "bank-cosmetics-cc-cream",
       "phrase": "CC cream",
       "glossZh": "CC霜",
-      "example": "I'd like a CC cream."
+      "example": "This is a CC cream."
     },
     {
       "id": "bank-cosmetics-makeup-mirror",
       "phrase": "makeup mirror",
       "glossZh": "化妆镜",
-      "example": "I'd like a makeup mirror."
+      "example": "This is a makeup mirror."
     }
   ]
 }

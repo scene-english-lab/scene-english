@@ -7,271 +7,271 @@
       "id": "bank-medicine-medicine",
       "phrase": "medicine",
       "glossZh": "药",
-      "example": "I'd like a medicine."
+      "example": "This is a medicine."
     },
     {
       "id": "bank-medicine-pill",
       "phrase": "pill",
       "glossZh": "药丸",
-      "example": "I'd like a pill."
+      "example": "This is a pill."
     },
     {
       "id": "bank-medicine-tablet",
       "phrase": "tablet",
       "glossZh": "药片",
-      "example": "I'd like a tablet."
+      "example": "This is a tablet."
     },
     {
       "id": "bank-medicine-capsule",
       "phrase": "capsule",
       "glossZh": "胶囊",
-      "example": "I'd like a capsule."
+      "example": "This is a capsule."
     },
     {
       "id": "bank-medicine-syrup",
       "phrase": "syrup",
       "glossZh": "糖浆",
-      "example": "I'd like a syrup."
+      "example": "This is a syrup."
     },
     {
       "id": "bank-medicine-ointment",
       "phrase": "ointment",
       "glossZh": "药膏",
-      "example": "I'd like an ointment."
+      "example": "This is an ointment."
     },
     {
       "id": "bank-medicine-band-aid",
       "phrase": "band-aid / plaster",
       "glossZh": "创可贴",
-      "example": "I'd like a band-aid / plaster."
+      "example": "This is a band-aid / plaster."
     },
     {
       "id": "bank-medicine-bandage",
       "phrase": "bandage",
       "glossZh": "绷带",
-      "example": "I'd like a bandage."
+      "example": "This is a bandage."
     },
     {
       "id": "bank-medicine-gauze",
       "phrase": "gauze",
       "glossZh": "纱布",
-      "example": "I'd like a gauze."
+      "example": "This is a gauze."
     },
     {
       "id": "bank-medicine-cotton-ball",
       "phrase": "cotton ball",
       "glossZh": "棉球",
-      "example": "I'd like a cotton ball."
+      "example": "This is a cotton ball."
     },
     {
       "id": "bank-medicine-thermometer",
       "phrase": "thermometer",
       "glossZh": "体温计",
-      "example": "I'd like a thermometer."
+      "example": "This is a thermometer."
     },
     {
       "id": "bank-medicine-painkiller",
       "phrase": "painkiller",
       "glossZh": "止痛药",
-      "example": "I'd like a painkiller."
+      "example": "This is a painkiller."
     },
     {
       "id": "bank-medicine-fever-medicine",
       "phrase": "fever medicine",
       "glossZh": "退烧药",
-      "example": "I'd like a fever medicine."
+      "example": "This is a fever medicine."
     },
     {
       "id": "bank-medicine-cold-medicine",
       "phrase": "cold medicine",
       "glossZh": "感冒药",
-      "example": "I'd like a cold medicine."
+      "example": "This is a cold medicine."
     },
     {
       "id": "bank-medicine-cough-syrup",
       "phrase": "cough syrup",
       "glossZh": "止咳糖浆",
-      "example": "I'd like a cough syrup."
+      "example": "This is a cough syrup."
     },
     {
       "id": "bank-medicine-antibiotic",
       "phrase": "antibiotic",
       "glossZh": "抗生素",
-      "example": "I'd like an antibiotic."
+      "example": "This is an antibiotic."
     },
     {
       "id": "bank-medicine-antihistamine",
       "phrase": "antihistamine",
       "glossZh": "抗过敏药",
-      "example": "I'd like an antihistamine."
+      "example": "This is an antihistamine."
     },
     {
       "id": "bank-medicine-vitamin",
       "phrase": "vitamin",
       "glossZh": "维生素",
-      "example": "I'd like a vitamin."
+      "example": "This is a vitamin."
     },
     {
       "id": "bank-medicine-supplement",
       "phrase": "supplement",
       "glossZh": "保健品",
-      "example": "I'd like a supplement."
+      "example": "This is a supplement."
     },
     {
       "id": "bank-medicine-eye-drops",
       "phrase": "eye drops",
       "glossZh": "眼药水",
-      "example": "I'd like an eye drops."
+      "example": "This is an eye drops."
     },
     {
       "id": "bank-medicine-nasal-spray",
       "phrase": "nasal spray",
       "glossZh": "鼻喷剂",
-      "example": "I'd like a nasal spray."
+      "example": "This is a nasal spray."
     },
     {
       "id": "bank-medicine-inhaler",
       "phrase": "inhaler",
       "glossZh": "吸入器",
-      "example": "I'd like an inhaler."
+      "example": "This is an inhaler."
     },
     {
       "id": "bank-medicine-mask-m",
       "phrase": "surgical mask",
       "glossZh": "医用口罩",
-      "example": "I'd like a surgical mask."
+      "example": "This is a surgical mask."
     },
     {
       "id": "bank-medicine-hand-sanitizer",
       "phrase": "hand sanitizer",
       "glossZh": "免洗洗手液",
-      "example": "I'd like a hand sanitizer."
+      "example": "This is a hand sanitizer."
     },
     {
       "id": "bank-medicine-alcohol-wipe",
       "phrase": "alcohol wipe",
       "glossZh": "酒精棉片",
-      "example": "I'd like an alcohol wipe."
+      "example": "This is an alcohol wipe."
     },
     {
       "id": "bank-medicine-first-aid-kit",
       "phrase": "first-aid kit",
       "glossZh": "急救箱",
-      "example": "I'd like a first-aid kit."
+      "example": "This is a first-aid kit."
     },
     {
       "id": "bank-medicine-crutches",
       "phrase": "crutches",
       "glossZh": "拐杖",
-      "example": "I'd like a crutches."
+      "example": "This is a crutches."
     },
     {
       "id": "bank-medicine-wheelchair",
       "phrase": "wheelchair",
       "glossZh": "轮椅",
-      "example": "I'd like a wheelchair."
+      "example": "This is a wheelchair."
     },
     {
       "id": "bank-medicine-blood-pressure",
       "phrase": "blood pressure monitor",
       "glossZh": "血压计",
-      "example": "I'd like a blood pressure monitor."
+      "example": "This is a blood pressure monitor."
     },
     {
       "id": "bank-medicine-glucose-meter",
       "phrase": "glucose meter",
       "glossZh": "血糖仪",
-      "example": "I'd like a glucose meter."
+      "example": "This is a glucose meter."
     },
     {
       "id": "bank-medicine-prescription",
       "phrase": "prescription",
       "glossZh": "处方",
-      "example": "I'd like a prescription."
+      "example": "This is a prescription."
     },
     {
       "id": "bank-medicine-pharmacy",
       "phrase": "pharmacy",
       "glossZh": "药店",
-      "example": "I'd like a pharmacy."
+      "example": "This is a pharmacy."
     },
     {
       "id": "bank-medicine-clinic",
       "phrase": "clinic",
       "glossZh": "诊所",
-      "example": "I'd like a clinic."
+      "example": "This is a clinic."
     },
     {
       "id": "bank-medicine-hospital",
       "phrase": "hospital",
       "glossZh": "医院",
-      "example": "I'd like a hospital."
+      "example": "This is a hospital."
     },
     {
       "id": "bank-medicine-ambulance",
       "phrase": "ambulance",
       "glossZh": "救护车",
-      "example": "I'd like an ambulance."
+      "example": "This is an ambulance."
     },
     {
       "id": "bank-medicine-doctor",
       "phrase": "doctor",
       "glossZh": "医生",
-      "example": "I'd like a doctor."
+      "example": "This is a doctor."
     },
     {
       "id": "bank-medicine-nurse",
       "phrase": "nurse",
       "glossZh": "护士",
-      "example": "I'd like a nurse."
+      "example": "This is a nurse."
     },
     {
       "id": "bank-medicine-appointment-m",
       "phrase": "doctor's appointment",
       "glossZh": "预约看病",
-      "example": "I'd like a doctor's appointment."
+      "example": "This is a doctor's appointment."
     },
     {
       "id": "bank-medicine-allergy",
       "phrase": "allergy",
       "glossZh": "过敏",
-      "example": "I'd like an allergy."
+      "example": "I have a allergy."
     },
     {
       "id": "bank-medicine-fever",
       "phrase": "fever",
       "glossZh": "发烧",
-      "example": "I'd like a fever."
+      "example": "I have a fever."
     },
     {
       "id": "bank-medicine-cough",
       "phrase": "cough",
       "glossZh": "咳嗽",
-      "example": "I'd like a cough."
+      "example": "I have a cough."
     },
     {
       "id": "bank-medicine-headache",
       "phrase": "headache",
       "glossZh": "头痛",
-      "example": "I'd like a headache."
+      "example": "I have a headache."
     },
     {
       "id": "bank-medicine-stomachache",
       "phrase": "stomachache",
       "glossZh": "胃痛",
-      "example": "I'd like a stomachache."
+      "example": "I have a stomachache."
     },
     {
       "id": "bank-medicine-sprain",
       "phrase": "sprain",
       "glossZh": "扭伤",
-      "example": "I'd like a sprain."
+      "example": "I have a sprain."
     },
     {
       "id": "bank-medicine-cut",
       "phrase": "cut",
       "glossZh": "伤口",
-      "example": "I'd like a cut."
+      "example": "I have a cut."
     }
   ]
 }

@@ -7,331 +7,331 @@
       "id": "bank-meat-seafood-pork",
       "phrase": "pork",
       "glossZh": "猪肉",
-      "example": "I'd like a pork."
+      "example": "This is a pork."
     },
     {
       "id": "bank-meat-seafood-beef",
       "phrase": "beef",
       "glossZh": "牛肉",
-      "example": "I'd like a beef."
+      "example": "This is a beef."
     },
     {
       "id": "bank-meat-seafood-chicken",
       "phrase": "chicken",
       "glossZh": "鸡肉",
-      "example": "I'd like a chicken."
+      "example": "This is a chicken."
     },
     {
       "id": "bank-meat-seafood-duck",
       "phrase": "duck",
       "glossZh": "鸭肉",
-      "example": "I'd like a duck."
+      "example": "This is a duck."
     },
     {
       "id": "bank-meat-seafood-lamb",
       "phrase": "lamb",
       "glossZh": "羊肉",
-      "example": "I'd like a lamb."
+      "example": "This is a lamb."
     },
     {
       "id": "bank-meat-seafood-turkey",
       "phrase": "turkey",
       "glossZh": "火鸡",
-      "example": "I'd like a turkey."
+      "example": "This is a turkey."
     },
     {
       "id": "bank-meat-seafood-bacon-m",
       "phrase": "bacon",
       "glossZh": "培根",
-      "example": "I'd like a bacon."
+      "example": "This is a bacon."
     },
     {
       "id": "bank-meat-seafood-ham",
       "phrase": "ham",
       "glossZh": "火腿",
-      "example": "I'd like a ham."
+      "example": "This is a ham."
     },
     {
       "id": "bank-meat-seafood-sausage",
       "phrase": "sausage",
       "glossZh": "香肠",
-      "example": "I'd like a sausage."
+      "example": "This is a sausage."
     },
     {
       "id": "bank-meat-seafood-minced-meat",
       "phrase": "minced meat / ground meat",
       "glossZh": "肉末",
-      "example": "I'd like a minced meat / ground meat."
+      "example": "This is a minced meat / ground meat."
     },
     {
       "id": "bank-meat-seafood-steak",
       "phrase": "steak",
       "glossZh": "牛排",
-      "example": "I'd like a steak."
+      "example": "This is a steak."
     },
     {
       "id": "bank-meat-seafood-pork-chop",
       "phrase": "pork chop",
       "glossZh": "猪排",
-      "example": "I'd like a pork chop."
+      "example": "This is a pork chop."
     },
     {
       "id": "bank-meat-seafood-ribs",
       "phrase": "ribs",
       "glossZh": "排骨",
-      "example": "I'd like a ribs."
+      "example": "This is a ribs."
     },
     {
       "id": "bank-meat-seafood-chicken-wing",
       "phrase": "chicken wing",
       "glossZh": "鸡翅",
-      "example": "I'd like a chicken wing."
+      "example": "This is a chicken wing."
     },
     {
       "id": "bank-meat-seafood-chicken-breast",
       "phrase": "chicken breast",
       "glossZh": "鸡胸",
-      "example": "I'd like a chicken breast."
+      "example": "This is a chicken breast."
     },
     {
       "id": "bank-meat-seafood-egg",
       "phrase": "egg",
       "glossZh": "鸡蛋",
-      "example": "I'd like an egg."
+      "example": "This is an egg."
     },
     {
       "id": "bank-meat-seafood-quail-egg",
       "phrase": "quail egg",
       "glossZh": "鹌鹑蛋",
-      "example": "I'd like a quail egg."
+      "example": "This is a quail egg."
     },
     {
       "id": "bank-meat-seafood-tofu-skin",
       "phrase": "tofu skin",
       "glossZh": "腐竹",
-      "example": "I'd like a tofu skin."
+      "example": "This is a tofu skin."
     },
     {
       "id": "bank-meat-seafood-fish",
       "phrase": "fish",
       "glossZh": "鱼",
-      "example": "I'd like a fish."
+      "example": "This is a fish."
     },
     {
       "id": "bank-meat-seafood-salmon",
       "phrase": "salmon",
       "glossZh": "三文鱼",
-      "example": "I'd like a salmon."
+      "example": "This is a salmon."
     },
     {
       "id": "bank-meat-seafood-tuna",
       "phrase": "tuna",
       "glossZh": "金枪鱼",
-      "example": "I'd like a tuna."
+      "example": "This is a tuna."
     },
     {
       "id": "bank-meat-seafood-cod",
       "phrase": "cod",
       "glossZh": "鳕鱼",
-      "example": "I'd like a cod."
+      "example": "This is a cod."
     },
     {
       "id": "bank-meat-seafood-bass",
       "phrase": "bass",
       "glossZh": "鲈鱼",
-      "example": "I'd like a bass."
+      "example": "This is a bass."
     },
     {
       "id": "bank-meat-seafood-carp",
       "phrase": "carp",
       "glossZh": "鲤鱼",
-      "example": "I'd like a carp."
+      "example": "This is a carp."
     },
     {
       "id": "bank-meat-seafood-shrimp",
       "phrase": "shrimp / prawn",
       "glossZh": "虾",
-      "example": "I'd like a shrimp / prawn."
+      "example": "This is a shrimp / prawn."
     },
     {
       "id": "bank-meat-seafood-crab",
       "phrase": "crab",
       "glossZh": "蟹",
-      "example": "I'd like a crab."
+      "example": "This is a crab."
     },
     {
       "id": "bank-meat-seafood-lobster",
       "phrase": "lobster",
       "glossZh": "龙虾",
-      "example": "I'd like a lobster."
+      "example": "This is a lobster."
     },
     {
       "id": "bank-meat-seafood-squid",
       "phrase": "squid",
       "glossZh": "鱿鱼",
-      "example": "I'd like a squid."
+      "example": "This is a squid."
     },
     {
       "id": "bank-meat-seafood-octopus",
       "phrase": "octopus",
       "glossZh": "章鱼",
-      "example": "I'd like an octopus."
+      "example": "This is an octopus."
     },
     {
       "id": "bank-meat-seafood-clam",
       "phrase": "clam",
       "glossZh": "蛤蜊",
-      "example": "I'd like a clam."
+      "example": "This is a clam."
     },
     {
       "id": "bank-meat-seafood-oyster",
       "phrase": "oyster",
       "glossZh": "牡蛎",
-      "example": "I'd like an oyster."
+      "example": "This is an oyster."
     },
     {
       "id": "bank-meat-seafood-mussel",
       "phrase": "mussel",
       "glossZh": "贻贝",
-      "example": "I'd like a mussel."
+      "example": "This is a mussel."
     },
     {
       "id": "bank-meat-seafood-scallop",
       "phrase": "scallop",
       "glossZh": "扇贝",
-      "example": "I'd like a scallop."
+      "example": "This is a scallop."
     },
     {
       "id": "bank-meat-seafood-eel",
       "phrase": "eel",
       "glossZh": "鳗鱼",
-      "example": "I'd like an eel."
+      "example": "This is an eel."
     },
     {
       "id": "bank-meat-seafood-seaweed",
       "phrase": "seaweed",
       "glossZh": "海带/紫菜",
-      "example": "I'd like a seaweed."
+      "example": "This is a seaweed."
     },
     {
       "id": "bank-meat-seafood-fish-ball",
       "phrase": "fish ball",
       "glossZh": "鱼丸",
-      "example": "I'd like a fish ball."
+      "example": "This is a fish ball."
     },
     {
       "id": "bank-meat-seafood-meatball",
       "phrase": "meatball",
       "glossZh": "肉丸",
-      "example": "I'd like a meatball."
+      "example": "This is a meatball."
     },
     {
       "id": "bank-meat-seafood-hot-pot-meat",
       "phrase": "sliced hot-pot meat",
       "glossZh": "火锅肉片",
-      "example": "I'd like a sliced hot-pot meat."
+      "example": "This is a sliced hot-pot meat."
     },
     {
       "id": "bank-meat-seafood-dried-fish",
       "phrase": "dried fish",
       "glossZh": "鱼干",
-      "example": "I'd like a dried fish."
+      "example": "This is a dried fish."
     },
     {
       "id": "bank-meat-seafood-canned-tuna",
       "phrase": "canned tuna",
       "glossZh": "金枪鱼罐头",
-      "example": "I'd like a canned tuna."
+      "example": "This is a canned tuna."
     },
     {
       "id": "bank-meat-seafood-liver",
       "phrase": "liver",
       "glossZh": "肝",
-      "example": "I'd like a liver."
+      "example": "This is a liver."
     },
     {
       "id": "bank-meat-seafood-tendon",
       "phrase": "tendon",
       "glossZh": "牛筋",
-      "example": "I'd like a tendon."
+      "example": "This is a tendon."
     },
     {
       "id": "bank-meat-seafood-bone-broth",
       "phrase": "bone broth",
       "glossZh": "骨头汤",
-      "example": "I'd like a bone broth."
+      "example": "This is a bone broth."
     },
     {
       "id": "bank-meat-seafood-seafood-mix",
       "phrase": "seafood mix",
       "glossZh": "海鲜拼盘",
-      "example": "I'd like a seafood mix."
+      "example": "This is a seafood mix."
     },
     {
       "id": "bank-meat-seafood-smoked-salmon",
       "phrase": "smoked salmon",
       "glossZh": "烟熏三文鱼",
-      "example": "I'd like a smoked salmon."
+      "example": "This is a smoked salmon."
     },
     {
       "id": "bank-meat-seafood-fried-egg",
       "phrase": "fried egg",
       "glossZh": "煎蛋",
-      "example": "I'd like a fried egg."
+      "example": "This is a fried egg."
     },
     {
       "id": "bank-meat-seafood-boiled-egg",
       "phrase": "boiled egg",
       "glossZh": "水煮蛋",
-      "example": "I'd like a boiled egg."
+      "example": "This is a boiled egg."
     },
     {
       "id": "bank-meat-seafood-scrambled-egg",
       "phrase": "scrambled eggs",
       "glossZh": "炒蛋",
-      "example": "I'd like a scrambled eggs."
+      "example": "This is a scrambled eggs."
     },
     {
       "id": "bank-meat-seafood-omelette",
       "phrase": "omelette",
       "glossZh": "蛋饼",
-      "example": "I'd like an omelette."
+      "example": "This is an omelette."
     },
     {
       "id": "bank-meat-seafood-egg-white",
       "phrase": "egg white",
       "glossZh": "蛋白",
-      "example": "I'd like an egg white."
+      "example": "This is an egg white."
     },
     {
       "id": "bank-meat-seafood-egg-yolk",
       "phrase": "egg yolk",
       "glossZh": "蛋黄",
-      "example": "I'd like an egg yolk."
+      "example": "This is an egg yolk."
     },
     {
       "id": "bank-meat-seafood-roast-chicken",
       "phrase": "roast chicken",
       "glossZh": "烤鸡",
-      "example": "I'd like a roast chicken."
+      "example": "This is a roast chicken."
     },
     {
       "id": "bank-meat-seafood-grilled-fish",
       "phrase": "grilled fish",
       "glossZh": "烤鱼",
-      "example": "I'd like a grilled fish."
+      "example": "This is a grilled fish."
     },
     {
       "id": "bank-meat-seafood-steamed-fish",
       "phrase": "steamed fish",
       "glossZh": "清蒸鱼",
-      "example": "I'd like a steamed fish."
+      "example": "This is a steamed fish."
     },
     {
       "id": "bank-meat-seafood-raw-fish",
       "phrase": "raw fish / sashimi",
       "glossZh": "生鱼片",
-      "example": "I'd like a raw fish / sashimi."
+      "example": "This is a raw fish / sashimi."
     }
   ]
 }

@@ -7,331 +7,331 @@
       "id": "bank-places-supermarket",
       "phrase": "supermarket",
       "glossZh": "超市",
-      "example": "I'd like a supermarket."
+      "example": "This is a supermarket."
     },
     {
       "id": "bank-places-grocery",
       "phrase": "grocery store",
       "glossZh": "杂货店",
-      "example": "I'd like a grocery store."
+      "example": "This is a grocery store."
     },
     {
       "id": "bank-places-mall",
       "phrase": "shopping mall",
       "glossZh": "商场",
-      "example": "I'd like a shopping mall."
+      "example": "This is a shopping mall."
     },
     {
       "id": "bank-places-market",
       "phrase": "market",
       "glossZh": "市场",
-      "example": "I'd like a market."
+      "example": "This is a market."
     },
     {
       "id": "bank-places-convenience-store",
       "phrase": "convenience store",
       "glossZh": "便利店",
-      "example": "I'd like a convenience store."
+      "example": "This is a convenience store."
     },
     {
       "id": "bank-places-pharmacy-p",
       "phrase": "pharmacy",
       "glossZh": "药店",
-      "example": "I'd like a pharmacy."
+      "example": "This is a pharmacy."
     },
     {
       "id": "bank-places-hospital-p",
       "phrase": "hospital",
       "glossZh": "医院",
-      "example": "I'd like a hospital."
+      "example": "This is a hospital."
     },
     {
       "id": "bank-places-clinic-p",
       "phrase": "clinic",
       "glossZh": "诊所",
-      "example": "I'd like a clinic."
+      "example": "This is a clinic."
     },
     {
       "id": "bank-places-school",
       "phrase": "school",
       "glossZh": "学校",
-      "example": "I'd like a school."
+      "example": "This is a school."
     },
     {
       "id": "bank-places-university",
       "phrase": "university",
       "glossZh": "大学",
-      "example": "I'd like an university."
+      "example": "This is an university."
     },
     {
       "id": "bank-places-library",
       "phrase": "library",
       "glossZh": "图书馆",
-      "example": "I'd like a library."
+      "example": "This is a library."
     },
     {
       "id": "bank-places-museum",
       "phrase": "museum",
       "glossZh": "博物馆",
-      "example": "I'd like a museum."
+      "example": "This is a museum."
     },
     {
       "id": "bank-places-cinema",
       "phrase": "cinema / movie theater",
       "glossZh": "电影院",
-      "example": "I'd like a cinema / movie theater."
+      "example": "This is a cinema / movie theater."
     },
     {
       "id": "bank-places-theater",
       "phrase": "theater",
       "glossZh": "剧院",
-      "example": "I'd like a theater."
+      "example": "This is a theater."
     },
     {
       "id": "bank-places-stadium",
       "phrase": "stadium",
       "glossZh": "体育场",
-      "example": "I'd like a stadium."
+      "example": "This is a stadium."
     },
     {
       "id": "bank-places-gym-p",
       "phrase": "gym",
       "glossZh": "健身房",
-      "example": "I'd like a gym."
+      "example": "This is a gym."
     },
     {
       "id": "bank-places-park",
       "phrase": "park",
       "glossZh": "公园",
-      "example": "I'd like a park."
+      "example": "This is a park."
     },
     {
       "id": "bank-places-playground",
       "phrase": "playground",
       "glossZh": "游乐场",
-      "example": "I'd like a playground."
+      "example": "This is a playground."
     },
     {
       "id": "bank-places-zoo",
       "phrase": "zoo",
       "glossZh": "动物园",
-      "example": "I'd like a zoo."
+      "example": "This is a zoo."
     },
     {
       "id": "bank-places-aquarium",
       "phrase": "aquarium",
       "glossZh": "水族馆",
-      "example": "I'd like an aquarium."
+      "example": "This is an aquarium."
     },
     {
       "id": "bank-places-restaurant-p",
       "phrase": "restaurant",
       "glossZh": "餐厅",
-      "example": "I'd like a restaurant."
+      "example": "This is a restaurant."
     },
     {
       "id": "bank-places-cafe",
       "phrase": "cafe",
       "glossZh": "咖啡馆",
-      "example": "I'd like a cafe."
+      "example": "This is a cafe."
     },
     {
       "id": "bank-places-bakery",
       "phrase": "bakery",
       "glossZh": "面包店",
-      "example": "I'd like a bakery."
+      "example": "This is a bakery."
     },
     {
       "id": "bank-places-bar",
       "phrase": "bar",
       "glossZh": "酒吧",
-      "example": "I'd like a bar."
+      "example": "This is a bar."
     },
     {
       "id": "bank-places-hotel-p",
       "phrase": "hotel",
       "glossZh": "酒店",
-      "example": "I'd like a hotel."
+      "example": "This is a hotel."
     },
     {
       "id": "bank-places-hostel",
       "phrase": "hostel",
       "glossZh": "青旅",
-      "example": "I'd like a hostel."
+      "example": "This is a hostel."
     },
     {
       "id": "bank-places-bank",
       "phrase": "bank",
       "glossZh": "银行",
-      "example": "I'd like a bank."
+      "example": "This is a bank."
     },
     {
       "id": "bank-places-atm",
       "phrase": "ATM",
       "glossZh": "自动取款机",
-      "example": "I'd like an ATM."
+      "example": "This is an ATM."
     },
     {
       "id": "bank-places-post-office",
       "phrase": "post office",
       "glossZh": "邮局",
-      "example": "I'd like a post office."
+      "example": "This is a post office."
     },
     {
       "id": "bank-places-police-station",
       "phrase": "police station",
       "glossZh": "警察局",
-      "example": "I'd like a police station."
+      "example": "This is a police station."
     },
     {
       "id": "bank-places-fire-station",
       "phrase": "fire station",
       "glossZh": "消防站",
-      "example": "I'd like a fire station."
+      "example": "This is a fire station."
     },
     {
       "id": "bank-places-city-hall",
       "phrase": "city hall",
       "glossZh": "市政厅",
-      "example": "I'd like a city hall."
+      "example": "This is a city hall."
     },
     {
       "id": "bank-places-embassy",
       "phrase": "embassy",
       "glossZh": "大使馆",
-      "example": "I'd like an embassy."
+      "example": "This is an embassy."
     },
     {
       "id": "bank-places-airport-p",
       "phrase": "airport",
       "glossZh": "机场",
-      "example": "I'd like an airport."
+      "example": "This is an airport."
     },
     {
       "id": "bank-places-train-station",
       "phrase": "train station",
       "glossZh": "火车站",
-      "example": "I'd like a train station."
+      "example": "This is a train station."
     },
     {
       "id": "bank-places-bus-stop",
       "phrase": "bus stop",
       "glossZh": "公交站",
-      "example": "I'd like a bus stop."
+      "example": "This is a bus stop."
     },
     {
       "id": "bank-places-subway-station",
       "phrase": "subway station",
       "glossZh": "地铁站",
-      "example": "I'd like a subway station."
+      "example": "This is a subway station."
     },
     {
       "id": "bank-places-parking",
       "phrase": "parking garage",
       "glossZh": "停车场",
-      "example": "I'd like a parking garage."
+      "example": "This is a parking garage."
     },
     {
       "id": "bank-places-gas-station-p",
       "phrase": "gas station",
       "glossZh": "加油站",
-      "example": "I'd like a gas station."
+      "example": "This is a gas station."
     },
     {
       "id": "bank-places-toilet-p",
       "phrase": "public restroom",
       "glossZh": "公共厕所",
-      "example": "I'd like a public restroom."
+      "example": "This is a public restroom."
     },
     {
       "id": "bank-places-temple",
       "phrase": "temple",
       "glossZh": "寺庙",
-      "example": "I'd like a temple."
+      "example": "This is a temple."
     },
     {
       "id": "bank-places-church",
       "phrase": "church",
       "glossZh": "教堂",
-      "example": "I'd like a church."
+      "example": "This is a church."
     },
     {
       "id": "bank-places-mosque",
       "phrase": "mosque",
       "glossZh": "清真寺",
-      "example": "I'd like a mosque."
+      "example": "This is a mosque."
     },
     {
       "id": "bank-places-cemetery",
       "phrase": "cemetery",
       "glossZh": "墓地",
-      "example": "I'd like a cemetery."
+      "example": "This is a cemetery."
     },
     {
       "id": "bank-places-beach",
       "phrase": "beach",
       "glossZh": "海滩",
-      "example": "I'd like a beach."
+      "example": "This is a beach."
     },
     {
       "id": "bank-places-mountain",
       "phrase": "mountain",
       "glossZh": "山",
-      "example": "I'd like a mountain."
+      "example": "This is a mountain."
     },
     {
       "id": "bank-places-lake",
       "phrase": "lake",
       "glossZh": "湖",
-      "example": "I'd like a lake."
+      "example": "This is a lake."
     },
     {
       "id": "bank-places-river",
       "phrase": "river",
       "glossZh": "河",
-      "example": "I'd like a river."
+      "example": "This is a river."
     },
     {
       "id": "bank-places-bridge-p",
       "phrase": "bridge",
       "glossZh": "桥",
-      "example": "I'd like a bridge."
+      "example": "This is a bridge."
     },
     {
       "id": "bank-places-square",
       "phrase": "square / plaza",
       "glossZh": "广场",
-      "example": "I'd like a square / plaza."
+      "example": "This is a square / plaza."
     },
     {
       "id": "bank-places-street",
       "phrase": "street",
       "glossZh": "街道",
-      "example": "I'd like a street."
+      "example": "This is a street."
     },
     {
       "id": "bank-places-alley",
       "phrase": "alley",
       "glossZh": "小巷",
-      "example": "I'd like an alley."
+      "example": "This is an alley."
     },
     {
       "id": "bank-places-crossroad",
       "phrase": "intersection",
       "glossZh": "十字路口",
-      "example": "I'd like an intersection."
+      "example": "This is an intersection."
     },
     {
       "id": "bank-places-neighborhood",
       "phrase": "neighborhood",
       "glossZh": "社区",
-      "example": "I'd like a neighborhood."
+      "example": "This is a neighborhood."
     },
     {
       "id": "bank-places-downtown",
       "phrase": "downtown",
       "glossZh": "市中心",
-      "example": "I'd like a downtown."
+      "example": "This is a downtown."
     }
   ]
 }

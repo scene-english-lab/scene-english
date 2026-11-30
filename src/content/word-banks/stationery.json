@@ -7,301 +7,301 @@
       "id": "bank-stationery-pen",
       "phrase": "pen",
       "glossZh": "钢笔/笔",
-      "example": "I'd like a pen."
+      "example": "This is a pen."
     },
     {
       "id": "bank-stationery-ballpoint",
       "phrase": "ballpoint pen",
       "glossZh": "圆珠笔",
-      "example": "I'd like a ballpoint pen."
+      "example": "This is a ballpoint pen."
     },
     {
       "id": "bank-stationery-pencil",
       "phrase": "pencil",
       "glossZh": "铅笔",
-      "example": "I'd like a pencil."
+      "example": "This is a pencil."
     },
     {
       "id": "bank-stationery-mechanical-pencil",
       "phrase": "mechanical pencil",
       "glossZh": "自动铅笔",
-      "example": "I'd like a mechanical pencil."
+      "example": "This is a mechanical pencil."
     },
     {
       "id": "bank-stationery-marker",
       "phrase": "marker",
       "glossZh": "马克笔",
-      "example": "I'd like a marker."
+      "example": "This is a marker."
     },
     {
       "id": "bank-stationery-highlighter",
       "phrase": "highlighter",
       "glossZh": "荧光笔",
-      "example": "I'd like a highlighter."
+      "example": "This is a highlighter."
     },
     {
       "id": "bank-stationery-eraser",
       "phrase": "eraser",
       "glossZh": "橡皮",
-      "example": "I'd like an eraser."
+      "example": "This is an eraser."
     },
     {
       "id": "bank-stationery-sharpener",
       "phrase": "pencil sharpener",
       "glossZh": "卷笔刀",
-      "example": "I'd like a pencil sharpener."
+      "example": "This is a pencil sharpener."
     },
     {
       "id": "bank-stationery-ruler",
       "phrase": "ruler",
       "glossZh": "尺子",
-      "example": "I'd like a ruler."
+      "example": "This is a ruler."
     },
     {
       "id": "bank-stationery-protractor",
       "phrase": "protractor",
       "glossZh": "量角器",
-      "example": "I'd like a protractor."
+      "example": "This is a protractor."
     },
     {
       "id": "bank-stationery-compass",
       "phrase": "compass",
       "glossZh": "圆规",
-      "example": "I'd like a compass."
+      "example": "This is a compass."
     },
     {
       "id": "bank-stationery-scissors",
       "phrase": "scissors",
       "glossZh": "剪刀",
-      "example": "I'd like a scissors."
+      "example": "This is a scissors."
     },
     {
       "id": "bank-stationery-glue",
       "phrase": "glue",
       "glossZh": "胶水",
-      "example": "I'd like a glue."
+      "example": "This is a glue."
     },
     {
       "id": "bank-stationery-tape",
       "phrase": "tape",
       "glossZh": "胶带",
-      "example": "I'd like a tape."
+      "example": "This is a tape."
     },
     {
       "id": "bank-stationery-stapler",
       "phrase": "stapler",
       "glossZh": "订书机",
-      "example": "I'd like a stapler."
+      "example": "This is a stapler."
     },
     {
       "id": "bank-stationery-staple",
       "phrase": "staple",
       "glossZh": "订书钉",
-      "example": "I'd like a staple."
+      "example": "This is a staple."
     },
     {
       "id": "bank-stationery-paper-clip",
       "phrase": "paper clip",
       "glossZh": "回形针",
-      "example": "I'd like a paper clip."
+      "example": "This is a paper clip."
     },
     {
       "id": "bank-stationery-binder-clip",
       "phrase": "binder clip",
       "glossZh": "长尾夹",
-      "example": "I'd like a binder clip."
+      "example": "This is a binder clip."
     },
     {
       "id": "bank-stationery-sticky-note",
       "phrase": "sticky note",
       "glossZh": "便利贴",
-      "example": "I'd like a sticky note."
+      "example": "This is a sticky note."
     },
     {
       "id": "bank-stationery-notebook",
       "phrase": "notebook",
       "glossZh": "笔记本",
-      "example": "I'd like a notebook."
+      "example": "This is a notebook."
     },
     {
       "id": "bank-stationery-notepad",
       "phrase": "notepad",
       "glossZh": "便签本",
-      "example": "I'd like a notepad."
+      "example": "This is a notepad."
     },
     {
       "id": "bank-stationery-folder",
       "phrase": "folder",
       "glossZh": "文件夹",
-      "example": "I'd like a folder."
+      "example": "This is a folder."
     },
     {
       "id": "bank-stationery-binder",
       "phrase": "binder",
       "glossZh": "活页夹",
-      "example": "I'd like a binder."
+      "example": "This is a binder."
     },
     {
       "id": "bank-stationery-envelope",
       "phrase": "envelope",
       "glossZh": "信封",
-      "example": "I'd like an envelope."
+      "example": "This is an envelope."
     },
     {
       "id": "bank-stationery-stamp",
       "phrase": "stamp",
       "glossZh": "邮票",
-      "example": "I'd like a stamp."
+      "example": "This is a stamp."
     },
     {
       "id": "bank-stationery-paper",
       "phrase": "paper",
       "glossZh": "纸",
-      "example": "I'd like a paper."
+      "example": "This is a paper."
     },
     {
       "id": "bank-stationery-printer-paper",
       "phrase": "printer paper",
       "glossZh": "打印纸",
-      "example": "I'd like a printer paper."
+      "example": "This is a printer paper."
     },
     {
       "id": "bank-stationery-cardstock",
       "phrase": "cardstock",
       "glossZh": "卡纸",
-      "example": "I'd like a cardstock."
+      "example": "This is a cardstock."
     },
     {
       "id": "bank-stationery-whiteboard",
       "phrase": "whiteboard",
       "glossZh": "白板",
-      "example": "I'd like a whiteboard."
+      "example": "This is a whiteboard."
     },
     {
       "id": "bank-stationery-whiteboard-marker",
       "phrase": "whiteboard marker",
       "glossZh": "白板笔",
-      "example": "I'd like a whiteboard marker."
+      "example": "This is a whiteboard marker."
     },
     {
       "id": "bank-stationery-chalk",
       "phrase": "chalk",
       "glossZh": "粉笔",
-      "example": "I'd like a chalk."
+      "example": "This is a chalk."
     },
     {
       "id": "bank-stationery-blackboard",
       "phrase": "blackboard",
       "glossZh": "黑板",
-      "example": "I'd like a blackboard."
+      "example": "This is a blackboard."
     },
     {
       "id": "bank-stationery-calculator",
       "phrase": "calculator",
       "glossZh": "计算器",
-      "example": "I'd like a calculator."
+      "example": "This is a calculator."
     },
     {
       "id": "bank-stationery-backpack-s",
       "phrase": "backpack",
       "glossZh": "书包",
-      "example": "I'd like a backpack."
+      "example": "This is a backpack."
     },
     {
       "id": "bank-stationery-pencil-case",
       "phrase": "pencil case",
       "glossZh": "笔袋",
-      "example": "I'd like a pencil case."
+      "example": "This is a pencil case."
     },
     {
       "id": "bank-stationery-index-card",
       "phrase": "index card",
       "glossZh": "索引卡",
-      "example": "I'd like an index card."
+      "example": "This is an index card."
     },
     {
       "id": "bank-stationery-hole-punch",
       "phrase": "hole punch",
       "glossZh": "打孔器",
-      "example": "I'd like a hole punch."
+      "example": "This is a hole punch."
     },
     {
       "id": "bank-stationery-correction-tape",
       "phrase": "correction tape",
       "glossZh": "修正带",
-      "example": "I'd like a correction tape."
+      "example": "This is a correction tape."
     },
     {
       "id": "bank-stationery-white-out",
       "phrase": "white-out",
       "glossZh": "涂改液",
-      "example": "I'd like a white-out."
+      "example": "This is a white-out."
     },
     {
       "id": "bank-stationery-rubber-band",
       "phrase": "rubber band",
       "glossZh": "橡皮筋",
-      "example": "I'd like a rubber band."
+      "example": "This is a rubber band."
     },
     {
       "id": "bank-stationery-label",
       "phrase": "label",
       "glossZh": "标签",
-      "example": "I'd like a label."
+      "example": "This is a label."
     },
     {
       "id": "bank-stationery-name-tag",
       "phrase": "name tag",
       "glossZh": "姓名贴",
-      "example": "I'd like a name tag."
+      "example": "This is a name tag."
     },
     {
       "id": "bank-stationery-clipboard",
       "phrase": "clipboard",
       "glossZh": "写字板夹",
-      "example": "I'd like a clipboard."
+      "example": "This is a clipboard."
     },
     {
       "id": "bank-stationery-desk-organizer",
       "phrase": "desk organizer",
       "glossZh": "桌面收纳",
-      "example": "I'd like a desk organizer."
+      "example": "This is a desk organizer."
     },
     {
       "id": "bank-stationery-bookend",
       "phrase": "bookend",
       "glossZh": "书立",
-      "example": "I'd like a bookend."
+      "example": "This is a bookend."
     },
     {
       "id": "bank-stationery-pushpin",
       "phrase": "pushpin",
       "glossZh": "图钉",
-      "example": "I'd like a pushpin."
+      "example": "This is a pushpin."
     },
     {
       "id": "bank-stationery-magnet",
       "phrase": "magnet",
       "glossZh": "磁铁",
-      "example": "I'd like a magnet."
+      "example": "This is a magnet."
     },
     {
       "id": "bank-stationery-laminator",
       "phrase": "laminator",
       "glossZh": "过塑机",
-      "example": "I'd like a laminator."
+      "example": "This is a laminator."
     },
     {
       "id": "bank-stationery-cutter",
       "phrase": "utility knife",
       "glossZh": "美工刀",
-      "example": "I'd like an utility knife."
+      "example": "This is an utility knife."
     },
     {
       "id": "bank-stationery-cutting-mat",
       "phrase": "cutting mat",
       "glossZh": "切割垫",
-      "example": "I'd like a cutting mat."
+      "example": "This is a cutting mat."
     }
   ]
 }
