@@ -1,3 +1,5 @@
+import breakfast from "@/content/scenes/breakfast.json";
+import morningRoutine from "@/content/scenes/morning-routine.json";
 import restaurant from "@/content/scenes/restaurant.json";
 import type { Progress, SceneGroupId, SceneMeta, ScenePack } from "@/lib/types";
 import { getSceneProgress } from "@/lib/progress";
@@ -12,19 +14,32 @@ const GROUP_TITLE: Record<SceneGroupId, string> = {
 const GROUP_ORDER: SceneGroupId[] = ["morning", "survival", "work", "evening"];
 
 const packs: Record<string, ScenePack> = {
+  "morning-routine": morningRoutine as ScenePack,
+  breakfast: breakfast as ScenePack,
   restaurant: restaurant as ScenePack,
 };
 
+function meta(
+  id: string,
+  titleZh: string,
+  wave: SceneMeta["wave"],
+  groupId: SceneGroupId,
+): SceneMeta {
+  return {
+    id,
+    titleZh,
+    wave,
+    playable: true,
+    groupId,
+    groupTitleZh: GROUP_TITLE[groupId],
+  };
+}
+
 /** Curriculum order — grow as packs are registered. */
 const curriculum: SceneMeta[] = [
-  {
-    id: "restaurant",
-    titleZh: "餐厅点餐",
-    wave: "A",
-    playable: true,
-    groupId: "survival",
-    groupTitleZh: GROUP_TITLE.survival,
-  },
+  meta("morning-routine", "起床穿衣", "A", "morning"),
+  meta("breakfast", "吃早饭", "A", "morning"),
+  meta("restaurant", "餐厅点餐", "A", "survival"),
 ];
 
 export function loadScene(id: string): ScenePack {

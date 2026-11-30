@@ -55,4 +55,20 @@ describe("content", () => {
     };
     expect(recommendSceneId(progress)).toBe(scenes[1].id);
   });
+
+  it("recommendSceneId starts at morning-routine", () => {
+    expect(recommendSceneId(emptyProgress())).toBe("morning-routine");
+  });
+
+  it.each(["morning-routine", "breakfast", "restaurant"])(
+    "%s meets thickness floors",
+    (id) => {
+      const s = loadScene(id);
+      expect(s.vocab.length).toBeGreaterThanOrEqual(24);
+      expect(s.dialogue.length).toBeGreaterThanOrEqual(18);
+      expect(s.listeningChecks.length).toBeGreaterThanOrEqual(5);
+      expect(s.roleplay.hintPhrases.length).toBeGreaterThanOrEqual(5);
+      expect(s.roleplay.successChecklist.length).toBeGreaterThanOrEqual(3);
+    },
+  );
 });

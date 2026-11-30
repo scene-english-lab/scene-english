@@ -3,175 +3,84 @@
   "titleZh": "餐厅点餐",
   "wave": "A",
   "vocab": [
-    {
-      "id": "restaurant-table-for-two",
-      "phrase": "a table for two",
-      "glossZh": "两人桌",
-      "example": "A table for two, please."
-    },
-    {
-      "id": "restaurant-menu",
-      "phrase": "menu",
-      "glossZh": "菜单",
-      "example": "Could I see the menu?"
-    },
-    {
-      "id": "restaurant-recommend",
-      "phrase": "What do you recommend?",
-      "glossZh": "你推荐什么？",
-      "example": "What do you recommend today?"
-    },
-    {
-      "id": "restaurant-ill-have",
-      "phrase": "I'll have...",
-      "glossZh": "我要……",
-      "example": "I'll have the grilled salmon."
-    },
-    {
-      "id": "restaurant-rare-medium",
-      "phrase": "medium rare",
-      "glossZh": "三分熟 / 五分偏生",
-      "example": "I'd like the steak medium rare."
-    },
-    {
-      "id": "restaurant-allergic",
-      "phrase": "I'm allergic to...",
-      "glossZh": "我对……过敏",
-      "example": "I'm allergic to peanuts."
-    },
-    {
-      "id": "restaurant-water",
-      "phrase": "a glass of water",
-      "glossZh": "一杯水",
-      "example": "Could I get a glass of water?"
-    },
-    {
-      "id": "restaurant-bill",
-      "phrase": "the bill / the check",
-      "glossZh": "账单",
-      "example": "Could we have the bill, please?"
-    },
-    {
-      "id": "restaurant-split",
-      "phrase": "split the bill",
-      "glossZh": "分开付 / AA",
-      "example": "Can we split the bill?"
-    },
-    {
-      "id": "restaurant-takeaway",
-      "phrase": "takeaway / to go",
-      "glossZh": "外带",
-      "example": "Can I get this to go?"
-    },
-    {
-      "id": "restaurant-reservation",
-      "phrase": "reservation",
-      "glossZh": "预订",
-      "example": "I have a reservation under Lee."
-    },
-    {
-      "id": "restaurant-spicy",
-      "phrase": "Not too spicy, please.",
-      "glossZh": "请不要太辣",
-      "example": "Not too spicy, please."
-    },
-    {
-      "id": "restaurant-how-long",
-      "phrase": "How long is the wait?",
-      "glossZh": "大概要等多久？",
-      "example": "How long is the wait for a table?"
-    },
-    {
-      "id": "restaurant-delicious",
-      "phrase": "That was delicious.",
-      "glossZh": "很好吃",
-      "example": "That was delicious, thank you."
-    }
+    { "id": "restaurant-table-for-two", "phrase": "a table for two", "glossZh": "两人桌", "example": "A table for two, please." },
+    { "id": "restaurant-reservation", "phrase": "reservation", "glossZh": "预订", "example": "I have a reservation under Lee." },
+    { "id": "restaurant-wait", "phrase": "How long is the wait?", "glossZh": "大概要等多久？", "example": "How long is the wait for a table?" },
+    { "id": "restaurant-menu", "phrase": "menu", "glossZh": "菜单", "example": "Could I see the menu?" },
+    { "id": "restaurant-specials", "phrase": "today's specials", "glossZh": "今日特色菜", "example": "What are today's specials?" },
+    { "id": "restaurant-recommend", "phrase": "What do you recommend?", "glossZh": "你推荐什么？", "example": "What do you recommend today?" },
+    { "id": "restaurant-ill-have", "phrase": "I'll have...", "glossZh": "我要……", "example": "I'll have the grilled salmon." },
+    { "id": "restaurant-appetizer", "phrase": "appetizer / starter", "glossZh": "开胃菜", "example": "We'll start with an appetizer." },
+    { "id": "restaurant-main", "phrase": "main course", "glossZh": "主菜", "example": "For the main course, I'll have pasta." },
+    { "id": "restaurant-dessert", "phrase": "dessert", "glossZh": "甜点", "example": "Could we see the dessert menu?" },
+    { "id": "restaurant-rare-medium", "phrase": "medium rare", "glossZh": "三分熟 / 五分偏生", "example": "I'd like the steak medium rare." },
+    { "id": "restaurant-well-done", "phrase": "well done", "glossZh": "全熟", "example": "I'd like it well done, please." },
+    { "id": "restaurant-allergic", "phrase": "I'm allergic to...", "glossZh": "我对……过敏", "example": "I'm allergic to peanuts." },
+    { "id": "restaurant-spicy", "phrase": "Not too spicy, please.", "glossZh": "请不要太辣", "example": "Not too spicy, please." },
+    { "id": "restaurant-water", "phrase": "a glass of water", "glossZh": "一杯水", "example": "Could I get a glass of water?" },
+    { "id": "restaurant-sparkling", "phrase": "sparkling water", "glossZh": "气泡水", "example": "Sparkling water, please." },
+    { "id": "restaurant-refill", "phrase": "Could I get a refill?", "glossZh": "能再续一杯吗？", "example": "Could I get a refill on my water?" },
+    { "id": "restaurant-bill", "phrase": "the bill / the check", "glossZh": "账单", "example": "Could we have the bill, please?" },
+    { "id": "restaurant-split", "phrase": "split the bill", "glossZh": "分开付 / AA", "example": "Can we split the bill?" },
+    { "id": "restaurant-card", "phrase": "pay by card", "glossZh": "刷卡支付", "example": "I'll pay by card." },
+    { "id": "restaurant-tip", "phrase": "tip", "glossZh": "小费", "example": "Is the tip included?" },
+    { "id": "restaurant-takeaway", "phrase": "takeaway / to go", "glossZh": "外带", "example": "Can I get this to go?" },
+    { "id": "restaurant-delicious", "phrase": "That was delicious.", "glossZh": "很好吃", "example": "That was delicious, thank you." },
+    { "id": "restaurant-extra", "phrase": "Could I get extra napkins?", "glossZh": "能多给点餐巾纸吗？", "example": "Could I get extra napkins?" },
+    { "id": "restaurant-sauce", "phrase": "sauce on the side", "glossZh": "酱汁另放", "example": "Sauce on the side, please." },
+    { "id": "restaurant-share", "phrase": "We'd like to share...", "glossZh": "我们想拼一份……", "example": "We'd like to share the salad." },
+    { "id": "restaurant-vegetarian", "phrase": "Do you have vegetarian options?", "glossZh": "有素食选项吗？", "example": "Do you have vegetarian options?" },
+    { "id": "restaurant-excuse", "phrase": "Excuse me", "glossZh": "打扰一下", "example": "Excuse me, we're ready to order." },
+    { "id": "restaurant-restroom", "phrase": "Where is the restroom?", "glossZh": "洗手间在哪里？", "example": "Where is the restroom?" },
+    { "id": "restaurant-enjoy", "phrase": "Enjoy your meal", "glossZh": "请慢用", "example": "Enjoy your meal!" }
   ],
   "dialogue": [
-    {
-      "speaker": "Host",
-      "text": "Good evening. How many people?",
-      "glossZh": "晚上好。几位？"
-    },
-    {
-      "speaker": "You",
-      "text": "A table for two, please.",
-      "glossZh": "两人桌，谢谢。"
-    },
-    {
-      "speaker": "Host",
-      "text": "Right this way. Here's the menu.",
-      "glossZh": "这边请。这是菜单。"
-    },
-    {
-      "speaker": "Waiter",
-      "text": "Are you ready to order?",
-      "glossZh": "可以点餐了吗？"
-    },
-    {
-      "speaker": "You",
-      "text": "What do you recommend today?",
-      "glossZh": "今天有什么推荐？"
-    },
-    {
-      "speaker": "Waiter",
-      "text": "The grilled salmon is very popular.",
-      "glossZh": "烤三文鱼很受欢迎。"
-    },
-    {
-      "speaker": "You",
-      "text": "I'll have the salmon, and a glass of water.",
-      "glossZh": "我要三文鱼，再来一杯水。"
-    },
-    {
-      "speaker": "Waiter",
-      "text": "Anything else?",
-      "glossZh": "还需要别的吗？"
-    },
-    {
-      "speaker": "You",
-      "text": "No, that's all. Could we have the bill later?",
-      "glossZh": "不用了。稍后可以结账吗？"
-    },
-    {
-      "speaker": "Waiter",
-      "text": "Of course. Enjoy your meal.",
-      "glossZh": "当然。请慢用。"
-    }
+    { "speaker": "Host", "text": "Good evening. Welcome. How many people?", "glossZh": "晚上好，欢迎光临。几位？" },
+    { "speaker": "You", "text": "A table for two, please. We have a reservation under Lee.", "glossZh": "两人桌，谢谢。预订名是 Lee。" },
+    { "speaker": "Host", "text": "Yes — Lee, party of two. Right this way.", "glossZh": "有的——Lee，两位。这边请。" },
+    { "speaker": "Host", "text": "Here's the menu. Today's specials are on the board.", "glossZh": "这是菜单。今日特色写在板上。" },
+    { "speaker": "Waiter", "text": "Can I start you with something to drink?", "glossZh": "先喝点什么？" },
+    { "speaker": "You", "text": "A glass of water and sparkling water for my friend.", "glossZh": "我要一杯水，朋友要气泡水。" },
+    { "speaker": "Waiter", "text": "Are you ready to order, or do you need a few more minutes?", "glossZh": "可以点餐了吗，还是再等几分钟？" },
+    { "speaker": "You", "text": "What do you recommend today?", "glossZh": "今天有什么推荐？" },
+    { "speaker": "Waiter", "text": "The grilled salmon is very popular. The steak is great too.", "glossZh": "烤三文鱼很受欢迎。牛排也不错。" },
+    { "speaker": "You", "text": "I'll have the salmon as the main course. Not too spicy, please.", "glossZh": "主菜我要三文鱼。请不要太辣。" },
+    { "speaker": "Friend", "text": "I'll have the steak, medium rare. Sauce on the side.", "glossZh": "我要牛排，三分熟。酱汁另放。" },
+    { "speaker": "You", "text": "Could we also share an appetizer salad?", "glossZh": "我们还能拼一份开胃沙拉吗？" },
+    { "speaker": "Waiter", "text": "Of course. Anything else?", "glossZh": "当然。还要别的吗？" },
+    { "speaker": "You", "text": "I'm allergic to peanuts — does the salad have any nuts?", "glossZh": "我对花生过敏——沙拉里有坚果吗？" },
+    { "speaker": "Waiter", "text": "No peanuts. You're all set. Enjoy your meal.", "glossZh": "没有花生。好了，请慢用。" },
+    { "speaker": "You", "text": "Excuse me — could I get a refill on my water?", "glossZh": "打扰一下——水能续一杯吗？" },
+    { "speaker": "Waiter", "text": "Right away. How is everything tasting?", "glossZh": "马上。味道怎么样？" },
+    { "speaker": "You", "text": "That was delicious. Could we see the dessert menu?", "glossZh": "很好吃。能看下甜点单吗？" },
+    { "speaker": "Friend", "text": "Actually, just the bill, please. Can we split it?", "glossZh": "其实直接结账吧。可以分开付吗？" },
+    { "speaker": "Waiter", "text": "Sure. I'll bring two checks. Card or cash?", "glossZh": "可以。我开两张单。刷卡还是现金？" },
+    { "speaker": "You", "text": "I'll pay by card. Is the tip included?", "glossZh": "我刷卡。小费包含了吗？" },
+    { "speaker": "Waiter", "text": "No, tip is optional. Thank you — have a nice night!", "glossZh": "不含，小费自愿。谢谢，晚安！" }
   ],
   "roleplay": {
-    "systemPrompt": "You are a friendly restaurant waiter in an English-speaking country. Stay in character. Keep turns short (1-2 sentences). Prefer common restaurant vocabulary. If the learner struggles, offer a gentle choice question. Do not switch the scene away from ordering food and paying.",
+    "systemPrompt": "You are a friendly restaurant host or waiter in an English-speaking country. Stay in character. Keep turns short (1-2 sentences). Prefer common restaurant vocabulary. If the learner struggles, offer a gentle choice question. Do not switch the scene away from ordering food and paying.",
     "successChecklist": [
-      "Greet and ask for a table",
+      "Greet and ask for a table or confirm a reservation",
       "Order at least one dish and one drink",
-      "Ask for the bill"
+      "Ask for the bill / mention payment"
     ],
     "hintPhrases": [
       "A table for two, please.",
       "What do you recommend?",
       "I'll have the grilled salmon.",
-      "Could we have the bill, please?"
+      "I'm allergic to peanuts.",
+      "Could we have the bill, please?",
+      "Can we split the bill?",
+      "I'll pay by card."
     ]
   },
   "listeningChecks": [
-    {
-      "id": "lc1",
-      "promptZh": "客人要了几人桌？",
-      "options": ["一人", "两人", "四人"],
-      "answerIndex": 1
-    },
-    {
-      "id": "lc2",
-      "promptZh": "服务员推荐了什么？",
-      "options": ["牛排", "烤三文鱼", "意面"],
-      "answerIndex": 1
-    },
-    {
-      "id": "lc3",
-      "promptZh": "客人还点了什么喝的？",
-      "options": ["咖啡", "果汁", "水"],
-      "answerIndex": 2
-    }
+    { "id": "lc1", "promptZh": "客人要了几人桌？", "options": ["一人", "两人", "四人"], "answerIndex": 1 },
+    { "id": "lc2", "promptZh": "预订用的名字是？", "options": ["Lee", "Li", "Ray"], "answerIndex": 0 },
+    { "id": "lc3", "promptZh": "服务员推荐了什么？", "options": ["只推荐意面", "烤三文鱼很受欢迎", "只有汤"], "answerIndex": 1 },
+    { "id": "lc4", "promptZh": "朋友的牛排要几分熟？", "options": ["全熟", "三分熟", "一分熟"], "answerIndex": 1 },
+    { "id": "lc5", "promptZh": "学习者对什么过敏？", "options": ["牛奶", "花生", "海鲜"], "answerIndex": 1 },
+    { "id": "lc6", "promptZh": "结账时怎么付？", "options": ["只付现金", "刷卡并问小费", "不结账"], "answerIndex": 1 }
   ]
 }
