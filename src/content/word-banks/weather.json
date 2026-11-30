@@ -1,0 +1,217 @@
+{
+  "id": "weather",
+  "titleZh": "天气天象",
+  "sectionId": "nature",
+  "items": [
+    {
+      "id": "bank-weather-sunny",
+      "phrase": "sunny",
+      "glossZh": "晴朗",
+      "example": "I'd like a sunny."
+    },
+    {
+      "id": "bank-weather-cloudy",
+      "phrase": "cloudy",
+      "glossZh": "多云",
+      "example": "I'd like a cloudy."
+    },
+    {
+      "id": "bank-weather-overcast",
+      "phrase": "overcast",
+      "glossZh": "阴天",
+      "example": "I'd like an overcast."
+    },
+    {
+      "id": "bank-weather-rainy",
+      "phrase": "rainy",
+      "glossZh": "下雨",
+      "example": "I'd like a rainy."
+    },
+    {
+      "id": "bank-weather-drizzle",
+      "phrase": "drizzle",
+      "glossZh": "毛毛雨",
+      "example": "I'd like a drizzle."
+    },
+    {
+      "id": "bank-weather-storm",
+      "phrase": "storm",
+      "glossZh": "暴风雨",
+      "example": "I'd like a storm."
+    },
+    {
+      "id": "bank-weather-thunder",
+      "phrase": "thunder",
+      "glossZh": "雷",
+      "example": "I'd like a thunder."
+    },
+    {
+      "id": "bank-weather-lightning",
+      "phrase": "lightning",
+      "glossZh": "闪电",
+      "example": "I'd like a lightning."
+    },
+    {
+      "id": "bank-weather-snowy",
+      "phrase": "snowy",
+      "glossZh": "下雪",
+      "example": "I'd like a snowy."
+    },
+    {
+      "id": "bank-weather-sleet",
+      "phrase": "sleet",
+      "glossZh": "雨夹雪",
+      "example": "I'd like a sleet."
+    },
+    {
+      "id": "bank-weather-hail",
+      "phrase": "hail",
+      "glossZh": "冰雹",
+      "example": "I'd like a hail."
+    },
+    {
+      "id": "bank-weather-fog",
+      "phrase": "fog",
+      "glossZh": "雾",
+      "example": "I'd like a fog."
+    },
+    {
+      "id": "bank-weather-mist",
+      "phrase": "mist",
+      "glossZh": "薄雾",
+      "example": "I'd like a mist."
+    },
+    {
+      "id": "bank-weather-haze",
+      "phrase": "haze",
+      "glossZh": "霾",
+      "example": "I'd like a haze."
+    },
+    {
+      "id": "bank-weather-windy",
+      "phrase": "windy",
+      "glossZh": "有风",
+      "example": "I'd like a windy."
+    },
+    {
+      "id": "bank-weather-breeze",
+      "phrase": "breeze",
+      "glossZh": "微风",
+      "example": "I'd like a breeze."
+    },
+    {
+      "id": "bank-weather-gust",
+      "phrase": "gust",
+      "glossZh": "阵风",
+      "example": "I'd like a gust."
+    },
+    {
+      "id": "bank-weather-typhoon",
+      "phrase": "typhoon",
+      "glossZh": "台风",
+      "example": "I'd like a typhoon."
+    },
+    {
+      "id": "bank-weather-hurricane",
+      "phrase": "hurricane",
+      "glossZh": "飓风",
+      "example": "I'd like a hurricane."
+    },
+    {
+      "id": "bank-weather-hot",
+      "phrase": "hot",
+      "glossZh": "热",
+      "example": "I'd like a hot."
+    },
+    {
+      "id": "bank-weather-warm",
+      "phrase": "warm",
+      "glossZh": "温暖",
+      "example": "I'd like a warm."
+    },
+    {
+      "id": "bank-weather-cool",
+      "phrase": "cool",
+      "glossZh": "凉爽",
+      "example": "I'd like a cool."
+    },
+    {
+      "id": "bank-weather-cold",
+      "phrase": "cold",
+      "glossZh": "冷",
+      "example": "I'd like a cold."
+    },
+    {
+      "id": "bank-weather-freezing",
+      "phrase": "freezing",
+      "glossZh": "极冷",
+      "example": "I'd like a freezing."
+    },
+    {
+      "id": "bank-weather-humid",
+      "phrase": "humid",
+      "glossZh": "潮湿",
+      "example": "I'd like a humid."
+    },
+    {
+      "id": "bank-weather-dry",
+      "phrase": "dry",
+      "glossZh": "干燥",
+      "example": "I'd like a dry."
+    },
+    {
+      "id": "bank-weather-temperature",
+      "phrase": "temperature",
+      "glossZh": "气温",
+      "example": "I'd like a temperature."
+    },
+    {
+      "id": "bank-weather-forecast",
+      "phrase": "forecast",
+      "glossZh": "天气预报",
+      "example": "I'd like a forecast."
+    },
+    {
+      "id": "bank-weather-umbrella-w",
+      "phrase": "umbrella",
+      "glossZh": "雨伞",
+      "example": "I'd like an umbrella."
+    },
+    {
+      "id": "bank-weather-rainbow",
+      "phrase": "rainbow",
+      "glossZh": "彩虹",
+      "example": "I'd like a rainbow."
+    },
+    {
+      "id": "bank-weather-sunrise",
+      "phrase": "sunrise",
+      "glossZh": "日出",
+      "example": "I'd like a sunrise."
+    },
+    {
+      "id": "bank-weather-sunset",
+      "phrase": "sunset",
+      "glossZh": "日落",
+      "example": "I'd like a sunset."
+    },
+    {
+      "id": "bank-weather-moon",
+      "phrase": "moon",
+      "glossZh": "月亮",
+      "example": "I'd like a moon."
+    },
+    {
+      "id": "bank-weather-star",
+      "phrase": "star",
+      "glossZh": "星星",
+      "example": "I'd like a star."
+    },
+    {
+      "id": "bank-weather-sky",
+      "phrase": "sky",
+      "glossZh": "天空",
+      "example": "I'd like a sky."
+    }
+  ]
+}

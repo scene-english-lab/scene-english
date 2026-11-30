@@ -1,0 +1,247 @@
+{
+  "id": "cleaning",
+  "titleZh": "清洁用品",
+  "sectionId": "home",
+  "items": [
+    {
+      "id": "bank-cleaning-broom",
+      "phrase": "broom",
+      "glossZh": "扫帚",
+      "example": "I'd like a broom."
+    },
+    {
+      "id": "bank-cleaning-dustpan",
+      "phrase": "dustpan",
+      "glossZh": "簸箕",
+      "example": "I'd like a dustpan."
+    },
+    {
+      "id": "bank-cleaning-mop",
+      "phrase": "mop",
+      "glossZh": "拖把",
+      "example": "I'd like a mop."
+    },
+    {
+      "id": "bank-cleaning-vacuum",
+      "phrase": "vacuum cleaner",
+      "glossZh": "吸尘器",
+      "example": "I'd like a vacuum cleaner."
+    },
+    {
+      "id": "bank-cleaning-dustpan-brush",
+      "phrase": "dustpan and brush",
+      "glossZh": "畚箕扫帚",
+      "example": "I'd like a dustpan and brush."
+    },
+    {
+      "id": "bank-cleaning-bucket",
+      "phrase": "bucket",
+      "glossZh": "水桶",
+      "example": "I'd like a bucket."
+    },
+    {
+      "id": "bank-cleaning-rag",
+      "phrase": "rag",
+      "glossZh": "抹布",
+      "example": "I'd like a rag."
+    },
+    {
+      "id": "bank-cleaning-microfiber",
+      "phrase": "microfiber cloth",
+      "glossZh": "超细纤维布",
+      "example": "I'd like a microfiber cloth."
+    },
+    {
+      "id": "bank-cleaning-paper-towel",
+      "phrase": "paper towel",
+      "glossZh": "厨房纸",
+      "example": "I'd like a paper towel."
+    },
+    {
+      "id": "bank-cleaning-trash-bag",
+      "phrase": "trash bag",
+      "glossZh": "垃圾袋",
+      "example": "I'd like a trash bag."
+    },
+    {
+      "id": "bank-cleaning-disinfectant",
+      "phrase": "disinfectant",
+      "glossZh": "消毒液",
+      "example": "I'd like a disinfectant."
+    },
+    {
+      "id": "bank-cleaning-bleach",
+      "phrase": "bleach",
+      "glossZh": "漂白水",
+      "example": "I'd like a bleach."
+    },
+    {
+      "id": "bank-cleaning-glass-cleaner",
+      "phrase": "glass cleaner",
+      "glossZh": "玻璃清洁剂",
+      "example": "I'd like a glass cleaner."
+    },
+    {
+      "id": "bank-cleaning-floor-cleaner",
+      "phrase": "floor cleaner",
+      "glossZh": "地板清洁剂",
+      "example": "I'd like a floor cleaner."
+    },
+    {
+      "id": "bank-cleaning-toilet-cleaner",
+      "phrase": "toilet cleaner",
+      "glossZh": "马桶清洁剂",
+      "example": "I'd like a toilet cleaner."
+    },
+    {
+      "id": "bank-cleaning-laundry-detergent",
+      "phrase": "laundry detergent",
+      "glossZh": "洗衣液",
+      "example": "I'd like a laundry detergent."
+    },
+    {
+      "id": "bank-cleaning-fabric-softener",
+      "phrase": "fabric softener",
+      "glossZh": "柔顺剂",
+      "example": "I'd like a fabric softener."
+    },
+    {
+      "id": "bank-cleaning-stain-remover",
+      "phrase": "stain remover",
+      "glossZh": "去渍剂",
+      "example": "I'd like a stain remover."
+    },
+    {
+      "id": "bank-cleaning-dishwashing-liquid",
+      "phrase": "dishwashing liquid",
+      "glossZh": "洗碗液",
+      "example": "I'd like a dishwashing liquid."
+    },
+    {
+      "id": "bank-cleaning-sponge-c",
+      "phrase": "cleaning sponge",
+      "glossZh": "清洁海绵",
+      "example": "I'd like a cleaning sponge."
+    },
+    {
+      "id": "bank-cleaning-scrub-brush",
+      "phrase": "scrub brush",
+      "glossZh": "硬毛刷",
+      "example": "I'd like a scrub brush."
+    },
+    {
+      "id": "bank-cleaning-gloves",
+      "phrase": "rubber gloves",
+      "glossZh": "橡胶手套",
+      "example": "I'd like a rubber gloves."
+    },
+    {
+      "id": "bank-cleaning-mask-c",
+      "phrase": "dust mask",
+      "glossZh": "防尘口罩",
+      "example": "I'd like a dust mask."
+    },
+    {
+      "id": "bank-cleaning-duster",
+      "phrase": "duster",
+      "glossZh": "掸子",
+      "example": "I'd like a duster."
+    },
+    {
+      "id": "bank-cleaning-feather-duster",
+      "phrase": "feather duster",
+      "glossZh": "鸡毛掸",
+      "example": "I'd like a feather duster."
+    },
+    {
+      "id": "bank-cleaning-squeegee",
+      "phrase": "squeegee",
+      "glossZh": "刮水器",
+      "example": "I'd like a squeegee."
+    },
+    {
+      "id": "bank-cleaning-steam-mop",
+      "phrase": "steam mop",
+      "glossZh": "蒸汽拖把",
+      "example": "I'd like a steam mop."
+    },
+    {
+      "id": "bank-cleaning-carpet-cleaner",
+      "phrase": "carpet cleaner",
+      "glossZh": "地毯清洁剂",
+      "example": "I'd like a carpet cleaner."
+    },
+    {
+      "id": "bank-cleaning-air-freshener",
+      "phrase": "air freshener",
+      "glossZh": "空气清新剂",
+      "example": "I'd like an air freshener."
+    },
+    {
+      "id": "bank-cleaning-dehumidifier-tablet",
+      "phrase": "dehumidifier pack",
+      "glossZh": "除湿袋",
+      "example": "I'd like a dehumidifier pack."
+    },
+    {
+      "id": "bank-cleaning-lint-roller",
+      "phrase": "lint roller",
+      "glossZh": "粘毛器",
+      "example": "I'd like a lint roller."
+    },
+    {
+      "id": "bank-cleaning-magic-eraser",
+      "phrase": "magic eraser",
+      "glossZh": "纳米海绵",
+      "example": "I'd like a magic eraser."
+    },
+    {
+      "id": "bank-cleaning-baking-soda-c",
+      "phrase": "baking soda",
+      "glossZh": "小苏打（清洁）",
+      "example": "I'd like a baking soda."
+    },
+    {
+      "id": "bank-cleaning-vinegar-c",
+      "phrase": "white vinegar",
+      "glossZh": "白醋（清洁）",
+      "example": "I'd like a white vinegar."
+    },
+    {
+      "id": "bank-cleaning-trash-picker",
+      "phrase": "trash picker",
+      "glossZh": "夹拾器",
+      "example": "I'd like a trash picker."
+    },
+    {
+      "id": "bank-cleaning-recycle-bag",
+      "phrase": "recycling bag",
+      "glossZh": "可回收袋",
+      "example": "I'd like a recycling bag."
+    },
+    {
+      "id": "bank-cleaning-compost-bin",
+      "phrase": "compost bin",
+      "glossZh": "厨余桶",
+      "example": "I'd like a compost bin."
+    },
+    {
+      "id": "bank-cleaning-drain-cleaner",
+      "phrase": "drain cleaner",
+      "glossZh": "管道疏通剂",
+      "example": "I'd like a drain cleaner."
+    },
+    {
+      "id": "bank-cleaning-window-cloth",
+      "phrase": "window cloth",
+      "glossZh": "擦窗布",
+      "example": "I'd like a window cloth."
+    },
+    {
+      "id": "bank-cleaning-shoe-cleaner",
+      "phrase": "shoe cleaner",
+      "glossZh": "鞋清洁剂",
+      "example": "I'd like a shoe cleaner."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "sports",
+  "titleZh": "运动器材",
+  "sectionId": "play",
+  "items": [
+    {
+      "id": "bank-sports-ball",
+      "phrase": "ball",
+      "glossZh": "球",
+      "example": "I'd like a ball."
+    },
+    {
+      "id": "bank-sports-soccer-ball",
+      "phrase": "soccer ball / football",
+      "glossZh": "足球",
+      "example": "I'd like a soccer ball / football."
+    },
+    {
+      "id": "bank-sports-basketball",
+      "phrase": "basketball",
+      "glossZh": "篮球",
+      "example": "I'd like a basketball."
+    },
+    {
+      "id": "bank-sports-volleyball",
+      "phrase": "volleyball",
+      "glossZh": "排球",
+      "example": "I'd like a volleyball."
+    },
+    {
+      "id": "bank-sports-tennis-ball",
+      "phrase": "tennis ball",
+      "glossZh": "网球",
+      "example": "I'd like a tennis ball."
+    },
+    {
+      "id": "bank-sports-tennis-racket",
+      "phrase": "tennis racket",
+      "glossZh": "网球拍",
+      "example": "I'd like a tennis racket."
+    },
+    {
+      "id": "bank-sports-badminton-racket",
+      "phrase": "badminton racket",
+      "glossZh": "羽毛球拍",
+      "example": "I'd like a badminton racket."
+    },
+    {
+      "id": "bank-sports-shuttlecock",
+      "phrase": "shuttlecock",
+      "glossZh": "羽毛球",
+      "example": "I'd like a shuttlecock."
+    },
+    {
+      "id": "bank-sports-table-tennis",
+      "phrase": "table tennis paddle",
+      "glossZh": "乒乓球拍",
+      "example": "I'd like a table tennis paddle."
+    },
+    {
+      "id": "bank-sports-ping-pong-ball",
+      "phrase": "ping-pong ball",
+      "glossZh": "乒乓球",
+      "example": "I'd like a ping-pong ball."
+    },
+    {
+      "id": "bank-sports-baseball",
+      "phrase": "baseball",
+      "glossZh": "棒球",
+      "example": "I'd like a baseball."
+    },
+    {
+      "id": "bank-sports-bat",
+      "phrase": "baseball bat",
+      "glossZh": "球棒",
+      "example": "I'd like a baseball bat."
+    },
+    {
+      "id": "bank-sports-golf-club",
+      "phrase": "golf club",
+      "glossZh": "高尔夫球杆",
+      "example": "I'd like a golf club."
+    },
+    {
+      "id": "bank-sports-golf-ball",
+      "phrase": "golf ball",
+      "glossZh": "高尔夫球",
+      "example": "I'd like a golf ball."
+    },
+    {
+      "id": "bank-sports-hockey-stick",
+      "phrase": "hockey stick",
+      "glossZh": "冰球杆",
+      "example": "I'd like a hockey stick."
+    },
+    {
+      "id": "bank-sports-skate",
+      "phrase": "ice skate",
+      "glossZh": "冰刀鞋",
+      "example": "I'd like an ice skate."
+    },
+    {
+      "id": "bank-sports-roller-skate",
+      "phrase": "roller skate",
+      "glossZh": "轮滑鞋",
+      "example": "I'd like a roller skate."
+    },
+    {
+      "id": "bank-sports-helmet-s",
+      "phrase": "helmet",
+      "glossZh": "头盔",
+      "example": "I'd like a helmet."
+    },
+    {
+      "id": "bank-sports-knee-pad",
+      "phrase": "knee pad",
+      "glossZh": "护膝",
+      "example": "I'd like a knee pad."
+    },
+    {
+      "id": "bank-sports-elbow-pad",
+      "phrase": "elbow pad",
+      "glossZh": "护肘",
+      "example": "I'd like an elbow pad."
+    },
+    {
+      "id": "bank-sports-yoga-mat",
+      "phrase": "yoga mat",
+      "glossZh": "瑜伽垫",
+      "example": "I'd like a yoga mat."
+    },
+    {
+      "id": "bank-sports-dumbbell",
+      "phrase": "dumbbell",
+      "glossZh": "哑铃",
+      "example": "I'd like a dumbbell."
+    },
+    {
+      "id": "bank-sports-barbell",
+      "phrase": "barbell",
+      "glossZh": "杠铃",
+      "example": "I'd like a barbell."
+    },
+    {
+      "id": "bank-sports-kettlebell",
+      "phrase": "kettlebell",
+      "glossZh": "壶铃",
+      "example": "I'd like a kettlebell."
+    },
+    {
+      "id": "bank-sports-resistance-band",
+      "phrase": "resistance band",
+      "glossZh": "弹力带",
+      "example": "I'd like a resistance band."
+    },
+    {
+      "id": "bank-sports-jump-rope",
+      "phrase": "jump rope",
+      "glossZh": "跳绳",
+      "example": "I'd like a jump rope."
+    },
+    {
+      "id": "bank-sports-treadmill",
+      "phrase": "treadmill",
+      "glossZh": "跑步机",
+      "example": "I'd like a treadmill."
+    },
+    {
+      "id": "bank-sports-exercise-bike",
+      "phrase": "exercise bike",
+      "glossZh": "动感单车",
+      "example": "I'd like an exercise bike."
+    },
+    {
+      "id": "bank-sports-rowing-machine",
+      "phrase": "rowing machine",
+      "glossZh": "划船机",
+      "example": "I'd like a rowing machine."
+    },
+    {
+      "id": "bank-sports-pull-up-bar",
+      "phrase": "pull-up bar",
+      "glossZh": "单杠",
+      "example": "I'd like a pull-up bar."
+    },
+    {
+      "id": "bank-sports-swim-goggles",
+      "phrase": "swim goggles",
+      "glossZh": "泳镜",
+      "example": "I'd like a swim goggles."
+    },
+    {
+      "id": "bank-sports-swim-cap",
+      "phrase": "swim cap",
+      "glossZh": "泳帽",
+      "example": "I'd like a swim cap."
+    },
+    {
+      "id": "bank-sports-kickboard",
+      "phrase": "kickboard",
+      "glossZh": "浮板",
+      "example": "I'd like a kickboard."
+    },
+    {
+      "id": "bank-sports-surfboard",
+      "phrase": "surfboard",
+      "glossZh": "冲浪板",
+      "example": "I'd like a surfboard."
+    },
+    {
+      "id": "bank-sports-ski",
+      "phrase": "ski",
+      "glossZh": "滑雪板",
+      "example": "I'd like a ski."
+    },
+    {
+      "id": "bank-sports-ski-pole",
+      "phrase": "ski pole",
+      "glossZh": "滑雪杖",
+      "example": "I'd like a ski pole."
+    },
+    {
+      "id": "bank-sports-snowboard",
+      "phrase": "snowboard",
+      "glossZh": "单板",
+      "example": "I'd like a snowboard."
+    },
+    {
+      "id": "bank-sports-climbing-rope",
+      "phrase": "climbing rope",
+      "glossZh": "攀岩绳",
+      "example": "I'd like a climbing rope."
+    },
+    {
+      "id": "bank-sports-harness",
+      "phrase": "harness",
+      "glossZh": "安全带",
+      "example": "I'd like a harness."
+    },
+    {
+      "id": "bank-sports-camping-tent",
+      "phrase": "tent",
+      "glossZh": "帐篷",
+      "example": "I'd like a tent."
+    },
+    {
+      "id": "bank-sports-sleeping-bag",
+      "phrase": "sleeping bag",
+      "glossZh": "睡袋",
+      "example": "I'd like a sleeping bag."
+    },
+    {
+      "id": "bank-sports-hiking-pole",
+      "phrase": "hiking pole",
+      "glossZh": "登山杖",
+      "example": "I'd like a hiking pole."
+    },
+    {
+      "id": "bank-sports-water-bottle-s",
+      "phrase": "sports bottle",
+      "glossZh": "运动水壶",
+      "example": "I'd like a sports bottle."
+    },
+    {
+      "id": "bank-sports-stopwatch",
+      "phrase": "stopwatch",
+      "glossZh": "秒表",
+      "example": "I'd like a stopwatch."
+    },
+    {
+      "id": "bank-sports-scoreboard",
+      "phrase": "scoreboard",
+      "glossZh": "记分牌",
+      "example": "I'd like a scoreboard."
+    },
+    {
+      "id": "bank-sports-whistle",
+      "phrase": "whistle",
+      "glossZh": "哨子",
+      "example": "The referee blew the whistle."
+    },
+    {
+      "id": "bank-sports-shin-guard",
+      "phrase": "shin guard",
+      "glossZh": "护胫",
+      "example": "Put on your shin guards."
+    },
+    {
+      "id": "bank-sports-mouthguard",
+      "phrase": "mouthguard",
+      "glossZh": "护齿",
+      "example": "Wear a mouthguard for safety."
+    },
+    {
+      "id": "bank-sports-foam-roller",
+      "phrase": "foam roller",
+      "glossZh": "泡沫轴",
+      "example": "I stretch with a foam roller."
+    },
+    {
+      "id": "bank-sports-medicine-ball",
+      "phrase": "medicine ball",
+      "glossZh": "药球",
+      "example": "Lift the medicine ball carefully."
+    }
+  ]
+}

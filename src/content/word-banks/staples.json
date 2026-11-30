@@ -1,0 +1,277 @@
+{
+  "id": "staples",
+  "titleZh": "主食与谷物",
+  "sectionId": "food",
+  "items": [
+    {
+      "id": "bank-staples-rice",
+      "phrase": "rice",
+      "glossZh": "米饭/大米",
+      "example": "I'd like a rice."
+    },
+    {
+      "id": "bank-staples-brown-rice",
+      "phrase": "brown rice",
+      "glossZh": "糙米",
+      "example": "I'd like a brown rice."
+    },
+    {
+      "id": "bank-staples-porridge",
+      "phrase": "rice porridge / congee",
+      "glossZh": "粥",
+      "example": "I'd like a rice porridge / congee."
+    },
+    {
+      "id": "bank-staples-fried-rice",
+      "phrase": "fried rice",
+      "glossZh": "炒饭",
+      "example": "I'd like a fried rice."
+    },
+    {
+      "id": "bank-staples-noodles",
+      "phrase": "noodles",
+      "glossZh": "面条",
+      "example": "I'd like a noodles."
+    },
+    {
+      "id": "bank-staples-ramen",
+      "phrase": "ramen",
+      "glossZh": "拉面",
+      "example": "I'd like a ramen."
+    },
+    {
+      "id": "bank-staples-udon",
+      "phrase": "udon",
+      "glossZh": "乌冬面",
+      "example": "I'd like an udon."
+    },
+    {
+      "id": "bank-staples-rice-noodles",
+      "phrase": "rice noodles",
+      "glossZh": "米线/米粉",
+      "example": "I'd like a rice noodles."
+    },
+    {
+      "id": "bank-staples-spaghetti",
+      "phrase": "spaghetti",
+      "glossZh": "意大利面",
+      "example": "I'd like a spaghetti."
+    },
+    {
+      "id": "bank-staples-pasta",
+      "phrase": "pasta",
+      "glossZh": "意面",
+      "example": "I'd like a pasta."
+    },
+    {
+      "id": "bank-staples-dumpling",
+      "phrase": "dumpling",
+      "glossZh": "饺子",
+      "example": "I'd like a dumpling."
+    },
+    {
+      "id": "bank-staples-wonton",
+      "phrase": "wonton",
+      "glossZh": "馄饨",
+      "example": "I'd like a wonton."
+    },
+    {
+      "id": "bank-staples-bao",
+      "phrase": "bao / steamed bun",
+      "glossZh": "包子",
+      "example": "I'd like a bao / steamed bun."
+    },
+    {
+      "id": "bank-staples-mantou",
+      "phrase": "mantou",
+      "glossZh": "馒头",
+      "example": "I'd like a mantou."
+    },
+    {
+      "id": "bank-staples-bread",
+      "phrase": "bread",
+      "glossZh": "面包",
+      "example": "I'd like a bread."
+    },
+    {
+      "id": "bank-staples-toast-s",
+      "phrase": "toast",
+      "glossZh": "吐司",
+      "example": "I'd like a toast."
+    },
+    {
+      "id": "bank-staples-bagel",
+      "phrase": "bagel",
+      "glossZh": "贝果",
+      "example": "I'd like a bagel."
+    },
+    {
+      "id": "bank-staples-croissant",
+      "phrase": "croissant",
+      "glossZh": "可颂",
+      "example": "I'd like a croissant."
+    },
+    {
+      "id": "bank-staples-pancake",
+      "phrase": "pancake",
+      "glossZh": "薄煎饼",
+      "example": "I'd like a pancake."
+    },
+    {
+      "id": "bank-staples-waffle",
+      "phrase": "waffle",
+      "glossZh": "华夫饼",
+      "example": "I'd like a waffle."
+    },
+    {
+      "id": "bank-staples-oatmeal-s",
+      "phrase": "oatmeal",
+      "glossZh": "燕麦粥",
+      "example": "I'd like an oatmeal."
+    },
+    {
+      "id": "bank-staples-cereal-s",
+      "phrase": "cereal",
+      "glossZh": "麦片",
+      "example": "I'd like a cereal."
+    },
+    {
+      "id": "bank-staples-cornmeal",
+      "phrase": "cornmeal",
+      "glossZh": "玉米面",
+      "example": "I'd like a cornmeal."
+    },
+    {
+      "id": "bank-staples-flour",
+      "phrase": "flour",
+      "glossZh": "面粉",
+      "example": "I'd like a flour."
+    },
+    {
+      "id": "bank-staples-wheat",
+      "phrase": "wheat",
+      "glossZh": "小麦",
+      "example": "I'd like a wheat."
+    },
+    {
+      "id": "bank-staples-barley",
+      "phrase": "barley",
+      "glossZh": "大麦",
+      "example": "I'd like a barley."
+    },
+    {
+      "id": "bank-staples-oats",
+      "phrase": "oats",
+      "glossZh": "燕麦",
+      "example": "I'd like an oats."
+    },
+    {
+      "id": "bank-staples-quinoa",
+      "phrase": "quinoa",
+      "glossZh": "藜麦",
+      "example": "I'd like a quinoa."
+    },
+    {
+      "id": "bank-staples-couscous",
+      "phrase": "couscous",
+      "glossZh": "couscous",
+      "example": "I'd like a couscous."
+    },
+    {
+      "id": "bank-staples-tortilla",
+      "phrase": "tortilla",
+      "glossZh": "玉米饼",
+      "example": "I'd like a tortilla."
+    },
+    {
+      "id": "bank-staples-wrap",
+      "phrase": "wrap",
+      "glossZh": "卷饼",
+      "example": "I'd like a wrap."
+    },
+    {
+      "id": "bank-staples-sandwich",
+      "phrase": "sandwich",
+      "glossZh": "三明治",
+      "example": "I'd like a sandwich."
+    },
+    {
+      "id": "bank-staples-burger",
+      "phrase": "burger",
+      "glossZh": "汉堡",
+      "example": "I'd like a burger."
+    },
+    {
+      "id": "bank-staples-pizza",
+      "phrase": "pizza",
+      "glossZh": "披萨",
+      "example": "I'd like a pizza."
+    },
+    {
+      "id": "bank-staples-hot-dog",
+      "phrase": "hot dog",
+      "glossZh": "热狗",
+      "example": "I'd like a hot dog."
+    },
+    {
+      "id": "bank-staples-rice-ball",
+      "phrase": "rice ball / onigiri",
+      "glossZh": "饭团",
+      "example": "I'd like a rice ball / onigiri."
+    },
+    {
+      "id": "bank-staples-sushi",
+      "phrase": "sushi",
+      "glossZh": "寿司",
+      "example": "I'd like a sushi."
+    },
+    {
+      "id": "bank-staples-congee-side",
+      "phrase": "savory congee",
+      "glossZh": "咸粥",
+      "example": "I'd like a savory congee."
+    },
+    {
+      "id": "bank-staples-sticky-rice",
+      "phrase": "sticky rice",
+      "glossZh": "糯米",
+      "example": "I'd like a sticky rice."
+    },
+    {
+      "id": "bank-staples-millet",
+      "phrase": "millet",
+      "glossZh": "小米",
+      "example": "I'd like a millet."
+    },
+    {
+      "id": "bank-staples-buckwheat",
+      "phrase": "buckwheat",
+      "glossZh": "荞麦",
+      "example": "I'd like a buckwheat."
+    },
+    {
+      "id": "bank-staples-corn-on-cob",
+      "phrase": "corn on the cob",
+      "glossZh": "烤玉米",
+      "example": "I'd like a corn on the cob."
+    },
+    {
+      "id": "bank-staples-cracker-s",
+      "phrase": "cracker",
+      "glossZh": "苏打饼干",
+      "example": "I'd like a cracker."
+    },
+    {
+      "id": "bank-staples-rice-cake",
+      "phrase": "rice cake",
+      "glossZh": "米饼",
+      "example": "I'd like a rice cake."
+    },
+    {
+      "id": "bank-staples-instant-noodles",
+      "phrase": "instant noodles",
+      "glossZh": "方便面",
+      "example": "I'd like an instant noodles."
+    }
+  ]
+}

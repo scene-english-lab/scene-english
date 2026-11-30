@@ -1,0 +1,307 @@
+{
+  "id": "hobbies",
+  "titleZh": "爱好娱乐",
+  "sectionId": "play",
+  "items": [
+    {
+      "id": "bank-hobbies-guitar",
+      "phrase": "guitar",
+      "glossZh": "吉他",
+      "example": "I'd like a guitar."
+    },
+    {
+      "id": "bank-hobbies-piano",
+      "phrase": "piano",
+      "glossZh": "钢琴",
+      "example": "I'd like a piano."
+    },
+    {
+      "id": "bank-hobbies-violin",
+      "phrase": "violin",
+      "glossZh": "小提琴",
+      "example": "I'd like a violin."
+    },
+    {
+      "id": "bank-hobbies-drum",
+      "phrase": "drum",
+      "glossZh": "鼓",
+      "example": "I'd like a drum."
+    },
+    {
+      "id": "bank-hobbies-ukulele",
+      "phrase": "ukulele",
+      "glossZh": "尤克里里",
+      "example": "I'd like an ukulele."
+    },
+    {
+      "id": "bank-hobbies-harmonica",
+      "phrase": "harmonica",
+      "glossZh": "口琴",
+      "example": "I'd like a harmonica."
+    },
+    {
+      "id": "bank-hobbies-microphone-h",
+      "phrase": "microphone",
+      "glossZh": "麦克风",
+      "example": "I'd like a microphone."
+    },
+    {
+      "id": "bank-hobbies-camera",
+      "phrase": "camera",
+      "glossZh": "相机",
+      "example": "I'd like a camera."
+    },
+    {
+      "id": "bank-hobbies-lens",
+      "phrase": "camera lens",
+      "glossZh": "镜头",
+      "example": "I'd like a camera lens."
+    },
+    {
+      "id": "bank-hobbies-tripod-h",
+      "phrase": "tripod",
+      "glossZh": "三脚架",
+      "example": "I'd like a tripod."
+    },
+    {
+      "id": "bank-hobbies-drone",
+      "phrase": "drone",
+      "glossZh": "无人机",
+      "example": "I'd like a drone."
+    },
+    {
+      "id": "bank-hobbies-painting",
+      "phrase": "painting",
+      "glossZh": "绘画",
+      "example": "I'd like a painting."
+    },
+    {
+      "id": "bank-hobbies-canvas",
+      "phrase": "canvas",
+      "glossZh": "画布",
+      "example": "I'd like a canvas."
+    },
+    {
+      "id": "bank-hobbies-paintbrush",
+      "phrase": "paintbrush",
+      "glossZh": "画笔",
+      "example": "I'd like a paintbrush."
+    },
+    {
+      "id": "bank-hobbies-watercolor",
+      "phrase": "watercolor",
+      "glossZh": "水彩",
+      "example": "I'd like a watercolor."
+    },
+    {
+      "id": "bank-hobbies-sketchbook",
+      "phrase": "sketchbook",
+      "glossZh": "素描本",
+      "example": "I'd like a sketchbook."
+    },
+    {
+      "id": "bank-hobbies-clay",
+      "phrase": "clay",
+      "glossZh": "黏土",
+      "example": "I'd like a clay."
+    },
+    {
+      "id": "bank-hobbies-knitting",
+      "phrase": "knitting needles",
+      "glossZh": "棒针",
+      "example": "I'd like a knitting needles."
+    },
+    {
+      "id": "bank-hobbies-yarn",
+      "phrase": "yarn",
+      "glossZh": "毛线",
+      "example": "I'd like a yarn."
+    },
+    {
+      "id": "bank-hobbies-sewing-machine",
+      "phrase": "sewing machine",
+      "glossZh": "缝纫机",
+      "example": "I'd like a sewing machine."
+    },
+    {
+      "id": "bank-hobbies-board-game",
+      "phrase": "board game",
+      "glossZh": "桌游",
+      "example": "I'd like a board game."
+    },
+    {
+      "id": "bank-hobbies-chess",
+      "phrase": "chess",
+      "glossZh": "国际象棋",
+      "example": "I'd like a chess."
+    },
+    {
+      "id": "bank-hobbies-cards",
+      "phrase": "playing cards",
+      "glossZh": "扑克牌",
+      "example": "I'd like a playing cards."
+    },
+    {
+      "id": "bank-hobbies-mahjong",
+      "phrase": "mahjong",
+      "glossZh": "麻将",
+      "example": "I'd like a mahjong."
+    },
+    {
+      "id": "bank-hobbies-puzzle",
+      "phrase": "puzzle",
+      "glossZh": "拼图",
+      "example": "I'd like a puzzle."
+    },
+    {
+      "id": "bank-hobbies-lego",
+      "phrase": "building blocks / LEGO",
+      "glossZh": "积木",
+      "example": "I'd like a building blocks / LEGO."
+    },
+    {
+      "id": "bank-hobbies-video-game",
+      "phrase": "video game",
+      "glossZh": "电子游戏",
+      "example": "I'd like a video game."
+    },
+    {
+      "id": "bank-hobbies-game-console",
+      "phrase": "game console",
+      "glossZh": "游戏机",
+      "example": "I'd like a game console."
+    },
+    {
+      "id": "bank-hobbies-controller",
+      "phrase": "controller",
+      "glossZh": "手柄",
+      "example": "I'd like a controller."
+    },
+    {
+      "id": "bank-hobbies-VR-h",
+      "phrase": "VR headset",
+      "glossZh": "VR头显",
+      "example": "I'd like a VR headset."
+    },
+    {
+      "id": "bank-hobbies-comic-h",
+      "phrase": "comic",
+      "glossZh": "漫画",
+      "example": "I'd like a comic."
+    },
+    {
+      "id": "bank-hobbies-novel-h",
+      "phrase": "novel",
+      "glossZh": "小说",
+      "example": "I'd like a novel."
+    },
+    {
+      "id": "bank-hobbies-podcast",
+      "phrase": "podcast",
+      "glossZh": "播客",
+      "example": "I'd like a podcast."
+    },
+    {
+      "id": "bank-hobbies-movie",
+      "phrase": "movie",
+      "glossZh": "电影",
+      "example": "I'd like a movie."
+    },
+    {
+      "id": "bank-hobbies-series",
+      "phrase": "TV series",
+      "glossZh": "剧集",
+      "example": "I'd like a TV series."
+    },
+    {
+      "id": "bank-hobbies-karaoke",
+      "phrase": "karaoke",
+      "glossZh": "卡拉OK",
+      "example": "I'd like a karaoke."
+    },
+    {
+      "id": "bank-hobbies-dancing",
+      "phrase": "dancing",
+      "glossZh": "跳舞",
+      "example": "I'd like a dancing."
+    },
+    {
+      "id": "bank-hobbies-hiking",
+      "phrase": "hiking",
+      "glossZh": "徒步",
+      "example": "I'd like a hiking."
+    },
+    {
+      "id": "bank-hobbies-camping",
+      "phrase": "camping",
+      "glossZh": "露营",
+      "example": "I'd like a camping."
+    },
+    {
+      "id": "bank-hobbies-fishing",
+      "phrase": "fishing",
+      "glossZh": "钓鱼",
+      "example": "I'd like a fishing."
+    },
+    {
+      "id": "bank-hobbies-gardening",
+      "phrase": "gardening",
+      "glossZh": "园艺",
+      "example": "I'd like a gardening."
+    },
+    {
+      "id": "bank-hobbies-cooking-h",
+      "phrase": "cooking",
+      "glossZh": "烹饪",
+      "example": "I'd like a cooking."
+    },
+    {
+      "id": "bank-hobbies-baking-h",
+      "phrase": "baking",
+      "glossZh": "烘焙",
+      "example": "I'd like a baking."
+    },
+    {
+      "id": "bank-hobbies-photography",
+      "phrase": "photography",
+      "glossZh": "摄影",
+      "example": "I'd like a photography."
+    },
+    {
+      "id": "bank-hobbies-blogging",
+      "phrase": "blogging",
+      "glossZh": "写博客",
+      "example": "I'd like a blogging."
+    },
+    {
+      "id": "bank-hobbies-collecting",
+      "phrase": "collecting",
+      "glossZh": "收藏",
+      "example": "I'd like a collecting."
+    },
+    {
+      "id": "bank-hobbies-model-kit",
+      "phrase": "model kit",
+      "glossZh": "模型套件",
+      "example": "I'd like a model kit."
+    },
+    {
+      "id": "bank-hobbies-telescope",
+      "phrase": "telescope",
+      "glossZh": "望远镜",
+      "example": "I'd like a telescope."
+    },
+    {
+      "id": "bank-hobbies-binoculars",
+      "phrase": "binoculars",
+      "glossZh": "双筒望远镜",
+      "example": "I'd like a binoculars."
+    },
+    {
+      "id": "bank-hobbies-magic-set",
+      "phrase": "magic set",
+      "glossZh": "魔术道具",
+      "example": "I'd like a magic set."
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "body-parts",
+  "titleZh": "身体部位",
+  "sectionId": "health",
+  "items": [
+    {
+      "id": "bank-body-parts-head",
+      "phrase": "head",
+      "glossZh": "头",
+      "example": "I'd like a head."
+    },
+    {
+      "id": "bank-body-parts-hair",
+      "phrase": "hair",
+      "glossZh": "头发",
+      "example": "I'd like a hair."
+    },
+    {
+      "id": "bank-body-parts-forehead",
+      "phrase": "forehead",
+      "glossZh": "额头",
+      "example": "I'd like a forehead."
+    },
+    {
+      "id": "bank-body-parts-eyebrow",
+      "phrase": "eyebrow",
+      "glossZh": "眉毛",
+      "example": "I'd like an eyebrow."
+    },
+    {
+      "id": "bank-body-parts-eye",
+      "phrase": "eye",
+      "glossZh": "眼睛",
+      "example": "I'd like an eye."
+    },
+    {
+      "id": "bank-body-parts-eyelash",
+      "phrase": "eyelash",
+      "glossZh": "睫毛",
+      "example": "I'd like an eyelash."
+    },
+    {
+      "id": "bank-body-parts-ear",
+      "phrase": "ear",
+      "glossZh": "耳朵",
+      "example": "I'd like an ear."
+    },
+    {
+      "id": "bank-body-parts-nose",
+      "phrase": "nose",
+      "glossZh": "鼻子",
+      "example": "I'd like a nose."
+    },
+    {
+      "id": "bank-body-parts-mouth",
+      "phrase": "mouth",
+      "glossZh": "嘴巴",
+      "example": "I'd like a mouth."
+    },
+    {
+      "id": "bank-body-parts-lip",
+      "phrase": "lip",
+      "glossZh": "嘴唇",
+      "example": "I'd like a lip."
+    },
+    {
+      "id": "bank-body-parts-tooth",
+      "phrase": "tooth",
+      "glossZh": "牙齿",
+      "example": "I'd like a tooth."
+    },
+    {
+      "id": "bank-body-parts-tongue",
+      "phrase": "tongue",
+      "glossZh": "舌头",
+      "example": "I'd like a tongue."
+    },
+    {
+      "id": "bank-body-parts-cheek",
+      "phrase": "cheek",
+      "glossZh": "脸颊",
+      "example": "I'd like a cheek."
+    },
+    {
+      "id": "bank-body-parts-chin",
+      "phrase": "chin",
+      "glossZh": "下巴",
+      "example": "I'd like a chin."
+    },
+    {
+      "id": "bank-body-parts-neck",
+      "phrase": "neck",
+      "glossZh": "脖子",
+      "example": "I'd like a neck."
+    },
+    {
+      "id": "bank-body-parts-shoulder",
+      "phrase": "shoulder",
+      "glossZh": "肩膀",
+      "example": "I'd like a shoulder."
+    },
+    {
+      "id": "bank-body-parts-arm",
+      "phrase": "arm",
+      "glossZh": "手臂",
+      "example": "I'd like an arm."
+    },
+    {
+      "id": "bank-body-parts-elbow",
+      "phrase": "elbow",
+      "glossZh": "肘",
+      "example": "I'd like an elbow."
+    },
+    {
+      "id": "bank-body-parts-wrist",
+      "phrase": "wrist",
+      "glossZh": "手腕",
+      "example": "I'd like a wrist."
+    },
+    {
+      "id": "bank-body-parts-hand",
+      "phrase": "hand",
+      "glossZh": "手",
+      "example": "I'd like a hand."
+    },
+    {
+      "id": "bank-body-parts-finger",
+      "phrase": "finger",
+      "glossZh": "手指",
+      "example": "I'd like a finger."
+    },
+    {
+      "id": "bank-body-parts-thumb",
+      "phrase": "thumb",
+      "glossZh": "拇指",
+      "example": "I'd like a thumb."
+    },
+    {
+      "id": "bank-body-parts-nail",
+      "phrase": "nail",
+      "glossZh": "指甲",
+      "example": "I'd like a nail."
+    },
+    {
+      "id": "bank-body-parts-chest",
+      "phrase": "chest",
+      "glossZh": "胸部",
+      "example": "I'd like a chest."
+    },
+    {
+      "id": "bank-body-parts-back",
+      "phrase": "back",
+      "glossZh": "背",
+      "example": "I'd like a back."
+    },
+    {
+      "id": "bank-body-parts-waist",
+      "phrase": "waist",
+      "glossZh": "腰",
+      "example": "I'd like a waist."
+    },
+    {
+      "id": "bank-body-parts-stomach",
+      "phrase": "stomach / belly",
+      "glossZh": "肚子",
+      "example": "I'd like a stomach / belly."
+    },
+    {
+      "id": "bank-body-parts-hip",
+      "phrase": "hip",
+      "glossZh": "髋",
+      "example": "I'd like a hip."
+    },
+    {
+      "id": "bank-body-parts-leg",
+      "phrase": "leg",
+      "glossZh": "腿",
+      "example": "I'd like a leg."
+    },
+    {
+      "id": "bank-body-parts-thigh",
+      "phrase": "thigh",
+      "glossZh": "大腿",
+      "example": "I'd like a thigh."
+    },
+    {
+      "id": "bank-body-parts-knee",
+      "phrase": "knee",
+      "glossZh": "膝盖",
+      "example": "I'd like a knee."
+    },
+    {
+      "id": "bank-body-parts-calf",
+      "phrase": "calf",
+      "glossZh": "小腿",
+      "example": "I'd like a calf."
+    },
+    {
+      "id": "bank-body-parts-ankle",
+      "phrase": "ankle",
+      "glossZh": "脚踝",
+      "example": "I'd like an ankle."
+    },
+    {
+      "id": "bank-body-parts-foot",
+      "phrase": "foot",
+      "glossZh": "脚",
+      "example": "I'd like a foot."
+    },
+    {
+      "id": "bank-body-parts-toe",
+      "phrase": "toe",
+      "glossZh": "脚趾",
+      "example": "I'd like a toe."
+    },
+    {
+      "id": "bank-body-parts-heel",
+      "phrase": "heel",
+      "glossZh": "脚跟",
+      "example": "I'd like a heel."
+    },
+    {
+      "id": "bank-body-parts-skin",
+      "phrase": "skin",
+      "glossZh": "皮肤",
+      "example": "I'd like a skin."
+    },
+    {
+      "id": "bank-body-parts-bone",
+      "phrase": "bone",
+      "glossZh": "骨头",
+      "example": "I'd like a bone."
+    },
+    {
+      "id": "bank-body-parts-muscle",
+      "phrase": "muscle",
+      "glossZh": "肌肉",
+      "example": "I'd like a muscle."
+    },
+    {
+      "id": "bank-body-parts-heart",
+      "phrase": "heart",
+      "glossZh": "心脏",
+      "example": "I'd like a heart."
+    },
+    {
+      "id": "bank-body-parts-lung",
+      "phrase": "lung",
+      "glossZh": "肺",
+      "example": "I'd like a lung."
+    },
+    {
+      "id": "bank-body-parts-liver",
+      "phrase": "liver",
+      "glossZh": "肝",
+      "example": "I'd like a liver."
+    },
+    {
+      "id": "bank-body-parts-kidney",
+      "phrase": "kidney",
+      "glossZh": "肾",
+      "example": "I'd like a kidney."
+    },
+    {
+      "id": "bank-body-parts-brain",
+      "phrase": "brain",
+      "glossZh": "大脑",
+      "example": "I'd like a brain."
+    },
+    {
+      "id": "bank-body-parts-throat",
+      "phrase": "throat",
+      "glossZh": "喉咙",
+      "example": "I'd like a throat."
+    }
+  ]
+}

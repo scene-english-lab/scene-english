@@ -1,0 +1,307 @@
+{
+  "id": "transport",
+  "titleZh": "出行交通",
+  "sectionId": "transit",
+  "items": [
+    {
+      "id": "bank-transport-bus",
+      "phrase": "bus",
+      "glossZh": "公交",
+      "example": "I'd like a bus."
+    },
+    {
+      "id": "bank-transport-coach",
+      "phrase": "coach",
+      "glossZh": "长途客车",
+      "example": "I'd like a coach."
+    },
+    {
+      "id": "bank-transport-tram",
+      "phrase": "tram",
+      "glossZh": "有轨电车",
+      "example": "I'd like a tram."
+    },
+    {
+      "id": "bank-transport-subway",
+      "phrase": "subway / metro",
+      "glossZh": "地铁",
+      "example": "I'd like a subway / metro."
+    },
+    {
+      "id": "bank-transport-train",
+      "phrase": "train",
+      "glossZh": "火车",
+      "example": "I'd like a train."
+    },
+    {
+      "id": "bank-transport-high-speed-rail",
+      "phrase": "high-speed train",
+      "glossZh": "高铁",
+      "example": "I'd like a high-speed train."
+    },
+    {
+      "id": "bank-transport-taxi",
+      "phrase": "taxi / cab",
+      "glossZh": "出租车",
+      "example": "I'd like a taxi / cab."
+    },
+    {
+      "id": "bank-transport-rideshare",
+      "phrase": "rideshare",
+      "glossZh": "网约车",
+      "example": "I'd like a rideshare."
+    },
+    {
+      "id": "bank-transport-car",
+      "phrase": "car",
+      "glossZh": "汽车",
+      "example": "I'd like a car."
+    },
+    {
+      "id": "bank-transport-SUV",
+      "phrase": "SUV",
+      "glossZh": "SUV",
+      "example": "I'd like a SUV."
+    },
+    {
+      "id": "bank-transport-van",
+      "phrase": "van",
+      "glossZh": "面包车",
+      "example": "I'd like a van."
+    },
+    {
+      "id": "bank-transport-truck",
+      "phrase": "truck",
+      "glossZh": "卡车",
+      "example": "I'd like a truck."
+    },
+    {
+      "id": "bank-transport-motorcycle",
+      "phrase": "motorcycle",
+      "glossZh": "摩托车",
+      "example": "I'd like a motorcycle."
+    },
+    {
+      "id": "bank-transport-scooter",
+      "phrase": "scooter",
+      "glossZh": "滑板车/小绵羊",
+      "example": "I'd like a scooter."
+    },
+    {
+      "id": "bank-transport-bike",
+      "phrase": "bicycle",
+      "glossZh": "自行车",
+      "example": "I'd like a bicycle."
+    },
+    {
+      "id": "bank-transport-e-bike",
+      "phrase": "e-bike",
+      "glossZh": "电动车",
+      "example": "I'd like an e-bike."
+    },
+    {
+      "id": "bank-transport-skateboard",
+      "phrase": "skateboard",
+      "glossZh": "滑板",
+      "example": "I'd like a skateboard."
+    },
+    {
+      "id": "bank-transport-boat",
+      "phrase": "boat",
+      "glossZh": "船",
+      "example": "I'd like a boat."
+    },
+    {
+      "id": "bank-transport-ferry",
+      "phrase": "ferry",
+      "glossZh": "渡轮",
+      "example": "I'd like a ferry."
+    },
+    {
+      "id": "bank-transport-ship",
+      "phrase": "ship",
+      "glossZh": "轮船",
+      "example": "I'd like a ship."
+    },
+    {
+      "id": "bank-transport-plane",
+      "phrase": "airplane / plane",
+      "glossZh": "飞机",
+      "example": "I'd like an airplane / plane."
+    },
+    {
+      "id": "bank-transport-helicopter",
+      "phrase": "helicopter",
+      "glossZh": "直升机",
+      "example": "I'd like a helicopter."
+    },
+    {
+      "id": "bank-transport-hot-air-balloon",
+      "phrase": "hot-air balloon",
+      "glossZh": "热气球",
+      "example": "I'd like a hot-air balloon."
+    },
+    {
+      "id": "bank-transport-wheelchair-t",
+      "phrase": "wheelchair",
+      "glossZh": "轮椅",
+      "example": "I'd like a wheelchair."
+    },
+    {
+      "id": "bank-transport-stroller",
+      "phrase": "stroller",
+      "glossZh": "婴儿车",
+      "example": "I'd like a stroller."
+    },
+    {
+      "id": "bank-transport-ticket",
+      "phrase": "ticket",
+      "glossZh": "票",
+      "example": "I'd like a ticket."
+    },
+    {
+      "id": "bank-transport-boarding-pass",
+      "phrase": "boarding pass",
+      "glossZh": "登机牌",
+      "example": "I'd like a boarding pass."
+    },
+    {
+      "id": "bank-transport-passport-t",
+      "phrase": "passport",
+      "glossZh": "护照",
+      "example": "I'd like a passport."
+    },
+    {
+      "id": "bank-transport-visa",
+      "phrase": "visa",
+      "glossZh": "签证",
+      "example": "I'd like a visa."
+    },
+    {
+      "id": "bank-transport-luggage",
+      "phrase": "luggage",
+      "glossZh": "行李",
+      "example": "I'd like a luggage."
+    },
+    {
+      "id": "bank-transport-suitcase",
+      "phrase": "suitcase",
+      "glossZh": "行李箱",
+      "example": "I'd like a suitcase."
+    },
+    {
+      "id": "bank-transport-backpack-t",
+      "phrase": "backpack",
+      "glossZh": "背包",
+      "example": "I'd like a backpack."
+    },
+    {
+      "id": "bank-transport-platform",
+      "phrase": "platform",
+      "glossZh": "站台",
+      "example": "I'd like a platform."
+    },
+    {
+      "id": "bank-transport-station",
+      "phrase": "station",
+      "glossZh": "车站",
+      "example": "I'd like a station."
+    },
+    {
+      "id": "bank-transport-airport",
+      "phrase": "airport",
+      "glossZh": "机场",
+      "example": "I'd like an airport."
+    },
+    {
+      "id": "bank-transport-terminal",
+      "phrase": "terminal",
+      "glossZh": "航站楼",
+      "example": "I'd like a terminal."
+    },
+    {
+      "id": "bank-transport-gate",
+      "phrase": "gate",
+      "glossZh": "登机口",
+      "example": "I'd like a gate."
+    },
+    {
+      "id": "bank-transport-runway",
+      "phrase": "runway",
+      "glossZh": "跑道",
+      "example": "I'd like a runway."
+    },
+    {
+      "id": "bank-transport-highway",
+      "phrase": "highway",
+      "glossZh": "高速",
+      "example": "I'd like a highway."
+    },
+    {
+      "id": "bank-transport-bridge",
+      "phrase": "bridge",
+      "glossZh": "桥",
+      "example": "I'd like a bridge."
+    },
+    {
+      "id": "bank-transport-tunnel",
+      "phrase": "tunnel",
+      "glossZh": "隧道",
+      "example": "I'd like a tunnel."
+    },
+    {
+      "id": "bank-transport-traffic-light",
+      "phrase": "traffic light",
+      "glossZh": "红绿灯",
+      "example": "I'd like a traffic light."
+    },
+    {
+      "id": "bank-transport-crosswalk",
+      "phrase": "crosswalk",
+      "glossZh": "人行横道",
+      "example": "I'd like a crosswalk."
+    },
+    {
+      "id": "bank-transport-parking-lot",
+      "phrase": "parking lot",
+      "glossZh": "停车场",
+      "example": "I'd like a parking lot."
+    },
+    {
+      "id": "bank-transport-gas-station",
+      "phrase": "gas station",
+      "glossZh": "加油站",
+      "example": "I'd like a gas station."
+    },
+    {
+      "id": "bank-transport-charging-station",
+      "phrase": "charging station",
+      "glossZh": "充电桩",
+      "example": "I'd like a charging station."
+    },
+    {
+      "id": "bank-transport-seatbelt",
+      "phrase": "seatbelt",
+      "glossZh": "安全带",
+      "example": "I'd like a seatbelt."
+    },
+    {
+      "id": "bank-transport-helmet-t",
+      "phrase": "helmet",
+      "glossZh": "头盔",
+      "example": "I'd like a helmet."
+    },
+    {
+      "id": "bank-transport-map-t",
+      "phrase": "map",
+      "glossZh": "地图",
+      "example": "I'd like a map."
+    },
+    {
+      "id": "bank-transport-gps",
+      "phrase": "GPS",
+      "glossZh": "导航",
+      "example": "I'd like a GPS."
+    }
+  ]
+}

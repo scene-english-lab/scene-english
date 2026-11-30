@@ -1,0 +1,367 @@
+{
+  "id": "kitchen-bath",
+  "titleZh": "厨卫用品",
+  "sectionId": "home",
+  "items": [
+    {
+      "id": "bank-kitchen-bath-pot",
+      "phrase": "pot",
+      "glossZh": "锅",
+      "example": "I'd like a pot."
+    },
+    {
+      "id": "bank-kitchen-bath-pan",
+      "phrase": "frying pan",
+      "glossZh": "平底锅",
+      "example": "I'd like a frying pan."
+    },
+    {
+      "id": "bank-kitchen-bath-wok",
+      "phrase": "wok",
+      "glossZh": "炒锅",
+      "example": "I'd like a wok."
+    },
+    {
+      "id": "bank-kitchen-bath-kettle",
+      "phrase": "kettle",
+      "glossZh": "水壶",
+      "example": "I'd like a kettle."
+    },
+    {
+      "id": "bank-kitchen-bath-teapot",
+      "phrase": "teapot",
+      "glossZh": "茶壶",
+      "example": "I'd like a teapot."
+    },
+    {
+      "id": "bank-kitchen-bath-cutting-board",
+      "phrase": "cutting board",
+      "glossZh": "砧板",
+      "example": "I'd like a cutting board."
+    },
+    {
+      "id": "bank-kitchen-bath-knife",
+      "phrase": "kitchen knife",
+      "glossZh": "菜刀",
+      "example": "I'd like a kitchen knife."
+    },
+    {
+      "id": "bank-kitchen-bath-spatula",
+      "phrase": "spatula",
+      "glossZh": "锅铲",
+      "example": "I'd like a spatula."
+    },
+    {
+      "id": "bank-kitchen-bath-ladle",
+      "phrase": "ladle",
+      "glossZh": "汤勺",
+      "example": "I'd like a ladle."
+    },
+    {
+      "id": "bank-kitchen-bath-tongs",
+      "phrase": "tongs",
+      "glossZh": "夹子",
+      "example": "I'd like a tongs."
+    },
+    {
+      "id": "bank-kitchen-bath-peeler",
+      "phrase": "peeler",
+      "glossZh": "削皮器",
+      "example": "I'd like a peeler."
+    },
+    {
+      "id": "bank-kitchen-bath-grater",
+      "phrase": "grater",
+      "glossZh": "刨丝器",
+      "example": "I'd like a grater."
+    },
+    {
+      "id": "bank-kitchen-bath-whisk",
+      "phrase": "whisk",
+      "glossZh": "打蛋器",
+      "example": "I'd like a whisk."
+    },
+    {
+      "id": "bank-kitchen-bath-bowl",
+      "phrase": "bowl",
+      "glossZh": "碗",
+      "example": "I'd like a bowl."
+    },
+    {
+      "id": "bank-kitchen-bath-plate",
+      "phrase": "plate",
+      "glossZh": "盘子",
+      "example": "I'd like a plate."
+    },
+    {
+      "id": "bank-kitchen-bath-chopsticks",
+      "phrase": "chopsticks",
+      "glossZh": "筷子",
+      "example": "I'd like a chopsticks."
+    },
+    {
+      "id": "bank-kitchen-bath-fork",
+      "phrase": "fork",
+      "glossZh": "叉子",
+      "example": "I'd like a fork."
+    },
+    {
+      "id": "bank-kitchen-bath-spoon",
+      "phrase": "spoon",
+      "glossZh": "勺子",
+      "example": "I'd like a spoon."
+    },
+    {
+      "id": "bank-kitchen-bath-cup",
+      "phrase": "cup",
+      "glossZh": "杯子",
+      "example": "I'd like a cup."
+    },
+    {
+      "id": "bank-kitchen-bath-mug",
+      "phrase": "mug",
+      "glossZh": "马克杯",
+      "example": "I'd like a mug."
+    },
+    {
+      "id": "bank-kitchen-bath-glass",
+      "phrase": "glass",
+      "glossZh": "玻璃杯",
+      "example": "I'd like a glass."
+    },
+    {
+      "id": "bank-kitchen-bath-bottle",
+      "phrase": "bottle",
+      "glossZh": "瓶子",
+      "example": "I'd like a bottle."
+    },
+    {
+      "id": "bank-kitchen-bath-thermos",
+      "phrase": "thermos",
+      "glossZh": "保温杯",
+      "example": "I'd like a thermos."
+    },
+    {
+      "id": "bank-kitchen-bath-lunchbox",
+      "phrase": "lunch box",
+      "glossZh": "饭盒",
+      "example": "I'd like a lunch box."
+    },
+    {
+      "id": "bank-kitchen-bath-apron",
+      "phrase": "apron",
+      "glossZh": "围裙",
+      "example": "I'd like an apron."
+    },
+    {
+      "id": "bank-kitchen-bath-dish-rack",
+      "phrase": "dish rack",
+      "glossZh": "碗架",
+      "example": "I'd like a dish rack."
+    },
+    {
+      "id": "bank-kitchen-bath-sink",
+      "phrase": "sink",
+      "glossZh": "水槽",
+      "example": "I'd like a sink."
+    },
+    {
+      "id": "bank-kitchen-bath-faucet",
+      "phrase": "faucet",
+      "glossZh": "水龙头",
+      "example": "I'd like a faucet."
+    },
+    {
+      "id": "bank-kitchen-bath-sponge",
+      "phrase": "sponge",
+      "glossZh": "海绵",
+      "example": "I'd like a sponge."
+    },
+    {
+      "id": "bank-kitchen-bath-dish-soap",
+      "phrase": "dish soap",
+      "glossZh": "洗洁精",
+      "example": "I'd like a dish soap."
+    },
+    {
+      "id": "bank-kitchen-bath-trash-can",
+      "phrase": "trash can",
+      "glossZh": "垃圾桶",
+      "example": "I'd like a trash can."
+    },
+    {
+      "id": "bank-kitchen-bath-recycling-bin",
+      "phrase": "recycling bin",
+      "glossZh": "回收桶",
+      "example": "I'd like a recycling bin."
+    },
+    {
+      "id": "bank-kitchen-bath-toilet",
+      "phrase": "toilet",
+      "glossZh": "马桶",
+      "example": "I'd like a toilet."
+    },
+    {
+      "id": "bank-kitchen-bath-toilet-paper",
+      "phrase": "toilet paper",
+      "glossZh": "卫生纸",
+      "example": "I'd like a toilet paper."
+    },
+    {
+      "id": "bank-kitchen-bath-toothbrush",
+      "phrase": "toothbrush",
+      "glossZh": "牙刷",
+      "example": "I'd like a toothbrush."
+    },
+    {
+      "id": "bank-kitchen-bath-toothpaste",
+      "phrase": "toothpaste",
+      "glossZh": "牙膏",
+      "example": "I'd like a toothpaste."
+    },
+    {
+      "id": "bank-kitchen-bath-towel",
+      "phrase": "towel",
+      "glossZh": "毛巾",
+      "example": "I'd like a towel."
+    },
+    {
+      "id": "bank-kitchen-bath-bath-towel",
+      "phrase": "bath towel",
+      "glossZh": "浴巾",
+      "example": "I'd like a bath towel."
+    },
+    {
+      "id": "bank-kitchen-bath-shampoo",
+      "phrase": "shampoo",
+      "glossZh": "洗发水",
+      "example": "I'd like a shampoo."
+    },
+    {
+      "id": "bank-kitchen-bath-conditioner",
+      "phrase": "conditioner",
+      "glossZh": "护发素",
+      "example": "I'd like a conditioner."
+    },
+    {
+      "id": "bank-kitchen-bath-body-wash",
+      "phrase": "body wash",
+      "glossZh": "沐浴露",
+      "example": "I'd like a body wash."
+    },
+    {
+      "id": "bank-kitchen-bath-soap",
+      "phrase": "soap",
+      "glossZh": "肥皂",
+      "example": "I'd like a soap."
+    },
+    {
+      "id": "bank-kitchen-bath-razor",
+      "phrase": "razor",
+      "glossZh": "剃须刀",
+      "example": "I'd like a razor."
+    },
+    {
+      "id": "bank-kitchen-bath-shower-head",
+      "phrase": "shower head",
+      "glossZh": "花洒",
+      "example": "I'd like a shower head."
+    },
+    {
+      "id": "bank-kitchen-bath-bathtub",
+      "phrase": "bathtub",
+      "glossZh": "浴缸",
+      "example": "I'd like a bathtub."
+    },
+    {
+      "id": "bank-kitchen-bath-shower-curtain",
+      "phrase": "shower curtain",
+      "glossZh": "浴帘",
+      "example": "I'd like a shower curtain."
+    },
+    {
+      "id": "bank-kitchen-bath-bath-mat",
+      "phrase": "bath mat",
+      "glossZh": "浴室地垫",
+      "example": "I'd like a bath mat."
+    },
+    {
+      "id": "bank-kitchen-bath-plunger",
+      "phrase": "plunger",
+      "glossZh": "马桶疏通器",
+      "example": "I'd like a plunger."
+    },
+    {
+      "id": "bank-kitchen-bath-hair-dryer-kb",
+      "phrase": "hair dryer",
+      "glossZh": "吹风机",
+      "example": "I'd like a hair dryer."
+    },
+    {
+      "id": "bank-kitchen-bath-mirror-kb",
+      "phrase": "bathroom mirror",
+      "glossZh": "浴室镜",
+      "example": "I'd like a bathroom mirror."
+    },
+    {
+      "id": "bank-kitchen-bath-scale",
+      "phrase": "bathroom scale",
+      "glossZh": "体重秤",
+      "example": "I'd like a bathroom scale."
+    },
+    {
+      "id": "bank-kitchen-bath-tissue",
+      "phrase": "tissue",
+      "glossZh": "抽纸",
+      "example": "I'd like a tissue."
+    },
+    {
+      "id": "bank-kitchen-bath-wet-wipe",
+      "phrase": "wet wipe",
+      "glossZh": "湿巾",
+      "example": "I'd like a wet wipe."
+    },
+    {
+      "id": "bank-kitchen-bath-cotton-swab",
+      "phrase": "cotton swab",
+      "glossZh": "棉签",
+      "example": "I'd like a cotton swab."
+    },
+    {
+      "id": "bank-kitchen-bath-nail-clipper",
+      "phrase": "nail clipper",
+      "glossZh": "指甲刀",
+      "example": "I'd like a nail clipper."
+    },
+    {
+      "id": "bank-kitchen-bath-laundry-basket",
+      "phrase": "laundry basket",
+      "glossZh": "脏衣篮",
+      "example": "I'd like a laundry basket."
+    },
+    {
+      "id": "bank-kitchen-bath-hanger",
+      "phrase": "hanger",
+      "glossZh": "衣架",
+      "example": "I'd like a hanger."
+    },
+    {
+      "id": "bank-kitchen-bath-clothesline",
+      "phrase": "clothesline",
+      "glossZh": "晾衣绳",
+      "example": "I'd like a clothesline."
+    },
+    {
+      "id": "bank-kitchen-bath-drying-rack",
+      "phrase": "drying rack",
+      "glossZh": "晾衣架",
+      "example": "I'd like a drying rack."
+    },
+    {
+      "id": "bank-kitchen-bath-iron-kb",
+      "phrase": "iron",
+      "glossZh": "熨斗",
+      "example": "I'd like an iron."
+    }
+  ]
+}

@@ -1,3 +1,33 @@
+import animals from "@/content/word-banks/animals.json";
+import appliances from "@/content/word-banks/appliances.json";
+import bedroom from "@/content/word-banks/bedroom.json";
+import bodyParts from "@/content/word-banks/body-parts.json";
+import books from "@/content/word-banks/books.json";
+import cleaning from "@/content/word-banks/cleaning.json";
+import clothes from "@/content/word-banks/clothes.json";
+import colors from "@/content/word-banks/colors.json";
+import cosmetics from "@/content/word-banks/cosmetics.json";
+import drinks from "@/content/word-banks/drinks.json";
+import fruits from "@/content/word-banks/fruits.json";
+import furniture from "@/content/word-banks/furniture.json";
+import hobbies from "@/content/word-banks/hobbies.json";
+import kitchenBath from "@/content/word-banks/kitchen-bath.json";
+import meatSeafood from "@/content/word-banks/meat-seafood.json";
+import medicine from "@/content/word-banks/medicine.json";
+import officeElectronics from "@/content/word-banks/office-electronics.json";
+import places from "@/content/word-banks/places.json";
+import plants from "@/content/word-banks/plants.json";
+import seasonings from "@/content/word-banks/seasonings.json";
+import shapes from "@/content/word-banks/shapes.json";
+import shoesAccessories from "@/content/word-banks/shoes-accessories.json";
+import snacks from "@/content/word-banks/snacks.json";
+import sports from "@/content/word-banks/sports.json";
+import staples from "@/content/word-banks/staples.json";
+import stationery from "@/content/word-banks/stationery.json";
+import timeWords from "@/content/word-banks/time-words.json";
+import transport from "@/content/word-banks/transport.json";
+import vegetables from "@/content/word-banks/vegetables.json";
+import weather from "@/content/word-banks/weather.json";
 import type {
   Progress,
   VocabItem,
@@ -123,16 +153,43 @@ const RICH = new Set<string>([
 
 const COMPACT = new Set<string>(["colors", "shapes", "weather", "time-words"]);
 
-const packs: Record<string, WordBank> = {};
+const packs: Record<string, WordBank> = {
+  fruits: fruits as WordBank,
+  vegetables: vegetables as WordBank,
+  staples: staples as WordBank,
+  "meat-seafood": meatSeafood as WordBank,
+  snacks: snacks as WordBank,
+  drinks: drinks as WordBank,
+  seasonings: seasonings as WordBank,
+  furniture: furniture as WordBank,
+  "kitchen-bath": kitchenBath as WordBank,
+  cleaning: cleaning as WordBank,
+  appliances: appliances as WordBank,
+  bedroom: bedroom as WordBank,
+  clothes: clothes as WordBank,
+  "shoes-accessories": shoesAccessories as WordBank,
+  cosmetics: cosmetics as WordBank,
+  "body-parts": bodyParts as WordBank,
+  medicine: medicine as WordBank,
+  transport: transport as WordBank,
+  plants: plants as WordBank,
+  weather: weather as WordBank,
+  animals: animals as WordBank,
+  stationery: stationery as WordBank,
+  "office-electronics": officeElectronics as WordBank,
+  books: books as WordBank,
+  places: places as WordBank,
+  sports: sports as WordBank,
+  hobbies: hobbies as WordBank,
+  colors: colors as WordBank,
+  shapes: shapes as WordBank,
+  "time-words": timeWords as WordBank,
+};
 
 export function wordBankThicknessFloor(bankId: string): number {
   if (RICH.has(bankId)) return 50;
   if (COMPACT.has(bankId)) return 30;
   return 40;
-}
-
-export function registerWordBank(bank: WordBank): void {
-  packs[bank.id] = bank;
 }
 
 export function listWordBanks(): WordBankMeta[] {

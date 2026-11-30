@@ -1,14 +1,18 @@
 import { describe, expect, it } from "vitest";
+import { DAY_ARC_INVENTORY, loadScene } from "@/lib/content";
 import { emptyProgress } from "@/lib/progress";
 import {
   BANK_INVENTORY,
   enrollBankItems,
+  listWordBanks,
+  loadWordBank,
   wordBankThicknessFloor,
 } from "@/lib/word-banks";
 
 describe("word-banks", () => {
-  it("lists 30 bank ids in inventory", () => {
+  it("lists 30 bank ids in inventory matching registry", () => {
     expect(BANK_INVENTORY).toHaveLength(30);
+    expect(listWordBanks().map((b) => b.id)).toEqual([...BANK_INVENTORY]);
   });
 
   it("thickness floors match bands", () => {
@@ -17,31 +21,35 @@ describe("word-banks", () => {
     expect(wordBankThicknessFloor("colors")).toBe(30);
   });
 
+  it("every bank meets thickness floor", () => {
+    for (const id of BANK_INVENTORY) {
+      const bank = loadWordBank(id);
+      expect(bank.items.length, id).toBeGreaterThanOrEqual(
+        wordBankThicknessFloor(id),
+      );
+    }
+  });
+
+  it("bank item ids are unique and disjoint from scene vocab", () => {
+    const seen = new Set<string>();
+    for (const id of BANK_INVENTORY) {
+      for (const item of loadWordBank(id).items) {
+        expect(seen.has(item.id), `duplicate ${item.id}`).toBe(false);
+        seen.add(item.id);
+      }
+    }
+    for (const sceneId of DAY_ARC_INVENTORY) {
+      for (const v of loadScene(sceneId).vocab) {
+        expect(seen.has(v.id), `collides with scene ${v.id}`).toBe(false);
+      }
+    }
+  });
+
   it("enrollBankItems adds once and skips existing", () => {
-    const bank = {
-      id: "fruits",
-      titleZh: "水果",
-      sectionId: "food" as const,
-      items: [
-        {
-          id: "bank-fruits-apple",
-          phrase: "apple",
-          glossZh: "苹果",
-          example: "I'd like an apple.",
-        },
-        {
-          id: "bank-fruits-pear",
-          phrase: "pear",
-          glossZh: "梨",
-          example: "This pear is sweet.",
-        },
-      ],
-    };
+    const bank = loadWordBank("fruits");
     const first = enrollBankItems(emptyProgress(), bank);
-    expect(first.added).toBe(2);
-    expect(first.progress.cards["bank-fruits-apple"]?.sceneId).toBe(
-      "bank:fruits",
-    );
+    expect(first.added).toBe(bank.items.length);
+    expect(first.progress.cards[bank.items[0].id]?.sceneId).toBe("bank:fruits");
     const second = enrollBankItems(first.progress, bank);
     expect(second.added).toBe(0);
   });

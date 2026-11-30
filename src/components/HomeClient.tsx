@@ -33,6 +33,12 @@ export function HomeClient() {
         <p className="mt-3 max-w-md text-[var(--muted)]">
           每天约 1 小时：学词 → 听 → 跟读 → 情景对话。从起床到下班，按一天场景推进。
         </p>
+        <Link
+          href="/vocab"
+          className="mt-4 inline-flex text-sm font-medium text-[var(--accent)] underline-offset-4 hover:underline"
+        >
+          日常词库 · 按类记单词
+        </Link>
       </header>
 
       <section className="mb-8 rounded-3xl border border-[var(--line)] bg-[var(--panel)] p-6">

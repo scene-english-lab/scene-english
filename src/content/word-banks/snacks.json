@@ -1,0 +1,307 @@
+{
+  "id": "snacks",
+  "titleZh": "零食甜品",
+  "sectionId": "food",
+  "items": [
+    {
+      "id": "bank-snacks-chips",
+      "phrase": "potato chips",
+      "glossZh": "薯片",
+      "example": "I'd like a potato chips."
+    },
+    {
+      "id": "bank-snacks-crackers",
+      "phrase": "crackers",
+      "glossZh": "饼干",
+      "example": "I'd like a crackers."
+    },
+    {
+      "id": "bank-snacks-cookies",
+      "phrase": "cookies",
+      "glossZh": "曲奇",
+      "example": "I'd like a cookies."
+    },
+    {
+      "id": "bank-snacks-cake",
+      "phrase": "cake",
+      "glossZh": "蛋糕",
+      "example": "I'd like a cake."
+    },
+    {
+      "id": "bank-snacks-cupcake",
+      "phrase": "cupcake",
+      "glossZh": "纸杯蛋糕",
+      "example": "I'd like a cupcake."
+    },
+    {
+      "id": "bank-snacks-donut",
+      "phrase": "donut / doughnut",
+      "glossZh": "甜甜圈",
+      "example": "I'd like a donut / doughnut."
+    },
+    {
+      "id": "bank-snacks-muffin",
+      "phrase": "muffin",
+      "glossZh": "马芬",
+      "example": "I'd like a muffin."
+    },
+    {
+      "id": "bank-snacks-brownie",
+      "phrase": "brownie",
+      "glossZh": "布朗尼",
+      "example": "I'd like a brownie."
+    },
+    {
+      "id": "bank-snacks-pie",
+      "phrase": "pie",
+      "glossZh": "派",
+      "example": "I'd like a pie."
+    },
+    {
+      "id": "bank-snacks-tart",
+      "phrase": "tart",
+      "glossZh": "塔",
+      "example": "I'd like a tart."
+    },
+    {
+      "id": "bank-snacks-ice-cream",
+      "phrase": "ice cream",
+      "glossZh": "冰淇淋",
+      "example": "I'd like an ice cream."
+    },
+    {
+      "id": "bank-snacks-popsicle",
+      "phrase": "popsicle",
+      "glossZh": "冰棒",
+      "example": "I'd like a popsicle."
+    },
+    {
+      "id": "bank-snacks-yogurt-snack",
+      "phrase": "yogurt",
+      "glossZh": "酸奶",
+      "example": "I'd like a yogurt."
+    },
+    {
+      "id": "bank-snacks-pudding",
+      "phrase": "pudding",
+      "glossZh": "布丁",
+      "example": "I'd like a pudding."
+    },
+    {
+      "id": "bank-snacks-jelly",
+      "phrase": "jelly",
+      "glossZh": "果冻",
+      "example": "I'd like a jelly."
+    },
+    {
+      "id": "bank-snacks-chocolate",
+      "phrase": "chocolate",
+      "glossZh": "巧克力",
+      "example": "I'd like a chocolate."
+    },
+    {
+      "id": "bank-snacks-candy",
+      "phrase": "candy",
+      "glossZh": "糖果",
+      "example": "I'd like a candy."
+    },
+    {
+      "id": "bank-snacks-gummy",
+      "phrase": "gummy candy",
+      "glossZh": "软糖",
+      "example": "I'd like a gummy candy."
+    },
+    {
+      "id": "bank-snacks-chewing-gum",
+      "phrase": "chewing gum",
+      "glossZh": "口香糖",
+      "example": "I'd like a chewing gum."
+    },
+    {
+      "id": "bank-snacks-popcorn",
+      "phrase": "popcorn",
+      "glossZh": "爆米花",
+      "example": "I'd like a popcorn."
+    },
+    {
+      "id": "bank-snacks-nuts",
+      "phrase": "nuts",
+      "glossZh": "坚果",
+      "example": "I'd like a nuts."
+    },
+    {
+      "id": "bank-snacks-almond",
+      "phrase": "almond",
+      "glossZh": "杏仁",
+      "example": "I'd like an almond."
+    },
+    {
+      "id": "bank-snacks-walnut",
+      "phrase": "walnut",
+      "glossZh": "核桃",
+      "example": "I'd like a walnut."
+    },
+    {
+      "id": "bank-snacks-cashew",
+      "phrase": "cashew",
+      "glossZh": "腰果",
+      "example": "I'd like a cashew."
+    },
+    {
+      "id": "bank-snacks-peanut",
+      "phrase": "peanut",
+      "glossZh": "花生",
+      "example": "I'd like a peanut."
+    },
+    {
+      "id": "bank-snacks-sunflower-seed",
+      "phrase": "sunflower seed",
+      "glossZh": "瓜子",
+      "example": "I'd like a sunflower seed."
+    },
+    {
+      "id": "bank-snacks-trail-mix",
+      "phrase": "trail mix",
+      "glossZh": "什锦坚果",
+      "example": "I'd like a trail mix."
+    },
+    {
+      "id": "bank-snacks-granola-bar",
+      "phrase": "granola bar",
+      "glossZh": "燕麦棒",
+      "example": "I'd like a granola bar."
+    },
+    {
+      "id": "bank-snacks-energy-bar",
+      "phrase": "energy bar",
+      "glossZh": "能量棒",
+      "example": "I'd like an energy bar."
+    },
+    {
+      "id": "bank-snacks-biscuit",
+      "phrase": "biscuit",
+      "glossZh": "饼干",
+      "example": "I'd like a biscuit."
+    },
+    {
+      "id": "bank-snacks-moon-cake",
+      "phrase": "moon cake",
+      "glossZh": "月饼",
+      "example": "I'd like a moon cake."
+    },
+    {
+      "id": "bank-snacks-rice-cracker",
+      "phrase": "rice cracker",
+      "glossZh": "仙贝",
+      "example": "I'd like a rice cracker."
+    },
+    {
+      "id": "bank-snacks-dried-fruit",
+      "phrase": "dried fruit",
+      "glossZh": "果干",
+      "example": "I'd like a dried fruit."
+    },
+    {
+      "id": "bank-snacks-marshmallow",
+      "phrase": "marshmallow",
+      "glossZh": "棉花糖",
+      "example": "I'd like a marshmallow."
+    },
+    {
+      "id": "bank-snacks-waffle-cone",
+      "phrase": "waffle cone",
+      "glossZh": "甜筒",
+      "example": "I'd like a waffle cone."
+    },
+    {
+      "id": "bank-snacks-tiramisu",
+      "phrase": "tiramisu",
+      "glossZh": "提拉米苏",
+      "example": "I'd like a tiramisu."
+    },
+    {
+      "id": "bank-snacks-cheesecake",
+      "phrase": "cheesecake",
+      "glossZh": "芝士蛋糕",
+      "example": "I'd like a cheesecake."
+    },
+    {
+      "id": "bank-snacks-macaron",
+      "phrase": "macaron",
+      "glossZh": "马卡龙",
+      "example": "I'd like a macaron."
+    },
+    {
+      "id": "bank-snacks-parfait",
+      "phrase": "parfait",
+      "glossZh": "帕菲",
+      "example": "I'd like a parfait."
+    },
+    {
+      "id": "bank-snacks-smoothie-bowl",
+      "phrase": "smoothie bowl",
+      "glossZh": "昔碗",
+      "example": "I'd like a smoothie bowl."
+    },
+    {
+      "id": "bank-snacks-bubble-tea-topping",
+      "phrase": "tapioca pearls",
+      "glossZh": "珍珠",
+      "example": "I'd like a tapioca pearls."
+    },
+    {
+      "id": "bank-snacks-red-bean",
+      "phrase": "sweet red bean",
+      "glossZh": "红豆馅",
+      "example": "I'd like a sweet red bean."
+    },
+    {
+      "id": "bank-snacks-sesame-ball",
+      "phrase": "sesame ball",
+      "glossZh": "麻团",
+      "example": "I'd like a sesame ball."
+    },
+    {
+      "id": "bank-snacks-egg-tart",
+      "phrase": "egg tart",
+      "glossZh": "蛋挞",
+      "example": "I'd like an egg tart."
+    },
+    {
+      "id": "bank-snacks-pineapple-bun",
+      "phrase": "pineapple bun",
+      "glossZh": "菠萝包",
+      "example": "I'd like a pineapple bun."
+    },
+    {
+      "id": "bank-snacks-toast-dessert",
+      "phrase": "condensed-milk toast",
+      "glossZh": "奶酥吐司",
+      "example": "I'd like a condensed-milk toast."
+    },
+    {
+      "id": "bank-snacks-fried-snack",
+      "phrase": "fried snack",
+      "glossZh": "油炸小吃",
+      "example": "I'd like a fried snack."
+    },
+    {
+      "id": "bank-snacks-street-snack",
+      "phrase": "street snack",
+      "glossZh": "街头小吃",
+      "example": "I'd like a street snack."
+    },
+    {
+      "id": "bank-snacks-dessert-platter",
+      "phrase": "dessert platter",
+      "glossZh": "甜点拼盘",
+      "example": "I'd like a dessert platter."
+    },
+    {
+      "id": "bank-snacks-sugar-free",
+      "phrase": "sugar-free candy",
+      "glossZh": "无糖糖果",
+      "example": "I'd like a sugar-free candy."
+    }
+  ]
+}

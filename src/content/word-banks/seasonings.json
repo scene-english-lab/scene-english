@@ -1,0 +1,277 @@
+{
+  "id": "seasonings",
+  "titleZh": "调味品",
+  "sectionId": "food",
+  "items": [
+    {
+      "id": "bank-seasonings-salt",
+      "phrase": "salt",
+      "glossZh": "盐",
+      "example": "I'd like a salt."
+    },
+    {
+      "id": "bank-seasonings-sugar",
+      "phrase": "sugar",
+      "glossZh": "糖",
+      "example": "I'd like a sugar."
+    },
+    {
+      "id": "bank-seasonings-brown-sugar",
+      "phrase": "brown sugar",
+      "glossZh": "红糖",
+      "example": "I'd like a brown sugar."
+    },
+    {
+      "id": "bank-seasonings-honey",
+      "phrase": "honey",
+      "glossZh": "蜂蜜",
+      "example": "I'd like a honey."
+    },
+    {
+      "id": "bank-seasonings-vinegar",
+      "phrase": "vinegar",
+      "glossZh": "醋",
+      "example": "I'd like a vinegar."
+    },
+    {
+      "id": "bank-seasonings-soy-sauce",
+      "phrase": "soy sauce",
+      "glossZh": "酱油",
+      "example": "I'd like a soy sauce."
+    },
+    {
+      "id": "bank-seasonings-dark-soy",
+      "phrase": "dark soy sauce",
+      "glossZh": "老抽",
+      "example": "I'd like a dark soy sauce."
+    },
+    {
+      "id": "bank-seasonings-oyster-sauce",
+      "phrase": "oyster sauce",
+      "glossZh": "蚝油",
+      "example": "I'd like an oyster sauce."
+    },
+    {
+      "id": "bank-seasonings-fish-sauce",
+      "phrase": "fish sauce",
+      "glossZh": "鱼露",
+      "example": "I'd like a fish sauce."
+    },
+    {
+      "id": "bank-seasonings-sesame-oil",
+      "phrase": "sesame oil",
+      "glossZh": "香油",
+      "example": "I'd like a sesame oil."
+    },
+    {
+      "id": "bank-seasonings-olive-oil",
+      "phrase": "olive oil",
+      "glossZh": "橄榄油",
+      "example": "I'd like an olive oil."
+    },
+    {
+      "id": "bank-seasonings-vegetable-oil",
+      "phrase": "vegetable oil",
+      "glossZh": "植物油",
+      "example": "I'd like a vegetable oil."
+    },
+    {
+      "id": "bank-seasonings-butter-s",
+      "phrase": "butter",
+      "glossZh": "黄油",
+      "example": "I'd like a butter."
+    },
+    {
+      "id": "bank-seasonings-pepper",
+      "phrase": "black pepper",
+      "glossZh": "黑胡椒",
+      "example": "I'd like a black pepper."
+    },
+    {
+      "id": "bank-seasonings-white-pepper",
+      "phrase": "white pepper",
+      "glossZh": "白胡椒",
+      "example": "I'd like a white pepper."
+    },
+    {
+      "id": "bank-seasonings-chili-sauce",
+      "phrase": "chili sauce",
+      "glossZh": "辣椒酱",
+      "example": "I'd like a chili sauce."
+    },
+    {
+      "id": "bank-seasonings-hot-sauce",
+      "phrase": "hot sauce",
+      "glossZh": "辣酱",
+      "example": "I'd like a hot sauce."
+    },
+    {
+      "id": "bank-seasonings-ketchup",
+      "phrase": "ketchup",
+      "glossZh": "番茄酱",
+      "example": "I'd like a ketchup."
+    },
+    {
+      "id": "bank-seasonings-mustard",
+      "phrase": "mustard",
+      "glossZh": "芥末酱",
+      "example": "I'd like a mustard."
+    },
+    {
+      "id": "bank-seasonings-mayonnaise",
+      "phrase": "mayonnaise",
+      "glossZh": "蛋黄酱",
+      "example": "I'd like a mayonnaise."
+    },
+    {
+      "id": "bank-seasonings-BBQ-sauce",
+      "phrase": "BBQ sauce",
+      "glossZh": "烧烤酱",
+      "example": "I'd like a BBQ sauce."
+    },
+    {
+      "id": "bank-seasonings-curry-powder",
+      "phrase": "curry powder",
+      "glossZh": "咖喱粉",
+      "example": "I'd like a curry powder."
+    },
+    {
+      "id": "bank-seasonings-cumin",
+      "phrase": "cumin",
+      "glossZh": "孜然",
+      "example": "I'd like a cumin."
+    },
+    {
+      "id": "bank-seasonings-cinnamon",
+      "phrase": "cinnamon",
+      "glossZh": "肉桂",
+      "example": "I'd like a cinnamon."
+    },
+    {
+      "id": "bank-seasonings-star-anise",
+      "phrase": "star anise",
+      "glossZh": "八角",
+      "example": "I'd like a star anise."
+    },
+    {
+      "id": "bank-seasonings-Sichuan-pepper",
+      "phrase": "Sichuan peppercorn",
+      "glossZh": "花椒",
+      "example": "I'd like a Sichuan peppercorn."
+    },
+    {
+      "id": "bank-seasonings-five-spice",
+      "phrase": "five-spice powder",
+      "glossZh": "五香粉",
+      "example": "I'd like a five-spice powder."
+    },
+    {
+      "id": "bank-seasonings-msg",
+      "phrase": "MSG",
+      "glossZh": "味精",
+      "example": "I'd like a MSG."
+    },
+    {
+      "id": "bank-seasonings-chicken-powder",
+      "phrase": "chicken bouillon",
+      "glossZh": "鸡精",
+      "example": "I'd like a chicken bouillon."
+    },
+    {
+      "id": "bank-seasonings-stock-cube",
+      "phrase": "stock cube",
+      "glossZh": "高汤块",
+      "example": "I'd like a stock cube."
+    },
+    {
+      "id": "bank-seasonings-tomato-paste",
+      "phrase": "tomato paste",
+      "glossZh": "番茄膏",
+      "example": "I'd like a tomato paste."
+    },
+    {
+      "id": "bank-seasonings-bean-paste",
+      "phrase": "fermented bean paste",
+      "glossZh": "豆瓣酱",
+      "example": "I'd like a fermented bean paste."
+    },
+    {
+      "id": "bank-seasonings-miso",
+      "phrase": "miso",
+      "glossZh": "味噌",
+      "example": "I'd like a miso."
+    },
+    {
+      "id": "bank-seasonings-wasabi",
+      "phrase": "wasabi",
+      "glossZh": "山葵",
+      "example": "I'd like a wasabi."
+    },
+    {
+      "id": "bank-seasonings-horseradish",
+      "phrase": "horseradish",
+      "glossZh": "辣根",
+      "example": "I'd like a horseradish."
+    },
+    {
+      "id": "bank-seasonings-garlic-powder",
+      "phrase": "garlic powder",
+      "glossZh": "蒜粉",
+      "example": "I'd like a garlic powder."
+    },
+    {
+      "id": "bank-seasonings-onion-powder",
+      "phrase": "onion powder",
+      "glossZh": "洋葱粉",
+      "example": "I'd like an onion powder."
+    },
+    {
+      "id": "bank-seasonings-paprika",
+      "phrase": "paprika",
+      "glossZh": "红椒粉",
+      "example": "I'd like a paprika."
+    },
+    {
+      "id": "bank-seasonings-thyme",
+      "phrase": "thyme",
+      "glossZh": "百里香",
+      "example": "I'd like a thyme."
+    },
+    {
+      "id": "bank-seasonings-rosemary",
+      "phrase": "rosemary",
+      "glossZh": "迷迭香",
+      "example": "I'd like a rosemary."
+    },
+    {
+      "id": "bank-seasonings-bay-leaf",
+      "phrase": "bay leaf",
+      "glossZh": "香叶",
+      "example": "I'd like a bay leaf."
+    },
+    {
+      "id": "bank-seasonings-vanilla",
+      "phrase": "vanilla extract",
+      "glossZh": "香草精",
+      "example": "I'd like a vanilla extract."
+    },
+    {
+      "id": "bank-seasonings-cooking-wine",
+      "phrase": "cooking wine",
+      "glossZh": "料酒",
+      "example": "I'd like a cooking wine."
+    },
+    {
+      "id": "bank-seasonings-cornstarch",
+      "phrase": "cornstarch",
+      "glossZh": "生粉/玉米淀粉",
+      "example": "I'd like a cornstarch."
+    },
+    {
+      "id": "bank-seasonings-broth",
+      "phrase": "broth",
+      "glossZh": "高汤",
+      "example": "I'd like a broth."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": "shapes",
+  "titleZh": "形状",
+  "sectionId": "basics",
+  "items": [
+    {
+      "id": "bank-shapes-circle",
+      "phrase": "circle",
+      "glossZh": "圆形",
+      "example": "I'd like a circle."
+    },
+    {
+      "id": "bank-shapes-square",
+      "phrase": "square",
+      "glossZh": "正方形",
+      "example": "I'd like a square."
+    },
+    {
+      "id": "bank-shapes-rectangle",
+      "phrase": "rectangle",
+      "glossZh": "长方形",
+      "example": "I'd like a rectangle."
+    },
+    {
+      "id": "bank-shapes-triangle",
+      "phrase": "triangle",
+      "glossZh": "三角形",
+      "example": "I'd like a triangle."
+    },
+    {
+      "id": "bank-shapes-oval",
+      "phrase": "oval",
+      "glossZh": "椭圆形",
+      "example": "I'd like an oval."
+    },
+    {
+      "id": "bank-shapes-diamond",
+      "phrase": "diamond",
+      "glossZh": "菱形",
+      "example": "I'd like a diamond."
+    },
+    {
+      "id": "bank-shapes-heart",
+      "phrase": "heart shape",
+      "glossZh": "心形",
+      "example": "I'd like a heart shape."
+    },
+    {
+      "id": "bank-shapes-star-s",
+      "phrase": "star shape",
+      "glossZh": "星形",
+      "example": "I'd like a star shape."
+    },
+    {
+      "id": "bank-shapes-cross",
+      "phrase": "cross",
+      "glossZh": "十字形",
+      "example": "I'd like a cross."
+    },
+    {
+      "id": "bank-shapes-arrow",
+      "phrase": "arrow",
+      "glossZh": "箭头",
+      "example": "I'd like an arrow."
+    },
+    {
+      "id": "bank-shapes-line",
+      "phrase": "line",
+      "glossZh": "线",
+      "example": "I'd like a line."
+    },
+    {
+      "id": "bank-shapes-curve",
+      "phrase": "curve",
+      "glossZh": "曲线",
+      "example": "I'd like a curve."
+    },
+    {
+      "id": "bank-shapes-spiral",
+      "phrase": "spiral",
+      "glossZh": "螺旋",
+      "example": "I'd like a spiral."
+    },
+    {
+      "id": "bank-shapes-zigzag",
+      "phrase": "zigzag",
+      "glossZh": "锯齿形",
+      "example": "I'd like a zigzag."
+    },
+    {
+      "id": "bank-shapes-wave-s",
+      "phrase": "wave",
+      "glossZh": "波浪形",
+      "example": "I'd like a wave."
+    },
+    {
+      "id": "bank-shapes-cube",
+      "phrase": "cube",
+      "glossZh": "立方体",
+      "example": "I'd like a cube."
+    },
+    {
+      "id": "bank-shapes-sphere",
+      "phrase": "sphere",
+      "glossZh": "球体",
+      "example": "I'd like a sphere."
+    },
+    {
+      "id": "bank-shapes-cylinder",
+      "phrase": "cylinder",
+      "glossZh": "圆柱",
+      "example": "I'd like a cylinder."
+    },
+    {
+      "id": "bank-shapes-cone",
+      "phrase": "cone",
+      "glossZh": "圆锥",
+      "example": "I'd like a cone."
+    },
+    {
+      "id": "bank-shapes-pyramid",
+      "phrase": "pyramid",
+      "glossZh": "金字塔形",
+      "example": "I'd like a pyramid."
+    },
+    {
+      "id": "bank-shapes-hexagon",
+      "phrase": "hexagon",
+      "glossZh": "六边形",
+      "example": "I'd like a hexagon."
+    },
+    {
+      "id": "bank-shapes-octagon",
+      "phrase": "octagon",
+      "glossZh": "八边形",
+      "example": "I'd like an octagon."
+    },
+    {
+      "id": "bank-shapes-pentagon",
+      "phrase": "pentagon",
+      "glossZh": "五边形",
+      "example": "I'd like a pentagon."
+    },
+    {
+      "id": "bank-shapes-semicircle",
+      "phrase": "semicircle",
+      "glossZh": "半圆",
+      "example": "I'd like a semicircle."
+    },
+    {
+      "id": "bank-shapes-ring-s",
+      "phrase": "ring shape",
+      "glossZh": "环形",
+      "example": "I'd like a ring shape."
+    },
+    {
+      "id": "bank-shapes-flat",
+      "phrase": "flat",
+      "glossZh": "扁平",
+      "example": "I'd like a flat."
+    },
+    {
+      "id": "bank-shapes-round",
+      "phrase": "round",
+      "glossZh": "圆的",
+      "example": "I'd like a round."
+    },
+    {
+      "id": "bank-shapes-sharp",
+      "phrase": "sharp corner",
+      "glossZh": "尖角",
+      "example": "I'd like a sharp corner."
+    },
+    {
+      "id": "bank-shapes-smooth",
+      "phrase": "smooth edge",
+      "glossZh": "光滑边",
+      "example": "I'd like a smooth edge."
+    },
+    {
+      "id": "bank-shapes-hollow",
+      "phrase": "hollow",
+      "glossZh": "中空",
+      "example": "I'd like a hollow."
+    },
+    {
+      "id": "bank-shapes-solid",
+      "phrase": "solid",
+      "glossZh": "实心",
+      "example": "I'd like a solid."
+    },
+    {
+      "id": "bank-shapes-thick",
+      "phrase": "thick",
+      "glossZh": "厚",
+      "example": "I'd like a thick."
+    },
+    {
+      "id": "bank-shapes-thin",
+      "phrase": "thin",
+      "glossZh": "薄",
+      "example": "I'd like a thin."
+    },
+    {
+      "id": "bank-shapes-wide",
+      "phrase": "wide",
+      "glossZh": "宽",
+      "example": "I'd like a wide."
+    },
+    {
+      "id": "bank-shapes-narrow",
+      "phrase": "narrow",
+      "glossZh": "窄",
+      "example": "I'd like a narrow."
+    }
+  ]
+}

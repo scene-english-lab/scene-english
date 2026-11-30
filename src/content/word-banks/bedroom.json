@@ -1,0 +1,247 @@
+{
+  "id": "bedroom",
+  "titleZh": "卧室小物",
+  "sectionId": "home",
+  "items": [
+    {
+      "id": "bank-bedroom-alarm-clock",
+      "phrase": "alarm clock",
+      "glossZh": "闹钟",
+      "example": "I'd like an alarm clock."
+    },
+    {
+      "id": "bank-bedroom-phone-stand",
+      "phrase": "phone stand",
+      "glossZh": "手机支架",
+      "example": "I'd like a phone stand."
+    },
+    {
+      "id": "bank-bedroom-charger-b",
+      "phrase": "phone charger",
+      "glossZh": "手机充电器",
+      "example": "I'd like a phone charger."
+    },
+    {
+      "id": "bank-bedroom-earplugs",
+      "phrase": "earplugs",
+      "glossZh": "耳塞",
+      "example": "I'd like an earplugs."
+    },
+    {
+      "id": "bank-bedroom-eye-mask",
+      "phrase": "eye mask",
+      "glossZh": "眼罩",
+      "example": "I'd like an eye mask."
+    },
+    {
+      "id": "bank-bedroom-pajamas",
+      "phrase": "pajamas",
+      "glossZh": "睡衣",
+      "example": "I'd like a pajamas."
+    },
+    {
+      "id": "bank-bedroom-slippers",
+      "phrase": "slippers",
+      "glossZh": "拖鞋",
+      "example": "I'd like a slippers."
+    },
+    {
+      "id": "bank-bedroom-robe",
+      "phrase": "robe",
+      "glossZh": "浴袍",
+      "example": "I'd like a robe."
+    },
+    {
+      "id": "bank-bedroom-bedside-lamp",
+      "phrase": "bedside lamp",
+      "glossZh": "床头灯",
+      "example": "I'd like a bedside lamp."
+    },
+    {
+      "id": "bank-bedroom-photo-frame",
+      "phrase": "photo frame",
+      "glossZh": "相框",
+      "example": "I'd like a photo frame."
+    },
+    {
+      "id": "bank-bedroom-clock",
+      "phrase": "wall clock",
+      "glossZh": "挂钟",
+      "example": "I'd like a wall clock."
+    },
+    {
+      "id": "bank-bedroom-calendar",
+      "phrase": "calendar",
+      "glossZh": "日历",
+      "example": "I'd like a calendar."
+    },
+    {
+      "id": "bank-bedroom-tissue-box",
+      "phrase": "tissue box",
+      "glossZh": "纸巾盒",
+      "example": "I'd like a tissue box."
+    },
+    {
+      "id": "bank-bedroom-water-glass",
+      "phrase": "water glass",
+      "glossZh": "水杯",
+      "example": "I'd like a water glass."
+    },
+    {
+      "id": "bank-bedroom-humidifier-b",
+      "phrase": "small humidifier",
+      "glossZh": "小加湿器",
+      "example": "I'd like a small humidifier."
+    },
+    {
+      "id": "bank-bedroom-fan-b",
+      "phrase": "desk fan",
+      "glossZh": "小风扇",
+      "example": "I'd like a desk fan."
+    },
+    {
+      "id": "bank-bedroom-laundry-hamper",
+      "phrase": "laundry hamper",
+      "glossZh": "脏衣篓",
+      "example": "I'd like a laundry hamper."
+    },
+    {
+      "id": "bank-bedroom-jewelry-box",
+      "phrase": "jewelry box",
+      "glossZh": "首饰盒",
+      "example": "I'd like a jewelry box."
+    },
+    {
+      "id": "bank-bedroom-makeup-bag",
+      "phrase": "makeup bag",
+      "glossZh": "化妆包",
+      "example": "I'd like a makeup bag."
+    },
+    {
+      "id": "bank-bedroom-hair-tie",
+      "phrase": "hair tie",
+      "glossZh": "发圈",
+      "example": "I'd like a hair tie."
+    },
+    {
+      "id": "bank-bedroom-comb",
+      "phrase": "comb",
+      "glossZh": "梳子",
+      "example": "I'd like a comb."
+    },
+    {
+      "id": "bank-bedroom-hairbrush",
+      "phrase": "hairbrush",
+      "glossZh": "发刷",
+      "example": "I'd like a hairbrush."
+    },
+    {
+      "id": "bank-bedroom-mirror-b",
+      "phrase": "handheld mirror",
+      "glossZh": "手镜",
+      "example": "I'd like a handheld mirror."
+    },
+    {
+      "id": "bank-bedroom-perfume",
+      "phrase": "perfume",
+      "glossZh": "香水",
+      "example": "I'd like a perfume."
+    },
+    {
+      "id": "bank-bedroom-deodorant-b",
+      "phrase": "deodorant",
+      "glossZh": "止汗剂",
+      "example": "I'd like a deodorant."
+    },
+    {
+      "id": "bank-bedroom-nail-file",
+      "phrase": "nail file",
+      "glossZh": "指甲锉",
+      "example": "I'd like a nail file."
+    },
+    {
+      "id": "bank-bedroom-sewing-kit",
+      "phrase": "sewing kit",
+      "glossZh": "针线包",
+      "example": "I'd like a sewing kit."
+    },
+    {
+      "id": "bank-bedroom-flashlight",
+      "phrase": "flashlight",
+      "glossZh": "手电筒",
+      "example": "I'd like a flashlight."
+    },
+    {
+      "id": "bank-bedroom-power-bank",
+      "phrase": "power bank",
+      "glossZh": "充电宝",
+      "example": "I'd like a power bank."
+    },
+    {
+      "id": "bank-bedroom-extension-b",
+      "phrase": "bedside power strip",
+      "glossZh": "床头插排",
+      "example": "I'd like a bedside power strip."
+    },
+    {
+      "id": "bank-bedroom-book-b",
+      "phrase": "bedtime book",
+      "glossZh": "睡前读物",
+      "example": "I'd like a bedtime book."
+    },
+    {
+      "id": "bank-bedroom-kindle",
+      "phrase": "e-reader",
+      "glossZh": "电子书阅读器",
+      "example": "I'd like an e-reader."
+    },
+    {
+      "id": "bank-bedroom-white-noise",
+      "phrase": "white noise machine",
+      "glossZh": "白噪音机",
+      "example": "I'd like a white noise machine."
+    },
+    {
+      "id": "bank-bedroom-hot-water-bottle",
+      "phrase": "hot water bottle",
+      "glossZh": "热水袋",
+      "example": "I'd like a hot water bottle."
+    },
+    {
+      "id": "bank-bedroom-teddy",
+      "phrase": "teddy bear",
+      "glossZh": "泰迪熊",
+      "example": "I'd like a teddy bear."
+    },
+    {
+      "id": "bank-bedroom-blanket-b",
+      "phrase": "throw blanket",
+      "glossZh": "盖毯",
+      "example": "I'd like a throw blanket."
+    },
+    {
+      "id": "bank-bedroom-mattress-topper",
+      "phrase": "mattress topper",
+      "glossZh": "床垫保护垫",
+      "example": "I'd like a mattress topper."
+    },
+    {
+      "id": "bank-bedroom-bed-sheet",
+      "phrase": "bed sheet",
+      "glossZh": "床单",
+      "example": "I'd like a bed sheet."
+    },
+    {
+      "id": "bank-bedroom-pillowcase",
+      "phrase": "pillowcase",
+      "glossZh": "枕套",
+      "example": "I'd like a pillowcase."
+    },
+    {
+      "id": "bank-bedroom-duvet-cover",
+      "phrase": "duvet cover",
+      "glossZh": "被套",
+      "example": "I'd like a duvet cover."
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "time-words",
+  "titleZh": "时间",
+  "sectionId": "basics",
+  "items": [
+    {
+      "id": "bank-time-words-second",
+      "phrase": "second",
+      "glossZh": "秒",
+      "example": "I'd like a second."
+    },
+    {
+      "id": "bank-time-words-minute",
+      "phrase": "minute",
+      "glossZh": "分钟",
+      "example": "I'd like a minute."
+    },
+    {
+      "id": "bank-time-words-hour",
+      "phrase": "hour",
+      "glossZh": "小时",
+      "example": "I'd like a hour."
+    },
+    {
+      "id": "bank-time-words-day",
+      "phrase": "day",
+      "glossZh": "天",
+      "example": "I'd like a day."
+    },
+    {
+      "id": "bank-time-words-week",
+      "phrase": "week",
+      "glossZh": "周",
+      "example": "I'd like a week."
+    },
+    {
+      "id": "bank-time-words-month",
+      "phrase": "month",
+      "glossZh": "月",
+      "example": "I'd like a month."
+    },
+    {
+      "id": "bank-time-words-year",
+      "phrase": "year",
+      "glossZh": "年",
+      "example": "I'd like a year."
+    },
+    {
+      "id": "bank-time-words-decade",
+      "phrase": "decade",
+      "glossZh": "十年",
+      "example": "I'd like a decade."
+    },
+    {
+      "id": "bank-time-words-century",
+      "phrase": "century",
+      "glossZh": "世纪",
+      "example": "I'd like a century."
+    },
+    {
+      "id": "bank-time-words-morning",
+      "phrase": "morning",
+      "glossZh": "早上",
+      "example": "I'd like a morning."
+    },
+    {
+      "id": "bank-time-words-noon",
+      "phrase": "noon",
+      "glossZh": "中午",
+      "example": "I'd like a noon."
+    },
+    {
+      "id": "bank-time-words-afternoon",
+      "phrase": "afternoon",
+      "glossZh": "下午",
+      "example": "I'd like an afternoon."
+    },
+    {
+      "id": "bank-time-words-evening",
+      "phrase": "evening",
+      "glossZh": "傍晚",
+      "example": "I'd like an evening."
+    },
+    {
+      "id": "bank-time-words-night",
+      "phrase": "night",
+      "glossZh": "晚上",
+      "example": "I'd like a night."
+    },
+    {
+      "id": "bank-time-words-midnight",
+      "phrase": "midnight",
+      "glossZh": "午夜",
+      "example": "I'd like a midnight."
+    },
+    {
+      "id": "bank-time-words-dawn",
+      "phrase": "dawn",
+      "glossZh": "黎明",
+      "example": "I'd like a dawn."
+    },
+    {
+      "id": "bank-time-words-dusk",
+      "phrase": "dusk",
+      "glossZh": "黄昏",
+      "example": "I'd like a dusk."
+    },
+    {
+      "id": "bank-time-words-today",
+      "phrase": "today",
+      "glossZh": "今天",
+      "example": "I'd like a today."
+    },
+    {
+      "id": "bank-time-words-tomorrow",
+      "phrase": "tomorrow",
+      "glossZh": "明天",
+      "example": "I'd like a tomorrow."
+    },
+    {
+      "id": "bank-time-words-yesterday",
+      "phrase": "yesterday",
+      "glossZh": "昨天",
+      "example": "I'd like a yesterday."
+    },
+    {
+      "id": "bank-time-words-tonight",
+      "phrase": "tonight",
+      "glossZh": "今晚",
+      "example": "I'd like a tonight."
+    },
+    {
+      "id": "bank-time-words-weekend",
+      "phrase": "weekend",
+      "glossZh": "周末",
+      "example": "I'd like a weekend."
+    },
+    {
+      "id": "bank-time-words-weekday",
+      "phrase": "weekday",
+      "glossZh": "工作日",
+      "example": "I'd like a weekday."
+    },
+    {
+      "id": "bank-time-words-Monday",
+      "phrase": "Monday",
+      "glossZh": "星期一",
+      "example": "I'd like a Monday."
+    },
+    {
+      "id": "bank-time-words-Tuesday",
+      "phrase": "Tuesday",
+      "glossZh": "星期二",
+      "example": "I'd like a Tuesday."
+    },
+    {
+      "id": "bank-time-words-Wednesday",
+      "phrase": "Wednesday",
+      "glossZh": "星期三",
+      "example": "I'd like a Wednesday."
+    },
+    {
+      "id": "bank-time-words-Thursday",
+      "phrase": "Thursday",
+      "glossZh": "星期四",
+      "example": "I'd like a Thursday."
+    },
+    {
+      "id": "bank-time-words-Friday",
+      "phrase": "Friday",
+      "glossZh": "星期五",
+      "example": "I'd like a Friday."
+    },
+    {
+      "id": "bank-time-words-Saturday",
+      "phrase": "Saturday",
+      "glossZh": "星期六",
+      "example": "I'd like a Saturday."
+    },
+    {
+      "id": "bank-time-words-Sunday",
+      "phrase": "Sunday",
+      "glossZh": "星期日",
+      "example": "I'd like a Sunday."
+    },
+    {
+      "id": "bank-time-words-January",
+      "phrase": "January",
+      "glossZh": "一月",
+      "example": "I'd like a January."
+    },
+    {
+      "id": "bank-time-words-spring",
+      "phrase": "spring",
+      "glossZh": "春天",
+      "example": "I'd like a spring."
+    },
+    {
+      "id": "bank-time-words-summer",
+      "phrase": "summer",
+      "glossZh": "夏天",
+      "example": "I'd like a summer."
+    },
+    {
+      "id": "bank-time-words-autumn",
+      "phrase": "autumn / fall",
+      "glossZh": "秋天",
+      "example": "I'd like an autumn / fall."
+    },
+    {
+      "id": "bank-time-words-winter",
+      "phrase": "winter",
+      "glossZh": "冬天",
+      "example": "I'd like a winter."
+    },
+    {
+      "id": "bank-time-words-now",
+      "phrase": "now",
+      "glossZh": "现在",
+      "example": "I'd like a now."
+    },
+    {
+      "id": "bank-time-words-later",
+      "phrase": "later",
+      "glossZh": "稍后",
+      "example": "I'd like a later."
+    },
+    {
+      "id": "bank-time-words-soon",
+      "phrase": "soon",
+      "glossZh": "很快",
+      "example": "I'd like a soon."
+    },
+    {
+      "id": "bank-time-words-early",
+      "phrase": "early",
+      "glossZh": "早",
+      "example": "I'd like an early."
+    },
+    {
+      "id": "bank-time-words-late",
+      "phrase": "late",
+      "glossZh": "晚",
+      "example": "I'd like a late."
+    },
+    {
+      "id": "bank-time-words-on-time",
+      "phrase": "on time",
+      "glossZh": "准时",
+      "example": "I'd like an on time."
+    },
+    {
+      "id": "bank-time-words-schedule",
+      "phrase": "schedule",
+      "glossZh": "日程",
+      "example": "I'd like a schedule."
+    },
+    {
+      "id": "bank-time-words-deadline",
+      "phrase": "deadline",
+      "glossZh": "截止日期",
+      "example": "I'd like a deadline."
+    },
+    {
+      "id": "bank-time-words-appointment",
+      "phrase": "appointment",
+      "glossZh": "预约",
+      "example": "I'd like an appointment."
+    },
+    {
+      "id": "bank-time-words-timezone",
+      "phrase": "timezone",
+      "glossZh": "时区",
+      "example": "I'd like a timezone."
+    }
+  ]
+}

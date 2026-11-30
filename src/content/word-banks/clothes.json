@@ -1,0 +1,307 @@
+{
+  "id": "clothes",
+  "titleZh": "衣物",
+  "sectionId": "wear",
+  "items": [
+    {
+      "id": "bank-clothes-t-shirt",
+      "phrase": "T-shirt",
+      "glossZh": "T恤",
+      "example": "I'd like a T-shirt."
+    },
+    {
+      "id": "bank-clothes-shirt",
+      "phrase": "shirt",
+      "glossZh": "衬衫",
+      "example": "I'd like a shirt."
+    },
+    {
+      "id": "bank-clothes-blouse",
+      "phrase": "blouse",
+      "glossZh": "女式衬衫",
+      "example": "I'd like a blouse."
+    },
+    {
+      "id": "bank-clothes-polo",
+      "phrase": "polo shirt",
+      "glossZh": " Polo衫",
+      "example": "I'd like a polo shirt."
+    },
+    {
+      "id": "bank-clothes-sweater",
+      "phrase": "sweater",
+      "glossZh": "毛衣",
+      "example": "I'd like a sweater."
+    },
+    {
+      "id": "bank-clothes-hoodie",
+      "phrase": "hoodie",
+      "glossZh": "连帽衫",
+      "example": "I'd like a hoodie."
+    },
+    {
+      "id": "bank-clothes-cardigan",
+      "phrase": "cardigan",
+      "glossZh": "开衫",
+      "example": "I'd like a cardigan."
+    },
+    {
+      "id": "bank-clothes-jacket",
+      "phrase": "jacket",
+      "glossZh": "夹克",
+      "example": "I'd like a jacket."
+    },
+    {
+      "id": "bank-clothes-coat",
+      "phrase": "coat",
+      "glossZh": "大衣",
+      "example": "I'd like a coat."
+    },
+    {
+      "id": "bank-clothes-trench",
+      "phrase": "trench coat",
+      "glossZh": "风衣",
+      "example": "I'd like a trench coat."
+    },
+    {
+      "id": "bank-clothes-down-jacket",
+      "phrase": "down jacket",
+      "glossZh": "羽绒服",
+      "example": "I'd like a down jacket."
+    },
+    {
+      "id": "bank-clothes-raincoat",
+      "phrase": "raincoat",
+      "glossZh": "雨衣",
+      "example": "I'd like a raincoat."
+    },
+    {
+      "id": "bank-clothes-vest",
+      "phrase": "vest",
+      "glossZh": "马甲",
+      "example": "I'd like a vest."
+    },
+    {
+      "id": "bank-clothes-suit",
+      "phrase": "suit",
+      "glossZh": "西装",
+      "example": "I'd like a suit."
+    },
+    {
+      "id": "bank-clothes-blazer",
+      "phrase": "blazer",
+      "glossZh": "西装外套",
+      "example": "I'd like a blazer."
+    },
+    {
+      "id": "bank-clothes-jeans",
+      "phrase": "jeans",
+      "glossZh": "牛仔裤",
+      "example": "I'd like a jeans."
+    },
+    {
+      "id": "bank-clothes-trousers",
+      "phrase": "trousers / pants",
+      "glossZh": "长裤",
+      "example": "I'd like a trousers / pants."
+    },
+    {
+      "id": "bank-clothes-shorts",
+      "phrase": "shorts",
+      "glossZh": "短裤",
+      "example": "I'd like a shorts."
+    },
+    {
+      "id": "bank-clothes-skirt",
+      "phrase": "skirt",
+      "glossZh": "裙子",
+      "example": "I'd like a skirt."
+    },
+    {
+      "id": "bank-clothes-dress",
+      "phrase": "dress",
+      "glossZh": "连衣裙",
+      "example": "I'd like a dress."
+    },
+    {
+      "id": "bank-clothes-leggings",
+      "phrase": "leggings",
+      "glossZh": "打底裤",
+      "example": "I'd like a leggings."
+    },
+    {
+      "id": "bank-clothes-joggers",
+      "phrase": "joggers",
+      "glossZh": "运动裤",
+      "example": "I'd like a joggers."
+    },
+    {
+      "id": "bank-clothes-underwear",
+      "phrase": "underwear",
+      "glossZh": "内衣",
+      "example": "I'd like an underwear."
+    },
+    {
+      "id": "bank-clothes-bra",
+      "phrase": "bra",
+      "glossZh": "文胸",
+      "example": "I'd like a bra."
+    },
+    {
+      "id": "bank-clothes-socks",
+      "phrase": "socks",
+      "glossZh": "袜子",
+      "example": "I'd like a socks."
+    },
+    {
+      "id": "bank-clothes-stockings",
+      "phrase": "stockings",
+      "glossZh": "长筒袜",
+      "example": "I'd like a stockings."
+    },
+    {
+      "id": "bank-clothes-tights",
+      "phrase": "tights",
+      "glossZh": "连裤袜",
+      "example": "I'd like a tights."
+    },
+    {
+      "id": "bank-clothes-pajamas-c",
+      "phrase": "pajamas",
+      "glossZh": "睡衣",
+      "example": "I'd like a pajamas."
+    },
+    {
+      "id": "bank-clothes-swimsuit",
+      "phrase": "swimsuit",
+      "glossZh": "泳衣",
+      "example": "I'd like a swimsuit."
+    },
+    {
+      "id": "bank-clothes-bikini",
+      "phrase": "bikini",
+      "glossZh": "比基尼",
+      "example": "I'd like a bikini."
+    },
+    {
+      "id": "bank-clothes-uniform",
+      "phrase": "uniform",
+      "glossZh": "制服",
+      "example": "I'd like an uniform."
+    },
+    {
+      "id": "bank-clothes-apron-c",
+      "phrase": "apron",
+      "glossZh": "围裙",
+      "example": "I'd like an apron."
+    },
+    {
+      "id": "bank-clothes-scarf-c",
+      "phrase": "scarf",
+      "glossZh": "围巾",
+      "example": "I'd like a scarf."
+    },
+    {
+      "id": "bank-clothes-gloves-c",
+      "phrase": "gloves",
+      "glossZh": "手套",
+      "example": "I'd like a gloves."
+    },
+    {
+      "id": "bank-clothes-belt",
+      "phrase": "belt",
+      "glossZh": "腰带",
+      "example": "I'd like a belt."
+    },
+    {
+      "id": "bank-clothes-tie",
+      "phrase": "tie",
+      "glossZh": "领带",
+      "example": "I'd like a tie."
+    },
+    {
+      "id": "bank-clothes-bow-tie",
+      "phrase": "bow tie",
+      "glossZh": "领结",
+      "example": "I'd like a bow tie."
+    },
+    {
+      "id": "bank-clothes-overalls",
+      "phrase": "overalls",
+      "glossZh": "背带裤",
+      "example": "I'd like an overalls."
+    },
+    {
+      "id": "bank-clothes-romper",
+      "phrase": "romper",
+      "glossZh": "连体衣",
+      "example": "I'd like a romper."
+    },
+    {
+      "id": "bank-clothes-tank-top",
+      "phrase": "tank top",
+      "glossZh": "背心",
+      "example": "I'd like a tank top."
+    },
+    {
+      "id": "bank-clothes-crop-top",
+      "phrase": "crop top",
+      "glossZh": "短上衣",
+      "example": "I'd like a crop top."
+    },
+    {
+      "id": "bank-clothes-denim-jacket",
+      "phrase": "denim jacket",
+      "glossZh": "牛仔外套",
+      "example": "I'd like a denim jacket."
+    },
+    {
+      "id": "bank-clothes-leather-jacket",
+      "phrase": "leather jacket",
+      "glossZh": "皮夹克",
+      "example": "I'd like a leather jacket."
+    },
+    {
+      "id": "bank-clothes-windbreaker",
+      "phrase": "windbreaker",
+      "glossZh": "防风外套",
+      "example": "I'd like a windbreaker."
+    },
+    {
+      "id": "bank-clothes-fleece",
+      "phrase": "fleece",
+      "glossZh": "抓绒衣",
+      "example": "I'd like a fleece."
+    },
+    {
+      "id": "bank-clothes-thermal",
+      "phrase": "thermal underwear",
+      "glossZh": "保暖内衣",
+      "example": "I'd like a thermal underwear."
+    },
+    {
+      "id": "bank-clothes-sportswear",
+      "phrase": "sportswear",
+      "glossZh": "运动服",
+      "example": "I'd like a sportswear."
+    },
+    {
+      "id": "bank-clothes-jersey",
+      "phrase": "jersey",
+      "glossZh": "球衣",
+      "example": "I'd like a jersey."
+    },
+    {
+      "id": "bank-clothes-gown",
+      "phrase": "evening gown",
+      "glossZh": "礼服",
+      "example": "I'd like an evening gown."
+    },
+    {
+      "id": "bank-clothes-cheongsam",
+      "phrase": "cheongsam / qipao",
+      "glossZh": "旗袍",
+      "example": "I'd like a cheongsam / qipao."
+    }
+  ]
+}
