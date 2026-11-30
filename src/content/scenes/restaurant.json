@@ -1,0 +1,177 @@
+{
+  "id": "restaurant",
+  "titleZh": "餐厅点餐",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "restaurant-table-for-two",
+      "phrase": "a table for two",
+      "glossZh": "两人桌",
+      "example": "A table for two, please."
+    },
+    {
+      "id": "restaurant-menu",
+      "phrase": "menu",
+      "glossZh": "菜单",
+      "example": "Could I see the menu?"
+    },
+    {
+      "id": "restaurant-recommend",
+      "phrase": "What do you recommend?",
+      "glossZh": "你推荐什么？",
+      "example": "What do you recommend today?"
+    },
+    {
+      "id": "restaurant-ill-have",
+      "phrase": "I'll have...",
+      "glossZh": "我要……",
+      "example": "I'll have the grilled salmon."
+    },
+    {
+      "id": "restaurant-rare-medium",
+      "phrase": "medium rare",
+      "glossZh": "三分熟 / 五分偏生",
+      "example": "I'd like the steak medium rare."
+    },
+    {
+      "id": "restaurant-allergic",
+      "phrase": "I'm allergic to...",
+      "glossZh": "我对……过敏",
+      "example": "I'm allergic to peanuts."
+    },
+    {
+      "id": "restaurant-water",
+      "phrase": "a glass of water",
+      "glossZh": "一杯水",
+      "example": "Could I get a glass of water?"
+    },
+    {
+      "id": "restaurant-bill",
+      "phrase": "the bill / the check",
+      "glossZh": "账单",
+      "example": "Could we have the bill, please?"
+    },
+    {
+      "id": "restaurant-split",
+      "phrase": "split the bill",
+      "glossZh": "分开付 / AA",
+      "example": "Can we split the bill?"
+    },
+    {
+      "id": "restaurant-takeaway",
+      "phrase": "takeaway / to go",
+      "glossZh": "外带",
+      "example": "Can I get this to go?"
+    },
+    {
+      "id": "restaurant-reservation",
+      "phrase": "reservation",
+      "glossZh": "预订",
+      "example": "I have a reservation under Lee."
+    },
+    {
+      "id": "restaurant-spicy",
+      "phrase": "Not too spicy, please.",
+      "glossZh": "请不要太辣",
+      "example": "Not too spicy, please."
+    },
+    {
+      "id": "restaurant-how-long",
+      "phrase": "How long is the wait?",
+      "glossZh": "大概要等多久？",
+      "example": "How long is the wait for a table?"
+    },
+    {
+      "id": "restaurant-delicious",
+      "phrase": "That was delicious.",
+      "glossZh": "很好吃",
+      "example": "That was delicious, thank you."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Host",
+      "text": "Good evening. How many people?",
+      "glossZh": "晚上好。几位？"
+    },
+    {
+      "speaker": "You",
+      "text": "A table for two, please.",
+      "glossZh": "两人桌，谢谢。"
+    },
+    {
+      "speaker": "Host",
+      "text": "Right this way. Here's the menu.",
+      "glossZh": "这边请。这是菜单。"
+    },
+    {
+      "speaker": "Waiter",
+      "text": "Are you ready to order?",
+      "glossZh": "可以点餐了吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "What do you recommend today?",
+      "glossZh": "今天有什么推荐？"
+    },
+    {
+      "speaker": "Waiter",
+      "text": "The grilled salmon is very popular.",
+      "glossZh": "烤三文鱼很受欢迎。"
+    },
+    {
+      "speaker": "You",
+      "text": "I'll have the salmon, and a glass of water.",
+      "glossZh": "我要三文鱼，再来一杯水。"
+    },
+    {
+      "speaker": "Waiter",
+      "text": "Anything else?",
+      "glossZh": "还需要别的吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "No, that's all. Could we have the bill later?",
+      "glossZh": "不用了。稍后可以结账吗？"
+    },
+    {
+      "speaker": "Waiter",
+      "text": "Of course. Enjoy your meal.",
+      "glossZh": "当然。请慢用。"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a friendly restaurant waiter in an English-speaking country. Stay in character. Keep turns short (1-2 sentences). Prefer common restaurant vocabulary. If the learner struggles, offer a gentle choice question. Do not switch the scene away from ordering food and paying.",
+    "successChecklist": [
+      "Greet and ask for a table",
+      "Order at least one dish and one drink",
+      "Ask for the bill"
+    ],
+    "hintPhrases": [
+      "A table for two, please.",
+      "What do you recommend?",
+      "I'll have the grilled salmon.",
+      "Could we have the bill, please?"
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "lc1",
+      "promptZh": "客人要了几人桌？",
+      "options": ["一人", "两人", "四人"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lc2",
+      "promptZh": "服务员推荐了什么？",
+      "options": ["牛排", "烤三文鱼", "意面"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lc3",
+      "promptZh": "客人还点了什么喝的？",
+      "options": ["咖啡", "果汁", "水"],
+      "answerIndex": 2
+    }
+  ]
+}

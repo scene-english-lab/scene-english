@@ -1,0 +1,84 @@
+export type Wave = "A" | "B" | "C";
+
+export type VocabItem = {
+  id: string;
+  phrase: string;
+  glossZh: string;
+  example: string;
+};
+
+export type DialogueTurn = {
+  speaker: string;
+  text: string;
+  glossZh: string;
+};
+
+export type ListeningCheck = {
+  id: string;
+  promptZh: string;
+  options: string[];
+  answerIndex: number;
+};
+
+export type RoleplayConfig = {
+  systemPrompt: string;
+  successChecklist: string[];
+  hintPhrases: string[];
+};
+
+export type ScenePack = {
+  id: string;
+  titleZh: string;
+  wave: Wave;
+  vocab: VocabItem[];
+  dialogue: DialogueTurn[];
+  roleplay: RoleplayConfig;
+  listeningChecks: ListeningCheck[];
+};
+
+export type SceneMeta = {
+  id: string;
+  titleZh: string;
+  wave: Wave;
+  playable: boolean;
+};
+
+export type SrsRating = "again" | "hard" | "good" | "easy";
+
+export type SrsCard = {
+  id: string;
+  sceneId: string;
+  phrase: string;
+  glossZh: string;
+  dueAt: number;
+  intervalDays: number;
+  ease: number;
+  reps: number;
+};
+
+export type SceneProgress = {
+  listeningPassL1: boolean;
+  listeningPassL2: boolean;
+  roleplayDone: boolean;
+};
+
+export type Progress = {
+  version: 1;
+  streakDays: number;
+  lastStudyDate: string | null;
+  scenes: Record<string, SceneProgress>;
+  cards: Record<string, SrsCard>;
+};
+
+export type StageKind =
+  | "srs"
+  | "newVocab"
+  | "listen"
+  | "shadow"
+  | "roleplay"
+  | "summary";
+
+export type SessionStage = {
+  kind: StageKind;
+  titleZh: string;
+};
