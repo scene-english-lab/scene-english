@@ -1,0 +1,367 @@
+{
+  "id": "evening-home",
+  "titleZh": "下班回家",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "eh-wrap-work",
+      "phrase": "I'm wrapping up for the day",
+      "glossZh": "我今天收工了",
+      "example": "I'm wrapping up for the day."
+    },
+    {
+      "id": "eh-heading-out",
+      "phrase": "I'm heading out",
+      "glossZh": "我要走了",
+      "example": "I'm heading out — see you tomorrow."
+    },
+    {
+      "id": "eh-overtime",
+      "phrase": "I might work late",
+      "glossZh": "我可能加班",
+      "example": "I might work late tonight."
+    },
+    {
+      "id": "eh-leave-on-time",
+      "phrase": "leaving on time today",
+      "glossZh": "今天准时走",
+      "example": "I'm leaving on time today."
+    },
+    {
+      "id": "eh-train-home",
+      "phrase": "catch the train home",
+      "glossZh": "赶回家的火车/地铁",
+      "example": "I need to catch the train home."
+    },
+    {
+      "id": "eh-traffic-e",
+      "phrase": "traffic is heavy",
+      "glossZh": "车流量很大",
+      "example": "Traffic is heavy this evening."
+    },
+    {
+      "id": "eh-almost-home",
+      "phrase": "I'm almost home",
+      "glossZh": "快到家了",
+      "example": "I'm almost home."
+    },
+    {
+      "id": "eh-keys-e",
+      "phrase": "I can't find my keys",
+      "glossZh": "找不到钥匙",
+      "example": "I can't find my keys."
+    },
+    {
+      "id": "eh-door",
+      "phrase": "unlock the door",
+      "glossZh": "开门",
+      "example": "Let me unlock the door."
+    },
+    {
+      "id": "eh-home",
+      "phrase": "I'm home",
+      "glossZh": "我到家了",
+      "example": "I'm home!"
+    },
+    {
+      "id": "eh-exhausted",
+      "phrase": "I'm exhausted",
+      "glossZh": "我累坏了",
+      "example": "I'm exhausted."
+    },
+    {
+      "id": "eh-dinner",
+      "phrase": "What's for dinner?",
+      "glossZh": "晚饭吃什么？",
+      "example": "What's for dinner?"
+    },
+    {
+      "id": "eh-takeout",
+      "phrase": "order takeout",
+      "glossZh": "点外卖",
+      "example": "Should we order takeout?"
+    },
+    {
+      "id": "eh-cook",
+      "phrase": "I'll cook tonight",
+      "glossZh": "今晚我做",
+      "example": "I'll cook tonight."
+    },
+    {
+      "id": "eh-groceries",
+      "phrase": "We need groceries",
+      "glossZh": "得买菜了",
+      "example": "We need groceries."
+    },
+    {
+      "id": "eh-chores",
+      "phrase": "chores",
+      "glossZh": "家务",
+      "example": "I still have a few chores."
+    },
+    {
+      "id": "eh-laundry",
+      "phrase": "do laundry",
+      "glossZh": "洗衣服",
+      "example": "I need to do laundry."
+    },
+    {
+      "id": "eh-dishes",
+      "phrase": "do the dishes",
+      "glossZh": "洗碗",
+      "example": "I'll do the dishes."
+    },
+    {
+      "id": "eh-relax",
+      "phrase": "I just want to relax",
+      "glossZh": "我只想放松",
+      "example": "I just want to relax on the couch."
+    },
+    {
+      "id": "eh-shower-e",
+      "phrase": "take a shower",
+      "glossZh": "洗个澡",
+      "example": "I'm going to take a shower first."
+    },
+    {
+      "id": "eh-change",
+      "phrase": "change into comfortable clothes",
+      "glossZh": "换成舒适衣服",
+      "example": "Let me change into comfortable clothes."
+    },
+    {
+      "id": "eh-plans-e",
+      "phrase": "Any plans tonight?",
+      "glossZh": "今晚有安排吗？",
+      "example": "Any plans tonight?"
+    },
+    {
+      "id": "eh-early-night",
+      "phrase": "an early night",
+      "glossZh": "早睡",
+      "example": "I need an early night."
+    },
+    {
+      "id": "eh-tomorrow",
+      "phrase": "I have an early start tomorrow",
+      "glossZh": "明天要早起",
+      "example": "I have an early start tomorrow."
+    },
+    {
+      "id": "eh-set-alarm",
+      "phrase": "set my alarm",
+      "glossZh": "设闹钟",
+      "example": "Don't forget to set your alarm."
+    },
+    {
+      "id": "eh-message-home",
+      "phrase": "I'll text you when I'm on the train",
+      "glossZh": "上火车/地铁后给你发消息",
+      "example": "I'll text you when I'm on the train."
+    },
+    {
+      "id": "eh-pick-up",
+      "phrase": "Can you pick me up?",
+      "glossZh": "能来接我吗？",
+      "example": "Can you pick me up at the station?"
+    },
+    {
+      "id": "eh-how-day",
+      "phrase": "How was your day?",
+      "glossZh": "你今天怎样？",
+      "example": "How was your day?"
+    },
+    {
+      "id": "eh-fine",
+      "phrase": "It was fine — busy but fine",
+      "glossZh": "还行——忙但还行",
+      "example": "It was fine — busy but fine."
+    },
+    {
+      "id": "eh-goodnight",
+      "phrase": "Good night",
+      "glossZh": "晚安",
+      "example": "Good night — sleep well."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Colleague",
+      "text": "Still here? I'm heading out.",
+      "glossZh": "还在呀？我要走了。"
+    },
+    {
+      "speaker": "You",
+      "text": "I'm wrapping up for the day too. Leaving on time today.",
+      "glossZh": "我也收工了。今天准时走。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Nice. Traffic is heavy — catch the train?",
+      "glossZh": "不错。路上车多——赶地铁吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Yes. I need to catch the train home. See you tomorrow!",
+      "glossZh": "对。得赶回家的地铁。明天见！"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Are you on the way?",
+      "glossZh": "你在路上了吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Just got on. I'll text you when I'm closer. Traffic above ground looks bad.",
+      "glossZh": "刚上车。快到了给你发消息。地面上看起来堵。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Want me to pick you up at the station?",
+      "glossZh": "要我去车站接你吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "No need — I'm almost home. What's for dinner?",
+      "glossZh": "不用——我快到家了。晚饭吃什么？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "We could cook, or order takeout. We need groceries either way.",
+      "glossZh": "可以做，也可以点外卖。反正也缺菜了。"
+    },
+    {
+      "speaker": "You",
+      "text": "Let's order takeout tonight. I'm exhausted.",
+      "glossZh": "今晚点外卖吧。我累坏了。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Deal. How was your day?",
+      "glossZh": "好。你今天怎样？"
+    },
+    {
+      "speaker": "You",
+      "text": "It was fine — busy but fine. Lots of meetings.",
+      "glossZh": "还行——忙但还行。会很多。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Any plans tonight besides dinner?",
+      "glossZh": "晚饭之外今晚有安排吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "I just want to relax. Maybe do laundry later.",
+      "glossZh": "我只想放松。晚点可能洗个衣服。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "I'll do the dishes if you handle laundry.",
+      "glossZh": "你洗衣的话我洗碗。"
+    },
+    {
+      "speaker": "You",
+      "text": "Perfect. I'm going to take a shower and change into comfortable clothes first.",
+      "glossZh": "完美。我先洗澡，换成舒服衣服。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Takeout ETA 25 minutes. Don't fall asleep on the couch.",
+      "glossZh": "外卖大约 25 分钟。别在沙发上睡着。"
+    },
+    {
+      "speaker": "You",
+      "text": "I have an early start tomorrow — I need an early night.",
+      "glossZh": "我明天要早起——得早点睡。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Then set your alarm now, before you forget.",
+      "glossZh": "那就现在设闹钟，免得忘。"
+    },
+    {
+      "speaker": "You",
+      "text": "Done — 6:45. I'm home, by the way… finally unlocked the door.",
+      "glossZh": "设好了——6:45。对了，我到家了……终于打开门。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Welcome home. Good night early is fine by me.",
+      "glossZh": "欢迎回家。早睡我没意见。"
+    },
+    {
+      "speaker": "You",
+      "text": "Good night — sleep well. Thanks for ordering.",
+      "glossZh": "晚安——睡好。谢谢点外卖。"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a colleague at leave-time or a partner/roommate at home in the evening: commute home, dinner, chores, resting, setting alarm. Keep turns warm and short. Stay in an after-work / evening-home scene.",
+    "successChecklist": [
+      "Leave work / talk about the commute home",
+      "Discuss dinner or being tired",
+      "Mention chores, rest, or tomorrow's alarm"
+    ],
+    "hintPhrases": [
+      "I'm wrapping up for the day.",
+      "I'm heading out — see you tomorrow.",
+      "I'm almost home. What's for dinner?",
+      "Should we order takeout?",
+      "I'm exhausted.",
+      "I need an early night."
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "eh-lc1",
+      "promptZh": "学习者今天怎么走？",
+      "options": [
+        "加班很晚",
+        "准时走赶地铁",
+        "开车去机场"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eh-lc2",
+      "promptZh": "晚饭决定？",
+      "options": [
+        "自己做大餐",
+        "点外卖",
+        "不吃"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eh-lc3",
+      "promptZh": "家务怎么分工？",
+      "options": [
+        "都不做",
+        "对方洗碗、学习者洗衣",
+        "只扫地"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eh-lc4",
+      "promptZh": "为什么早睡？",
+      "options": [
+        "追剧",
+        "明天早起",
+        "客人来访"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "eh-lc5",
+      "promptZh": "闹钟定在？",
+      "options": [
+        "5:00",
+        "6:45",
+        "9:00"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}
