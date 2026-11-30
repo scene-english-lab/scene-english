@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { listScenes } from "@/lib/content";
+import { listSceneGroups, listScenes, recommendSceneId } from "@/lib/content";
 import { getSceneProgress, loadProgress } from "@/lib/progress";
 import type { Progress } from "@/lib/types";
 
 export function HomeClient() {
   const [progress, setProgress] = useState<Progress | null>(null);
+  const groups = listSceneGroups();
   const scenes = listScenes();
 
   useEffect(() => {
@@ -15,6 +16,10 @@ export function HomeClient() {
   }, []);
 
   const streak = progress?.streakDays ?? 0;
+  const recommendedId = progress
+    ? recommendSceneId(progress)
+    : (scenes[0]?.id ?? "restaurant");
+  const recommended = scenes.find((s) => s.id === recommendedId) ?? scenes[0];
 
   return (
     <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col px-4 py-10">
@@ -26,7 +31,7 @@ export function HomeClient() {
           按场景练口语
         </h1>
         <p className="mt-3 max-w-md text-[var(--muted)]">
-          每天约 1 小时：学词 → 听 → 跟读 → 情景对话。先打听力底盘，再练开会与出行。
+          每天约 1 小时：学词 → 听 → 跟读 → 情景对话。从起床到下班，按一天场景推进。
         </p>
       </header>
 
@@ -34,57 +39,68 @@ export function HomeClient() {
         <div className="flex items-end justify-between gap-4">
           <div>
             <p className="text-sm text-[var(--muted)]">今日推荐</p>
-            <h2 className="font-display text-2xl">餐厅点餐</h2>
+            <h2 className="font-display text-2xl">
+              {recommended?.titleZh ?? "开始练习"}
+            </h2>
           </div>
           <p className="text-sm text-[var(--muted)]">连续学习 {streak} 天</p>
         </div>
-        <Link href="/session/restaurant" className="btn-primary mt-5 inline-flex">
-          开始今日练习
-        </Link>
+        {recommended && (
+          <Link
+            href={`/session/${recommended.id}`}
+            className="btn-primary mt-5 inline-flex"
+          >
+            开始今日练习
+          </Link>
+        )}
       </section>
 
-      <section>
-        <h3 className="mb-3 font-display text-xl">Wave A · 生存场景</h3>
-        <ul className="space-y-2">
-          {scenes.map((scene) => {
-            const sp = progress
-              ? getSceneProgress(progress, scene.id)
-              : null;
-            const ticks = sp
-              ? [
-                  sp.listeningPassL1 ? "听" : null,
-                  sp.roleplayDone ? "说" : null,
-                ]
-                  .filter(Boolean)
-                  .join(" · ")
-              : "";
+      {groups.map((group) =>
+        group.scenes.length === 0 ? null : (
+          <section key={group.groupId} className="mb-8">
+            <h3 className="mb-3 font-display text-xl">{group.groupTitleZh}</h3>
+            <ul className="space-y-2">
+              {group.scenes.map((scene) => {
+                const sp = progress
+                  ? getSceneProgress(progress, scene.id)
+                  : null;
+                const ticks = sp
+                  ? [
+                      sp.listeningPassL1 ? "听" : null,
+                      sp.roleplayDone ? "说" : null,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")
+                  : "";
 
-            return (
-              <li
-                key={scene.id}
-                className="flex items-center justify-between rounded-2xl border border-[var(--line)] px-4 py-3"
-              >
-                <div>
-                  <div className="font-medium">{scene.titleZh}</div>
-                  <div className="text-sm text-[var(--muted)]">
-                    {scene.playable ? ticks || "未开始" : "即将推出"}
-                  </div>
-                </div>
-                {scene.playable ? (
-                  <Link
-                    href={`/session/${scene.id}`}
-                    className="text-sm font-medium text-[var(--accent)]"
+                return (
+                  <li
+                    key={scene.id}
+                    className="flex items-center justify-between rounded-2xl border border-[var(--line)] px-4 py-3"
                   >
-                    进入
-                  </Link>
-                ) : (
-                  <span className="text-sm text-[var(--muted)]">锁定</span>
-                )}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
+                    <div>
+                      <div className="font-medium">{scene.titleZh}</div>
+                      <div className="text-sm text-[var(--muted)]">
+                        {scene.playable ? ticks || "未开始" : "即将推出"}
+                      </div>
+                    </div>
+                    {scene.playable ? (
+                      <Link
+                        href={`/session/${scene.id}`}
+                        className="text-sm font-medium text-[var(--accent)]"
+                      >
+                        进入
+                      </Link>
+                    ) : (
+                      <span className="text-sm text-[var(--muted)]">锁定</span>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        ),
+      )}
     </div>
   );
 }
