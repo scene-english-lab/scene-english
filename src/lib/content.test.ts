@@ -69,4 +69,18 @@ describe("content", () => {
       }
     }
   });
+
+  it("listening answerIndex is not dominated by one choice", () => {
+    for (const id of DAY_ARC_INVENTORY) {
+      const checks = loadScene(id).listeningChecks;
+      const counts = [0, 0, 0];
+      for (const c of checks) {
+        expect(c.answerIndex).toBeGreaterThanOrEqual(0);
+        expect(c.answerIndex).toBeLessThan(c.options.length);
+        counts[c.answerIndex] += 1;
+      }
+      const maxShare = Math.max(...counts) / checks.length;
+      expect(maxShare, id).toBeLessThan(0.8);
+    }
+  });
 });

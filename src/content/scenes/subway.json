@@ -317,11 +317,11 @@
       "id": "sub-lc1",
       "promptZh": "日票是否覆盖全城线路？",
       "options": [
-        "否",
         "是（市区范围）",
+        "否",
         "只含红线"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "sub-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "在哪一站换乘绿线？",
       "options": [
         "Union",
-        "City Hall",
-        "Market"
+        "Market",
+        "City Hall"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "sub-lc4",
       "promptZh": "办公楼走哪个出口？",
       "options": [
-        "A",
         "B",
+        "A",
         "C"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "sub-lc5",

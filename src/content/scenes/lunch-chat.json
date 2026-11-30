@@ -317,11 +317,11 @@
       "id": "lch-lc1",
       "promptZh": "同事周末做什么了？",
       "options": [
-        "加班",
         "徒步",
+        "加班",
         "搬家"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "lch-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "谁请客？",
       "options": [
         "学习者",
-        "同事",
-        "各付各的"
+        "各付各的",
+        "同事"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "lch-lc4",
       "promptZh": "面要什么辣度？",
       "options": [
-        "特辣",
         "微辣",
+        "特辣",
         "不吃面"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "lch-lc5",

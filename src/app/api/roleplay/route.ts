@@ -40,7 +40,7 @@ export async function POST(request: Request) {
 
 Prefer these phrases when natural: ${vocabList}.
 If the learner writes Chinese meta-questions (e.g. meaning), briefly gloss in Chinese then continue the English roleplay.
-Keep the conversation inside this restaurant scene.
+Keep the conversation inside this scene (${scene.titleZh} / ${scene.id}).
 Success checklist for the learner: ${scene.roleplay.successChecklist.join("; ")}.`,
   };
 

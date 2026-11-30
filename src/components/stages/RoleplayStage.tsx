@@ -64,7 +64,7 @@ export function RoleplayStage({ scene, unlocked, onDone, onSkip }: Props) {
   return (
     <div className="space-y-4">
       <p className="text-sm text-[var(--muted)]">
-        你在餐厅点餐。尽量用英语；卡住了可以点提示句。
+        你在「{scene.titleZh}」情景里练习。尽量用英语；卡住了可以点提示句。
       </p>
 
       {showHints && (

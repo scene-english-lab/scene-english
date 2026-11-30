@@ -317,11 +317,11 @@
       "id": "mn-lc1",
       "promptZh": "上线决定取决于什么？",
       "options": [
-        "天气",
         "API/供应商",
+        "天气",
         "办公室装修"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "mn-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "Priya 提醒补什么？",
       "options": [
         "预算",
-        "法务暂挂项",
-        "午餐订单"
+        "午餐订单",
+        "法务暂挂项"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "mn-lc4",
       "promptZh": "QA 清单状态？",
       "options": [
-        "未开始",
         "已标完成",
+        "未开始",
         "取消"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "mn-lc5",

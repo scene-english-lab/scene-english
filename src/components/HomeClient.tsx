@@ -18,7 +18,7 @@ export function HomeClient() {
   const streak = progress?.streakDays ?? 0;
   const recommendedId = progress
     ? recommendSceneId(progress)
-    : (scenes[0]?.id ?? "restaurant");
+    : (scenes[0]?.id ?? "morning-routine");
   const recommended = scenes.find((s) => s.id === recommendedId) ?? scenes[0];
 
   return (

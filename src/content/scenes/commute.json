@@ -317,11 +317,11 @@
       "id": "com-lc1",
       "promptZh": "学习者要在哪里换乘？",
       "options": [
-        "Market",
         "Central",
+        "Market",
         "Oak"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "com-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "蓝线在哪个站台？",
       "options": [
         "1",
-        "2",
-        "3"
+        "3",
+        "2"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "com-lc4",
       "promptZh": "学习者准备怎么告诉公司？",
       "options": [
-        "打电话给客户",
         "给经理发消息",
+        "打电话给客户",
         "什么都不说"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "com-lc5",

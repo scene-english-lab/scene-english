@@ -317,11 +317,11 @@
       "id": "dir-lc1",
       "promptZh": "到图书馆步行大约多久？",
       "options": [
-        "两分钟",
         "十分钟",
+        "两分钟",
         "一小时"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "dir-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "图书馆在谁旁边？",
       "options": [
         "只在银行旁",
-        "公园旁（书店与药店之间）",
-        "车站里"
+        "车站里",
+        "公园旁（书店与药店之间）"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "dir-lc4",
       "promptZh": "过马路要注意什么？",
       "options": [
-        "跑过去",
         "走人行横道",
+        "跑过去",
         "闭眼过"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "dir-lc5",

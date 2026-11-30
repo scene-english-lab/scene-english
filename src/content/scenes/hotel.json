@@ -317,11 +317,11 @@
       "id": "hot-lc1",
       "promptZh": "住几晚？",
       "options": [
-        "一晚",
         "两晚",
+        "一晚",
         "一周"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "hot-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "房间号在哪层？",
       "options": [
         "6 楼",
-        "8 楼",
-        "12 楼"
+        "12 楼",
+        "8 楼"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "hot-lc4",
       "promptZh": "标准退房时间？",
       "options": [
-        "10 点",
         "11 点",
+        "10 点",
         "12 点"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "hot-lc5",

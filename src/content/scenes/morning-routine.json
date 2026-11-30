@@ -3,60 +3,298 @@
   "titleZh": "起床穿衣",
   "wave": "A",
   "vocab": [
-    { "id": "morning-routine-alarm", "phrase": "alarm clock", "glossZh": "闹钟", "example": "My alarm clock goes off at 7." },
-    { "id": "morning-routine-snooze", "phrase": "hit snooze", "glossZh": "按贪睡", "example": "I hit snooze once." },
-    { "id": "morning-routine-wake-up", "phrase": "wake up", "glossZh": "醒来", "example": "I usually wake up at seven." },
-    { "id": "morning-routine-get-up", "phrase": "get up", "glossZh": "起床", "example": "It's time to get up." },
-    { "id": "morning-routine-stretch", "phrase": "stretch", "glossZh": "伸懒腰", "example": "I stretch before I get out of bed." },
-    { "id": "morning-routine-bathroom", "phrase": "bathroom", "glossZh": "卫生间", "example": "I'll be in the bathroom for a minute." },
-    { "id": "morning-routine-brush-teeth", "phrase": "brush my teeth", "glossZh": "刷牙", "example": "I brush my teeth every morning." },
-    { "id": "morning-routine-wash-face", "phrase": "wash my face", "glossZh": "洗脸", "example": "Let me wash my face first." },
-    { "id": "morning-routine-shower", "phrase": "take a shower", "glossZh": "洗澡", "example": "I need to take a quick shower." },
-    { "id": "morning-routine-towel", "phrase": "towel", "glossZh": "毛巾", "example": "Where's my towel?" },
-    { "id": "morning-routine-outfit", "phrase": "outfit", "glossZh": "一套衣服", "example": "What outfit should I wear today?" },
-    { "id": "morning-routine-shirt", "phrase": "shirt", "glossZh": "衬衫", "example": "Is this shirt clean?" },
-    { "id": "morning-routine-pants", "phrase": "pants / trousers", "glossZh": "裤子", "example": "These pants go with the shirt." },
-    { "id": "morning-routine-iron", "phrase": "iron my shirt", "glossZh": "熨衬衫", "example": "I need to iron my shirt." },
-    { "id": "morning-routine-mirror", "phrase": "look in the mirror", "glossZh": "照镜子", "example": "Let me look in the mirror." },
-    { "id": "morning-routine-hair", "phrase": "comb my hair", "glossZh": "梳头", "example": "I'll comb my hair quickly." },
-    { "id": "morning-routine-deodorant", "phrase": "deodorant", "glossZh": "止汗剂", "example": "Don't forget deodorant." },
-    { "id": "morning-routine-keys", "phrase": "keys", "glossZh": "钥匙", "example": "Where are my keys?" },
-    { "id": "morning-routine-wallet", "phrase": "wallet", "glossZh": "钱包", "example": "Is my wallet in my bag?" },
-    { "id": "morning-routine-phone", "phrase": "phone charger", "glossZh": "手机充电器", "example": "I left my phone charger at home." },
-    { "id": "morning-routine-bag", "phrase": "work bag", "glossZh": "上班包", "example": "Grab your work bag." },
-    { "id": "morning-routine-late", "phrase": "I'm running late", "glossZh": "我要迟到了", "example": "I'm running late — let's go." },
-    { "id": "morning-routine-weather", "phrase": "What's the weather like?", "glossZh": "天气怎么样？", "example": "What's the weather like today?" },
-    { "id": "morning-routine-jacket", "phrase": "jacket", "glossZh": "外套", "example": "Take a jacket; it's chilly." },
-    { "id": "morning-routine-umbrella", "phrase": "umbrella", "glossZh": "雨伞", "example": "Do I need an umbrella?" },
-    { "id": "morning-routine-shoes", "phrase": "put on my shoes", "glossZh": "穿鞋", "example": "Put on your shoes by the door." },
-    { "id": "morning-routine-lock", "phrase": "lock the door", "glossZh": "锁门", "example": "Don't forget to lock the door." },
-    { "id": "morning-routine-ready", "phrase": "I'm ready to go", "glossZh": "我准备好出门了", "example": "I'm ready to go." },
-    { "id": "morning-routine-coffee", "phrase": "I need coffee", "glossZh": "我需要咖啡", "example": "I need coffee before I leave." },
-    { "id": "morning-routine-good-morning", "phrase": "Good morning", "glossZh": "早上好", "example": "Good morning! Did you sleep well?" }
+    {
+      "id": "morning-routine-alarm",
+      "phrase": "alarm clock",
+      "glossZh": "闹钟",
+      "example": "My alarm clock goes off at 7."
+    },
+    {
+      "id": "morning-routine-snooze",
+      "phrase": "hit snooze",
+      "glossZh": "按贪睡",
+      "example": "I hit snooze once."
+    },
+    {
+      "id": "morning-routine-wake-up",
+      "phrase": "wake up",
+      "glossZh": "醒来",
+      "example": "I usually wake up at seven."
+    },
+    {
+      "id": "morning-routine-get-up",
+      "phrase": "get up",
+      "glossZh": "起床",
+      "example": "It's time to get up."
+    },
+    {
+      "id": "morning-routine-stretch",
+      "phrase": "stretch",
+      "glossZh": "伸懒腰",
+      "example": "I stretch before I get out of bed."
+    },
+    {
+      "id": "morning-routine-bathroom",
+      "phrase": "bathroom",
+      "glossZh": "卫生间",
+      "example": "I'll be in the bathroom for a minute."
+    },
+    {
+      "id": "morning-routine-brush-teeth",
+      "phrase": "brush my teeth",
+      "glossZh": "刷牙",
+      "example": "I brush my teeth every morning."
+    },
+    {
+      "id": "morning-routine-wash-face",
+      "phrase": "wash my face",
+      "glossZh": "洗脸",
+      "example": "Let me wash my face first."
+    },
+    {
+      "id": "morning-routine-shower",
+      "phrase": "take a shower",
+      "glossZh": "洗澡",
+      "example": "I need to take a quick shower."
+    },
+    {
+      "id": "morning-routine-towel",
+      "phrase": "towel",
+      "glossZh": "毛巾",
+      "example": "Where's my towel?"
+    },
+    {
+      "id": "morning-routine-outfit",
+      "phrase": "outfit",
+      "glossZh": "一套衣服",
+      "example": "What outfit should I wear today?"
+    },
+    {
+      "id": "morning-routine-shirt",
+      "phrase": "shirt",
+      "glossZh": "衬衫",
+      "example": "Is this shirt clean?"
+    },
+    {
+      "id": "morning-routine-pants",
+      "phrase": "pants / trousers",
+      "glossZh": "裤子",
+      "example": "These pants go with the shirt."
+    },
+    {
+      "id": "morning-routine-iron",
+      "phrase": "iron my shirt",
+      "glossZh": "熨衬衫",
+      "example": "I need to iron my shirt."
+    },
+    {
+      "id": "morning-routine-mirror",
+      "phrase": "look in the mirror",
+      "glossZh": "照镜子",
+      "example": "Let me look in the mirror."
+    },
+    {
+      "id": "morning-routine-hair",
+      "phrase": "comb my hair",
+      "glossZh": "梳头",
+      "example": "I'll comb my hair quickly."
+    },
+    {
+      "id": "morning-routine-deodorant",
+      "phrase": "deodorant",
+      "glossZh": "止汗剂",
+      "example": "Don't forget deodorant."
+    },
+    {
+      "id": "morning-routine-keys",
+      "phrase": "keys",
+      "glossZh": "钥匙",
+      "example": "Where are my keys?"
+    },
+    {
+      "id": "morning-routine-wallet",
+      "phrase": "wallet",
+      "glossZh": "钱包",
+      "example": "Is my wallet in my bag?"
+    },
+    {
+      "id": "morning-routine-phone",
+      "phrase": "phone charger",
+      "glossZh": "手机充电器",
+      "example": "I left my phone charger at home."
+    },
+    {
+      "id": "morning-routine-bag",
+      "phrase": "work bag",
+      "glossZh": "上班包",
+      "example": "Grab your work bag."
+    },
+    {
+      "id": "morning-routine-late",
+      "phrase": "I'm running late",
+      "glossZh": "我要迟到了",
+      "example": "I'm running late — let's go."
+    },
+    {
+      "id": "morning-routine-weather",
+      "phrase": "What's the weather like?",
+      "glossZh": "天气怎么样？",
+      "example": "What's the weather like today?"
+    },
+    {
+      "id": "morning-routine-jacket",
+      "phrase": "jacket",
+      "glossZh": "外套",
+      "example": "Take a jacket; it's chilly."
+    },
+    {
+      "id": "morning-routine-umbrella",
+      "phrase": "umbrella",
+      "glossZh": "雨伞",
+      "example": "Do I need an umbrella?"
+    },
+    {
+      "id": "morning-routine-shoes",
+      "phrase": "put on my shoes",
+      "glossZh": "穿鞋",
+      "example": "Put on your shoes by the door."
+    },
+    {
+      "id": "morning-routine-lock",
+      "phrase": "lock the door",
+      "glossZh": "锁门",
+      "example": "Don't forget to lock the door."
+    },
+    {
+      "id": "morning-routine-ready",
+      "phrase": "I'm ready to go",
+      "glossZh": "我准备好出门了",
+      "example": "I'm ready to go."
+    },
+    {
+      "id": "morning-routine-coffee",
+      "phrase": "I need coffee",
+      "glossZh": "我需要咖啡",
+      "example": "I need coffee before I leave."
+    },
+    {
+      "id": "morning-routine-good-morning",
+      "phrase": "Good morning",
+      "glossZh": "早上好",
+      "example": "Good morning! Did you sleep well?"
+    }
   ],
   "dialogue": [
-    { "speaker": "Alarm", "text": "Beep, beep, beep… It's 7:00.", "glossZh": "嘀嘀嘀……现在是七点。" },
-    { "speaker": "You", "text": "Ugh… five more minutes.", "glossZh": "唉……再睡五分钟。" },
-    { "speaker": "Partner", "text": "Hey, your alarm already went off. Time to get up.", "glossZh": "嘿，闹钟响过了。该起床了。" },
-    { "speaker": "You", "text": "Okay, okay. I'm awake.", "glossZh": "好好好。我醒了。" },
-    { "speaker": "Partner", "text": "What's the weather like today?", "glossZh": "今天天气怎么样？" },
-    { "speaker": "You", "text": "Let me check… Cloudy, and a bit chilly.", "glossZh": "我看一下……阴天，有点凉。" },
-    { "speaker": "Partner", "text": "Then take a jacket. Are you taking a shower?", "glossZh": "那就带件外套。你要洗澡吗？" },
-    { "speaker": "You", "text": "A quick one. Can you hand me a towel?", "glossZh": "很快洗一下。能递我条毛巾吗？" },
-    { "speaker": "Partner", "text": "Here. Don't use all the hot water.", "glossZh": "给。别把热水用完。" },
-    { "speaker": "You", "text": "I won't. After that I'll brush my teeth.", "glossZh": "不会的。然后我刷牙。" },
-    { "speaker": "Partner", "text": "What outfit are you wearing today?", "glossZh": "你今天穿哪套？" },
-    { "speaker": "You", "text": "The blue shirt and dark pants. Is the shirt clean?", "glossZh": "蓝衬衫和深色裤子。衬衫干净吗？" },
-    { "speaker": "Partner", "text": "Yes, but you might want to iron it a little.", "glossZh": "干净，但最好稍微熨一下。" },
-    { "speaker": "You", "text": "Good idea. Where are my keys?", "glossZh": "好主意。我钥匙呢？" },
-    { "speaker": "Partner", "text": "On the table, next to your wallet.", "glossZh": "在桌上，钱包旁边。" },
-    { "speaker": "You", "text": "Thanks. Is my phone charged?", "glossZh": "谢了。手机充好电了吗？" },
-    { "speaker": "Partner", "text": "Almost. Take the charger with you just in case.", "glossZh": "差不多了。以防万一把充电器带上。" },
-    { "speaker": "You", "text": "Got it. Work bag, keys, wallet… I'm ready to go.", "glossZh": "好。上班包、钥匙、钱包……可以出门了。" },
-    { "speaker": "Partner", "text": "Don't forget to lock the door. Have a good day!", "glossZh": "别忘了锁门。今天顺利！" },
-    { "speaker": "You", "text": "You too. I'm running a bit late — see you tonight.", "glossZh": "你也是。我有点赶——晚上见。" },
-    { "speaker": "Partner", "text": "Go, go. Text me when you get to the office.", "glossZh": "快走。到公司发我消息。" },
-    { "speaker": "You", "text": "Will do. Bye!", "glossZh": "好。拜拜！" }
+    {
+      "speaker": "Alarm",
+      "text": "Beep, beep, beep… It's 7:00.",
+      "glossZh": "嘀嘀嘀……现在是七点。"
+    },
+    {
+      "speaker": "You",
+      "text": "Ugh… five more minutes.",
+      "glossZh": "唉……再睡五分钟。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Hey, your alarm already went off. Time to get up.",
+      "glossZh": "嘿，闹钟响过了。该起床了。"
+    },
+    {
+      "speaker": "You",
+      "text": "Okay, okay. I'm awake.",
+      "glossZh": "好好好。我醒了。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "What's the weather like today?",
+      "glossZh": "今天天气怎么样？"
+    },
+    {
+      "speaker": "You",
+      "text": "Let me check… Cloudy, and a bit chilly.",
+      "glossZh": "我看一下……阴天，有点凉。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Then take a jacket. Are you taking a shower?",
+      "glossZh": "那就带件外套。你要洗澡吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "A quick one. Can you hand me a towel?",
+      "glossZh": "很快洗一下。能递我条毛巾吗？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Here. Don't use all the hot water.",
+      "glossZh": "给。别把热水用完。"
+    },
+    {
+      "speaker": "You",
+      "text": "I won't. After that I'll brush my teeth.",
+      "glossZh": "不会的。然后我刷牙。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "What outfit are you wearing today?",
+      "glossZh": "你今天穿哪套？"
+    },
+    {
+      "speaker": "You",
+      "text": "The blue shirt and dark pants. Is the shirt clean?",
+      "glossZh": "蓝衬衫和深色裤子。衬衫干净吗？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Yes, but you might want to iron it a little.",
+      "glossZh": "干净，但最好稍微熨一下。"
+    },
+    {
+      "speaker": "You",
+      "text": "Good idea. Where are my keys?",
+      "glossZh": "好主意。我钥匙呢？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "On the table, next to your wallet.",
+      "glossZh": "在桌上，钱包旁边。"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks. Is my phone charged?",
+      "glossZh": "谢了。手机充好电了吗？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Almost. Take the charger with you just in case.",
+      "glossZh": "差不多了。以防万一把充电器带上。"
+    },
+    {
+      "speaker": "You",
+      "text": "Got it. Work bag, keys, wallet… I'm ready to go.",
+      "glossZh": "好。上班包、钥匙、钱包……可以出门了。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Don't forget to lock the door. Have a good day!",
+      "glossZh": "别忘了锁门。今天顺利！"
+    },
+    {
+      "speaker": "You",
+      "text": "You too. I'm running a bit late — see you tonight.",
+      "glossZh": "你也是。我有点赶——晚上见。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Go, go. Text me when you get to the office.",
+      "glossZh": "快走。到公司发我消息。"
+    },
+    {
+      "speaker": "You",
+      "text": "Will do. Bye!",
+      "glossZh": "好。拜拜！"
+    }
   ],
   "roleplay": {
     "systemPrompt": "You are a friendly roommate or partner helping the learner through a weekday morning routine at home (alarm, wash, clothes, leaving). Stay in character. Keep turns short (1-2 sentences). Prefer everyday morning vocabulary. Do not leave the morning-at-home scene.",
@@ -75,11 +313,65 @@
     ]
   },
   "listeningChecks": [
-    { "id": "mr-lc1", "promptZh": "闹钟大约几点响？", "options": ["六点", "七点", "八点"], "answerIndex": 1 },
-    { "id": "mr-lc2", "promptZh": "今天天气怎样？", "options": ["晴热", "阴凉", "大雨"], "answerIndex": 1 },
-    { "id": "mr-lc3", "promptZh": "对方建议带什么？", "options": ["雨伞", "外套", "帽子"], "answerIndex": 1 },
-    { "id": "mr-lc4", "promptZh": "钥匙在哪里？", "options": ["床上", "门边", "桌上钱包旁"], "answerIndex": 2 },
-    { "id": "mr-lc5", "promptZh": "出门前对方提醒什么？", "options": ["洗碗", "锁门", "喂狗"], "answerIndex": 1 },
-    { "id": "mr-lc6", "promptZh": "学习者选了什么颜色的衬衫？", "options": ["红色", "蓝色", "白色"], "answerIndex": 1 }
+    {
+      "id": "mr-lc1",
+      "promptZh": "闹钟大约几点响？",
+      "options": [
+        "七点",
+        "六点",
+        "八点"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "mr-lc2",
+      "promptZh": "今天天气怎样？",
+      "options": [
+        "晴热",
+        "阴凉",
+        "大雨"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mr-lc3",
+      "promptZh": "对方建议带什么？",
+      "options": [
+        "雨伞",
+        "帽子",
+        "外套"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "mr-lc4",
+      "promptZh": "钥匙在哪里？",
+      "options": [
+        "桌上钱包旁",
+        "床上",
+        "门边"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "mr-lc5",
+      "promptZh": "出门前对方提醒什么？",
+      "options": [
+        "洗碗",
+        "锁门",
+        "喂狗"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "mr-lc6",
+      "promptZh": "学习者选了什么颜色的衬衫？",
+      "options": [
+        "红色",
+        "白色",
+        "蓝色"
+      ],
+      "answerIndex": 2
+    }
   ]
 }

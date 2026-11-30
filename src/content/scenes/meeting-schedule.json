@@ -317,11 +317,11 @@
       "id": "ms-lc1",
       "promptZh": "初步定在周几几点？",
       "options": [
-        "周一早上",
         "周二 3:30",
+        "周一早上",
         "周五晚上"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "ms-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "备用会议室？",
       "options": [
         "Room A",
-        "Room B",
-        "大厅"
+        "大厅",
+        "Room B"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "ms-lc4",
       "promptZh": "若冲突改到何时？",
       "options": [
-        "周四",
         "周三 10 点",
+        "周四",
         "取消"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "ms-lc5",

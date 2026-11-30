@@ -317,11 +317,11 @@
       "id": "eh-lc1",
       "promptZh": "学习者今天怎么走？",
       "options": [
-        "加班很晚",
         "准时走赶地铁",
+        "加班很晚",
         "开车去机场"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "eh-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "家务怎么分工？",
       "options": [
         "都不做",
-        "对方洗碗、学习者洗衣",
-        "只扫地"
+        "只扫地",
+        "对方洗碗、学习者洗衣"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "eh-lc4",
       "promptZh": "为什么早睡？",
       "options": [
-        "追剧",
         "明天早起",
+        "追剧",
         "客人来访"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "eh-lc5",

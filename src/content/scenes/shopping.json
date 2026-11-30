@@ -317,11 +317,11 @@
       "id": "shop-lc1",
       "promptZh": "藏青外套为什么更划算？",
       "options": [
-        "免费",
         "在打折",
+        "免费",
         "买一送一"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "shop-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "退货期限？",
       "options": [
         "7 天",
-        "30 天",
-        "90 天"
+        "90 天",
+        "30 天"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "shop-lc4",
       "promptZh": "学习者最后要袋子吗？",
       "options": [
-        "要",
         "不要",
+        "要",
         "要两个"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "shop-lc5",

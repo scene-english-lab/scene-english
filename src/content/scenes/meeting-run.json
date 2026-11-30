@@ -317,11 +317,11 @@
       "id": "mrun-lc1",
       "promptZh": "整体上线目标日？",
       "options": [
-        "周三",
         "周五",
+        "周三",
         "下月"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "mrun-lc2",
@@ -338,20 +338,20 @@
       "promptZh": "供应商回复截止？",
       "options": [
         "周一",
-        "周四中午",
-        "周日"
+        "周日",
+        "周四中午"
       ],
-      "answerIndex": 1
+      "answerIndex": 2
     },
     {
       "id": "mrun-lc4",
       "promptZh": "学习者的待办？",
       "options": [
-        "改文案",
         "今天联系供应商",
+        "改文案",
         "取消上线"
       ],
-      "answerIndex": 1
+      "answerIndex": 0
     },
     {
       "id": "mrun-lc5",

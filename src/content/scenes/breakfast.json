@@ -3,60 +3,298 @@
   "titleZh": "吃早饭",
   "wave": "A",
   "vocab": [
-    { "id": "breakfast-hungry", "phrase": "I'm hungry", "glossZh": "我饿了", "example": "I'm hungry. What's for breakfast?" },
-    { "id": "breakfast-cereal", "phrase": "cereal", "glossZh": "麦片", "example": "We have cereal and milk." },
-    { "id": "breakfast-toast", "phrase": "toast", "glossZh": "吐司", "example": "I'd like some toast with butter." },
-    { "id": "breakfast-eggs", "phrase": "scrambled eggs", "glossZh": "炒蛋", "example": "Can you make scrambled eggs?" },
-    { "id": "breakfast-fried", "phrase": "fried egg", "glossZh": "煎蛋", "example": "I'll have a fried egg." },
-    { "id": "breakfast-bacon", "phrase": "bacon", "glossZh": "培根", "example": "Do we have any bacon left?" },
-    { "id": "breakfast-oatmeal", "phrase": "oatmeal", "glossZh": "燕麦粥", "example": "Oatmeal is quick and warm." },
-    { "id": "breakfast-yogurt", "phrase": "yogurt", "glossZh": "酸奶", "example": "I'll grab some yogurt and fruit." },
-    { "id": "breakfast-fruit", "phrase": "fresh fruit", "glossZh": "新鲜水果", "example": "There's fresh fruit in the fridge." },
-    { "id": "breakfast-coffee", "phrase": "a cup of coffee", "glossZh": "一杯咖啡", "example": "I need a cup of coffee." },
-    { "id": "breakfast-tea", "phrase": "tea", "glossZh": "茶", "example": "I'd rather have tea this morning." },
-    { "id": "breakfast-milk", "phrase": "milk", "glossZh": "牛奶", "example": "Is there enough milk?" },
-    { "id": "breakfast-orange-juice", "phrase": "orange juice", "glossZh": "橙汁", "example": "Pour me some orange juice, please." },
-    { "id": "breakfast-sugar", "phrase": "sugar", "glossZh": "糖", "example": "Just a little sugar in my coffee." },
-    { "id": "breakfast-butter", "phrase": "butter", "glossZh": "黄油", "example": "Pass the butter, please." },
-    { "id": "breakfast-jam", "phrase": "jam", "glossZh": "果酱", "example": "Do you want jam on your toast?" },
-    { "id": "breakfast-fridge", "phrase": "fridge / refrigerator", "glossZh": "冰箱", "example": "Check the fridge for eggs." },
-    { "id": "breakfast-boil", "phrase": "boil water", "glossZh": "烧水", "example": "I'll boil water for tea." },
-    { "id": "breakfast-microwave", "phrase": "microwave", "glossZh": "微波炉", "example": "Heat it in the microwave for one minute." },
-    { "id": "breakfast-napkin", "phrase": "napkin", "glossZh": "餐巾纸", "example": "Could you hand me a napkin?" },
-    { "id": "breakfast-full", "phrase": "I'm full", "glossZh": "我吃饱了", "example": "Thanks, I'm full." },
-    { "id": "breakfast-quick", "phrase": "a quick breakfast", "glossZh": "简单/快速的早餐", "example": "Let's have a quick breakfast." },
-    { "id": "breakfast-cafe", "phrase": "grab breakfast on the way", "glossZh": "路上买早饭", "example": "We can grab breakfast on the way." },
-    { "id": "breakfast-order", "phrase": "I'll have...", "glossZh": "我要……", "example": "I'll have oatmeal and coffee." },
-    { "id": "breakfast-side", "phrase": "on the side", "glossZh": "另放/旁边", "example": "Can I get the jam on the side?" },
-    { "id": "breakfast-to-go", "phrase": "for here or to go?", "glossZh": "堂食还是外带？", "example": "For here or to go?" },
-    { "id": "breakfast-receipt", "phrase": "receipt", "glossZh": "收据", "example": "Do you need a receipt?" },
-    { "id": "breakfast-delicious", "phrase": "This tastes great", "glossZh": "这味道真好", "example": "This tastes great." },
-    { "id": "breakfast-late", "phrase": "No time to sit down", "glossZh": "没时间坐着吃", "example": "No time to sit down — let's take it to go." },
-    { "id": "breakfast-thanks", "phrase": "Thanks for making breakfast", "glossZh": "谢谢做早饭", "example": "Thanks for making breakfast." }
+    {
+      "id": "breakfast-hungry",
+      "phrase": "I'm hungry",
+      "glossZh": "我饿了",
+      "example": "I'm hungry. What's for breakfast?"
+    },
+    {
+      "id": "breakfast-cereal",
+      "phrase": "cereal",
+      "glossZh": "麦片",
+      "example": "We have cereal and milk."
+    },
+    {
+      "id": "breakfast-toast",
+      "phrase": "toast",
+      "glossZh": "吐司",
+      "example": "I'd like some toast with butter."
+    },
+    {
+      "id": "breakfast-eggs",
+      "phrase": "scrambled eggs",
+      "glossZh": "炒蛋",
+      "example": "Can you make scrambled eggs?"
+    },
+    {
+      "id": "breakfast-fried",
+      "phrase": "fried egg",
+      "glossZh": "煎蛋",
+      "example": "I'll have a fried egg."
+    },
+    {
+      "id": "breakfast-bacon",
+      "phrase": "bacon",
+      "glossZh": "培根",
+      "example": "Do we have any bacon left?"
+    },
+    {
+      "id": "breakfast-oatmeal",
+      "phrase": "oatmeal",
+      "glossZh": "燕麦粥",
+      "example": "Oatmeal is quick and warm."
+    },
+    {
+      "id": "breakfast-yogurt",
+      "phrase": "yogurt",
+      "glossZh": "酸奶",
+      "example": "I'll grab some yogurt and fruit."
+    },
+    {
+      "id": "breakfast-fruit",
+      "phrase": "fresh fruit",
+      "glossZh": "新鲜水果",
+      "example": "There's fresh fruit in the fridge."
+    },
+    {
+      "id": "breakfast-coffee",
+      "phrase": "a cup of coffee",
+      "glossZh": "一杯咖啡",
+      "example": "I need a cup of coffee."
+    },
+    {
+      "id": "breakfast-tea",
+      "phrase": "tea",
+      "glossZh": "茶",
+      "example": "I'd rather have tea this morning."
+    },
+    {
+      "id": "breakfast-milk",
+      "phrase": "milk",
+      "glossZh": "牛奶",
+      "example": "Is there enough milk?"
+    },
+    {
+      "id": "breakfast-orange-juice",
+      "phrase": "orange juice",
+      "glossZh": "橙汁",
+      "example": "Pour me some orange juice, please."
+    },
+    {
+      "id": "breakfast-sugar",
+      "phrase": "sugar",
+      "glossZh": "糖",
+      "example": "Just a little sugar in my coffee."
+    },
+    {
+      "id": "breakfast-butter",
+      "phrase": "butter",
+      "glossZh": "黄油",
+      "example": "Pass the butter, please."
+    },
+    {
+      "id": "breakfast-jam",
+      "phrase": "jam",
+      "glossZh": "果酱",
+      "example": "Do you want jam on your toast?"
+    },
+    {
+      "id": "breakfast-fridge",
+      "phrase": "fridge / refrigerator",
+      "glossZh": "冰箱",
+      "example": "Check the fridge for eggs."
+    },
+    {
+      "id": "breakfast-boil",
+      "phrase": "boil water",
+      "glossZh": "烧水",
+      "example": "I'll boil water for tea."
+    },
+    {
+      "id": "breakfast-microwave",
+      "phrase": "microwave",
+      "glossZh": "微波炉",
+      "example": "Heat it in the microwave for one minute."
+    },
+    {
+      "id": "breakfast-napkin",
+      "phrase": "napkin",
+      "glossZh": "餐巾纸",
+      "example": "Could you hand me a napkin?"
+    },
+    {
+      "id": "breakfast-full",
+      "phrase": "I'm full",
+      "glossZh": "我吃饱了",
+      "example": "Thanks, I'm full."
+    },
+    {
+      "id": "breakfast-quick",
+      "phrase": "a quick breakfast",
+      "glossZh": "简单/快速的早餐",
+      "example": "Let's have a quick breakfast."
+    },
+    {
+      "id": "breakfast-cafe",
+      "phrase": "grab breakfast on the way",
+      "glossZh": "路上买早饭",
+      "example": "We can grab breakfast on the way."
+    },
+    {
+      "id": "breakfast-order",
+      "phrase": "I'll have...",
+      "glossZh": "我要……",
+      "example": "I'll have oatmeal and coffee."
+    },
+    {
+      "id": "breakfast-side",
+      "phrase": "on the side",
+      "glossZh": "另放/旁边",
+      "example": "Can I get the jam on the side?"
+    },
+    {
+      "id": "breakfast-to-go",
+      "phrase": "for here or to go?",
+      "glossZh": "堂食还是外带？",
+      "example": "For here or to go?"
+    },
+    {
+      "id": "breakfast-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Do you need a receipt?"
+    },
+    {
+      "id": "breakfast-delicious",
+      "phrase": "This tastes great",
+      "glossZh": "这味道真好",
+      "example": "This tastes great."
+    },
+    {
+      "id": "breakfast-late",
+      "phrase": "No time to sit down",
+      "glossZh": "没时间坐着吃",
+      "example": "No time to sit down — let's take it to go."
+    },
+    {
+      "id": "breakfast-thanks",
+      "phrase": "Thanks for making breakfast",
+      "glossZh": "谢谢做早饭",
+      "example": "Thanks for making breakfast."
+    }
   ],
   "dialogue": [
-    { "speaker": "Partner", "text": "Good morning. Are you hungry?", "glossZh": "早上好。饿了吗？" },
-    { "speaker": "You", "text": "Starving. What's for breakfast?", "glossZh": "饿死了。早饭吃什么？" },
-    { "speaker": "Partner", "text": "We have eggs, bread, and yogurt. Or cereal if you want something faster.", "glossZh": "有蛋、面包和酸奶。想快一点也可以吃麦片。" },
-    { "speaker": "You", "text": "Can you make scrambled eggs? I'll make the toast.", "glossZh": "你能做炒蛋吗？我来做吐司。" },
-    { "speaker": "Partner", "text": "Sure. Do you want bacon too?", "glossZh": "行。还要培根吗？" },
-    { "speaker": "You", "text": "Just a little. And a cup of coffee, please.", "glossZh": "一点点就好。再来杯咖啡。" },
-    { "speaker": "Partner", "text": "Milk and sugar?", "glossZh": "要加奶和糖吗？" },
-    { "speaker": "You", "text": "Milk, no sugar. Is there orange juice?", "glossZh": "加奶，不加糖。有橙汁吗？" },
-    { "speaker": "Partner", "text": "Yes, in the fridge. Pass me a pan, will you?", "glossZh": "有，在冰箱里。递我个平底锅？" },
-    { "speaker": "You", "text": "Here. I'll put butter and jam on the table.", "glossZh": "给。我把黄油和果酱放到桌上。" },
-    { "speaker": "Partner", "text": "Eggs are ready. Toast?", "glossZh": "蛋好了。吐司呢？" },
-    { "speaker": "You", "text": "Coming. Do you want jam on yours?", "glossZh": "马上。你的要加果酱吗？" },
-    { "speaker": "Partner", "text": "Yes, please. This tastes great.", "glossZh": "要，谢谢。味道真好。" },
-    { "speaker": "You", "text": "Thanks for making breakfast. I'm almost full already.", "glossZh": "谢谢做早饭。我差不多饱了。" },
-    { "speaker": "Partner", "text": "Eat a bit of fruit too. We should leave soon.", "glossZh": "再吃点水果。我们该出门了。" },
-    { "speaker": "You", "text": "Okay. Can we take coffee to go?", "glossZh": "好。咖啡能带走吗？" },
-    { "speaker": "Partner", "text": "Use the travel mug. I'll rinse the plates later.", "glossZh": "用保温杯。盘子我回头再洗。" },
-    { "speaker": "You", "text": "Perfect. Napkin?", "glossZh": "完美。餐巾纸呢？" },
-    { "speaker": "Partner", "text": "On the counter. Ready?", "glossZh": "在台面上。好了吗？" },
-    { "speaker": "You", "text": "Ready. That was a good quick breakfast.", "glossZh": "好了。这顿简单早餐不错。" },
-    { "speaker": "Partner", "text": "Next time we can grab breakfast on the way if we're late.", "glossZh": "下次如果赶时间可以路上买。" },
-    { "speaker": "You", "text": "Deal. Let's go.", "glossZh": "说定了。走吧。" }
+    {
+      "speaker": "Partner",
+      "text": "Good morning. Are you hungry?",
+      "glossZh": "早上好。饿了吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Starving. What's for breakfast?",
+      "glossZh": "饿死了。早饭吃什么？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "We have eggs, bread, and yogurt. Or cereal if you want something faster.",
+      "glossZh": "有蛋、面包和酸奶。想快一点也可以吃麦片。"
+    },
+    {
+      "speaker": "You",
+      "text": "Can you make scrambled eggs? I'll make the toast.",
+      "glossZh": "你能做炒蛋吗？我来做吐司。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Sure. Do you want bacon too?",
+      "glossZh": "行。还要培根吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Just a little. And a cup of coffee, please.",
+      "glossZh": "一点点就好。再来杯咖啡。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Milk and sugar?",
+      "glossZh": "要加奶和糖吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Milk, no sugar. Is there orange juice?",
+      "glossZh": "加奶，不加糖。有橙汁吗？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Yes, in the fridge. Pass me a pan, will you?",
+      "glossZh": "有，在冰箱里。递我个平底锅？"
+    },
+    {
+      "speaker": "You",
+      "text": "Here. I'll put butter and jam on the table.",
+      "glossZh": "给。我把黄油和果酱放到桌上。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Eggs are ready. Toast?",
+      "glossZh": "蛋好了。吐司呢？"
+    },
+    {
+      "speaker": "You",
+      "text": "Coming. Do you want jam on yours?",
+      "glossZh": "马上。你的要加果酱吗？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Yes, please. This tastes great.",
+      "glossZh": "要，谢谢。味道真好。"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks for making breakfast. I'm almost full already.",
+      "glossZh": "谢谢做早饭。我差不多饱了。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Eat a bit of fruit too. We should leave soon.",
+      "glossZh": "再吃点水果。我们该出门了。"
+    },
+    {
+      "speaker": "You",
+      "text": "Okay. Can we take coffee to go?",
+      "glossZh": "好。咖啡能带走吗？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Use the travel mug. I'll rinse the plates later.",
+      "glossZh": "用保温杯。盘子我回头再洗。"
+    },
+    {
+      "speaker": "You",
+      "text": "Perfect. Napkin?",
+      "glossZh": "完美。餐巾纸呢？"
+    },
+    {
+      "speaker": "Partner",
+      "text": "On the counter. Ready?",
+      "glossZh": "在台面上。好了吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Ready. That was a good quick breakfast.",
+      "glossZh": "好了。这顿简单早餐不错。"
+    },
+    {
+      "speaker": "Partner",
+      "text": "Next time we can grab breakfast on the way if we're late.",
+      "glossZh": "下次如果赶时间可以路上买。"
+    },
+    {
+      "speaker": "You",
+      "text": "Deal. Let's go.",
+      "glossZh": "说定了。走吧。"
+    }
   ],
   "roleplay": {
     "systemPrompt": "You are a friendly partner or roommate at home during breakfast, or a café barista if the learner orders out. Stay in a breakfast scene. Keep turns short. Prefer food and drink vocabulary from the pack.",
@@ -75,10 +313,55 @@
     ]
   },
   "listeningChecks": [
-    { "id": "bf-lc1", "promptZh": "学习者想吃什么蛋？", "options": ["水煮蛋", "炒蛋", "荷包蛋"], "answerIndex": 1 },
-    { "id": "bf-lc2", "promptZh": "咖啡要怎么加？", "options": ["糖和奶", "只要奶", "什么都不加"], "answerIndex": 1 },
-    { "id": "bf-lc3", "promptZh": "橙汁在哪里？", "options": ["桌上", "冰箱", "微波炉"], "answerIndex": 1 },
-    { "id": "bf-lc4", "promptZh": "出门前咖啡怎么处理？", "options": ["倒掉", "用保温杯带走", "继续坐着喝"], "answerIndex": 1 },
-    { "id": "bf-lc5", "promptZh": "对方还建议吃什么？", "options": ["蛋糕", "水果", "面条"], "answerIndex": 1 }
+    {
+      "id": "bf-lc1",
+      "promptZh": "学习者想吃什么蛋？",
+      "options": [
+        "炒蛋",
+        "水煮蛋",
+        "荷包蛋"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bf-lc2",
+      "promptZh": "咖啡要怎么加？",
+      "options": [
+        "糖和奶",
+        "只要奶",
+        "什么都不加"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bf-lc3",
+      "promptZh": "橙汁在哪里？",
+      "options": [
+        "桌上",
+        "微波炉",
+        "冰箱"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bf-lc4",
+      "promptZh": "出门前咖啡怎么处理？",
+      "options": [
+        "用保温杯带走",
+        "倒掉",
+        "继续坐着喝"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bf-lc5",
+      "promptZh": "对方还建议吃什么？",
+      "options": [
+        "蛋糕",
+        "水果",
+        "面条"
+      ],
+      "answerIndex": 1
+    }
   ]
 }
