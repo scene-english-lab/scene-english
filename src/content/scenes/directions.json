@@ -1,0 +1,367 @@
+{
+  "id": "directions",
+  "titleZh": "问路求助",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "dir-excuse",
+      "phrase": "Excuse me",
+      "glossZh": "打扰一下",
+      "example": "Excuse me, can you help me?"
+    },
+    {
+      "id": "dir-lost",
+      "phrase": "I'm a bit lost",
+      "glossZh": "我有点迷路了",
+      "example": "I'm a bit lost."
+    },
+    {
+      "id": "dir-how-get",
+      "phrase": "How do I get to...?",
+      "glossZh": "去……怎么走？",
+      "example": "How do I get to the post office?"
+    },
+    {
+      "id": "dir-where",
+      "phrase": "Where is...?",
+      "glossZh": "……在哪里？",
+      "example": "Where is the nearest ATM?"
+    },
+    {
+      "id": "dir-far",
+      "phrase": "Is it far from here?",
+      "glossZh": "离这里远吗？",
+      "example": "Is it far from here?"
+    },
+    {
+      "id": "dir-walk",
+      "phrase": "within walking distance",
+      "glossZh": "步行可达",
+      "example": "It's within walking distance."
+    },
+    {
+      "id": "dir-straight",
+      "phrase": "go straight",
+      "glossZh": "直走",
+      "example": "Go straight for two blocks."
+    },
+    {
+      "id": "dir-left",
+      "phrase": "turn left",
+      "glossZh": "左转",
+      "example": "Turn left at the lights."
+    },
+    {
+      "id": "dir-right",
+      "phrase": "turn right",
+      "glossZh": "右转",
+      "example": "Turn right after the bank."
+    },
+    {
+      "id": "dir-corner",
+      "phrase": "on the corner",
+      "glossZh": "在拐角",
+      "example": "It's on the corner of Main and 5th."
+    },
+    {
+      "id": "dir-across",
+      "phrase": "across the street",
+      "glossZh": "街对面",
+      "example": "It's across the street from the park."
+    },
+    {
+      "id": "dir-next-to",
+      "phrase": "next to",
+      "glossZh": "在……旁边",
+      "example": "It's next to the coffee shop."
+    },
+    {
+      "id": "dir-between",
+      "phrase": "between A and B",
+      "glossZh": "在 A 和 B 之间",
+      "example": "It's between the bookstore and the pharmacy."
+    },
+    {
+      "id": "dir-block",
+      "phrase": "block",
+      "glossZh": "街区",
+      "example": "Walk three blocks north."
+    },
+    {
+      "id": "dir-lights",
+      "phrase": "traffic lights",
+      "glossZh": "红绿灯",
+      "example": "Cross at the traffic lights."
+    },
+    {
+      "id": "dir-crosswalk",
+      "phrase": "crosswalk",
+      "glossZh": "人行横道",
+      "example": "Use the crosswalk, please."
+    },
+    {
+      "id": "dir-landmark",
+      "phrase": "landmark",
+      "glossZh": "地标",
+      "example": "You'll see a big red landmark."
+    },
+    {
+      "id": "dir-map",
+      "phrase": "on the map",
+      "glossZh": "在地图上",
+      "example": "Can you show me on the map?"
+    },
+    {
+      "id": "dir-phone-map",
+      "phrase": "Could you point on my phone?",
+      "glossZh": "能在我手机上指一下吗？",
+      "example": "Could you point on my phone?"
+    },
+    {
+      "id": "dir-slower",
+      "phrase": "Could you speak a bit slower?",
+      "glossZh": "能说慢一点吗？",
+      "example": "Could you speak a bit slower?"
+    },
+    {
+      "id": "dir-repeat",
+      "phrase": "One more time, please",
+      "glossZh": "请再说一遍",
+      "example": "One more time, please."
+    },
+    {
+      "id": "dir-understand",
+      "phrase": "I understand",
+      "glossZh": "我明白了",
+      "example": "Okay, I understand."
+    },
+    {
+      "id": "dir-thanks",
+      "phrase": "Thanks so much",
+      "glossZh": "非常感谢",
+      "example": "Thanks so much for your help."
+    },
+    {
+      "id": "dir-wrong-way",
+      "phrase": "I think I went the wrong way",
+      "glossZh": "我好像走错了",
+      "example": "I think I went the wrong way."
+    },
+    {
+      "id": "dir-back",
+      "phrase": "go back",
+      "glossZh": "往回走",
+      "example": "Go back to the last intersection."
+    },
+    {
+      "id": "dir-north",
+      "phrase": "north / south / east / west",
+      "glossZh": "东南西北",
+      "example": "Head north on Oak Street."
+    },
+    {
+      "id": "dir-minutes",
+      "phrase": "about ten minutes",
+      "glossZh": "大约十分钟",
+      "example": "It's about ten minutes on foot."
+    },
+    {
+      "id": "dir-taxi-better",
+      "phrase": "A taxi might be easier",
+      "glossZh": "打车可能更方便",
+      "example": "A taxi might be easier from here."
+    },
+    {
+      "id": "dir-follow",
+      "phrase": "Follow me",
+      "glossZh": "跟我来",
+      "example": "Follow me — I'm going that way."
+    },
+    {
+      "id": "dir-arrive-ask",
+      "phrase": "You can't miss it",
+      "glossZh": "你不会错过的",
+      "example": "You can't miss it — big blue sign."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "text": "Excuse me — I'm a bit lost. How do I get to the city library?",
+      "glossZh": "打扰一下——我有点迷路。去市图书馆怎么走？"
+    },
+    {
+      "speaker": "Local",
+      "text": "Sure. Is it far? No — about ten minutes on foot.",
+      "glossZh": "可以。远吗？不远——步行大约十分钟。"
+    },
+    {
+      "speaker": "You",
+      "text": "Could you speak a bit slower, please?",
+      "glossZh": "能说慢一点吗？"
+    },
+    {
+      "speaker": "Local",
+      "text": "Of course. Go straight for two blocks to the traffic lights.",
+      "glossZh": "当然。直走两个街区到红绿灯。"
+    },
+    {
+      "speaker": "You",
+      "text": "Straight, two blocks. Then?",
+      "glossZh": "直走两个街区。然后呢？"
+    },
+    {
+      "speaker": "Local",
+      "text": "Turn left at the lights. You'll see a park across the street.",
+      "glossZh": "红绿灯左转。你会看到街对面有个公园。"
+    },
+    {
+      "speaker": "You",
+      "text": "Turn left… park across the street. Okay.",
+      "glossZh": "左转……公园在对面。好。"
+    },
+    {
+      "speaker": "Local",
+      "text": "The library is next to the park, between the bookstore and the pharmacy.",
+      "glossZh": "图书馆在公园旁边，书店和药店之间。"
+    },
+    {
+      "speaker": "You",
+      "text": "Could you point on my phone map?",
+      "glossZh": "能在我手机地图上指一下吗？"
+    },
+    {
+      "speaker": "Local",
+      "text": "Here — we are here. The blue pin is the library. You can't miss it.",
+      "glossZh": "这里——我们在这。蓝点是图书馆。不会错过。"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks so much. Is there a crosswalk at those lights?",
+      "glossZh": "太谢谢了。那个灯那里有人行横道吗？"
+    },
+    {
+      "speaker": "Local",
+      "text": "Yes — use the crosswalk. Don't jaywalk; cars come fast.",
+      "glossZh": "有——走人行横道。别乱穿；车很快。"
+    },
+    {
+      "speaker": "You",
+      "text": "Got it. What if I go the wrong way?",
+      "glossZh": "明白。要是走错了呢？"
+    },
+    {
+      "speaker": "Local",
+      "text": "Go back to the last intersection and check the big red landmark clock.",
+      "glossZh": "回到上一个十字路口，看那个大红钟地标。"
+    },
+    {
+      "speaker": "You",
+      "text": "One more time, please — left at the lights, then next to the park?",
+      "glossZh": "请再说一遍——灯那里左转，然后在公园旁？"
+    },
+    {
+      "speaker": "Local",
+      "text": "Exactly. Head north after you turn. About ten minutes.",
+      "glossZh": "对。转完后往北走。大约十分钟。"
+    },
+    {
+      "speaker": "You",
+      "text": "I understand. Thanks so much for your help!",
+      "glossZh": "明白了。非常感谢你的帮助！"
+    },
+    {
+      "speaker": "Local",
+      "text": "No problem. If it starts raining, a taxi might be easier.",
+      "glossZh": "没事。要是下雨，打车可能更方便。"
+    },
+    {
+      "speaker": "You",
+      "text": "Good tip. Have a nice day!",
+      "glossZh": "好建议。祝你今天愉快！"
+    },
+    {
+      "speaker": "Local",
+      "text": "You too — follow the signs once you see the park.",
+      "glossZh": "你也是——看到公园后跟着路牌走。"
+    },
+    {
+      "speaker": "You",
+      "text": "Will do. Bye!",
+      "glossZh": "好的。拜拜！"
+    },
+    {
+      "speaker": "Local",
+      "text": "Bye!",
+      "glossZh": "拜拜！"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a friendly local giving walking directions. Stay helpful, clear, and patient. Use landmarks, left/right/straight. If the learner is confused, slow down and repeat. Do not leave the asking-directions scene.",
+    "successChecklist": [
+      "Ask how to get somewhere",
+      "Confirm key turns or landmarks",
+      "Thank the person / check understanding"
+    ],
+    "hintPhrases": [
+      "Excuse me, I'm a bit lost.",
+      "How do I get to the library?",
+      "Could you speak a bit slower?",
+      "Is it far from here?",
+      "Could you point on my phone?",
+      "Thanks so much for your help."
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "dir-lc1",
+      "promptZh": "到图书馆步行大约多久？",
+      "options": [
+        "两分钟",
+        "十分钟",
+        "一小时"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "dir-lc2",
+      "promptZh": "到红绿灯后怎么转？",
+      "options": [
+        "右转",
+        "左转",
+        "掉头"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "dir-lc3",
+      "promptZh": "图书馆在谁旁边？",
+      "options": [
+        "只在银行旁",
+        "公园旁（书店与药店之间）",
+        "车站里"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "dir-lc4",
+      "promptZh": "过马路要注意什么？",
+      "options": [
+        "跑过去",
+        "走人行横道",
+        "闭眼过"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "dir-lc5",
+      "promptZh": "下雨时对方建议？",
+      "options": [
+        "继续走",
+        "打车更方便",
+        "取消行程"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

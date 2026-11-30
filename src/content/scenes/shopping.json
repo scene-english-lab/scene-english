@@ -1,0 +1,367 @@
+{
+  "id": "shopping",
+  "titleZh": "商场购物",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "shopping-looking",
+      "phrase": "I'm just looking",
+      "glossZh": "我先看看",
+      "example": "Thanks, I'm just looking."
+    },
+    {
+      "id": "shopping-help",
+      "phrase": "Can you help me find...?",
+      "glossZh": "能帮我找……吗？",
+      "example": "Can you help me find the shoe section?"
+    },
+    {
+      "id": "shopping-size",
+      "phrase": "Do you have this in medium?",
+      "glossZh": "有中号吗？",
+      "example": "Do you have this in medium?"
+    },
+    {
+      "id": "shopping-try-on",
+      "phrase": "Can I try this on?",
+      "glossZh": "我能试穿吗？",
+      "example": "Can I try this on?"
+    },
+    {
+      "id": "shopping-fitting",
+      "phrase": "fitting room",
+      "glossZh": "试衣间",
+      "example": "Where is the fitting room?"
+    },
+    {
+      "id": "shopping-fit",
+      "phrase": "It fits well",
+      "glossZh": "很合身",
+      "example": "It fits well."
+    },
+    {
+      "id": "shopping-tight",
+      "phrase": "It's a bit tight",
+      "glossZh": "有点紧",
+      "example": "It's a bit tight around the shoulders."
+    },
+    {
+      "id": "shopping-loose",
+      "phrase": "It's too loose",
+      "glossZh": "太松了",
+      "example": "It's too loose at the waist."
+    },
+    {
+      "id": "shopping-color",
+      "phrase": "Do you have another color?",
+      "glossZh": "有别的颜色吗？",
+      "example": "Do you have another color?"
+    },
+    {
+      "id": "shopping-price",
+      "phrase": "How much is this?",
+      "glossZh": "这个多少钱？",
+      "example": "How much is this?"
+    },
+    {
+      "id": "shopping-discount",
+      "phrase": "Is there a discount?",
+      "glossZh": "有折扣吗？",
+      "example": "Is there a discount on this?"
+    },
+    {
+      "id": "shopping-sale",
+      "phrase": "on sale",
+      "glossZh": "在打折",
+      "example": "These shirts are on sale."
+    },
+    {
+      "id": "shopping-cheaper",
+      "phrase": "Do you have something cheaper?",
+      "glossZh": "有更便宜的吗？",
+      "example": "Do you have something cheaper?"
+    },
+    {
+      "id": "shopping-receipt",
+      "phrase": "Can I get a receipt?",
+      "glossZh": "能给收据吗？",
+      "example": "Can I get a receipt?"
+    },
+    {
+      "id": "shopping-return",
+      "phrase": "What's your return policy?",
+      "glossZh": "退货政策是什么？",
+      "example": "What's your return policy?"
+    },
+    {
+      "id": "shopping-exchange",
+      "phrase": "I'd like to exchange this",
+      "glossZh": "我想换货",
+      "example": "I'd like to exchange this for a larger size."
+    },
+    {
+      "id": "shopping-bag",
+      "phrase": "plastic bag / shopping bag",
+      "glossZh": "袋子",
+      "example": "I don't need a bag, thanks."
+    },
+    {
+      "id": "shopping-card-pay",
+      "phrase": "I'll pay by card",
+      "glossZh": "我刷卡",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "shopping-cash",
+      "phrase": "Do you take cash?",
+      "glossZh": "收现金吗？",
+      "example": "Do you take cash?"
+    },
+    {
+      "id": "shopping-aisle",
+      "phrase": "Which aisle?",
+      "glossZh": "哪个通道？",
+      "example": "Which aisle for toothpaste?"
+    },
+    {
+      "id": "shopping-out",
+      "phrase": "We're out of stock",
+      "glossZh": "缺货了",
+      "example": "Sorry, we're out of stock in that size."
+    },
+    {
+      "id": "shopping-order",
+      "phrase": "Can you order it?",
+      "glossZh": "能帮订货吗？",
+      "example": "Can you order it for me?"
+    },
+    {
+      "id": "shopping-gift",
+      "phrase": "gift wrap",
+      "glossZh": "礼品包装",
+      "example": "Could you gift wrap this?"
+    },
+    {
+      "id": "shopping-compare",
+      "phrase": "I'm comparing prices",
+      "glossZh": "我在比价",
+      "example": "I'm comparing prices online."
+    },
+    {
+      "id": "shopping-member",
+      "phrase": "member discount",
+      "glossZh": "会员折扣",
+      "example": "Do you have a member discount?"
+    },
+    {
+      "id": "shopping-checkout",
+      "phrase": "checkout",
+      "glossZh": "结账处",
+      "example": "Where is the checkout?"
+    },
+    {
+      "id": "shopping-queue",
+      "phrase": "Is this the end of the line?",
+      "glossZh": "这是队尾吗？",
+      "example": "Is this the end of the line?"
+    },
+    {
+      "id": "shopping-total",
+      "phrase": "What's the total?",
+      "glossZh": "一共多少？",
+      "example": "What's the total with tax?"
+    },
+    {
+      "id": "shopping-tax",
+      "phrase": "plus tax",
+      "glossZh": "含税/另加税",
+      "example": "That's $40 plus tax."
+    },
+    {
+      "id": "shopping-thanks-shop",
+      "phrase": "Thanks for your help",
+      "glossZh": "谢谢帮忙",
+      "example": "Thanks for your help."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Clerk",
+      "text": "Hi there! Can I help you find anything?",
+      "glossZh": "你好！需要帮忙找什么吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Yes — can you help me find the jacket section?",
+      "glossZh": "是——能帮我找外套区吗？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "Sure, aisle three on the left. Are you looking for a specific size?",
+      "glossZh": "好，左边第三通道。要找特定尺码吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Medium. And do you have this in another color?",
+      "glossZh": "中号。这个有别的颜色吗？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "We have navy and gray. The navy is on sale.",
+      "glossZh": "有藏青和灰色。藏青在打折。"
+    },
+    {
+      "speaker": "You",
+      "text": "How much is the navy one?",
+      "glossZh": "藏青这件多少钱？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "It's $59, down from $89. Would you like to try it on?",
+      "glossZh": "现价 59，原价 89。要试试吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Yes. Where is the fitting room?",
+      "glossZh": "好。试衣间在哪？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "Right behind you. Take these two sizes just in case.",
+      "glossZh": "就在你身后。保险起见这两码都拿上。"
+    },
+    {
+      "speaker": "You",
+      "text": "This medium is a bit tight around the shoulders.",
+      "glossZh": "这件中号肩有点紧。"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "Try the large. Many people size up in this brand.",
+      "glossZh": "试试大号。这个牌子很多人会选大一码。"
+    },
+    {
+      "speaker": "You",
+      "text": "The large fits well. Is there a member discount too?",
+      "glossZh": "大号很合身。还有会员折扣吗？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "If you join today, an extra 10%. Or I can check stock downtown.",
+      "glossZh": "今天办卡再减 10%。或者我帮你查市区店库存。"
+    },
+    {
+      "speaker": "You",
+      "text": "I'll take this one. What's your return policy?",
+      "glossZh": "这件我要了。退货政策呢？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "30 days with receipt, tags on. Exchange is fine too.",
+      "glossZh": "三十天内凭小票、吊牌在可退。换货也行。"
+    },
+    {
+      "speaker": "You",
+      "text": "Great. I'll pay by card. Do I need a bag?",
+      "glossZh": "好。我刷卡。需要袋子吗？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "Up to you — we have reusable bags for a dollar.",
+      "glossZh": "随意——有一美元的环保袋。"
+    },
+    {
+      "speaker": "You",
+      "text": "No bag, thanks. What's the total with tax?",
+      "glossZh": "不用袋，谢谢。含税一共多少？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "$64.20 with tax. Please tap your card.",
+      "glossZh": "含税 64.20。请拍卡。"
+    },
+    {
+      "speaker": "You",
+      "text": "Done. Can I get a receipt?",
+      "glossZh": "好了。能给收据吗？"
+    },
+    {
+      "speaker": "Clerk",
+      "text": "Of course — here you go. Thanks for shopping with us!",
+      "glossZh": "当然——给。谢谢惠顾！"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks for your help. Have a good day!",
+      "glossZh": "谢谢帮忙。祝你今天愉快！"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a helpful retail clerk in a mall or clothing store. Stay in a shopping scene: sizes, colors, prices, fitting room, checkout, returns. Keep turns short.",
+    "successChecklist": [
+      "Ask for a size or color",
+      "Try on or discuss fit/price",
+      "Pay and ask about receipt or returns"
+    ],
+    "hintPhrases": [
+      "Can you help me find the jacket section?",
+      "Do you have this in medium?",
+      "Can I try this on?",
+      "How much is this?",
+      "What's your return policy?",
+      "I'll pay by card."
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "shop-lc1",
+      "promptZh": "藏青外套为什么更划算？",
+      "options": [
+        "免费",
+        "在打折",
+        "买一送一"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "shop-lc2",
+      "promptZh": "中号哪里不合适？",
+      "options": [
+        "裤脚",
+        "肩膀偏紧",
+        "颜色"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "shop-lc3",
+      "promptZh": "退货期限？",
+      "options": [
+        "7 天",
+        "30 天",
+        "90 天"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "shop-lc4",
+      "promptZh": "学习者最后要袋子吗？",
+      "options": [
+        "要",
+        "不要",
+        "要两个"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "shop-lc5",
+      "promptZh": "支付方式？",
+      "options": [
+        "现金",
+        "刷卡",
+        "支票"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

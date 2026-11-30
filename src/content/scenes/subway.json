@@ -1,0 +1,367 @@
+{
+  "id": "subway",
+  "titleZh": "地铁通勤",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "subway-ticket",
+      "phrase": "ticket",
+      "glossZh": "车票",
+      "example": "Where can I buy a ticket?"
+    },
+    {
+      "id": "subway-machine",
+      "phrase": "ticket machine",
+      "glossZh": "售票机",
+      "example": "Use the ticket machine over there."
+    },
+    {
+      "id": "subway-single",
+      "phrase": "a single ride",
+      "glossZh": "单程票",
+      "example": "One single ride, please."
+    },
+    {
+      "id": "subway-day-pass",
+      "phrase": "day pass",
+      "glossZh": "日票",
+      "example": "A day pass is cheaper today."
+    },
+    {
+      "id": "subway-gate",
+      "phrase": "ticket gate",
+      "glossZh": "闸机",
+      "example": "Go through the ticket gate."
+    },
+    {
+      "id": "subway-tap-in",
+      "phrase": "tap in / tap out",
+      "glossZh": "进站/出站刷卡",
+      "example": "Remember to tap out."
+    },
+    {
+      "id": "subway-line",
+      "phrase": "Which line goes to...?",
+      "glossZh": "哪条线去……？",
+      "example": "Which line goes to the museum?"
+    },
+    {
+      "id": "subway-map",
+      "phrase": "subway map",
+      "glossZh": "地铁图",
+      "example": "Let me look at the subway map."
+    },
+    {
+      "id": "subway-direction",
+      "phrase": "inbound / outbound",
+      "glossZh": "往市区/往郊外",
+      "example": "Take the inbound train."
+    },
+    {
+      "id": "subway-express",
+      "phrase": "express train",
+      "glossZh": "快车",
+      "example": "Is this an express train?"
+    },
+    {
+      "id": "subway-local",
+      "phrase": "local train",
+      "glossZh": "慢车/普通车",
+      "example": "This is a local train; it stops everywhere."
+    },
+    {
+      "id": "subway-car",
+      "phrase": "Which car is less crowded?",
+      "glossZh": "哪节车厢人少？",
+      "example": "Which car is less crowded?"
+    },
+    {
+      "id": "subway-hold",
+      "phrase": "hold the door",
+      "glossZh": "挡一下门",
+      "example": "Please don't hold the door."
+    },
+    {
+      "id": "subway-mind-gap",
+      "phrase": "Mind the gap",
+      "glossZh": "小心间隙",
+      "example": "Mind the gap between the train and the platform."
+    },
+    {
+      "id": "subway-priority",
+      "phrase": "priority seat",
+      "glossZh": "优先座位",
+      "example": "Please leave the priority seat free."
+    },
+    {
+      "id": "subway-announcement",
+      "phrase": "I didn't catch the announcement",
+      "glossZh": "广播没听清",
+      "example": "Sorry, I didn't catch the announcement."
+    },
+    {
+      "id": "subway-repeat",
+      "phrase": "Could you repeat that?",
+      "glossZh": "能再说一遍吗？",
+      "example": "Could you repeat that slowly?"
+    },
+    {
+      "id": "subway-lost",
+      "phrase": "I think I'm on the wrong train",
+      "glossZh": "我好像坐错车了",
+      "example": "I think I'm on the wrong train."
+    },
+    {
+      "id": "subway-change",
+      "phrase": "change trains",
+      "glossZh": "换车",
+      "example": "You need to change trains at Union."
+    },
+    {
+      "id": "subway-exit",
+      "phrase": "Which exit?",
+      "glossZh": "哪个出口？",
+      "example": "Which exit for the library?"
+    },
+    {
+      "id": "subway-stairs",
+      "phrase": "stairs / escalator",
+      "glossZh": "楼梯/扶梯",
+      "example": "Take the escalator to street level."
+    },
+    {
+      "id": "subway-elevator-access",
+      "phrase": "elevator for accessibility",
+      "glossZh": "无障碍电梯",
+      "example": "Where is the elevator?"
+    },
+    {
+      "id": "subway-signal",
+      "phrase": "no signal underground",
+      "glossZh": "地下没信号",
+      "example": "I have no signal underground."
+    },
+    {
+      "id": "subway-stand-clear",
+      "phrase": "stand clear of the doors",
+      "glossZh": "请勿靠近车门",
+      "example": "Please stand clear of the doors."
+    },
+    {
+      "id": "subway-last-train",
+      "phrase": "last train",
+      "glossZh": "末班车",
+      "example": "What time is the last train?"
+    },
+    {
+      "id": "subway-peak",
+      "phrase": "peak hours",
+      "glossZh": "高峰时段",
+      "example": "Avoid peak hours if you can."
+    },
+    {
+      "id": "subway-wifi",
+      "phrase": "station Wi‑Fi",
+      "glossZh": "车站 Wi‑Fi",
+      "example": "Is there station Wi‑Fi?"
+    },
+    {
+      "id": "subway-help",
+      "phrase": "Can you help me?",
+      "glossZh": "能帮我一下吗？",
+      "example": "Can you help me find the right line?"
+    },
+    {
+      "id": "subway-thanks",
+      "phrase": "You've been very helpful",
+      "glossZh": "你帮了大忙",
+      "example": "You've been very helpful, thank you."
+    },
+    {
+      "id": "subway-here",
+      "phrase": "We are here",
+      "glossZh": "我们在这里",
+      "example": "We are here — two stops to go."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "text": "Excuse me — where can I buy a ticket?",
+      "glossZh": "打扰一下——哪里可以买票？"
+    },
+    {
+      "speaker": "Staff",
+      "text": "The ticket machines are next to the entrance.",
+      "glossZh": "售票机在入口旁边。"
+    },
+    {
+      "speaker": "You",
+      "text": "I'd like a day pass. Does it cover all lines?",
+      "glossZh": "我要一张日票。包含所有线路吗？"
+    },
+    {
+      "speaker": "Staff",
+      "text": "Yes, within the city zone. Tap in and tap out.",
+      "glossZh": "是的，市区范围内。记得进出站刷卡。"
+    },
+    {
+      "speaker": "You",
+      "text": "Which line goes to Union Station?",
+      "glossZh": "哪条线去 Union 站？"
+    },
+    {
+      "speaker": "Staff",
+      "text": "Take the red line inbound. Change at City Hall for the green line.",
+      "glossZh": "坐红线往市区。在市政厅换绿线。"
+    },
+    {
+      "speaker": "You",
+      "text": "Is this an express train?",
+      "glossZh": "这是快车吗？"
+    },
+    {
+      "speaker": "Passenger",
+      "text": "No, local. It stops at every station.",
+      "glossZh": "不是，普通车。每站都停。"
+    },
+    {
+      "speaker": "Announcement",
+      "text": "Mind the gap. Stand clear of the doors.",
+      "glossZh": "小心间隙。请勿靠近车门。"
+    },
+    {
+      "speaker": "You",
+      "text": "Sorry — I didn't catch the announcement. What did it say?",
+      "glossZh": "抱歉——广播没听清。说了什么？"
+    },
+    {
+      "speaker": "Passenger",
+      "text": "Next stop is City Hall. Change here for green.",
+      "glossZh": "下一站市政厅。在此换乘绿线。"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks. Is this car okay, or is another less crowded?",
+      "glossZh": "谢谢。这节车厢还行吗，还是别的更空？"
+    },
+    {
+      "speaker": "Passenger",
+      "text": "Middle cars are usually better. Priority seats are near the doors.",
+      "glossZh": "中间车厢通常好点。优先座在门边。"
+    },
+    {
+      "speaker": "You",
+      "text": "Got it. I think I'm on the right train now.",
+      "glossZh": "明白。现在应该坐对了。"
+    },
+    {
+      "speaker": "Announcement",
+      "text": "City Hall. Change for green line.",
+      "glossZh": "市政厅。请换乘绿线。"
+    },
+    {
+      "speaker": "You",
+      "text": "Excuse me — which way to the green line platform?",
+      "glossZh": "借过——绿线站台怎么走？"
+    },
+    {
+      "speaker": "Staff",
+      "text": "Follow the signs upstairs, then left. Escalator is open.",
+      "glossZh": "跟指示牌上楼，再左转。扶梯开着。"
+    },
+    {
+      "speaker": "You",
+      "text": "Which exit for the office towers?",
+      "glossZh": "去办公楼是哪个出口？"
+    },
+    {
+      "speaker": "Staff",
+      "text": "Exit B. Elevator is beside Exit A if you need it.",
+      "glossZh": "B 出口。需要电梯的话在 A 出口旁。"
+    },
+    {
+      "speaker": "You",
+      "text": "You've been very helpful. What time is the last train back?",
+      "glossZh": "帮大忙了。回程末班车几点？"
+    },
+    {
+      "speaker": "Staff",
+      "text": "Around midnight on weekdays. Check the board for exact times.",
+      "glossZh": "工作日大约午夜。具体看时刻牌。"
+    },
+    {
+      "speaker": "You",
+      "text": "Perfect. We are here — time to tap out. Thanks!",
+      "glossZh": "太好了。到了——该出站刷卡了。谢谢！"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are subway station staff or a helpful passenger. Stay in a subway/metro scene: tickets, lines, transfers, announcements, exits. Keep turns short. Prefer pack vocabulary.",
+    "successChecklist": [
+      "Buy or validate a ticket/pass",
+      "Find the correct line or transfer",
+      "Confirm exit or last train"
+    ],
+    "hintPhrases": [
+      "Where can I buy a ticket?",
+      "Which line goes to Union Station?",
+      "I didn't catch the announcement.",
+      "I need to change trains.",
+      "Which exit for the library?",
+      "What time is the last train?"
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "sub-lc1",
+      "promptZh": "日票是否覆盖全城线路？",
+      "options": [
+        "否",
+        "是（市区范围）",
+        "只含红线"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sub-lc2",
+      "promptZh": "去 Union 要先坐哪条线？",
+      "options": [
+        "绿线",
+        "红线往市区",
+        "蓝线"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sub-lc3",
+      "promptZh": "在哪一站换乘绿线？",
+      "options": [
+        "Union",
+        "City Hall",
+        "Market"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sub-lc4",
+      "promptZh": "办公楼走哪个出口？",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sub-lc5",
+      "promptZh": "工作日末班车大概何时？",
+      "options": [
+        "傍晚",
+        "午夜左右",
+        "凌晨四点"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

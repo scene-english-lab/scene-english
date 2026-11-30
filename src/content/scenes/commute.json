@@ -1,0 +1,367 @@
+{
+  "id": "commute",
+  "titleZh": "通勤上班",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "commute-rush-hour",
+      "phrase": "rush hour",
+      "glossZh": "高峰期",
+      "example": "I try to leave before rush hour."
+    },
+    {
+      "id": "commute-miss-bus",
+      "phrase": "I missed the bus",
+      "glossZh": "我错过了公交",
+      "example": "I missed the bus by one minute."
+    },
+    {
+      "id": "commute-next-one",
+      "phrase": "When is the next one?",
+      "glossZh": "下一班什么时候？",
+      "example": "When is the next one?"
+    },
+    {
+      "id": "commute-schedule",
+      "phrase": "schedule",
+      "glossZh": "时刻表",
+      "example": "Let me check the schedule."
+    },
+    {
+      "id": "commute-delay",
+      "phrase": "There's a delay",
+      "glossZh": "有延误",
+      "example": "There's a delay on this line."
+    },
+    {
+      "id": "commute-crowded",
+      "phrase": "It's crowded",
+      "glossZh": "好挤",
+      "example": "It's crowded this morning."
+    },
+    {
+      "id": "commute-seat",
+      "phrase": "Is this seat taken?",
+      "glossZh": "这个座位有人吗？",
+      "example": "Is this seat taken?"
+    },
+    {
+      "id": "commute-stand",
+      "phrase": "I'll stand",
+      "glossZh": "我站着就行",
+      "example": "It's fine, I'll stand."
+    },
+    {
+      "id": "commute-transfer",
+      "phrase": "transfer",
+      "glossZh": "换乘",
+      "example": "I need to transfer at Central."
+    },
+    {
+      "id": "commute-stop",
+      "phrase": "What's the next stop?",
+      "glossZh": "下一站是哪里？",
+      "example": "What's the next stop?"
+    },
+    {
+      "id": "commute-get-off",
+      "phrase": "I get off here",
+      "glossZh": "我在这里下车",
+      "example": "Excuse me — I get off here."
+    },
+    {
+      "id": "commute-traffic",
+      "phrase": "stuck in traffic",
+      "glossZh": "堵车了",
+      "example": "We're stuck in traffic."
+    },
+    {
+      "id": "commute-taxi",
+      "phrase": "Could you take me to...?",
+      "glossZh": "能送我去……吗？",
+      "example": "Could you take me to Oak Street?"
+    },
+    {
+      "id": "commute-fare",
+      "phrase": "How much is the fare?",
+      "glossZh": "车费多少？",
+      "example": "How much is the fare?"
+    },
+    {
+      "id": "commute-card",
+      "phrase": "tap my card",
+      "glossZh": "刷卡",
+      "example": "I'll tap my card."
+    },
+    {
+      "id": "commute-pass",
+      "phrase": "monthly pass",
+      "glossZh": "月票",
+      "example": "I have a monthly pass."
+    },
+    {
+      "id": "commute-late-work",
+      "phrase": "I'll be a few minutes late",
+      "glossZh": "我会晚几分钟",
+      "example": "I'll be a few minutes late to the office."
+    },
+    {
+      "id": "commute-message",
+      "phrase": "I'll message my manager",
+      "glossZh": "我会给经理发消息",
+      "example": "I'll message my manager."
+    },
+    {
+      "id": "commute-walk",
+      "phrase": "It's a short walk",
+      "glossZh": "走一会就到",
+      "example": "From there it's a short walk."
+    },
+    {
+      "id": "commute-bike",
+      "phrase": "bike lane",
+      "glossZh": "自行车道",
+      "example": "Stay in the bike lane."
+    },
+    {
+      "id": "commute-umbrella-rain",
+      "phrase": "It's starting to rain",
+      "glossZh": "开始下雨了",
+      "example": "It's starting to rain."
+    },
+    {
+      "id": "commute-arrive",
+      "phrase": "I just arrived",
+      "glossZh": "我刚到",
+      "example": "I just arrived at the office."
+    },
+    {
+      "id": "commute-elevator",
+      "phrase": "elevator / lift",
+      "glossZh": "电梯",
+      "example": "Which elevator goes to the 8th floor?"
+    },
+    {
+      "id": "commute-badge",
+      "phrase": "badge",
+      "glossZh": "工牌",
+      "example": "I forgot my badge at home."
+    },
+    {
+      "id": "commute-good-morning-colleague",
+      "phrase": "Morning — how was your commute?",
+      "glossZh": "早——路上怎样？",
+      "example": "Morning — how was your commute?"
+    },
+    {
+      "id": "commute-same",
+      "phrase": "Same as usual",
+      "glossZh": "和往常一样",
+      "example": "Same as usual — a bit crowded."
+    },
+    {
+      "id": "commute-shortcut",
+      "phrase": "Is there a shortcut?",
+      "glossZh": "有近路吗？",
+      "example": "Is there a shortcut to the station?"
+    },
+    {
+      "id": "commute-app",
+      "phrase": "check the transit app",
+      "glossZh": "看出行 App",
+      "example": "Let me check the transit app."
+    },
+    {
+      "id": "commute-platform",
+      "phrase": "Which platform?",
+      "glossZh": "哪个站台？",
+      "example": "Which platform for downtown?"
+    },
+    {
+      "id": "commute-almost",
+      "phrase": "We're almost there",
+      "glossZh": "快到了",
+      "example": "We're almost there."
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "You",
+      "text": "The bus is late again. When is the next one?",
+      "glossZh": "公交又晚了。下一班什么时候？"
+    },
+    {
+      "speaker": "Stranger",
+      "text": "In about six minutes, according to the app.",
+      "glossZh": "按 App 大概六分钟。"
+    },
+    {
+      "speaker": "You",
+      "text": "Thanks. Rush hour is always like this.",
+      "glossZh": "谢谢。高峰期总是这样。"
+    },
+    {
+      "speaker": "Driver",
+      "text": "Tap your card or show your pass, please.",
+      "glossZh": "请刷卡或出示月票。"
+    },
+    {
+      "speaker": "You",
+      "text": "Monthly pass. Is this bus going downtown?",
+      "glossZh": "月票。这趟去市中心吗？"
+    },
+    {
+      "speaker": "Driver",
+      "text": "Yes. Next stop is Market Street.",
+      "glossZh": "是。下一站市场街。"
+    },
+    {
+      "speaker": "You",
+      "text": "I need to transfer at Central. Is that after Market?",
+      "glossZh": "我要在 Central 换乘。是在市场街之后吗？"
+    },
+    {
+      "speaker": "Driver",
+      "text": "Two stops after Market. I'll call it out.",
+      "glossZh": "市场街后再两站。我会报站。"
+    },
+    {
+      "speaker": "Passenger",
+      "text": "Excuse me — is this seat taken?",
+      "glossZh": "不好意思——这个座位有人吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "No, please sit. It's crowded today.",
+      "glossZh": "没有，请坐。今天好挤。"
+    },
+    {
+      "speaker": "Announcement",
+      "text": "We are experiencing a short delay due to traffic.",
+      "glossZh": "因交通原因短暂延误。"
+    },
+    {
+      "speaker": "You",
+      "text": "Great… I'll message my manager. I'll be a few minutes late.",
+      "glossZh": "行吧……我给经理发消息，会晚几分钟。"
+    },
+    {
+      "speaker": "Driver",
+      "text": "Central Station. Transfer here for the blue line.",
+      "glossZh": "Central 站。换乘蓝线请在此下。"
+    },
+    {
+      "speaker": "You",
+      "text": "Excuse me — I get off here. Thanks!",
+      "glossZh": "借过——我在这里下。谢谢！"
+    },
+    {
+      "speaker": "You",
+      "text": "Which platform for the blue line downtown?",
+      "glossZh": "去市中心的蓝线是哪个站台？"
+    },
+    {
+      "speaker": "Staff",
+      "text": "Platform 2. There's a short delay on that line too.",
+      "glossZh": "2 站台。那条线也有点延误。"
+    },
+    {
+      "speaker": "You",
+      "text": "Okay. I'll check the transit app.",
+      "glossZh": "好。我再看下出行 App。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Morning — how was your commute?",
+      "glossZh": "早——路上怎样？"
+    },
+    {
+      "speaker": "You",
+      "text": "Same as usual — crowded, and a delay. I just arrived.",
+      "glossZh": "和往常一样——挤，还有延误。我刚到。"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Same. Elevator's slow today. Badge ready?",
+      "glossZh": "我也是。电梯今天很慢。工牌带了吗？"
+    },
+    {
+      "speaker": "You",
+      "text": "Yes. We're almost at the office doors — coffee first?",
+      "glossZh": "带了。快到门口了——先喝杯咖啡？"
+    },
+    {
+      "speaker": "Colleague",
+      "text": "Deal. Then we jump into the morning standup.",
+      "glossZh": "好。然后开早会。"
+    }
+  ],
+  "roleplay": {
+    "systemPrompt": "You are a bus/train driver, transit staff, taxi driver, or commuting colleague. Stay in a weekday commute scene. Keep turns short. Help with schedules, transfers, delays, and arriving at work.",
+    "successChecklist": [
+      "Ask about the next bus/train or a transfer",
+      "Handle a delay or crowded situation",
+      "Arrive / greet a colleague at work"
+    ],
+    "hintPhrases": [
+      "When is the next one?",
+      "I need to transfer at Central.",
+      "There's a delay.",
+      "I'll be a few minutes late.",
+      "Which platform for downtown?",
+      "Morning — how was your commute?"
+    ]
+  },
+  "listeningChecks": [
+    {
+      "id": "com-lc1",
+      "promptZh": "学习者要在哪里换乘？",
+      "options": [
+        "Market",
+        "Central",
+        "Oak"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "com-lc2",
+      "promptZh": "延误原因是什么？",
+      "options": [
+        "天气",
+        "交通",
+        "罢工"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "com-lc3",
+      "promptZh": "蓝线在哪个站台？",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "com-lc4",
+      "promptZh": "学习者准备怎么告诉公司？",
+      "options": [
+        "打电话给客户",
+        "给经理发消息",
+        "什么都不说"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "com-lc5",
+      "promptZh": "到公司后同事建议先做什么？",
+      "options": [
+        "开会",
+        "喝咖啡",
+        "回家"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}
