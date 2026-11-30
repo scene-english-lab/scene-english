@@ -47,6 +47,33 @@ export type SceneMeta = {
   groupTitleZh: string;
 };
 
+export type WordBankSectionId =
+  | "food"
+  | "home"
+  | "wear"
+  | "health"
+  | "transit"
+  | "nature"
+  | "study"
+  | "city"
+  | "play"
+  | "basics";
+
+export type WordBank = {
+  id: string;
+  titleZh: string;
+  sectionId: WordBankSectionId;
+  items: VocabItem[];
+};
+
+export type WordBankMeta = {
+  id: string;
+  titleZh: string;
+  sectionId: WordBankSectionId;
+  sectionTitleZh: string;
+  itemCount: number;
+};
+
 export type SrsRating = "again" | "hard" | "good" | "easy";
 
 export type SrsCard = {
