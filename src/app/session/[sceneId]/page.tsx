@@ -2,14 +2,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { SessionRunner } from "@/components/SessionRunner";
-import { tryLoadScene } from "@/lib/content";
+import { listScenes, tryLoadScene } from "@/lib/content";
 
 type Props = {
   params: Promise<{ sceneId: string }>;
 };
 
 export function generateStaticParams() {
-  return [{ sceneId: "restaurant" }];
+  return listScenes().map((s) => ({ sceneId: s.id }));
 }
 
 async function SessionBody({ params }: Props) {

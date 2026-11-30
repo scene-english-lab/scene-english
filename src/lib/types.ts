@@ -36,11 +36,15 @@ export type ScenePack = {
   listeningChecks: ListeningCheck[];
 };
 
+export type SceneGroupId = "morning" | "survival" | "work" | "evening";
+
 export type SceneMeta = {
   id: string;
   titleZh: string;
   wave: Wave;
   playable: boolean;
+  groupId: SceneGroupId;
+  groupTitleZh: string;
 };
 
 export type SrsRating = "again" | "hard" | "good" | "easy";

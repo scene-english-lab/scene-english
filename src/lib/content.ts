@@ -1,16 +1,30 @@
 import restaurant from "@/content/scenes/restaurant.json";
-import type { SceneMeta, ScenePack } from "@/lib/types";
+import type { Progress, SceneGroupId, SceneMeta, ScenePack } from "@/lib/types";
+import { getSceneProgress } from "@/lib/progress";
+
+const GROUP_TITLE: Record<SceneGroupId, string> = {
+  morning: "早晨",
+  survival: "通勤与生存",
+  work: "工作",
+  evening: "傍晚",
+};
+
+const GROUP_ORDER: SceneGroupId[] = ["morning", "survival", "work", "evening"];
 
 const packs: Record<string, ScenePack> = {
   restaurant: restaurant as ScenePack,
 };
 
-const waveAPlaceholders: SceneMeta[] = [
-  { id: "restaurant", titleZh: "餐厅点餐", wave: "A", playable: true },
-  { id: "subway", titleZh: "地铁通勤", wave: "A", playable: false },
-  { id: "shopping", titleZh: "商场购物", wave: "A", playable: false },
-  { id: "directions", titleZh: "问路求助", wave: "A", playable: false },
-  { id: "hotel", titleZh: "酒店入住", wave: "A", playable: false },
+/** Curriculum order — grow as packs are registered. */
+const curriculum: SceneMeta[] = [
+  {
+    id: "restaurant",
+    titleZh: "餐厅点餐",
+    wave: "A",
+    playable: true,
+    groupId: "survival",
+    groupTitleZh: GROUP_TITLE.survival,
+  },
 ];
 
 export function loadScene(id: string): ScenePack {
@@ -22,7 +36,31 @@ export function loadScene(id: string): ScenePack {
 }
 
 export function listScenes(): SceneMeta[] {
-  return waveAPlaceholders;
+  return curriculum.map((s) => ({ ...s }));
+}
+
+export function listSceneGroups(): {
+  groupId: SceneGroupId;
+  groupTitleZh: string;
+  scenes: SceneMeta[];
+}[] {
+  const scenes = listScenes();
+  return GROUP_ORDER.map((groupId) => ({
+    groupId,
+    groupTitleZh: GROUP_TITLE[groupId],
+    scenes: scenes.filter((s) => s.groupId === groupId),
+  }));
+}
+
+export function recommendSceneId(progress: Progress): string {
+  const scenes = listScenes();
+  for (const scene of scenes) {
+    const sp = getSceneProgress(progress, scene.id);
+    if (!sp.listeningPassL1 || !sp.roleplayDone) {
+      return scene.id;
+    }
+  }
+  return scenes[0]?.id ?? "restaurant";
 }
 
 export function tryLoadScene(id: string): ScenePack | null {
