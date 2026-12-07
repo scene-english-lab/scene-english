@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { listSceneGroups, listScenes, recommendSceneId } from "@/lib/content";
+import { listSceneCategories, listSceneGroups, listScenes, recommendSceneId } from "@/lib/content";
 import { getSceneProgress, loadProgress } from "@/lib/progress";
 import type { Progress } from "@/lib/types";
 
@@ -61,45 +61,49 @@ export function HomeClient() {
         )}
       </section>
 
-      {groups.map((group) =>
-        group.scenes.length === 0 ? null : (
-          <section key={group.groupId} className="mb-8">
-            <h3 className="mb-3 font-display text-xl">{group.groupTitleZh}</h3>
-            <ul className="space-y-2">
-              {group.scenes.map((scene) => {
-                const sp = progress
-                  ? getSceneProgress(progress, scene.id)
-                  : null;
-                const ticks = sp?.listeningPassL1 ? "听过关" : "";
+      <div className="mb-3 flex items-end justify-between gap-3">
+        <h3 className="font-display text-xl">场景目录</h3>
+        <p className="text-sm text-[var(--muted)]">先选大类，再选具体场景</p>
+      </div>
 
-                return (
-                  <li
-                    key={scene.id}
-                    className="flex items-center justify-between rounded-2xl border border-[var(--line)] px-4 py-3"
-                  >
-                    <div>
-                      <div className="font-medium">{scene.titleZh}</div>
-                      <div className="text-sm text-[var(--muted)]">
-                        {scene.playable ? ticks || "未开始" : "即将推出"}
-                      </div>
-                    </div>
-                    {scene.playable ? (
-                      <Link
-                        href={`/session/${scene.id}`}
-                        className="text-sm font-medium text-[var(--accent)]"
-                      >
-                        进入
-                      </Link>
-                    ) : (
-                      <span className="text-sm text-[var(--muted)]">锁定</span>
-                    )}
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        ),
-      )}
+      {groups.map((group) => {
+        if (group.scenes.length === 0) return null;
+        const categories = listSceneCategories(group.groupId);
+        const passed = progress
+          ? group.scenes.filter(
+              (scene) =>
+                getSceneProgress(progress, scene.id).listeningPassL1,
+            ).length
+          : 0;
+
+        return (
+          <Link
+            key={group.groupId}
+            href={`/scenes/${group.groupId}`}
+            className="mb-4 block rounded-3xl border border-[var(--line)] bg-[var(--panel)] p-5 transition-colors hover:border-[var(--accent)]"
+          >
+            <div className="flex items-baseline justify-between gap-3">
+              <h4 className="font-display text-2xl">{group.groupTitleZh}</h4>
+              <span className="text-sm text-[var(--muted)]">
+                {group.scenes.length} 个场景
+              </span>
+            </div>
+            <p className="mt-1 text-sm text-[var(--muted)]">
+              已听过 {passed} 个
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {categories.map((category) => (
+                <span
+                  key={category.categoryId}
+                  className="rounded-full border border-[var(--line)] px-3 py-1 text-xs text-[var(--muted)]"
+                >
+                  {category.categoryTitleZh} {category.scenes.length}
+                </span>
+              ))}
+            </div>
+          </Link>
+        );
+      })}
     </div>
   );
 }

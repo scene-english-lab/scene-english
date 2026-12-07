@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   JOURNEY_INVENTORY,
   JOURNEY_STEP_TITLES,
+  listSceneCategories,
   listSceneGroups,
   listScenes,
   loadScene,
@@ -67,6 +68,27 @@ describe("content", () => {
 
   it("recommendSceneId starts at airport", () => {
     expect(recommendSceneId(emptyProgress())).toBe("airport");
+  });
+
+  it("scene categories cover every group exactly once", () => {
+    for (const group of listSceneGroups()) {
+      const categories = listSceneCategories(group.groupId);
+      const sceneIds = categories.flatMap((category) =>
+        category.scenes.map((scene) => scene.id),
+      );
+
+      expect(categories.length, group.groupId).toBeGreaterThanOrEqual(4);
+      expect(categories.every((category) => category.scenes.length > 0)).toBe(
+        true,
+      );
+      expect(categories.map((category) => category.categoryId)).not.toContain(
+        "other",
+      );
+      expect(new Set(sceneIds).size, group.groupId).toBe(sceneIds.length);
+      expect(sceneIds.sort(), group.groupId).toEqual(
+        group.scenes.map((scene) => scene.id).sort(),
+      );
+    }
   });
 
   it("recommendSceneId uses listening pass only", () => {

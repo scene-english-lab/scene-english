@@ -54,6 +54,14 @@ export type SceneMeta = {
   playable: boolean;
   groupId: SceneGroupId;
   groupTitleZh: string;
+  categoryId: string;
+  categoryTitleZh: string;
+};
+
+export type SceneCategoryMeta = {
+  categoryId: string;
+  categoryTitleZh: string;
+  scenes: SceneMeta[];
 };
 
 export type WordBankSectionId =

@@ -1,6 +1,7 @@
 import type {
   DialogueTurn,
   Progress,
+  SceneCategoryMeta,
   SceneGroupId,
   SceneMeta,
   ScenePack,
@@ -14,6 +15,10 @@ import {
   SCENE_TITLE_ZH,
   WORK_SCENE_IDS,
 } from "@/lib/journey-outlines";
+import {
+  categoryDefsFor,
+  sceneCategoryFor,
+} from "@/lib/scene-categories";
 import { SCENE_PACKS } from "@/lib/scene-packs";
 
 const GROUP_TITLE: Record<SceneGroupId, string> = {
@@ -41,6 +46,7 @@ function meta(
   wave: SceneMeta["wave"],
   groupId: SceneGroupId,
 ): SceneMeta {
+  const category = sceneCategoryFor(groupId, id);
   return {
     id,
     titleZh,
@@ -48,6 +54,8 @@ function meta(
     playable: true,
     groupId,
     groupTitleZh: GROUP_TITLE[groupId],
+    categoryId: category.categoryId,
+    categoryTitleZh: category.categoryTitleZh,
   };
 }
 
@@ -79,6 +87,32 @@ export function listSceneGroups(): {
     groupTitleZh: GROUP_TITLE[groupId],
     scenes: scenes.filter((s) => s.groupId === groupId),
   }));
+}
+
+export function listSceneCategories(
+  groupId: SceneGroupId,
+): SceneCategoryMeta[] {
+  const scenes = listScenes().filter((s) => s.groupId === groupId);
+  const categories = categoryDefsFor(groupId)
+    .map((def) => ({
+      categoryId: def.id,
+      categoryTitleZh: def.titleZh,
+      scenes: scenes.filter((s) => s.categoryId === def.id),
+    }))
+    .filter((category) => category.scenes.length > 0);
+
+  const grouped = new Set(
+    categories.flatMap((category) => category.scenes.map((s) => s.id)),
+  );
+  const rest = scenes.filter((scene) => !grouped.has(scene.id));
+  if (rest.length > 0) {
+    categories.push({
+      categoryId: "other",
+      categoryTitleZh: "其他",
+      scenes: rest,
+    });
+  }
+  return categories;
 }
 
 export function recommendSceneId(progress: Progress): string {
