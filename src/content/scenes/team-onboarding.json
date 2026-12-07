@@ -1,0 +1,799 @@
+{
+  "id": "team-onboarding",
+  "titleZh": "新人入职与岗位带教",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "welcome-newcomer-hr",
+      "phrase": "HR notified us…",
+      "glossZh": "HR 通知我们……",
+      "example": "HR notified us a new teammate starts Monday."
+    },
+    {
+      "id": "welcome-newcomer-join",
+      "phrase": "joining the team",
+      "glossZh": "加入团队",
+      "example": "Alex is joining the team next week."
+    },
+    {
+      "id": "welcome-newcomer-welcome",
+      "phrase": "Please join me in welcoming…",
+      "glossZh": "请和我一起欢迎……",
+      "example": "Please join me in welcoming Alex to the team."
+    },
+    {
+      "id": "welcome-newcomer-name-role",
+      "phrase": "name and focus area",
+      "glossZh": "姓名和负责方向",
+      "example": "Alex will focus on customer onboarding."
+    },
+    {
+      "id": "welcome-newcomer-tools",
+      "phrase": "our communication tools",
+      "glossZh": "我们的沟通工具",
+      "example": "Our main communication tools are Slack and email."
+    },
+    {
+      "id": "welcome-newcomer-docs",
+      "phrase": "shared docs hub",
+      "glossZh": "常用文档入口",
+      "example": "Here's the link to our shared docs hub."
+    },
+    {
+      "id": "welcome-newcomer-say-hi",
+      "phrase": "feel free to say hi",
+      "glossZh": "欢迎主动打招呼",
+      "example": "Feel free to say hi when you see Alex online."
+    },
+    {
+      "id": "welcome-newcomer-channel",
+      "phrase": "team channel",
+      "glossZh": "团队群 / 频道",
+      "example": "I'll post the welcome in the team channel."
+    },
+    {
+      "id": "welcome-newcomer-start-date",
+      "phrase": "start date",
+      "glossZh": "入职日",
+      "example": "Start date is Monday, March 10."
+    },
+    {
+      "id": "welcome-newcomer-intro",
+      "phrase": "quick introduction",
+      "glossZh": "简短介绍",
+      "example": "Here's a quick introduction for everyone."
+    },
+    {
+      "id": "welcome-newcomer-encourage",
+      "phrase": "please reach out",
+      "glossZh": "请主动联系",
+      "example": "Please reach out and help Alex get settled."
+    },
+    {
+      "id": "welcome-newcomer-onboarding",
+      "phrase": "onboarding resources",
+      "glossZh": "入职资源",
+      "example": "Onboarding resources are pinned in the channel."
+    },
+    {
+      "id": "welcome-newcomer-glad",
+      "phrase": "We're glad to have you",
+      "glossZh": "很高兴你加入",
+      "example": "We're glad to have you with us, Alex."
+    },
+    {
+      "id": "welcome-newcomer-ping",
+      "phrase": "don't hesitate to ping us",
+      "glossZh": "随时 @ 我们",
+      "example": "Don't hesitate to ping us with questions."
+    },
+    {
+      "id": "fd-desk",
+      "phrase": "Is this my desk?",
+      "glossZh": "这是我的工位吗？",
+      "example": "Is this my desk?"
+    },
+    {
+      "id": "fd-settle",
+      "phrase": "I'll settle in / put my things down",
+      "glossZh": "我先安顿一下 / 放下东西",
+      "example": "I'll put my things down and settle in."
+    },
+    {
+      "id": "fd-introduce",
+      "phrase": "I'd like to introduce you to the team",
+      "glossZh": "我想把你介绍给团队",
+      "example": "I'd like to introduce you to the team."
+    },
+    {
+      "id": "fd-nice-meet",
+      "phrase": "Nice to meet you",
+      "glossZh": "很高兴认识你",
+      "example": "Nice to meet you — I'm Alex."
+    },
+    {
+      "id": "fd-name",
+      "phrase": "I'm... / My name is...",
+      "glossZh": "我是…… / 我叫……",
+      "example": "I'm Alex. I just joined the product team."
+    },
+    {
+      "id": "fd-role",
+      "phrase": "I'll be working on...",
+      "glossZh": "我之后会负责……",
+      "example": "I'll be working on the portal."
+    },
+    {
+      "id": "fd-welcome",
+      "phrase": "Welcome aboard",
+      "glossZh": "欢迎加入",
+      "example": "Welcome aboard!"
+    },
+    {
+      "id": "fd-remember",
+      "phrase": "I'll do my best to remember everyone's name",
+      "glossZh": "我会尽量记住大家的名字",
+      "example": "I'll do my best to remember everyone's name."
+    },
+    {
+      "id": "fd-tools",
+      "phrase": "What tools does the team use?",
+      "glossZh": "团队用哪些工具？",
+      "example": "What tools does the team use day to day?"
+    },
+    {
+      "id": "fd-channels",
+      "phrase": "Where do we usually communicate?",
+      "glossZh": "我们平时在哪里沟通？",
+      "example": "Where do we usually communicate — Slack or Teams?"
+    },
+    {
+      "id": "fd-standup",
+      "phrase": "When is standup?",
+      "glossZh": "站会什么时候？",
+      "example": "When is standup each morning?"
+    },
+    {
+      "id": "fd-process",
+      "phrase": "How does the workflow usually go?",
+      "glossZh": "工作流程一般是怎样的？",
+      "example": "How does the workflow usually go from ticket to release?"
+    },
+    {
+      "id": "fd-ask",
+      "phrase": "Who should I ask if I get stuck?",
+      "glossZh": "卡住了该问谁？",
+      "example": "Who should I ask if I get stuck?"
+    },
+    {
+      "id": "fd-docs",
+      "phrase": "Is there an onboarding doc?",
+      "glossZh": "有入职文档吗？",
+      "example": "Is there an onboarding doc I should read first?"
+    },
+    {
+      "id": "fd-glad",
+      "phrase": "Looking forward to working with you",
+      "glossZh": "期待和大家一起工作",
+      "example": "Looking forward to working with you all."
+    },
+    {
+      "id": "fd-buddy",
+      "phrase": "You'll be paired with a buddy",
+      "glossZh": "会给你配一个 buddy",
+      "example": "You'll be paired with a buddy for the first two weeks."
+    },
+    {
+      "id": "onboard-colleague-book-room",
+      "phrase": "I've booked a meeting room",
+      "glossZh": "我订了会议室",
+      "example": "I've booked a meeting room for our onboarding."
+    },
+    {
+      "id": "onboard-colleague-join-online",
+      "phrase": "Can you join the online room?",
+      "glossZh": "能进线上房间吗？",
+      "example": "Can you join the online room at 10?"
+    },
+    {
+      "id": "onboard-colleague-walk-through",
+      "phrase": "I'll walk you through…",
+      "glossZh": "我会带你过一遍……",
+      "example": "I'll walk you through the core duties today."
+    },
+    {
+      "id": "onboard-colleague-agenda",
+      "phrase": "Today's agenda is…",
+      "glossZh": "今天的安排是……",
+      "example": "Today's agenda is goals, tools, and workflow."
+    },
+    {
+      "id": "onboard-colleague-core-goal",
+      "phrase": "The core goal of this role is…",
+      "glossZh": "这个岗位的核心目标是……",
+      "example": "The core goal of this role is keeping delivery on track."
+    },
+    {
+      "id": "onboard-colleague-demo",
+      "phrase": "Let me demo the system",
+      "glossZh": "我演示一下系统",
+      "example": "Let me demo the ticketing system."
+    },
+    {
+      "id": "onboard-colleague-tool",
+      "phrase": "This is the main tool we use",
+      "glossZh": "这是我们主要用的工具",
+      "example": "This is the main tool we use for handoffs."
+    },
+    {
+      "id": "onboard-colleague-workflow",
+      "phrase": "The usual workflow is…",
+      "glossZh": "常规流程是……",
+      "example": "The usual workflow is intake, assign, then close."
+    },
+    {
+      "id": "onboard-colleague-point-of-contact",
+      "phrase": "Your point of contact is…",
+      "glossZh": "你的对接人是……",
+      "example": "Your point of contact for finance is Mei."
+    },
+    {
+      "id": "onboard-colleague-pitfall",
+      "phrase": "A common pitfall is…",
+      "glossZh": "常见的坑是……",
+      "example": "A common pitfall is skipping the status update."
+    },
+    {
+      "id": "onboard-colleague-watch-out",
+      "phrase": "Watch out for…",
+      "glossZh": "要注意……",
+      "example": "Watch out for duplicate tickets."
+    },
+    {
+      "id": "onboard-colleague-try",
+      "phrase": "Why don't you try…?",
+      "glossZh": "你要不试一下……？",
+      "example": "Why don't you try creating a sample ticket?"
+    },
+    {
+      "id": "onboard-colleague-hands-on",
+      "phrase": "Give it a hands-on try",
+      "glossZh": "动手试一下",
+      "example": "Give it a hands-on try while I watch."
+    },
+    {
+      "id": "onboard-colleague-questions",
+      "phrase": "Any questions so far?",
+      "glossZh": "目前有问题吗？",
+      "example": "Any questions so far about the workflow?"
+    },
+    {
+      "id": "onboard-colleague-clarify",
+      "phrase": "Happy to clarify",
+      "glossZh": "我很乐意澄清",
+      "example": "Happy to clarify anything that feels unclear."
+    },
+    {
+      "id": "onboard-colleague-follow-up",
+      "phrase": "Let's schedule a follow-up",
+      "glossZh": "我们约个跟进时间",
+      "example": "Let's schedule a follow-up for Thursday."
+    },
+    {
+      "id": "onboard-colleague-check-in",
+      "phrase": "I'll check in with you",
+      "glossZh": "我会再跟你确认",
+      "example": "I'll check in with you next week."
+    },
+    {
+      "id": "onboard-colleague-next-session",
+      "phrase": "For our next session…",
+      "glossZh": "下次带教……",
+      "example": "For our next session, we'll cover escalations."
+    }
+  ],
+  "steps": [
+    {
+      "id": "welcome-newcomer-s01",
+      "titleZh": "收到 HR 通知新人即将入职",
+      "turns": [
+        {
+          "speaker": "HR",
+          "text": "HR notified us — Alex is joining the team next week. Start date Monday, March 10.",
+          "glossZh": "HR 通知——Alex 下周加入团队。入职日 3 月 10 日周一。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. I'll post a welcome in the team channel.",
+          "glossZh": "收到。我会在团队群发欢迎消息。"
+        }
+      ],
+      "chapterZh": "新人入职欢迎，团队群介绍"
+    },
+    {
+      "id": "welcome-newcomer-s02",
+      "titleZh": "在团队群发布欢迎消息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Team — please join me in welcoming Alex! We're glad to have you with us.",
+          "glossZh": "各位——请和我一起欢迎 Alex！很高兴你加入我们。"
+        }
+      ],
+      "chapterZh": "新人入职欢迎，团队群介绍"
+    },
+    {
+      "id": "welcome-newcomer-s03",
+      "titleZh": "介绍新人姓名、负责方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Quick introduction: Alex will focus on customer onboarding.",
+          "glossZh": "简短介绍：Alex 负责客户开通方向。"
+        },
+        {
+          "speaker": "You",
+          "text": "Name and focus area are above — please keep Alex in the loop on related threads.",
+          "glossZh": "姓名和负责方向如上——相关讨论请把 Alex 拉上。"
+        }
+      ],
+      "chapterZh": "新人入职欢迎，团队群介绍"
+    },
+    {
+      "id": "welcome-newcomer-s04",
+      "titleZh": "告知团队沟通工具、常用文档入口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Alex — our main communication tools are Slack and email.",
+          "glossZh": "Alex——我们主要沟通工具是 Slack 和邮件。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's the shared docs hub; onboarding resources are pinned in the channel.",
+          "glossZh": "这是常用文档入口；入职资源钉在群置顶。"
+        },
+        {
+          "speaker": "Newcomer",
+          "text": "Thanks — I'll bookmark these.",
+          "glossZh": "谢谢——我会收藏。"
+        }
+      ],
+      "chapterZh": "新人入职欢迎，团队群介绍"
+    },
+    {
+      "id": "welcome-newcomer-s05",
+      "titleZh": "鼓励大家主动打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Everyone — feel free to say hi when you see Alex online.",
+          "glossZh": "各位——看到 Alex 在线欢迎主动打招呼。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please reach out and help Alex get settled. Don't hesitate to ping us with questions, Alex.",
+          "glossZh": "请主动联系，帮 Alex 安顿好。Alex，有问题随时 @ 我们。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Welcome, Alex! Ping me anytime.",
+          "glossZh": "欢迎 Alex！随时找我。"
+        }
+      ],
+      "chapterZh": "新人入职欢迎，团队群介绍"
+    },
+    {
+      "id": "fd-s01",
+      "titleZh": "来到工位，放好个人物品",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Here's your desk — laptop's set up, badge works on this floor.",
+          "glossZh": "这是你的工位——电脑已就绪，这层工牌可用。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is this my desk? Great — I'll put my things down and settle in.",
+          "glossZh": "这是我的工位吗？太好了——我先放下东西安顿一下。"
+        }
+      ],
+      "chapterZh": "入职第一天，认识同组同事"
+    },
+    {
+      "id": "fd-s02",
+      "titleZh": "主管带你在团队里依次介绍",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "I'd like to introduce you to the team. Everyone — this is Alex, joining us on the portal.",
+          "glossZh": "我想把你介绍给团队。各位——这位是 Alex，加入门户项目。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "You'll be paired with a buddy for the first two weeks — Maya will help you ramp up.",
+          "glossZh": "前两周会给你配 buddy——Maya 帮你上手。"
+        },
+        {
+          "speaker": "You",
+          "text": "Looking forward to working with you all.",
+          "glossZh": "期待和大家一起工作。"
+        }
+      ],
+      "chapterZh": "入职第一天，认识同组同事"
+    },
+    {
+      "id": "fd-s03",
+      "titleZh": "和每位同事打招呼、自我介绍",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Nice to meet you — I'm Alex. I just joined the product team. I'll be working on the portal.",
+          "glossZh": "很高兴认识你——我是 Alex，刚加入产品团队，之后会做门户。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Welcome aboard! I'm Priya — backend. Glad you're here.",
+          "glossZh": "欢迎加入！我是 Priya——后端。很高兴你来了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Nice to meet you, Priya.",
+          "glossZh": "很高兴认识你，Priya。"
+        }
+      ],
+      "chapterZh": "入职第一天，认识同组同事"
+    },
+    {
+      "id": "fd-s04",
+      "titleZh": "记住同事名字，简单交流",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll do my best to remember everyone's name — Priya, Maya, and Jordan, right?",
+          "glossZh": "我会尽量记住大家的名字——Priya、Maya，还有 Jordan，对吧？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "You got it. Don't worry if it takes a day or two.",
+          "glossZh": "没错。一两天记住也没关系。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — feel free to correct me anytime.",
+          "glossZh": "谢谢——叫错了随时纠正我。"
+        }
+      ],
+      "chapterZh": "入职第一天，认识同组同事"
+    },
+    {
+      "id": "fd-s05",
+      "titleZh": "询问团队日常沟通方式、工具",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Where do we usually communicate — Slack or Teams? What tools does the team use day to day?",
+          "glossZh": "我们平时在哪里沟通——Slack 还是 Teams？日常用哪些工具？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Slack for chat, Jira for tickets, Notion for docs. Standup is at 9:30 in the #portal channel.",
+          "glossZh": "聊天用 Slack，工单用 Jira，文档用 Notion。站会 9:30 在 #portal 频道。"
+        },
+        {
+          "speaker": "You",
+          "text": "When is standup — 9:30 every morning? Got it.",
+          "glossZh": "站会是每天早上 9:30？明白了。"
+        }
+      ],
+      "chapterZh": "入职第一天，认识同组同事"
+    },
+    {
+      "id": "fd-s06",
+      "titleZh": "请教基础工作流程",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How does the workflow usually go from ticket to release? Is there an onboarding doc I should read first?",
+          "glossZh": "从工单到发布的流程一般怎样？有没有入职文档我应先看？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Pick a ticket, open a PR, get one review, then Maya merges. Onboarding doc is pinned in Notion — start there.",
+          "glossZh": "领工单、开 PR、找一人评审，然后 Maya 合并。入职文档钉在 Notion——从那儿开始。"
+        },
+        {
+          "speaker": "You",
+          "text": "Who should I ask if I get stuck?",
+          "glossZh": "卡住了该问谁？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Ping Maya first, or drop a question in #portal. We're friendly — ask early.",
+          "glossZh": "先找 Maya，或在 #portal 提问。我们很好说话——早问别憋着。"
+        }
+      ],
+      "chapterZh": "入职第一天，认识同组同事"
+    },
+    {
+      "id": "onboard-colleague-s01",
+      "titleZh": "约新同事到会议室或者线上房间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Sam — I've booked Meeting Room B at 10. Can you join, or prefer the online room?",
+          "glossZh": "嗨 Sam——我订了 10 点的 B 会议室。你过来，还是进线上房间？"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I'll come to Room B. See you at 10.",
+          "glossZh": "我去 B 会议室。10 点见。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    },
+    {
+      "id": "onboard-colleague-s02",
+      "titleZh": "打招呼，说明本次带教内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Welcome aboard. I'll walk you through the role today.",
+          "glossZh": "欢迎加入。今天我会带你过一遍岗位工作。"
+        },
+        {
+          "speaker": "You",
+          "text": "Today's agenda is goals, tools, workflow, and common pitfalls.",
+          "glossZh": "今天的安排是目标、工具、流程和常见坑点。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Sounds good. I'm ready.",
+          "glossZh": "听起来不错。我准备好了。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    },
+    {
+      "id": "onboard-colleague-s03",
+      "titleZh": "介绍岗位核心工作目标",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The core goal of this role is keeping client delivery on track.",
+          "glossZh": "这个岗位的核心目标是保障客户交付按计划推进。"
+        },
+        {
+          "speaker": "You",
+          "text": "You own intake quality, clear handoffs, and timely status updates.",
+          "glossZh": "你负责进件质量、清晰交接和及时状态同步。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Got it — delivery health first.",
+          "glossZh": "明白了——交付健康优先。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    },
+    {
+      "id": "onboard-colleague-s04",
+      "titleZh": "演示日常工作系统、工具操作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me demo the ticketing system — this is the main tool we use.",
+          "glossZh": "我演示一下工单系统——这是我们主要用的工具。"
+        },
+        {
+          "speaker": "You",
+          "text": "Create a ticket, assign an owner, then set the due date here.",
+          "glossZh": "在这里建工单、指定负责人，再设截止日期。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Okay. Where do I add comments for the handoff?",
+          "glossZh": "好。交接备注加在哪里？"
+        },
+        {
+          "speaker": "You",
+          "text": "In the Activity tab — keep it short and actionable.",
+          "glossZh": "在 Activity 页——写短一点、可执行。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    },
+    {
+      "id": "onboard-colleague-s05",
+      "titleZh": "讲解常规工作流程、对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The usual workflow is intake, assign, deliver, then close.",
+          "glossZh": "常规流程是进件、分配、交付，然后关闭。"
+        },
+        {
+          "speaker": "You",
+          "text": "Your point of contact for finance is Mei; for ops, it's Jordan.",
+          "glossZh": "财务对接人是 Mei；运营对接人是 Jordan。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I'll note Mei and Jordan. Thanks.",
+          "glossZh": "我记下 Mei 和 Jordan。谢谢。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    },
+    {
+      "id": "onboard-colleague-s06",
+      "titleZh": "说明常见风险和坑点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "A common pitfall is skipping the daily status update.",
+          "glossZh": "常见的坑是跳过每日状态更新。"
+        },
+        {
+          "speaker": "You",
+          "text": "Watch out for duplicate tickets — search before you create one.",
+          "glossZh": "注意重复工单——建单前先搜一下。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Search first, then create. Clear.",
+          "glossZh": "先搜再建。清楚了。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    },
+    {
+      "id": "onboard-colleague-s07",
+      "titleZh": "让对方尝试简单操作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Why don't you try creating a sample ticket? Give it a hands-on try.",
+          "glossZh": "你要不建一张示例工单？动手试一下。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Done — titled 'Onboarding practice,' assigned to me, due Friday.",
+          "glossZh": "好了——标题是 Onboarding practice，负责人是我，周五到期。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. That's exactly the pattern.",
+          "glossZh": "很好。就是这个套路。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    },
+    {
+      "id": "onboard-colleague-s08",
+      "titleZh": "解答对方疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Any questions so far?",
+          "glossZh": "目前有问题吗？"
+        },
+        {
+          "speaker": "Sam",
+          "text": "If a client asks for a same-day change, do I escalate first?",
+          "glossZh": "如果客户要求当天改动，我要先升级吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — ping Jordan before you commit. Happy to clarify anytime.",
+          "glossZh": "对——承诺前先找 Jordan。随时可以问我澄清。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    },
+    {
+      "id": "onboard-colleague-s09",
+      "titleZh": "约定下次跟进时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's schedule a follow-up for Thursday at 3.",
+          "glossZh": "我们约周四下午 3 点跟进。"
+        },
+        {
+          "speaker": "You",
+          "text": "For our next session, we'll cover escalations. I'll check in with you before then.",
+          "glossZh": "下次带教会讲升级流程。在那之前我也会再跟你确认。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Thursday at 3 works. Thanks for today.",
+          "glossZh": "周四 3 点可以。今天谢谢你。"
+        }
+      ],
+      "chapterZh": "给新同事做岗位工作带教"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "welcome-newcomer-lc1",
+      "promptZh": "谁通知新人即将入职？",
+      "options": [
+        "HR",
+        "客户",
+        "供应商"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "welcome-newcomer-lc2",
+      "promptZh": "欢迎消息发在哪里？",
+      "options": [
+        "仅私人短信",
+        "团队群",
+        "报纸广告"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "welcome-newcomer-lc3",
+      "promptZh": "新人负责方向是？",
+      "options": [
+        "客户开通",
+        "财务审计",
+        "安保门岗"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "welcome-newcomer-lc4",
+      "promptZh": "应告知新人什么入口？",
+      "options": [
+        "沟通工具和常用文档入口",
+        "仅周末聚餐地址",
+        "无任何资料"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "welcome-newcomer-lc5",
+      "promptZh": "对团队的鼓励是？",
+      "options": [
+        "忽略新人",
+        "主动打招呼",
+        "禁止交流"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "fd-lc1",
+      "promptZh": "前两周的 buddy 是谁？",
+      "options": [
+        "Priya",
+        "Maya",
+        "客户"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "fd-lc2",
+      "promptZh": "团队日常沟通主要用什么？",
+      "options": [
+        "只发邮件",
+        "Slack，工单 Jira，文档 Notion",
+        "只能当面说"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "fd-lc3",
+      "promptZh": "站会几点？",
+      "options": [
+        "9:30",
+        "下午 5 点",
+        "没有站会"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

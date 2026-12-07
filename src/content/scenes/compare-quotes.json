@@ -1,0 +1,296 @@
+{
+  "id": "compare-quotes",
+  "titleZh": "收到供应商报价，内部比价评估",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "compare-quotes-received",
+      "phrase": "We've received quotes from…",
+      "glossZh": "我们收到了……的报价",
+      "example": "We've received quotes from three suppliers."
+    },
+    {
+      "id": "compare-quotes-scope",
+      "phrase": "What's included in the scope?",
+      "glossZh": "报价包含哪些范围？",
+      "example": "What's included in each supplier's scope?"
+    },
+    {
+      "id": "compare-quotes-line-items",
+      "phrase": "Let's map the line items",
+      "glossZh": "我们整理一下明细项",
+      "example": "Let's map the line items side by side."
+    },
+    {
+      "id": "compare-quotes-price",
+      "phrase": "Compare price, lead time, and support",
+      "glossZh": "对比价格、交付周期和售后",
+      "example": "Compare price, lead time, and after-sales support."
+    },
+    {
+      "id": "compare-quotes-lead-time",
+      "phrase": "lead time / delivery timeline",
+      "glossZh": "交付周期",
+      "example": "Vendor B has the shortest lead time."
+    },
+    {
+      "id": "compare-quotes-warranty",
+      "phrase": "after-sales / warranty terms",
+      "glossZh": "售后条款",
+      "example": "Check the after-sales and warranty terms carefully."
+    },
+    {
+      "id": "compare-quotes-pros",
+      "phrase": "strengths / advantages",
+      "glossZh": "优势",
+      "example": "Vendor A's strength is the lowest unit price."
+    },
+    {
+      "id": "compare-quotes-risks",
+      "phrase": "risks / downsides",
+      "glossZh": "风险点",
+      "example": "A risk is Vendor C's longer lead time."
+    },
+    {
+      "id": "compare-quotes-tradeoff",
+      "phrase": "There's a tradeoff between…",
+      "glossZh": "……之间需要权衡",
+      "example": "There's a tradeoff between price and support."
+    },
+    {
+      "id": "compare-quotes-discuss",
+      "phrase": "Let's discuss the direction",
+      "glossZh": "我们讨论一下选择方向",
+      "example": "Let's discuss the direction as a team."
+    },
+    {
+      "id": "compare-quotes-lean-toward",
+      "phrase": "I'm leaning toward…",
+      "glossZh": "我倾向于……",
+      "example": "I'm leaning toward Vendor B."
+    },
+    {
+      "id": "compare-quotes-clarify",
+      "phrase": "Let's clarify a few details",
+      "glossZh": "我们再确认几个细节",
+      "example": "Let's clarify a few details with the preferred vendor."
+    },
+    {
+      "id": "compare-quotes-confirm",
+      "phrase": "Can you confirm…?",
+      "glossZh": "能否确认……？",
+      "example": "Can you confirm on-site support is included?"
+    },
+    {
+      "id": "compare-quotes-recommendation",
+      "phrase": "Our recommendation is…",
+      "glossZh": "我们的建议是……",
+      "example": "Our recommendation is Vendor B."
+    },
+    {
+      "id": "compare-quotes-report",
+      "phrase": "I'll write up the evaluation",
+      "glossZh": "我会写评估结果",
+      "example": "I'll write up the evaluation for leadership."
+    },
+    {
+      "id": "compare-quotes-escalate",
+      "phrase": "escalate / report up",
+      "glossZh": "上报",
+      "example": "We'll report the evaluation up to leadership."
+    },
+    {
+      "id": "compare-quotes-summary",
+      "phrase": "summary of findings",
+      "glossZh": "评估结论摘要",
+      "example": "Here's a short summary of findings."
+    },
+    {
+      "id": "compare-quotes-decision",
+      "phrase": "pending leadership decision",
+      "glossZh": "待领导拍板",
+      "example": "The choice is pending leadership decision."
+    }
+  ],
+  "steps": [
+    {
+      "id": "compare-quotes-s01",
+      "titleZh": "收到多家供应商报价",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We've received quotes from three suppliers — A, B, and C.",
+          "glossZh": "我们收到了三家供应商报价——A、B、C。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Great. Let's put them in one comparison sheet.",
+          "glossZh": "很好。放到一张比价表里吧。"
+        }
+      ]
+    },
+    {
+      "id": "compare-quotes-s02",
+      "titleZh": "整理每家报价包含的服务范围",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's included in each supplier's scope? Let's map the line items.",
+          "glossZh": "每家范围包含什么？我们整理一下明细项。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "A includes hardware only. B adds install. C adds install plus training.",
+          "glossZh": "A 只有硬件。B 含安装。C 含安装加培训。"
+        },
+        {
+          "speaker": "You",
+          "text": "So C's scope is the broadest on paper.",
+          "glossZh": "那纸面上 C 的范围最全。"
+        }
+      ]
+    },
+    {
+      "id": "compare-quotes-s03",
+      "titleZh": "对比价格、交付周期、售后条款",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Compare price, lead time, and after-sales support side by side.",
+          "glossZh": "把价格、交付周期和售后并排对比。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "A is cheapest but 6-week lead time. B is mid-price, 3 weeks, solid warranty.",
+          "glossZh": "A 最便宜但 6 周交期。B 中价、3 周、质保扎实。"
+        },
+        {
+          "speaker": "You",
+          "text": "C is priciest; warranty looks weak beyond 90 days.",
+          "glossZh": "C 最贵；质保超过 90 天就弱了。"
+        }
+      ]
+    },
+    {
+      "id": "compare-quotes-s04",
+      "titleZh": "记录各家优势和风险点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Vendor A's strength is the lowest unit price; the risk is slow delivery.",
+          "glossZh": "A 的优势是单价最低；风险是交付慢。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "B balances cost and speed. C's downside is price plus thin after-sales.",
+          "glossZh": "B 成本和速度较均衡。C 的短板是贵且售后薄。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's a tradeoff between price and support — noted.",
+          "glossZh": "价格和售后之间需要权衡——记下了。"
+        }
+      ]
+    },
+    {
+      "id": "compare-quotes-s05",
+      "titleZh": "和团队讨论选择方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's discuss the direction as a team. I'm leaning toward Vendor B.",
+          "glossZh": "我们讨论一下选择方向。我倾向于 B。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Agreed — timeline matters more than squeezing the last dollar.",
+          "glossZh": "同意——交期比再抠一点钱更重要。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Direction noted: prefer B, keep A as backup.",
+          "glossZh": "方向记下：优先 B，A 作备选。"
+        }
+      ]
+    },
+    {
+      "id": "compare-quotes-s06",
+      "titleZh": "和意向供应商进一步确认细节",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — let's clarify a few details. Can you confirm on-site support is included?",
+          "glossZh": "嗨——我们再确认几个细节。能否确认含上门支持？"
+        },
+        {
+          "speaker": "Vendor B",
+          "text": "Yes — two on-site days are included in the quote.",
+          "glossZh": "是的——报价含两天上门。"
+        },
+        {
+          "speaker": "You",
+          "text": "And the 3-week lead time still holds if we PO this week?",
+          "glossZh": "如果本周下采购单，3 周交期还成立吗？"
+        },
+        {
+          "speaker": "Vendor B",
+          "text": "Correct, as long as the PO lands by Friday.",
+          "glossZh": "对，采购单周五前到位就行。"
+        }
+      ]
+    },
+    {
+      "id": "compare-quotes-s07",
+      "titleZh": "输出评估结果上报领导",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll write up the evaluation. Our recommendation is Vendor B.",
+          "glossZh": "我会写评估结果。我们的建议是供应商 B。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's a short summary of findings — we'll report it up to leadership.",
+          "glossZh": "这是评估结论摘要——会上报领导。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Good. The final choice is pending leadership decision.",
+          "glossZh": "好。最终选择待领导拍板。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cq-lc1",
+      "promptZh": "一共收到几家报价？",
+      "options": ["两家", "三家", "五家"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cq-lc2",
+      "promptZh": "哪家范围含安装加培训？",
+      "options": ["A", "B", "C"],
+      "answerIndex": 2
+    },
+    {
+      "id": "cq-lc3",
+      "promptZh": "团队倾向哪家？",
+      "options": ["Vendor A", "Vendor B", "Vendor C"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cq-lc4",
+      "promptZh": "意向供应商确认上门支持几天？",
+      "options": ["不含上门", "两天", "一整月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cq-lc5",
+      "promptZh": "评估结果如何处理？",
+      "options": ["不上报", "上报领导待拍板", "直接作废"],
+      "answerIndex": 1
+    }
+  ]
+}

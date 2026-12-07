@@ -1,0 +1,309 @@
+{
+  "id": "supermarket",
+  "titleZh": "去超市购物",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "sm-entrance",
+      "phrase": "supermarket entrance",
+      "glossZh": "超市入口",
+      "example": "The supermarket entrance is on the left."
+    },
+    {
+      "id": "sm-basket",
+      "phrase": "shopping basket",
+      "glossZh": "购物篮",
+      "example": "I'll grab a shopping basket."
+    },
+    {
+      "id": "sm-cart",
+      "phrase": "shopping cart / trolley",
+      "glossZh": "购物推车",
+      "example": "Do you need a shopping cart?"
+    },
+    {
+      "id": "sm-aisle",
+      "phrase": "aisle",
+      "glossZh": "货架过道",
+      "example": "The snacks are in aisle 5."
+    },
+    {
+      "id": "sm-shelf",
+      "phrase": "shelf",
+      "glossZh": "货架",
+      "example": "Pick what you need from the shelf."
+    },
+    {
+      "id": "sm-produce",
+      "phrase": "produce / fresh food section",
+      "glossZh": "生鲜区域",
+      "example": "The produce section is near the entrance."
+    },
+    {
+      "id": "sm-weigh",
+      "phrase": "weigh it / get it weighed",
+      "glossZh": "称重",
+      "example": "Please weigh the fruit and print a price tag."
+    },
+    {
+      "id": "sm-price-tag",
+      "phrase": "price tag / sticker",
+      "glossZh": "价签",
+      "example": "Stick the price tag on the bag."
+    },
+    {
+      "id": "sm-checkout",
+      "phrase": "checkout / cashier",
+      "glossZh": "收银台",
+      "example": "Let's head to the checkout."
+    },
+    {
+      "id": "sm-queue",
+      "phrase": "wait in line",
+      "glossZh": "排队",
+      "example": "Please wait in line at the cashier."
+    },
+    {
+      "id": "sm-conveyor",
+      "phrase": "put items on the belt",
+      "glossZh": "把商品放到传送带上",
+      "example": "Please put your items on the belt."
+    },
+    {
+      "id": "sm-scan",
+      "phrase": "scan the barcode",
+      "glossZh": "扫码",
+      "example": "I'll scan each item at the register."
+    },
+    {
+      "id": "sm-pay",
+      "phrase": "pay / check out",
+      "glossZh": "付款 / 结算",
+      "example": "Card or cash when you check out?"
+    },
+    {
+      "id": "sm-receipt",
+      "phrase": "receipt",
+      "glossZh": "小票",
+      "example": "Here's your receipt."
+    },
+    {
+      "id": "sm-bag",
+      "phrase": "bag the groceries",
+      "glossZh": "装袋",
+      "example": "I'll bag the groceries carefully."
+    },
+    {
+      "id": "sm-bagging",
+      "phrase": "packing area",
+      "glossZh": "装袋处",
+      "example": "You can pack at the packing area."
+    },
+    {
+      "id": "sm-where-is",
+      "phrase": "Where can I find…?",
+      "glossZh": "……在哪里？",
+      "example": "Where can I find the milk?"
+    },
+    {
+      "id": "sm-need-weigh",
+      "phrase": "Do I need to weigh this?",
+      "glossZh": "这个需要称重吗？",
+      "example": "Do I need to weigh this first?"
+    },
+    {
+      "id": "sm-self-checkout",
+      "phrase": "self-checkout",
+      "glossZh": "自助收银",
+      "example": "You can use the self-checkout."
+    },
+    {
+      "id": "sm-help",
+      "phrase": "Excuse me, can you help me?",
+      "glossZh": "打扰一下，能帮我一下吗？",
+      "example": "Excuse me, can you help me find the rice?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "sm-s01",
+      "titleZh": "走进超市入口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the supermarket entrance. Let's go in.",
+          "glossZh": "超市入口到了。我们进去吧。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Welcome. Open 8:00–22:00.",
+          "glossZh": "欢迎光临。营业时间 8:00–22:00。"
+        }
+      ]
+    },
+    {
+      "id": "sm-s02",
+      "titleZh": "拿购物篮或者购物推车",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do I need a cart, or is a basket enough?",
+          "glossZh": "我需要推车，还是购物篮就够了？"
+        },
+        {
+          "speaker": "You",
+          "text": "Just a few things — I'll grab a shopping basket.",
+          "glossZh": "就买几样——我拿个购物篮。"
+        }
+      ]
+    },
+    {
+      "id": "sm-s03",
+      "titleZh": "沿着货架挑选商品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where can I find the milk?",
+          "glossZh": "打扰一下——牛奶在哪里？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Dairy is in aisle 3, on the right.",
+          "glossZh": "乳制品在 3 号过道，右手边。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll pick what I need along the shelves.",
+          "glossZh": "谢谢。我沿着货架挑选。"
+        }
+      ]
+    },
+    {
+      "id": "sm-s04",
+      "titleZh": "生鲜区域称重贴价签",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do I need to weigh this fruit first?",
+          "glossZh": "这些水果需要先称重吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes. Put it on the scale and print a price tag.",
+          "glossZh": "要的。放到秤上，打印价签贴上。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — weighed and tagged.",
+          "glossZh": "好——称好了，价签也贴上了。"
+        }
+      ]
+    },
+    {
+      "id": "sm-s05",
+      "titleZh": "挑选完毕，前往收银台排队",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That's everything. Time to head to the checkout.",
+          "glossZh": "就这些了。该去收银台了。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Please wait in line. Next available cashier.",
+          "glossZh": "请排队等候。前往空闲收银台。"
+        }
+      ]
+    },
+    {
+      "id": "sm-s06",
+      "titleZh": "把商品放到收银台",
+      "turns": [
+        {
+          "speaker": "Cashier",
+          "text": "Hi. Please put your items on the belt.",
+          "glossZh": "你好。请把商品放到传送带上。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. Here they are.",
+          "glossZh": "好的。都放好了。"
+        }
+      ]
+    },
+    {
+      "id": "sm-s07",
+      "titleZh": "扫码结算，付款",
+      "turns": [
+        {
+          "speaker": "Cashier",
+          "text": "I'll scan these. Card or cash?",
+          "glossZh": "我来扫码。刷卡还是现金？"
+        },
+        {
+          "speaker": "You",
+          "text": "Card, please.",
+          "glossZh": "刷卡。"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Payment successful. Here's your receipt.",
+          "glossZh": "付款成功。这是小票。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks.",
+          "glossZh": "谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "sm-s08",
+      "titleZh": "装好商品，离开超市",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll bag the groceries carefully.",
+          "glossZh": "我小心地把东西装好。"
+        },
+        {
+          "speaker": "You",
+          "text": "All packed. Time to leave.",
+          "glossZh": "都装好了。可以离开了。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "sm-lc1",
+      "promptZh": "牛奶在几号过道？",
+      "options": ["1 号过道", "3 号过道", "5 号过道"],
+      "answerIndex": 1
+    },
+    {
+      "id": "sm-lc2",
+      "promptZh": "生鲜水果结账前要做什么？",
+      "options": ["先称重贴价签", "直接扔进篮子", "先找经理"],
+      "answerIndex": 0
+    },
+    {
+      "id": "sm-lc3",
+      "promptZh": "到收银台后应把商品放在哪里？",
+      "options": ["地上", "购物篮里不动", "传送带上"],
+      "answerIndex": 2
+    },
+    {
+      "id": "sm-lc4",
+      "promptZh": "付款方式问的是什么？",
+      "options": ["刷卡还是现金", "要不要发票", "要不要袋子"],
+      "answerIndex": 0
+    },
+    {
+      "id": "sm-lc5",
+      "promptZh": "付款成功后收银员给了什么？",
+      "options": ["优惠券", "小票", "会员卡"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": "crowded-elevator",
+  "titleZh": "乘坐电梯遇到拥挤",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "crowded-elevator-wait",
+      "phrase": "wait for the elevator",
+      "glossZh": "等电梯",
+      "example": "I'll wait for the elevator here."
+    },
+    {
+      "id": "crowded-elevator-arrive",
+      "phrase": "The elevator is here / arriving",
+      "glossZh": "电梯到了",
+      "example": "The elevator is arriving."
+    },
+    {
+      "id": "crowded-elevator-doors",
+      "phrase": "doors opening / doors closing",
+      "glossZh": "开门 / 关门",
+      "example": "Doors opening. Please stand clear."
+    },
+    {
+      "id": "crowded-elevator-let-off",
+      "phrase": "Let people off first",
+      "glossZh": "先下后上 / 让里面的人先出",
+      "example": "Please let people off first."
+    },
+    {
+      "id": "crowded-elevator-after-you",
+      "phrase": "After you / Go ahead",
+      "glossZh": "您先请",
+      "example": "After you — go ahead."
+    },
+    {
+      "id": "crowded-elevator-full",
+      "phrase": "It's full / No room",
+      "glossZh": "满了 / 没空间了",
+      "example": "It's full. I'll wait for the next one."
+    },
+    {
+      "id": "crowded-elevator-next",
+      "phrase": "I'll take the next one",
+      "glossZh": "我等下一趟",
+      "example": "No worries — I'll take the next one."
+    },
+    {
+      "id": "crowded-elevator-press",
+      "phrase": "press the button / floor button",
+      "glossZh": "按按钮 / 按楼层",
+      "example": "Could you press 12 for me?"
+    },
+    {
+      "id": "crowded-elevator-floor",
+      "phrase": "Which floor?",
+      "glossZh": "几楼？",
+      "example": "Which floor are you going to?"
+    },
+    {
+      "id": "crowded-elevator-hold",
+      "phrase": "Hold the door, please",
+      "glossZh": "请帮按一下开门",
+      "example": "Hold the door, please!"
+    },
+    {
+      "id": "crowded-elevator-excuse",
+      "phrase": "Excuse me / Coming through",
+      "glossZh": "借过 / 让一下",
+      "example": "Excuse me — this is my floor."
+    },
+    {
+      "id": "crowded-elevator-crowded",
+      "phrase": "a bit crowded / packed",
+      "glossZh": "有点挤",
+      "example": "It's a bit crowded in here."
+    },
+    {
+      "id": "crowded-elevator-step-aside",
+      "phrase": "Could you step aside a little?",
+      "glossZh": "能稍微让一下吗？",
+      "example": "Could you step aside a little? I need to get out."
+    },
+    {
+      "id": "crowded-elevator-capacity",
+      "phrase": "maximum capacity / weight limit",
+      "glossZh": "限载 / 载重限制",
+      "example": "We've hit the weight limit."
+    },
+    {
+      "id": "crowded-elevator-going-up",
+      "phrase": "Going up / Going down",
+      "glossZh": "上行 / 下行",
+      "example": "Is this elevator going up?"
+    },
+    {
+      "id": "crowded-elevator-thanks",
+      "phrase": "Thanks for waiting / Thanks",
+      "glossZh": "谢谢等待 / 谢谢",
+      "example": "Thanks for waiting — I appreciate it."
+    }
+  ],
+  "steps": [
+    {
+      "id": "crowded-elevator-s01",
+      "titleZh": "等候电梯，电梯抵达开门",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll wait for the elevator here.",
+          "glossZh": "我就在这儿等电梯。"
+        },
+        {
+          "speaker": "Announcement",
+          "text": "Elevator arriving. Doors opening.",
+          "glossZh": "电梯抵达。开门。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — it's here.",
+          "glossZh": "好——到了。"
+        }
+      ]
+    },
+    {
+      "id": "crowded-elevator-s02",
+      "titleZh": "礼让里面的人先走出",
+      "turns": [
+        {
+          "speaker": "Passenger",
+          "text": "Excuse me — coming out.",
+          "glossZh": "借过——出来一下。"
+        },
+        {
+          "speaker": "You",
+          "text": "After you. Please let people off first.",
+          "glossZh": "您先请。先下后上。"
+        },
+        {
+          "speaker": "You",
+          "text": "Go ahead. We'll wait.",
+          "glossZh": "请吧。我们等一下。"
+        }
+      ]
+    },
+    {
+      "id": "crowded-elevator-s03",
+      "titleZh": "空间不足，主动等候下一趟",
+      "turns": [
+        {
+          "speaker": "Passenger",
+          "text": "It's pretty packed. Weight limit warning.",
+          "glossZh": "挺挤的。载重报警了。"
+        },
+        {
+          "speaker": "You",
+          "text": "No room — I'll take the next one. Thanks for waiting, everyone.",
+          "glossZh": "没位置了——我等下一趟。大家辛苦等一下。"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Appreciate it. Doors closing.",
+          "glossZh": "谢谢你。关门了。"
+        }
+      ]
+    },
+    {
+      "id": "crowded-elevator-s04",
+      "titleZh": "进入电梯，按下目标楼层",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Elevator arriving. Doors opening.",
+          "glossZh": "电梯抵达。开门。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is this one going up? Great — I'll hop in.",
+          "glossZh": "这趟是上行吗？好——我进去。"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Which floor?",
+          "glossZh": "几楼？"
+        },
+        {
+          "speaker": "You",
+          "text": "Could you press 12 for me? Thanks.",
+          "glossZh": "能帮我按一下 12 楼吗？谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "crowded-elevator-s05",
+      "titleZh": "电梯到达，依次走出电梯",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Twelfth floor. Doors opening.",
+          "glossZh": "十二楼。开门。"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — this is my floor. Could you step aside a little?",
+          "glossZh": "借过——到我的楼层了。能稍微让一下吗？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Sure. Go ahead.",
+          "glossZh": "好的。请吧。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Have a good one.",
+          "glossZh": "谢谢。再见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ce-lc1",
+      "promptZh": "电梯开门后应先做什么？",
+      "options": ["让里面的人先走出", "马上挤进去", "按关门键"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ce-lc2",
+      "promptZh": "空间不足时，说话人怎么做？",
+      "options": ["硬挤进去", "等下一趟", "改走楼梯并抱怨"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ce-lc3",
+      "promptZh": "说话人要去几楼？",
+      "options": ["10 楼", "2 楼", "12 楼"],
+      "answerIndex": 2
+    },
+    {
+      "id": "ce-lc4",
+      "promptZh": "第二趟电梯，说话人先确认了什么？",
+      "options": ["是不是上行", "限载多少人", "有没有镜子"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ce-lc5",
+      "promptZh": "到站后说话人说了什么？",
+      "options": ["请按开门", "借过，到我的楼层了", "再等一趟"],
+      "answerIndex": 1
+    }
+  ]
+}

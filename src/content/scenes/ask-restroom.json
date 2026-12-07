@@ -1,0 +1,232 @@
+{
+  "id": "ask-restroom",
+  "titleZh": "问路，找公共卫生间",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "ask-restroom-excuse-me",
+      "phrase": "Excuse me",
+      "glossZh": "打扰一下",
+      "example": "Excuse me — do you have a moment?"
+    },
+    {
+      "id": "ask-restroom-staff",
+      "phrase": "staff / passerby",
+      "glossZh": "工作人员 / 路人",
+      "example": "I'll ask that staff member."
+    },
+    {
+      "id": "ask-restroom-hello",
+      "phrase": "Hi / Hello",
+      "glossZh": "你好",
+      "example": "Hi — sorry to bother you."
+    },
+    {
+      "id": "ask-restroom-restroom",
+      "phrase": "restroom / bathroom / toilet",
+      "glossZh": "卫生间 / 洗手间",
+      "example": "Where is the nearest restroom?"
+    },
+    {
+      "id": "ask-restroom-public",
+      "phrase": "public restroom",
+      "glossZh": "公共卫生间",
+      "example": "Is there a public restroom nearby?"
+    },
+    {
+      "id": "ask-restroom-where",
+      "phrase": "Where is…? / How do I get to…?",
+      "glossZh": "……在哪里？ / 怎么走？",
+      "example": "How do I get to the restroom?"
+    },
+    {
+      "id": "ask-restroom-nearby",
+      "phrase": "nearby / around here",
+      "glossZh": "附近",
+      "example": "Is there one around here?"
+    },
+    {
+      "id": "ask-restroom-straight",
+      "phrase": "go straight",
+      "glossZh": "直走",
+      "example": "Go straight down this hallway."
+    },
+    {
+      "id": "ask-restroom-turn",
+      "phrase": "turn left / turn right",
+      "glossZh": "左转 / 右转",
+      "example": "Then turn left at the end."
+    },
+    {
+      "id": "ask-restroom-past",
+      "phrase": "past the… / next to…",
+      "glossZh": "经过…… / 在……旁边",
+      "example": "It's past the elevators, next to the café."
+    },
+    {
+      "id": "ask-restroom-sign",
+      "phrase": "follow the signs",
+      "glossZh": "跟着标识走",
+      "example": "Follow the restroom signs."
+    },
+    {
+      "id": "ask-restroom-floor",
+      "phrase": "on this floor / upstairs",
+      "glossZh": "在这一层 / 在楼上",
+      "example": "It's on this floor."
+    },
+    {
+      "id": "ask-restroom-confirm",
+      "phrase": "So… / Just to confirm…",
+      "glossZh": "所以…… / 确认一下……",
+      "example": "Just to confirm — straight, then left?"
+    },
+    {
+      "id": "ask-restroom-got-it",
+      "phrase": "Got it / I understand",
+      "glossZh": "明白了",
+      "example": "Got it. Thank you."
+    },
+    {
+      "id": "ask-restroom-thanks",
+      "phrase": "Thank you so much",
+      "glossZh": "非常感谢",
+      "example": "Thank you so much for your help."
+    },
+    {
+      "id": "ask-restroom-youre-welcome",
+      "phrase": "You're welcome",
+      "glossZh": "不客气",
+      "example": "You're welcome. Have a nice day."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ask-restroom-s01",
+      "titleZh": "看到路人或者工作人员",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I need a restroom… There's a staff member by the information desk.",
+          "glossZh": "我得找卫生间……问讯处旁边有个工作人员。"
+        }
+      ]
+    },
+    {
+      "id": "ask-restroom-s02",
+      "titleZh": "上前礼貌打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — hi. Sorry to bother you.",
+          "glossZh": "打扰一下——你好。不好意思打扰一下。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "No problem. How can I help?",
+          "glossZh": "没事。有什么可以帮你的？"
+        }
+      ]
+    },
+    {
+      "id": "ask-restroom-s03",
+      "titleZh": "询问附近卫生间位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is there a public restroom nearby? Where is the nearest one?",
+          "glossZh": "附近有公共卫生间吗？最近的在哪里？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes — on this floor.",
+          "glossZh": "有——就在这一层。"
+        }
+      ]
+    },
+    {
+      "id": "ask-restroom-s04",
+      "titleZh": "认真听对方指路",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Go straight down this hallway, past the elevators. Then turn left at the end. It's next to the café — follow the restroom signs.",
+          "glossZh": "沿这条走廊直走，经过电梯。尽头再左转。就在咖啡店旁边——跟着卫生间标识走。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay… straight, past the elevators, then left…",
+          "glossZh": "好……直走，过电梯，然后左转……"
+        }
+      ]
+    },
+    {
+      "id": "ask-restroom-s05",
+      "titleZh": "确认自己听懂方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to confirm — go straight, past the elevators, turn left, and it's next to the café?",
+          "glossZh": "确认一下——直走，过电梯，左转，在咖啡店旁边？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Exactly. You can't miss the signs.",
+          "glossZh": "没错。标识很明显，不会错过。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it.",
+          "glossZh": "明白了。"
+        }
+      ]
+    },
+    {
+      "id": "ask-restroom-s06",
+      "titleZh": "道谢之后前往",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thank you so much for your help.",
+          "glossZh": "非常感谢你的帮助。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're welcome. Have a nice day.",
+          "glossZh": "不客气。祝你今天愉快。"
+        },
+        {
+          "speaker": "You",
+          "text": "You too. I'll head that way now.",
+          "glossZh": "你也是。我这就过去。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ar-lc1",
+      "promptZh": "卫生间在第几层？",
+      "options": ["这一层", "楼上", "地下一层"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ar-lc2",
+      "promptZh": "怎么走？",
+      "options": ["先右转再上楼梯", "走廊直走，过电梯后左转", "出大门往外走"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ar-lc3",
+      "promptZh": "卫生间在什么旁边？",
+      "options": ["问讯处", "停车场", "咖啡店"],
+      "answerIndex": 2
+    },
+    {
+      "id": "ar-lc4",
+      "promptZh": "指路时还提到要跟着什么？",
+      "options": ["卫生间标识", "红色箭头", "广播提示"],
+      "answerIndex": 0
+    }
+  ]
+}

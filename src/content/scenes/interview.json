@@ -1,0 +1,391 @@
+{
+  "id": "interview",
+  "titleZh": "外企线上面试流程",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "iv-join-early",
+      "phrase": "I'll join a few minutes early",
+      "glossZh": "我会提前几分钟进入",
+      "example": "I'll join a few minutes early to test audio."
+    },
+    {
+      "id": "iv-tech-check",
+      "phrase": "Can you hear me okay?",
+      "glossZh": "你能听清我吗？",
+      "example": "Can you hear me okay? How about video?"
+    },
+    {
+      "id": "iv-nice-meet",
+      "phrase": "Nice to meet you",
+      "glossZh": "很高兴认识你",
+      "example": "Nice to meet you — thanks for having me."
+    },
+    {
+      "id": "iv-introduce",
+      "phrase": "Could you briefly introduce yourself?",
+      "glossZh": "能简短做一下自我介绍吗？",
+      "example": "Could you briefly introduce yourself?"
+    },
+    {
+      "id": "iv-background",
+      "phrase": "I'm currently a...",
+      "glossZh": "我目前是……",
+      "example": "I'm currently a product engineer at Acme."
+    },
+    {
+      "id": "iv-walk-through",
+      "phrase": "Walk me through a project",
+      "glossZh": "讲一个你做过的项目",
+      "example": "Walk me through a recent project you're proud of."
+    },
+    {
+      "id": "iv-star",
+      "phrase": "The situation was... / I did... / The result was...",
+      "glossZh": "背景是…… / 我做了…… / 结果是……",
+      "example": "The situation was a failing checkout. I rebuilt the flow. Conversion rose 18%."
+    },
+    {
+      "id": "iv-challenge",
+      "phrase": "Tell me about a challenge",
+      "glossZh": "讲一个挑战/难题",
+      "example": "Tell me about a challenge you faced under pressure."
+    },
+    {
+      "id": "iv-conflict",
+      "phrase": "How did you handle the conflict?",
+      "glossZh": "你怎么处理那个冲突？",
+      "example": "How did you handle the conflict with the other team?"
+    },
+    {
+      "id": "iv-strength",
+      "phrase": "One of my strengths is...",
+      "glossZh": "我的一个优势是……",
+      "example": "One of my strengths is breaking ambiguous problems down."
+    },
+    {
+      "id": "iv-weakness",
+      "phrase": "An area I'm working on is...",
+      "glossZh": "我正在改进的一点是……",
+      "example": "An area I'm working on is speaking up earlier in debates."
+    },
+    {
+      "id": "iv-motivation",
+      "phrase": "I'm interested in this role because...",
+      "glossZh": "我对这个岗位感兴趣是因为……",
+      "example": "I'm interested in this role because of the product scope."
+    },
+    {
+      "id": "iv-salary",
+      "phrase": "What's your salary expectation?",
+      "glossZh": "你的薪资期望是？",
+      "example": "What's your salary expectation for this role?"
+    },
+    {
+      "id": "iv-range",
+      "phrase": "I'm targeting a range of...",
+      "glossZh": "我的目标区间是……",
+      "example": "I'm targeting a range of 40 to 45k USD base."
+    },
+    {
+      "id": "iv-start-date",
+      "phrase": "When could you start?",
+      "glossZh": "你什么时候能到岗？",
+      "example": "When could you start if we move forward?"
+    },
+    {
+      "id": "iv-notice",
+      "phrase": "I need to give notice",
+      "glossZh": "我需要提前提交离职通知",
+      "example": "I need to give four weeks' notice."
+    },
+    {
+      "id": "iv-your-questions",
+      "phrase": "Do you have any questions for us?",
+      "glossZh": "你有什么想问我们的吗？",
+      "example": "Do you have any questions for us?"
+    },
+    {
+      "id": "iv-team-q",
+      "phrase": "How is the team structured?",
+      "glossZh": "团队是怎么组成的？",
+      "example": "How is the team structured day to day?"
+    },
+    {
+      "id": "iv-success-q",
+      "phrase": "What does success look like in six months?",
+      "glossZh": "六个月后怎样算成功？",
+      "example": "What does success look like in the first six months?"
+    },
+    {
+      "id": "iv-thanks-end",
+      "phrase": "Thanks for your time today",
+      "glossZh": "感谢今天抽出时间",
+      "example": "Thanks for your time today — I enjoyed the conversation."
+    }
+  ],
+  "steps": [
+    {
+      "id": "iv-s01",
+      "titleZh": "提前进入视频面试房间，调试设备",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll join a few minutes early to test audio and video.",
+          "glossZh": "我会提前几分钟进入，调试音视频。"
+        },
+        {
+          "speaker": "You",
+          "text": "Headset on, camera centered, mute notifications… okay, ready.",
+          "glossZh": "耳机戴好、镜头居中、通知静音……好，准备就绪。"
+        }
+      ]
+    },
+    {
+      "id": "iv-s02",
+      "titleZh": "面试官接入，互相问好",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "Hi Alex — can you hear me okay? How about video?",
+          "glossZh": "你好 Alex——能听清吗？视频呢？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, loud and clear. Nice to meet you — thanks for having me.",
+          "glossZh": "可以，很清楚。很高兴认识你——谢谢邀请我面试。"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Nice to meet you too. We'll do intros, then a project deep-dive, then your questions.",
+          "glossZh": "也很高兴认识你。我们先自我介绍，再深挖项目，最后你提问。"
+        }
+      ]
+    },
+    {
+      "id": "iv-s03",
+      "titleZh": "面试官请你做自我介绍",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "Could you briefly introduce yourself?",
+          "glossZh": "能简短做一下自我介绍吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. I'm currently a product engineer at Acme, focused on checkout and payments for the past three years.",
+          "glossZh": "好的。我目前是 Acme 的产品工程师，过去三年专注结账与支付。"
+        },
+        {
+          "speaker": "You",
+          "text": "Before that I worked on mobile onboarding. I'm looking for a role with broader product ownership.",
+          "glossZh": "此前做过移动端入职引导。我在找产品 ownership 更广的岗位。"
+        }
+      ]
+    },
+    {
+      "id": "iv-s04",
+      "titleZh": "面试官询问过往项目经历",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "Walk me through a recent project you're proud of.",
+          "glossZh": "讲一个你近期骄傲的项目。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd highlight our checkout rebuild last year — happy to go deeper on impact and trade-offs.",
+          "glossZh": "我想讲去年的结账重构——可以展开讲影响和取舍。"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Please do — background, your actions, and the result.",
+          "glossZh": "请讲——背景、你的动作，以及结果。"
+        }
+      ]
+    },
+    {
+      "id": "iv-s05",
+      "titleZh": "描述项目背景、你的动作、结果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The situation was a failing multi-step checkout — drop-off was over forty percent on mobile.",
+          "glossZh": "背景是多步结账失败率高——移动端流失超过 40%。"
+        },
+        {
+          "speaker": "You",
+          "text": "I owned the redesign: cut steps from five to three, partnered with design on trust signals, and added better error recovery.",
+          "glossZh": "我负责改版：步骤从五步减到三步，和设计一起加强信任提示，并改进错误恢复。"
+        },
+        {
+          "speaker": "You",
+          "text": "The result was an eighteen percent conversion lift and fewer support tickets about failed payments.",
+          "glossZh": "结果是转化提升 18%，支付失败相关客服单也少了。"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Solid. How did you measure that lift?",
+          "glossZh": "不错。转化提升你怎么衡量的？"
+        }
+      ]
+    },
+    {
+      "id": "iv-s06",
+      "titleZh": "面试官提问难题、冲突、压力场景",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "Tell me about a challenge you faced under pressure — maybe a conflict with another team.",
+          "glossZh": "讲一个压力下的挑战——比如和其他团队的冲突。"
+        },
+        {
+          "speaker": "You",
+          "text": "Risk and product disagreed on launching without full fraud checks. Timeline pressure was high.",
+          "glossZh": "风控和产品在未完成全部反欺诈检查是否上线上意见不合，时间压力很大。"
+        },
+        {
+          "speaker": "You",
+          "text": "I handled the conflict by proposing a phased launch with monitoring gates — we shipped on time without ignoring the risk.",
+          "glossZh": "我处理冲突的方式是提出分阶段上线加监控门槛——按时上线，也没有忽视风险。"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Good compromise. What would you do differently next time?",
+          "glossZh": "折中得不错。下次你会怎么做得不同？"
+        }
+      ]
+    },
+    {
+      "id": "iv-s07",
+      "titleZh": "回答个人优势、短板、求职动机",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "What would you say are your strengths and a growth area? And why this role?",
+          "glossZh": "你觉得自己的优势和待提升点是什么？为什么投这个岗位？"
+        },
+        {
+          "speaker": "You",
+          "text": "One of my strengths is breaking ambiguous problems into clear milestones stakeholders can track.",
+          "glossZh": "我的一个优势是把模糊问题拆成干系人能跟踪的清晰里程碑。"
+        },
+        {
+          "speaker": "You",
+          "text": "An area I'm working on is speaking up earlier when I disagree in large forums.",
+          "glossZh": "我正在改进的一点是在大型讨论里更早表达不同意见。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm interested in this role because of the product scope and the chance to own end-to-end customer journeys.",
+          "glossZh": "我对这个岗位感兴趣，是因为产品范围广，以及有机会端到端负责客户旅程。"
+        }
+      ]
+    },
+    {
+      "id": "iv-s08",
+      "titleZh": "面试官询问你的薪资期望、到岗时间",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "What's your salary expectation? And when could you start if we move forward?",
+          "glossZh": "你的薪资期望是？如果我们推进，你什么时候能到岗？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm targeting a range of forty to forty-five thousand USD base, depending on equity and bonus.",
+          "glossZh": "基本薪资目标区间是四万到四万五美金，也看股权和奖金。"
+        },
+        {
+          "speaker": "You",
+          "text": "I need to give four weeks' notice, so I could start about a month after an offer.",
+          "glossZh": "我需要提前四周提离职，所以拿到 offer 后大约一个月能到岗。"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "That timeline works on our side.",
+          "glossZh": "这个时间对我们这边可以。"
+        }
+      ]
+    },
+    {
+      "id": "iv-s09",
+      "titleZh": "轮到你向面试官提问团队和业务问题",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "Do you have any questions for us?",
+          "glossZh": "你有什么想问我们的吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "How is the team structured day to day — squads, platforms, or a mix?",
+          "glossZh": "团队日常怎么组成——按小队、平台，还是混合？"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Cross-functional squads with a shared platform group. Anything else?",
+          "glossZh": "跨职能小队，外加共享平台组。还有吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "What does success look like in the first six months for this role?",
+          "glossZh": "这个岗位前六个月怎样算成功？"
+        }
+      ]
+    },
+    {
+      "id": "iv-s10",
+      "titleZh": "互相感谢，结束面试",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "Great questions. We'll wrap here — thanks for walking through your experience so clearly.",
+          "glossZh": "问题很好。今天就到这——谢谢你把经历讲得很清楚。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for your time today — I enjoyed the conversation.",
+          "glossZh": "感谢今天抽出时间——聊得很愉快。"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "We'll follow up within a week. Have a good one.",
+          "glossZh": "我们一周内跟进。祝你顺利。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "iv-lc1",
+      "promptZh": "学习者目前主要负责哪类工作？",
+      "options": ["人事招聘", "结账与支付", "财务审计"],
+      "answerIndex": 1
+    },
+    {
+      "id": "iv-lc2",
+      "promptZh": "结账重构后转化提升大约多少？",
+      "options": ["5%", "18%", "80%"],
+      "answerIndex": 1
+    },
+    {
+      "id": "iv-lc3",
+      "promptZh": "面对风控冲突时，学习者提出的方案是？",
+      "options": ["直接硬上线", "分阶段上线加监控门槛", "取消项目"],
+      "answerIndex": 1
+    },
+    {
+      "id": "iv-lc4",
+      "promptZh": "薪资与到岗：基本薪资区间和通知期？",
+      "options": ["4–4.5 万美金，四周通知期", "立刻到岗、不谈薪", "只接受远程兼职"],
+      "answerIndex": 0
+    },
+    {
+      "id": "iv-lc5",
+      "promptZh": "学习者向面试官问了哪类问题？",
+      "options": ["只问食堂", "团队结构与六个月成功标准", "要求当场发 offer"],
+      "answerIndex": 1
+    }
+  ]
+}

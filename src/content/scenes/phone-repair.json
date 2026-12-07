@@ -1,0 +1,280 @@
+{
+  "id": "phone-repair",
+  "titleZh": "手机维修店检修手机",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "phone-repair-shop",
+      "phrase": "phone repair shop",
+      "glossZh": "手机维修店",
+      "example": "Is this the phone repair shop?"
+    },
+    {
+      "id": "phone-repair-problem",
+      "phrase": "There's something wrong with…",
+      "glossZh": "……有问题",
+      "example": "There's something wrong with my screen."
+    },
+    {
+      "id": "phone-repair-screen",
+      "phrase": "cracked screen / won't turn on",
+      "glossZh": "屏幕碎了 / 开不了机",
+      "example": "The screen is cracked and the touch is jumpy."
+    },
+    {
+      "id": "phone-repair-diagnose",
+      "phrase": "diagnose / run a check",
+      "glossZh": "检测 / 排查",
+      "example": "I'll run a quick diagnostic check."
+    },
+    {
+      "id": "phone-repair-cause",
+      "phrase": "The issue is… / It's caused by…",
+      "glossZh": "问题是…… / 原因是……",
+      "example": "The digitizer is damaged."
+    },
+    {
+      "id": "phone-repair-quote",
+      "phrase": "quote / estimate / how much",
+      "glossZh": "报价 / 估价 / 多少钱",
+      "example": "What's the quote for a screen replacement?"
+    },
+    {
+      "id": "phone-repair-agree",
+      "phrase": "Go ahead / That works for me",
+      "glossZh": "那就修吧 / 可以",
+      "example": "Go ahead with the repair."
+    },
+    {
+      "id": "phone-repair-time",
+      "phrase": "How long will it take?",
+      "glossZh": "要多久？",
+      "example": "How long will the repair take?"
+    },
+    {
+      "id": "phone-repair-contact",
+      "phrase": "contact number / leave my number",
+      "glossZh": "联系电话 / 留下号码",
+      "example": "I'll leave my contact number."
+    },
+    {
+      "id": "phone-repair-wait",
+      "phrase": "We'll text you when it's ready",
+      "glossZh": "好了会发短信通知你",
+      "example": "We'll text you when it's ready."
+    },
+    {
+      "id": "phone-repair-test",
+      "phrase": "test the phone / try it out",
+      "glossZh": "测试手机 / 试用一下",
+      "example": "Can I test the touchscreen and camera?"
+    },
+    {
+      "id": "phone-repair-fixed",
+      "phrase": "It's fixed / all set",
+      "glossZh": "修好了 / 都好了",
+      "example": "Your phone is fixed — all set."
+    },
+    {
+      "id": "phone-repair-pay",
+      "phrase": "pay / How would you like to pay?",
+      "glossZh": "付款 / 怎么付？",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "phone-repair-warranty",
+      "phrase": "warranty / repair guarantee",
+      "glossZh": "保修 / 维修质保",
+      "example": "There's a ninety-day warranty on the repair."
+    },
+    {
+      "id": "phone-repair-backup",
+      "phrase": "Did you back up your data?",
+      "glossZh": "数据备份了吗？",
+      "example": "Did you back up your data before bringing it in?"
+    },
+    {
+      "id": "phone-repair-receipt",
+      "phrase": "receipt / claim ticket",
+      "glossZh": "收据 / 取机单",
+      "example": "Keep this claim ticket for pickup."
+    },
+    {
+      "id": "phone-repair-battery",
+      "phrase": "battery / charging port",
+      "glossZh": "电池 / 充电口",
+      "example": "The charging port looks fine."
+    }
+  ],
+  "steps": [
+    {
+      "id": "phone-repair-s01",
+      "titleZh": "走进手机维修店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — is this the phone repair shop? I need help with my phone.",
+          "glossZh": "你好——这是手机维修店吗？我的手机需要检修。"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Yes. Come on in. What seems to be the problem?",
+          "glossZh": "是的。请进。出什么问题了？"
+        }
+      ]
+    },
+    {
+      "id": "phone-repair-s02",
+      "titleZh": "向维修师傅描述手机故障",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's something wrong with the screen. It's cracked, and the touch is jumpy near the top.",
+          "glossZh": "屏幕有问题。碎了，顶部附近触摸很飘。"
+        },
+        {
+          "speaker": "You",
+          "text": "It still turns on, and the charging port seems fine. I backed up my data already.",
+          "glossZh": "还能开机，充电口好像没事。数据我已经备份了。"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Got it. I'll run a quick diagnostic check.",
+          "glossZh": "明白了。我先快速检测一下。"
+        }
+      ]
+    },
+    {
+      "id": "phone-repair-s03",
+      "titleZh": "师傅检测，告知故障原因和报价",
+      "turns": [
+        {
+          "speaker": "Technician",
+          "text": "The digitizer is damaged — that's why the touch is jumpy. Screen replacement should fix it.",
+          "glossZh": "触控层坏了——所以触摸会飘。换屏就能修好。"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Quote is four hundred eighty yuan, including parts and labor. About two hours.",
+          "glossZh": "报价四百八十元，含配件和人工。大约两小时。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is there a warranty on the repair?",
+          "glossZh": "这次维修有质保吗？"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Ninety days on the screen work.",
+          "glossZh": "换屏质保九十天。"
+        }
+      ]
+    },
+    {
+      "id": "phone-repair-s04",
+      "titleZh": "确认是否同意维修",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Four eighty and two hours — that works for me. Go ahead with the repair.",
+          "glossZh": "四百八、两小时——可以。那就修吧。"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Great. I'll start now.",
+          "glossZh": "好。我现在开始。"
+        }
+      ]
+    },
+    {
+      "id": "phone-repair-s05",
+      "titleZh": "留存联系方式，等待维修",
+      "turns": [
+        {
+          "speaker": "Technician",
+          "text": "Please leave your contact number. We'll text you when it's ready. Here's your claim ticket.",
+          "glossZh": "请留下联系电话。好了会发短信。这是取机单。"
+        },
+        {
+          "speaker": "You",
+          "text": "My number is on the form. I'll wait nearby — text me anytime.",
+          "glossZh": "号码写在单子上了。我就在附近等——随时发短信。"
+        }
+      ]
+    },
+    {
+      "id": "phone-repair-s06",
+      "titleZh": "维修完成，测试手机功能",
+      "turns": [
+        {
+          "speaker": "Technician",
+          "text": "Your phone is fixed — all set. Want to test it?",
+          "glossZh": "手机修好了——都好了。要测一下吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Can I test the touchscreen and camera?",
+          "glossZh": "我能测一下触屏和摄像头吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Touch feels smooth now. Camera's fine too. Looks good.",
+          "glossZh": "触摸现在很顺。摄像头也没问题。看起来不错。"
+        }
+      ]
+    },
+    {
+      "id": "phone-repair-s07",
+      "titleZh": "付款，带走手机",
+      "turns": [
+        {
+          "speaker": "Technician",
+          "text": "Total is four hundred eighty. How would you like to pay?",
+          "glossZh": "一共四百八十。怎么付？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll pay by card. Thanks for the quick repair.",
+          "glossZh": "刷卡。谢谢修得这么快。"
+        },
+        {
+          "speaker": "Technician",
+          "text": "You're welcome. Keep the receipt for the warranty.",
+          "glossZh": "不客气。收据留着，保修用得上。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pr-lc1",
+      "promptZh": "手机主要故障是什么？",
+      "options": ["开不了机", "屏幕碎了且触摸飘", "充电口坏了"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pr-lc2",
+      "promptZh": "师傅给出的报价是多少？",
+      "options": ["二百八十元", "四百八十元", "九百八十元"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pr-lc3",
+      "promptZh": "预计维修要多久？",
+      "options": ["两小时", "两天", "二十分钟"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pr-lc4",
+      "promptZh": "换屏质保多久？",
+      "options": ["三十天", "六十天", "九十天"],
+      "answerIndex": 2
+    },
+    {
+      "id": "pr-lc5",
+      "promptZh": "取机前说话人测试了哪些功能？",
+      "options": ["蓝牙和无线充电", "触屏和摄像头", "扬声器和指纹"],
+      "answerIndex": 1
+    }
+  ]
+}

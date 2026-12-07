@@ -32,6 +32,12 @@ export async function POST(request: Request) {
   if (!scene) {
     return NextResponse.json({ error: "未知场景" }, { status: 404 });
   }
+  if (!scene.roleplay) {
+    return NextResponse.json(
+      { error: "该场景暂未开放情景对话，请先练习听力与跟读。" },
+      { status: 503 },
+    );
+  }
 
   const vocabList = scene.vocab.map((v) => v.phrase).join("; ");
   const system: ChatMessage = {

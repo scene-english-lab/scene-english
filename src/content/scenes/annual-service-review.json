@@ -1,0 +1,273 @@
+{
+  "id": "annual-service-review",
+  "titleZh": "给客户做年度服务复盘",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "asr-annual-review",
+      "phrase": "annual service review",
+      "glossZh": "年度服务复盘",
+      "example": "We're preparing for the annual service review."
+    },
+    {
+      "id": "asr-data",
+      "phrase": "service data",
+      "glossZh": "服务数据",
+      "example": "Let's pull the service data for the year."
+    },
+    {
+      "id": "asr-achievement",
+      "phrase": "achievement",
+      "glossZh": "成果",
+      "example": "We delivered several key achievements."
+    },
+    {
+      "id": "asr-delivery",
+      "phrase": "delivery",
+      "glossZh": "交付",
+      "example": "On-time delivery was 96 percent."
+    },
+    {
+      "id": "asr-satisfaction",
+      "phrase": "satisfaction score",
+      "glossZh": "满意度",
+      "example": "Customer satisfaction rose to 4.6 out of 5."
+    },
+    {
+      "id": "asr-issue",
+      "phrase": "issue",
+      "glossZh": "问题",
+      "example": "We had two escalation issues in Q2."
+    },
+    {
+      "id": "asr-improvement",
+      "phrase": "improvement",
+      "glossZh": "改进",
+      "example": "We made improvements to the support process."
+    },
+    {
+      "id": "asr-feedback",
+      "phrase": "your feedback",
+      "glossZh": "您的反馈",
+      "example": "I'd like to hear your feedback on the year."
+    },
+    {
+      "id": "asr-expectation",
+      "phrase": "expectation",
+      "glossZh": "期待",
+      "example": "What are your expectations for next year?"
+    },
+    {
+      "id": "asr-plan",
+      "phrase": "service plan",
+      "glossZh": "服务计划",
+      "example": "Here's our service plan for next year."
+    },
+    {
+      "id": "asr-priority",
+      "phrase": "priority",
+      "glossZh": "重点",
+      "example": "What are your top priorities?"
+    },
+    {
+      "id": "asr-follow-up",
+      "phrase": "follow up",
+      "glossZh": "跟进",
+      "example": "Let's schedule a follow-up in January."
+    },
+    {
+      "id": "asr-next-steps",
+      "phrase": "next steps",
+      "glossZh": "后续步骤",
+      "example": "I'll summarize the next steps by email."
+    },
+    {
+      "id": "asr-partnership",
+      "phrase": "partnership",
+      "glossZh": "合作关系",
+      "example": "Thank you for a strong partnership this year."
+    }
+  ],
+  "steps": [
+    {
+      "id": "asr-s01",
+      "titleZh": "提前整理全年服务数据、成果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's pull the full-year data: delivery rate, response time, and satisfaction scores.",
+          "glossZh": "我们把全年数据拉出来：交付率、响应时间和满意度。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "On-time delivery was 96 percent, and the satisfaction score was 4.6.",
+          "glossZh": "准时交付率 96%，满意度 4.6。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good. I'll add the two escalation cases and what we changed afterward.",
+          "glossZh": "好。我加上两次升级事件和之后的改进。"
+        }
+      ]
+    },
+    {
+      "id": "asr-s02",
+      "titleZh": "约客户线上或线下会议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Would you have an hour next Tuesday for our annual service review?",
+          "glossZh": "下周二您有一小时做年度服务复盘吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Tuesday at two works. Please send an invite and the agenda.",
+          "glossZh": "周二两点可以。请发邀请和议程。"
+        }
+      ]
+    },
+    {
+      "id": "asr-s03",
+      "titleZh": "开场问候，说明复盘主题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for your time. Today we'll review the year's service results and plan for next year.",
+          "glossZh": "谢谢您的时间。今天回顾全年服务成果，并规划明年。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Sounds good. I'm interested in the numbers.",
+          "glossZh": "好的。我对数据很感兴趣。"
+        }
+      ]
+    },
+    {
+      "id": "asr-s04",
+      "titleZh": "展示全年交付成果、数据",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We handled 1,200 tickets this year, with an average response time of two hours.",
+          "glossZh": "今年处理了 1,200 个工单，平均响应两小时。"
+        },
+        {
+          "speaker": "You",
+          "text": "On-time delivery was 96 percent, and satisfaction reached 4.6 out of 5.",
+          "glossZh": "准时交付率 96%，满意度达到 4.6 分（满分 5 分）。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Those numbers look solid.",
+          "glossZh": "这些数据看起来不错。"
+        }
+      ]
+    },
+    {
+      "id": "asr-s05",
+      "titleZh": "回顾过程中的问题与改进",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We had two escalations in Q2. Since then, we've added a weekly risk review.",
+          "glossZh": "第二季度有两次升级。之后我们增加了每周风险复盘。"
+        },
+        {
+          "speaker": "You",
+          "text": "We also improved the handover checklist for new requests.",
+          "glossZh": "我们还改进了新需求的交接清单。"
+        }
+      ]
+    },
+    {
+      "id": "asr-s06",
+      "titleZh": "倾听客户一年的感受和期待",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to hear your feedback. What worked well, and what could be better?",
+          "glossZh": "想听听您的反馈。哪些做得好，哪些可以改进？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Support is responsive, but reporting could be more proactive.",
+          "glossZh": "支持响应很快，但报告可以更主动一些。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Next year, we expect faster onboarding for new stores.",
+          "glossZh": "明年我们期待新门店的上线更快。"
+        }
+      ]
+    },
+    {
+      "id": "asr-s07",
+      "titleZh": "沟通下一年的服务计划",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "For next year, we'll send a monthly service report and add a dedicated onboarding lead.",
+          "glossZh": "明年我们会发月度服务报告，并增加一名专属上线负责人。"
+        },
+        {
+          "speaker": "Client",
+          "text": "That addresses our priorities. Please include store rollout in the plan.",
+          "glossZh": "这符合我们的重点。请在计划里加入门店推广。"
+        }
+      ]
+    },
+    {
+      "id": "asr-s08",
+      "titleZh": "确认客户诉求，约定跟进",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To confirm: monthly reports, a dedicated onboarding lead, and a store rollout plan.",
+          "glossZh": "确认一下：月度报告、专属上线负责人、门店推广计划。"
+        },
+        {
+          "speaker": "Client",
+          "text": "That's right. Let's follow up in January.",
+          "glossZh": "对。我们一月再跟进。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll send the summary and next steps by email today. Thanks for a strong partnership.",
+          "glossZh": "我今天邮件发总结和后续步骤。谢谢这一年的合作。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "asr-lc1",
+      "promptZh": "今年准时交付率是多少？",
+      "options": ["90%", "96%", "99%"],
+      "answerIndex": 1
+    },
+    {
+      "id": "asr-lc2",
+      "promptZh": "满意度分数是多少？",
+      "options": ["4.2", "4.6", "5.0"],
+      "answerIndex": 1
+    },
+    {
+      "id": "asr-lc3",
+      "promptZh": "第二季度出了什么问题？",
+      "options": ["两次升级事件", "预算削减", "人员离职"],
+      "answerIndex": 0
+    },
+    {
+      "id": "asr-lc4",
+      "promptZh": "客户希望哪方面更主动？",
+      "options": ["报价", "报告", "招聘"],
+      "answerIndex": 1
+    },
+    {
+      "id": "asr-lc5",
+      "promptZh": "明年新增的专属角色是什么？",
+      "options": ["上线负责人", "销售代表", "财务顾问"],
+      "answerIndex": 0
+    }
+  ]
+}

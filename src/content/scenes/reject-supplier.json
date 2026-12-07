@@ -1,0 +1,276 @@
+{
+  "id": "reject-supplier",
+  "titleZh": "需要拒绝供应商的方案",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "rs-reach-out",
+      "phrase": "Could we hop on a quick call?",
+      "glossZh": "我们能快速通个电话吗？",
+      "example": "Could we hop on a quick call about the proposal?"
+    },
+    {
+      "id": "rs-appreciate",
+      "phrase": "Thanks for putting this together",
+      "glossZh": "感谢你整理这份方案",
+      "example": "Thanks for putting this together so carefully."
+    },
+    {
+      "id": "rs-proposal",
+      "phrase": "your proposal",
+      "glossZh": "你们的方案",
+      "example": "We've reviewed your proposal in detail."
+    },
+    {
+      "id": "rs-decline",
+      "phrase": "we're not able to move forward",
+      "glossZh": "我们这次无法继续推进",
+      "example": "Unfortunately, we're not able to move forward with this option."
+    },
+    {
+      "id": "rs-fit",
+      "phrase": "not the right fit",
+      "glossZh": "不太匹配",
+      "example": "It's not the right fit for our current needs."
+    },
+    {
+      "id": "rs-mismatch",
+      "phrase": "doesn't align with...",
+      "glossZh": "与……不太一致",
+      "example": "The pricing doesn't align with our budget this quarter."
+    },
+    {
+      "id": "rs-scope",
+      "phrase": "scope and timeline",
+      "glossZh": "范围和时间线",
+      "example": "The scope and timeline don't match our constraints."
+    },
+    {
+      "id": "rs-objective",
+      "phrase": "To be clear and objective...",
+      "glossZh": "客观明确地说……",
+      "example": "To be clear and objective, the gap is mainly on delivery window."
+    },
+    {
+      "id": "rs-effort",
+      "phrase": "I appreciate the effort",
+      "glossZh": "我很感谢你们的付出",
+      "example": "I appreciate the effort your team put into this."
+    },
+    {
+      "id": "rs-thorough",
+      "phrase": "thoughtful and thorough",
+      "glossZh": "用心且周到",
+      "example": "The deck was thoughtful and thorough."
+    },
+    {
+      "id": "rs-future",
+      "phrase": "keep the door open",
+      "glossZh": "保留后续合作可能",
+      "example": "We'd like to keep the door open for future projects."
+    },
+    {
+      "id": "rs-reconnect",
+      "phrase": "reach out again",
+      "glossZh": "再次联系",
+      "example": "We'll reach out again when the timing is better."
+    },
+    {
+      "id": "rs-opportunity",
+      "phrase": "when the opportunity comes up",
+      "glossZh": "有机会的时候",
+      "example": "When the opportunity comes up, we'd love to reconnect."
+    },
+    {
+      "id": "rs-closing",
+      "phrase": "Thanks again for your time",
+      "glossZh": "再次感谢你的时间",
+      "example": "Thanks again for your time and the detailed proposal."
+    },
+    {
+      "id": "rs-wish-well",
+      "phrase": "wishing you all the best",
+      "glossZh": "祝一切顺利",
+      "example": "Wishing you all the best with your other projects."
+    },
+    {
+      "id": "rs-stay-in-touch",
+      "phrase": "Let's stay in touch",
+      "glossZh": "保持联系",
+      "example": "Let's stay in touch."
+    },
+    {
+      "id": "rs-respectfully",
+      "phrase": "respectfully decline",
+      "glossZh": "礼貌婉拒",
+      "example": "We have to respectfully decline this round."
+    },
+    {
+      "id": "rs-criteria",
+      "phrase": "selection criteria",
+      "glossZh": "选型标准",
+      "example": "It didn't meet our selection criteria on lead time."
+    }
+  ],
+  "steps": [
+    {
+      "id": "rs-s01",
+      "titleZh": "联系供应商对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Sam — could we hop on a quick call about your proposal?",
+          "glossZh": "你好 Sam——能就你们的方案快速通个电话吗？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Sure. I'm free in ten minutes.",
+          "glossZh": "可以。我十分钟后有空。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. I'll dial you then.",
+          "glossZh": "好。到时我打给你。"
+        }
+      ]
+    },
+    {
+      "id": "rs-s02",
+      "titleZh": "礼貌开场，感谢对方提供方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for putting this together so carefully. We've reviewed your proposal in detail.",
+          "glossZh": "感谢你这么用心整理方案。我们仔细看过了。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Glad to hear. Happy to walk through any section.",
+          "glossZh": "很高兴听到。哪一部分需要我讲解都可以。"
+        }
+      ]
+    },
+    {
+      "id": "rs-s03",
+      "titleZh": "说明本次方案无法选用",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Unfortunately, we're not able to move forward with this option — we have to respectfully decline this round.",
+          "glossZh": "很遗憾，这次我们无法继续推进这个选项——只能礼貌婉拒。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "I see. Could you share a bit more on why?",
+          "glossZh": "明白。能多说一点原因吗？"
+        }
+      ]
+    },
+    {
+      "id": "rs-s04",
+      "titleZh": "客观说明不匹配的原因",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To be clear and objective — the scope and timeline don't match our constraints, and the pricing doesn't align with our budget this quarter.",
+          "glossZh": "客观明确地说——范围和时间线不符合我们的限制，报价也和本季度预算不一致。"
+        },
+        {
+          "speaker": "You",
+          "text": "It's not the right fit against our selection criteria on lead time.",
+          "glossZh": "对照我们的选型标准，交期这块不太匹配。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Understood. Thanks for being direct.",
+          "glossZh": "理解。感谢你说得直接。"
+        }
+      ]
+    },
+    {
+      "id": "rs-s05",
+      "titleZh": "肯定对方的付出",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I appreciate the effort your team put into this. The deck was thoughtful and thorough.",
+          "glossZh": "我很感谢团队的付出。材料很用心，也很周到。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "That means a lot. We wanted to do it properly.",
+          "glossZh": "这话很暖。我们是想认真做好。"
+        }
+      ]
+    },
+    {
+      "id": "rs-s06",
+      "titleZh": "表达后续有机会再合作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'd like to keep the door open. When the opportunity comes up, we'll reach out again.",
+          "glossZh": "我们想保留后续合作可能。有机会时会再联系你们。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Please do. We'll be ready.",
+          "glossZh": "请一定联系。我们随时准备好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's stay in touch.",
+          "glossZh": "保持联系。"
+        }
+      ]
+    },
+    {
+      "id": "rs-s07",
+      "titleZh": "礼貌收尾",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks again for your time and the detailed proposal. Wishing you all the best.",
+          "glossZh": "再次感谢你的时间和这份详细方案。祝一切顺利。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Thank you. Take care.",
+          "glossZh": "谢谢。多保重。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rs-lc1",
+      "promptZh": "这次沟通的核心决定是什么？",
+      "options": ["立刻签约", "礼貌婉拒本次方案", "要求降价一半"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rs-lc2",
+      "promptZh": "不匹配的主要原因包括？",
+      "options": ["范围、时间线和预算", "对方态度不好", "文件格式不对"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rs-lc3",
+      "promptZh": "对方方案材料给人什么印象？",
+      "options": ["敷衍了事", "用心且周到", "完全空白"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rs-lc4",
+      "promptZh": "关于后续合作，你表达了什么？",
+      "options": ["永远不再联系", "保留机会、有需要再联系", "立即换合同"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rs-lc5",
+      "promptZh": "收尾时你做了什么？",
+      "options": ["指责对方", "再次感谢并祝福", "要求退款"],
+      "answerIndex": 1
+    }
+  ]
+}

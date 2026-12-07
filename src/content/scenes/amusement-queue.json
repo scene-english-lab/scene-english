@@ -1,0 +1,252 @@
+{
+  "id": "amusement-queue",
+  "titleZh": "游乐园游玩项目排队",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "amusement-queue-entrance",
+      "phrase": "ride entrance / attraction entrance",
+      "glossZh": "项目入口",
+      "example": "Here's the ride entrance."
+    },
+    {
+      "id": "amusement-queue-rules",
+      "phrase": "ride rules / safety notice",
+      "glossZh": "项目须知",
+      "example": "Please read the ride rules and safety notice."
+    },
+    {
+      "id": "amusement-queue-height",
+      "phrase": "height requirement / height limit",
+      "glossZh": "身高限制",
+      "example": "You must meet the height requirement."
+    },
+    {
+      "id": "amusement-queue-line",
+      "phrase": "wait in line / queue up",
+      "glossZh": "排队等候",
+      "example": "We'll wait in line."
+    },
+    {
+      "id": "amusement-queue-turn",
+      "phrase": "It's our turn",
+      "glossZh": "轮到我们了",
+      "example": "It's our turn now."
+    },
+    {
+      "id": "amusement-queue-staff",
+      "phrase": "ride staff / attendant",
+      "glossZh": "工作人员",
+      "example": "Follow the ride staff's instructions."
+    },
+    {
+      "id": "amusement-queue-follow",
+      "phrase": "follow instructions / this way",
+      "glossZh": "听从指引",
+      "example": "Please follow instructions and come this way."
+    },
+    {
+      "id": "amusement-queue-board",
+      "phrase": "board the ride / take a seat",
+      "glossZh": "乘坐 / 入座",
+      "example": "Please board the ride and take a seat."
+    },
+    {
+      "id": "amusement-queue-belt",
+      "phrase": "fasten the safety belt / harness",
+      "glossZh": "系好安全带",
+      "example": "Please fasten your safety belt."
+    },
+    {
+      "id": "amusement-queue-ride",
+      "phrase": "enjoy the ride",
+      "glossZh": "乘坐项目",
+      "example": "Enjoy the ride!"
+    },
+    {
+      "id": "amusement-queue-exit",
+      "phrase": "exit / leave in an orderly way",
+      "glossZh": "有序离开",
+      "example": "Please exit to the right in an orderly way."
+    },
+    {
+      "id": "amusement-queue-wait-time",
+      "phrase": "wait time / estimated wait",
+      "glossZh": "预计等候时间",
+      "example": "Estimated wait is twenty minutes."
+    },
+    {
+      "id": "amusement-queue-measure",
+      "phrase": "height check / measure",
+      "glossZh": "量身高",
+      "example": "Please stand here for a height check."
+    },
+    {
+      "id": "amusement-queue-keep",
+      "phrase": "keep belongings secure",
+      "glossZh": "保管好随身物品",
+      "example": "Keep your belongings secure."
+    },
+    {
+      "id": "amusement-queue-over",
+      "phrase": "the ride is over",
+      "glossZh": "项目结束",
+      "example": "The ride is over. Please exit."
+    }
+  ],
+  "steps": [
+    {
+      "id": "amusement-queue-s01",
+      "titleZh": "抵达游乐园项目入口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the roller coaster entrance. Let's check the signs first.",
+          "glossZh": "过山车入口到了。先看一下标识。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Thunder Loop · Estimated wait: 20 minutes",
+          "glossZh": "雷霆环线 · 预计等候二十分钟"
+        }
+      ]
+    },
+    {
+      "id": "amusement-queue-s02",
+      "titleZh": "查看项目须知、身高限制",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the height requirement?",
+          "glossZh": "身高限制是多少？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You must be at least 140 centimeters. Please read the safety notice.",
+          "glossZh": "至少一百四十厘米。请阅读安全须知。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm tall enough. No loose items on the ride — got it.",
+          "glossZh": "我身高够。乘坐时不要带松散物品——明白了。"
+        }
+      ]
+    },
+    {
+      "id": "amusement-queue-s03",
+      "titleZh": "排队等候",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll wait in line. Stay behind the yellow markers.",
+          "glossZh": "我们排队等。站在黄线标志后面。"
+        },
+        {
+          "speaker": "Announcement",
+          "text": "Please keep the queue orderly. No cutting in line.",
+          "glossZh": "请有序排队。禁止插队。"
+        }
+      ]
+    },
+    {
+      "id": "amusement-queue-s04",
+      "titleZh": "轮到自己，听从工作人员指引",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Next group — this way. Height check here, then take seats one and two.",
+          "glossZh": "下一批——这边走。在这里量身高，然后坐一号和二号座。"
+        },
+        {
+          "speaker": "You",
+          "text": "It's our turn. We'll follow your instructions.",
+          "glossZh": "轮到我们了。我们听您指引。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Fasten your harness. Keep belongings in the pouch.",
+          "glossZh": "系好安全带。物品放进袋里。"
+        }
+      ]
+    },
+    {
+      "id": "amusement-queue-s05",
+      "titleZh": "乘坐项目",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Harness locked. Enjoy the ride!",
+          "glossZh": "安全带已锁好。玩得开心！"
+        },
+        {
+          "speaker": "You",
+          "text": "Here we go!",
+          "glossZh": "出发了！"
+        }
+      ]
+    },
+    {
+      "id": "amusement-queue-s06",
+      "titleZh": "项目结束，有序离开",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "The ride is over. Please exit to the right in an orderly way.",
+          "glossZh": "项目结束。请向右有序离开。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Watch your step. Collect your belongings.",
+          "glossZh": "小心脚下。拿好随身物品。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — that was great!",
+          "glossZh": "谢谢——太棒了！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "amusement-queue-lc1",
+      "promptZh": "预计等候时间是多久？",
+      "options": [
+        "二十分钟",
+        "五分钟",
+        "一小时"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "amusement-queue-lc2",
+      "promptZh": "身高限制是多少？",
+      "options": [
+        "至少 120 厘米",
+        "至少 140 厘米",
+        "没有限制"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "amusement-queue-lc3",
+      "promptZh": "轮到时工作人员让坐哪几个座位？",
+      "options": [
+        "三号和四号",
+        "任意座位",
+        "一号和二号"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "amusement-queue-lc4",
+      "promptZh": "项目结束后应如何离开？",
+      "options": [
+        "向右有序离开",
+        "向前冲出",
+        "原路返回排队"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

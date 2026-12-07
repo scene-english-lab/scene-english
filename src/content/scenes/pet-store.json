@@ -1,0 +1,263 @@
+{
+  "id": "pet-store",
+  "titleZh": "去宠物店购买宠物用品",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "pet-store-enter",
+      "phrase": "pet store / pet shop",
+      "glossZh": "宠物店",
+      "example": "I'm looking for the pet store."
+    },
+    {
+      "id": "pet-store-pet",
+      "phrase": "I have a… / my dog / my cat",
+      "glossZh": "我家有…… / 我的狗 / 我的猫",
+      "example": "I have a two-year-old corgi."
+    },
+    {
+      "id": "pet-store-food",
+      "phrase": "dog food / cat food / kibble",
+      "glossZh": "狗粮 / 猫粮 / 干粮",
+      "example": "I need a bag of dog food."
+    },
+    {
+      "id": "pet-store-treats",
+      "phrase": "treats / snacks",
+      "glossZh": "零食 / 奖励零食",
+      "example": "Do you have soft training treats?"
+    },
+    {
+      "id": "pet-store-toys",
+      "phrase": "toys / chew toy",
+      "glossZh": "玩具 / 磨牙玩具",
+      "example": "I'm looking for a durable chew toy."
+    },
+    {
+      "id": "pet-store-recommend",
+      "phrase": "What do you recommend?",
+      "glossZh": "你推荐什么？",
+      "example": "What do you recommend for a small dog?"
+    },
+    {
+      "id": "pet-store-feeding",
+      "phrase": "feeding instructions / how much to feed",
+      "glossZh": "喂食说明 / 喂多少",
+      "example": "How much should I feed per day?"
+    },
+    {
+      "id": "pet-store-suitable",
+      "phrase": "suitable for… / good for…",
+      "glossZh": "适合…… / 对……好",
+      "example": "Is this suitable for puppies?"
+    },
+    {
+      "id": "pet-store-allergy",
+      "phrase": "grain-free / sensitive stomach",
+      "glossZh": "无谷 / 肠胃敏感",
+      "example": "He has a sensitive stomach."
+    },
+    {
+      "id": "pet-store-price",
+      "phrase": "How much is this? / What's the price?",
+      "glossZh": "这个多少钱？",
+      "example": "How much is this bag?"
+    },
+    {
+      "id": "pet-store-checkout",
+      "phrase": "check out / pay at the counter",
+      "glossZh": "结账 / 去柜台付款",
+      "example": "I'd like to check out, please."
+    },
+    {
+      "id": "pet-store-bag",
+      "phrase": "Could you bag these?",
+      "glossZh": "能帮我装袋吗？",
+      "example": "Could you bag these for me?"
+    },
+    {
+      "id": "pet-store-size",
+      "phrase": "small breed / large bag",
+      "glossZh": "小型犬 / 大包装",
+      "example": "Do you have a smaller bag for small breeds?"
+    },
+    {
+      "id": "pet-store-brand",
+      "phrase": "brand / this formula",
+      "glossZh": "品牌 / 这个配方",
+      "example": "Is this formula okay to switch to gradually?"
+    },
+    {
+      "id": "pet-store-total",
+      "phrase": "What's the total?",
+      "glossZh": "一共多少？",
+      "example": "What's the total?"
+    },
+    {
+      "id": "pet-store-thanks",
+      "phrase": "Thanks for your help",
+      "glossZh": "谢谢帮忙",
+      "example": "Thanks for your help. We'll take these."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pet-store-s01",
+      "titleZh": "走进宠物店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm looking for pet supplies. Is someone free to help?",
+          "glossZh": "你好——我想买宠物用品。有人空吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure. Welcome in. What are you shopping for today?",
+          "glossZh": "当然。欢迎光临。今天想买什么？"
+        }
+      ]
+    },
+    {
+      "id": "pet-store-s02",
+      "titleZh": "告知店员自家宠物情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have a two-year-old corgi. Small breed, active, and he has a sensitive stomach.",
+          "glossZh": "我家有只两岁的柯基。小型犬，活泼，肠胃比较敏感。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Got it. We can look at gentle formulas and soft treats.",
+          "glossZh": "明白了。我们可以看看温和配方和软零食。"
+        }
+      ]
+    },
+    {
+      "id": "pet-store-s03",
+      "titleZh": "挑选粮、零食、玩具",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I need a bag of dog food, some soft training treats, and a durable chew toy.",
+          "glossZh": "我要一袋狗粮、一些训练用软零食，再加一个耐咬的磨牙玩具。"
+        },
+        {
+          "speaker": "You",
+          "text": "What do you recommend for a small dog with a sensitive stomach?",
+          "glossZh": "对肠胃敏感的小型犬，你推荐什么？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "This grain-free formula is popular. Pair it with soft treats and a durable chew toy.",
+          "glossZh": "这个无谷配方很多人买。可以搭配软零食和一个耐咬磨牙玩具。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's take that food, these treats, and the blue chew toy. Smaller bag, please.",
+          "glossZh": "那就这款粮、这些零食，还有这个蓝色磨牙玩具。要小包装。"
+        }
+      ]
+    },
+    {
+      "id": "pet-store-s04",
+      "titleZh": "询问喂食方法、适用情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much should I feed per day? And is this suitable if I switch brands?",
+          "glossZh": "每天喂多少？如果换品牌，这个合适吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "For a corgi his size, about one cup twice a day. Switch gradually over a week — mix old and new food.",
+          "glossZh": "按他这个体型的柯基，大约一天两餐、每餐一杯。换粮用一周左右循序渐进——新旧粮混着喂。"
+        },
+        {
+          "speaker": "You",
+          "text": "And the treats — okay every day?",
+          "glossZh": "零食呢——可以每天吃吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "A few for training is fine. Don't replace meals with treats.",
+          "glossZh": "训练时几颗没问题。别用零食代替正餐。"
+        }
+      ]
+    },
+    {
+      "id": "pet-store-s05",
+      "titleZh": "确认价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is this bag? And what's the price on the toy and treats?",
+          "glossZh": "这袋粮多少钱？玩具和零食呢？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Food is one hundred twenty-eight. Treats eighteen. Toy twenty-five. Total comes to one seventy-one before tax.",
+          "glossZh": "粮一百二十八。零食十八。玩具二十五。税前一共一百七十一。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. We'll take these.",
+          "glossZh": "行。就要这些。"
+        }
+      ]
+    },
+    {
+      "id": "pet-store-s06",
+      "titleZh": "结账带走商品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to check out, please. Could you bag these for me?",
+          "glossZh": "请帮我结账。能装袋吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Of course. Card or cash? What's the total — one hundred seventy-one plus tax is one eighty-five.",
+          "glossZh": "当然。刷卡还是现金？一共——一百七十一加税是一百八十五。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card, please. Thanks for your help.",
+          "glossZh": "刷卡。谢谢帮忙。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ps-lc1",
+      "promptZh": "说话人养的是什么宠物？",
+      "options": ["两岁柯基", "幼猫", "大型犬"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ps-lc2",
+      "promptZh": "宠物有什么特殊情况？",
+      "options": ["怕水", "肠胃敏感", "不会坐下"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ps-lc3",
+      "promptZh": "店员建议每天怎么喂粮？",
+      "options": ["一天一餐随便倒", "只喂零食", "一天两餐、每餐约一杯"],
+      "answerIndex": 2
+    },
+    {
+      "id": "ps-lc4",
+      "promptZh": "税前商品合计多少？",
+      "options": ["一百七十一", "一百二十八", "一百八十五"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ps-lc5",
+      "promptZh": "换粮时店员建议怎么做？",
+      "options": ["立刻全部换成新粮", "用约一周新旧粮混着喂", "先停食一天"],
+      "answerIndex": 1
+    }
+  ]
+}

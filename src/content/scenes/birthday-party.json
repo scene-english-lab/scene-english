@@ -1,0 +1,263 @@
+{
+  "id": "birthday-party",
+  "titleZh": "参加朋友生日聚会",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "birthday-party-arrive",
+      "phrase": "I'm here / Just arrived",
+      "glossZh": "我到了",
+      "example": "Hey — just arrived. Is this the right place?"
+    },
+    {
+      "id": "birthday-party-hello",
+      "phrase": "Hi everyone / Good to see you",
+      "glossZh": "大家好 / 见到你们真好",
+      "example": "Hi everyone! Good to see you."
+    },
+    {
+      "id": "birthday-party-gift",
+      "phrase": "Here's a little something / I brought a gift",
+      "glossZh": "一点小心意 / 我带了礼物",
+      "example": "Here's a little something for you."
+    },
+    {
+      "id": "birthday-party-wish",
+      "phrase": "Happy birthday! / Wish you…",
+      "glossZh": "生日快乐！ / 祝你……",
+      "example": "Happy birthday! Wish you an amazing year."
+    },
+    {
+      "id": "birthday-party-seat",
+      "phrase": "Where should I sit? / Is this seat free?",
+      "glossZh": "我坐哪儿？ / 这个位子有人吗？",
+      "example": "Is this seat free?"
+    },
+    {
+      "id": "birthday-party-chat",
+      "phrase": "How do you know…? / What do you do?",
+      "glossZh": "你怎么认识……的？ / 你是做什么的？",
+      "example": "How do you know Maya?"
+    },
+    {
+      "id": "birthday-party-cake",
+      "phrase": "cut the cake / blow out the candles",
+      "glossZh": "切蛋糕 / 吹蜡烛",
+      "example": "Let's cut the cake!"
+    },
+    {
+      "id": "birthday-party-photo",
+      "phrase": "Say cheese / Can we take a photo?",
+      "glossZh": "笑一个 / 我们拍张照吧？",
+      "example": "Can we take a group photo?"
+    },
+    {
+      "id": "birthday-party-host",
+      "phrase": "birthday person / guest of honor",
+      "glossZh": "寿星 / 主角",
+      "example": "Where's the birthday person?"
+    },
+    {
+      "id": "birthday-party-catch-up",
+      "phrase": "How have you been? / It's been a while",
+      "glossZh": "最近怎么样？ / 好久不见",
+      "example": "How have you been? It's been a while."
+    },
+    {
+      "id": "birthday-party-food",
+      "phrase": "Help yourself / This is delicious",
+      "glossZh": "随便吃 / 真好吃",
+      "example": "Help yourself — this dip is delicious."
+    },
+    {
+      "id": "birthday-party-leave",
+      "phrase": "I should get going / I have to head out",
+      "glossZh": "我该走了 / 我得先走了",
+      "example": "I should get going — early day tomorrow."
+    },
+    {
+      "id": "birthday-party-thanks-host",
+      "phrase": "Thanks for having me / Great party",
+      "glossZh": "谢谢招待 / 聚会很棒",
+      "example": "Thanks for having me. Great party!"
+    },
+    {
+      "id": "birthday-party-bye",
+      "phrase": "Take care / See you soon",
+      "glossZh": "保重 / 回头见",
+      "example": "Take care. See you soon!"
+    },
+    {
+      "id": "birthday-party-cheers",
+      "phrase": "Cheers! / To the birthday star",
+      "glossZh": "干杯！ / 敬寿星",
+      "example": "Cheers — to the birthday star!"
+    },
+    {
+      "id": "birthday-party-meet",
+      "phrase": "Nice to meet you",
+      "glossZh": "很高兴认识你",
+      "example": "Nice to meet you. I'm Alex."
+    }
+  ],
+  "steps": [
+    {
+      "id": "birthday-party-s01",
+      "titleZh": "抵达聚会地点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hey — just arrived. Is this Maya's birthday party?",
+          "glossZh": "嘿——刚到。这是 Maya 的生日聚会吗？"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Yes! Come on in. Coats go on the rack by the door.",
+          "glossZh": "对！请进。外套挂门口架子上。"
+        }
+      ]
+    },
+    {
+      "id": "birthday-party-s02",
+      "titleZh": "进门和大家打招呼，送上礼物祝福",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi everyone! Good to see you.",
+          "glossZh": "大家好！见到你们真好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Maya — happy birthday! Here's a little something. Wish you an amazing year.",
+          "glossZh": "Maya——生日快乐！一点小心意。祝你新的一年超棒。"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Aw, thank you! You shouldn't have. Come meet everyone.",
+          "glossZh": "哇，谢谢你！太客气了。来认识一下大家。"
+        }
+      ]
+    },
+    {
+      "id": "birthday-party-s03",
+      "titleZh": "找位置坐下，和周围人闲聊",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is this seat free? Nice to meet you — I'm Alex. How do you know Maya?",
+          "glossZh": "这个位子有人吗？很高兴认识你——我是 Alex。你怎么认识 Maya 的？"
+        },
+        {
+          "speaker": "Guest",
+          "text": "We work together. Help yourself — this dip is delicious.",
+          "glossZh": "我们是同事。随便吃——这蘸酱真好吃。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. How have you been? It's been a busy month for me.",
+          "glossZh": "谢谢。最近怎么样？我这个月挺忙的。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Same here. Cheers — to the birthday star!",
+          "glossZh": "彼此彼此。干杯——敬寿星！"
+        }
+      ]
+    },
+    {
+      "id": "birthday-party-s04",
+      "titleZh": "一起切蛋糕、拍照",
+      "turns": [
+        {
+          "speaker": "Maya",
+          "text": "Okay everyone — time to blow out the candles and cut the cake!",
+          "glossZh": "好了各位——该吹蜡烛、切蛋糕了！"
+        },
+        {
+          "speaker": "You",
+          "text": "Can we take a group photo first? Say cheese!",
+          "glossZh": "能不能先拍张合影？笑一个！"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Perfect shot. Now cake!",
+          "glossZh": "拍得真好。现在切蛋糕！"
+        }
+      ]
+    },
+    {
+      "id": "birthday-party-s05",
+      "titleZh": "和寿星简单聊天",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Maya — how have you been? It's been a while since we last caught up.",
+          "glossZh": "Maya——最近怎么样？我们有一阵子没好好聊了。"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Really good. New job, new apartment — life's busy in a good way.",
+          "glossZh": "挺好的。新工作、新公寓——忙得很充实。"
+        },
+        {
+          "speaker": "You",
+          "text": "Love that. Glad I could celebrate with you tonight.",
+          "glossZh": "太好了。很高兴今晚能跟你一起过。"
+        }
+      ]
+    },
+    {
+      "id": "birthday-party-s06",
+      "titleZh": "聚会尾声，道别离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I should get going — early day tomorrow. Thanks for having me. Great party!",
+          "glossZh": "我该走了——明天要早起。谢谢招待。聚会很棒！"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Thanks for coming. Take care — see you soon!",
+          "glossZh": "谢谢你来。保重——回头见！"
+        },
+        {
+          "speaker": "You",
+          "text": "See you soon. Bye, everyone!",
+          "glossZh": "回头见。大家拜拜！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bp-lc1",
+      "promptZh": "寿星叫什么名字？",
+      "options": ["Maya", "Alex", "Sam"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bp-lc2",
+      "promptZh": "进门后说话人做了什么？",
+      "options": ["直接坐下不说话", "打招呼并送上礼物祝福", "先去切蛋糕"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bp-lc3",
+      "promptZh": "闲聊时旁边的人怎么认识寿星？",
+      "options": ["他们是邻居", "他们刚认识", "他们是同事"],
+      "answerIndex": 2
+    },
+    {
+      "id": "bp-lc4",
+      "promptZh": "切蛋糕前大家先做了什么？",
+      "options": ["先拍合影", "先洗碗", "先收拾外套"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bp-lc5",
+      "promptZh": "离开的原因是什么？",
+      "options": ["蛋糕吃完了", "明天要早起", "走错地方了"],
+      "answerIndex": 1
+    }
+  ]
+}

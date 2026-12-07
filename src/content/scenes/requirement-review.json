@@ -1,0 +1,270 @@
+{
+  "id": "requirement-review",
+  "titleZh": "内部评审新需求方案",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "rq-review",
+      "phrase": "requirement review",
+      "glossZh": "需求评审",
+      "example": "The requirement review is on Thursday."
+    },
+    {
+      "id": "rq-background",
+      "phrase": "background",
+      "glossZh": "背景",
+      "example": "Let me explain the background of this request."
+    },
+    {
+      "id": "rq-goal",
+      "phrase": "goal",
+      "glossZh": "目标",
+      "example": "The goal is to reduce manual work."
+    },
+    {
+      "id": "rq-proposal",
+      "phrase": "proposal",
+      "glossZh": "方案",
+      "example": "The product team will walk through the proposal."
+    },
+    {
+      "id": "rq-scope",
+      "phrase": "scope",
+      "glossZh": "范围",
+      "example": "Let's keep the scope small for v1."
+    },
+    {
+      "id": "rq-technical-effort",
+      "phrase": "technical effort",
+      "glossZh": "技术难度",
+      "example": "Development will estimate the technical effort."
+    },
+    {
+      "id": "rq-timeline",
+      "phrase": "timeline",
+      "glossZh": "工期",
+      "example": "The timeline is six weeks."
+    },
+    {
+      "id": "rq-test-scope",
+      "phrase": "test scope",
+      "glossZh": "测试范围",
+      "example": "QA will define the test scope."
+    },
+    {
+      "id": "rq-launch-plan",
+      "phrase": "launch plan",
+      "glossZh": "上线推广",
+      "example": "Operations will prepare the launch plan."
+    },
+    {
+      "id": "rq-risk",
+      "phrase": "risk",
+      "glossZh": "风险",
+      "example": "What's the main risk for launch?"
+    },
+    {
+      "id": "rq-question",
+      "phrase": "I have a question about…",
+      "glossZh": "我对……有疑问",
+      "example": "I have a question about data migration."
+    },
+    {
+      "id": "rq-suggestion",
+      "phrase": "I'd suggest…",
+      "glossZh": "我建议……",
+      "example": "I'd suggest splitting this into two phases."
+    },
+    {
+      "id": "rq-approve",
+      "phrase": "approve the proposal",
+      "glossZh": "通过方案",
+      "example": "Can we approve the proposal today?"
+    },
+    {
+      "id": "rq-revise",
+      "phrase": "revise the plan",
+      "glossZh": "修改方案",
+      "example": "We'll revise the plan and recirculate it."
+    },
+    {
+      "id": "rq-action-items",
+      "phrase": "action items",
+      "glossZh": "待办事项",
+      "example": "Let me record the action items."
+    },
+    {
+      "id": "rq-share",
+      "phrase": "share the conclusion",
+      "glossZh": "同步结论",
+      "example": "I'll share the conclusion with the team."
+    }
+  ],
+  "steps": [
+    {
+      "id": "rq-s01",
+      "titleZh": "需求发起方介绍方案背景和目标",
+      "turns": [
+        {
+          "speaker": "Requester",
+          "text": "This request comes from the sales team. They spend two hours a day on manual order entry.",
+          "glossZh": "这个需求来自销售团队。他们每天花两小时手工录单。"
+        },
+        {
+          "speaker": "Requester",
+          "text": "Our goal is to automate the process and cut that time in half.",
+          "glossZh": "目标是自动化流程，把时间减半。"
+        }
+      ]
+    },
+    {
+      "id": "rq-s02",
+      "titleZh": "产品讲解方案细节",
+      "turns": [
+        {
+          "speaker": "Product",
+          "text": "The proposal is a simple upload page that maps Excel columns to our order system.",
+          "glossZh": "方案是一个简单上传页，把 Excel 列映射到订单系统。"
+        },
+        {
+          "speaker": "Product",
+          "text": "For v1, we'll support three order types and one approval step.",
+          "glossZh": "第一版支持三种订单类型和一步审批。"
+        }
+      ]
+    },
+    {
+      "id": "rq-s03",
+      "titleZh": "开发评估技术难度、工期",
+      "turns": [
+        {
+          "speaker": "Developer",
+          "text": "The technical effort is medium. We can reuse the existing import service.",
+          "glossZh": "技术难度中等。可以复用现有的导入服务。"
+        },
+        {
+          "speaker": "Developer",
+          "text": "The timeline is six weeks if we keep the scope as described.",
+          "glossZh": "如果范围不变，工期六周。"
+        }
+      ]
+    },
+    {
+      "id": "rq-s04",
+      "titleZh": "测试评估测试范围",
+      "turns": [
+        {
+          "speaker": "QA",
+          "text": "The test scope includes upload validation, mapping errors, and the approval flow.",
+          "glossZh": "测试范围包括上传校验、映射错误和审批流。"
+        },
+        {
+          "speaker": "QA",
+          "text": "We'll also need two weeks of regression testing before launch.",
+          "glossZh": "上线前还需要两周回归测试。"
+        }
+      ]
+    },
+    {
+      "id": "rq-s05",
+      "titleZh": "运营评估上线后推广、风险",
+      "turns": [
+        {
+          "speaker": "Operations",
+          "text": "For launch, we'll run a training session and a two-week pilot with one sales region.",
+          "glossZh": "上线时我们做一次培训，并在一个销售区域试点两周。"
+        },
+        {
+          "speaker": "Operations",
+          "text": "The main risk is bad data in the Excel files. We need clear error messages.",
+          "glossZh": "主要风险是 Excel 数据质量。需要清晰的报错提示。"
+        }
+      ]
+    },
+    {
+      "id": "rq-s06",
+      "titleZh": "大家提出疑问、优化建议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have a question about data migration. Will old orders be affected?",
+          "glossZh": "我想问数据迁移。老订单会受影响吗？"
+        },
+        {
+          "speaker": "Product",
+          "text": "No, the old orders stay in the current system. Only new uploads use the new page.",
+          "glossZh": "不会，老订单留在现有系统。只有新上传走新页面。"
+        },
+        {
+          "speaker": "You",
+          "text": "Then I'd suggest splitting phase one and phase two so we can launch faster.",
+          "glossZh": "那我建议拆成两期，先快速上线。"
+        }
+      ]
+    },
+    {
+      "id": "rq-s07",
+      "titleZh": "确定方案是否通过、修改方向",
+      "turns": [
+        {
+          "speaker": "Requester",
+          "text": "I agree with splitting the work. Phase one covers upload and validation.",
+          "glossZh": "我同意拆分。第一期做上传和校验。"
+        },
+        {
+          "speaker": "You",
+          "text": "So the proposal is approved with that change. Let's revise the plan.",
+          "glossZh": "那就按这个调整通过方案。我们修改计划。"
+        }
+      ]
+    },
+    {
+      "id": "rq-s08",
+      "titleZh": "记录结论同步团队",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Action items: product revises the scope, dev confirms the six-week plan, QA adds regression time.",
+          "glossZh": "待办：产品改范围，开发确认六周计划，测试补回归时间。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll share the conclusion and the revised plan with everyone by tomorrow.",
+          "glossZh": "我明天前把结论和修改后的计划同步给大家。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rq-lc1",
+      "promptZh": "这个需求来自哪个团队？",
+      "options": ["销售团队", "财务团队", "客服团队"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rq-lc2",
+      "promptZh": "开发评估的工期是多久？",
+      "options": ["四周", "六周", "八周"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rq-lc3",
+      "promptZh": "上线前还需要多久回归测试？",
+      "options": ["一周", "两周", "一个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rq-lc4",
+      "promptZh": "运营认为主要风险是什么？",
+      "options": ["Excel 数据质量", "服务器容量", "预算不足"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rq-lc5",
+      "promptZh": "最终方案做了什么调整？",
+      "options": ["拆成两期", "取消审批流", "延长到十周"],
+      "answerIndex": 0
+    }
+  ]
+}

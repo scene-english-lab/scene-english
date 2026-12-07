@@ -1,0 +1,1276 @@
+{
+  "id": "supplier-dealings",
+  "titleZh": "供应商洽谈、质量与逾期",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "negotiate-supplier-reach-out",
+      "phrase": "I'd like to speak with your account manager",
+      "glossZh": "我想找你们的客户经理",
+      "example": "I'd like to speak with your account manager about pricing."
+    },
+    {
+      "id": "negotiate-supplier-volume",
+      "phrase": "estimated purchase volume",
+      "glossZh": "预估采购量",
+      "example": "Our estimated purchase volume is 5,000 units this quarter."
+    },
+    {
+      "id": "negotiate-supplier-forecast",
+      "phrase": "We're forecasting…",
+      "glossZh": "我们预估……",
+      "example": "We're forecasting higher volume next half."
+    },
+    {
+      "id": "negotiate-supplier-tiered",
+      "phrase": "tiered pricing / volume tiers",
+      "glossZh": "阶梯报价",
+      "example": "Could you share your tiered pricing?"
+    },
+    {
+      "id": "negotiate-supplier-quote-tiers",
+      "phrase": "What's the price at each tier?",
+      "glossZh": "各档价格是多少？",
+      "example": "What's the price at each volume tier?"
+    },
+    {
+      "id": "negotiate-supplier-discount",
+      "phrase": "We're hoping for a discount",
+      "glossZh": "我们希望能给到折扣",
+      "example": "We're hoping for a discount given the volume."
+    },
+    {
+      "id": "negotiate-supplier-better-rate",
+      "phrase": "Can you do better on the rate?",
+      "glossZh": "价格还能再优惠吗？",
+      "example": "Can you do better on the rate for 5,000 units?"
+    },
+    {
+      "id": "negotiate-supplier-offer",
+      "phrase": "We can offer…",
+      "glossZh": "我们可以给到……",
+      "example": "We can offer 8% off above 4,000 units."
+    },
+    {
+      "id": "negotiate-supplier-condition",
+      "phrase": "The discount is conditional on…",
+      "glossZh": "优惠条件是……",
+      "example": "The discount is conditional on a yearly commitment."
+    },
+    {
+      "id": "negotiate-supplier-weigh",
+      "phrase": "Let me weigh the terms",
+      "glossZh": "我权衡一下条件",
+      "example": "Let me weigh the terms with our team."
+    },
+    {
+      "id": "negotiate-supplier-accept",
+      "phrase": "We can accept that",
+      "glossZh": "我们可以接受",
+      "example": "We can accept that if MOQ stays flexible."
+    },
+    {
+      "id": "negotiate-supplier-counter",
+      "phrase": "Would you consider…?",
+      "glossZh": "你们能否考虑……？",
+      "example": "Would you consider 10% if we prepay 30%?"
+    },
+    {
+      "id": "negotiate-supplier-final-price",
+      "phrase": "Let's lock the final price",
+      "glossZh": "我们敲定最终价格",
+      "example": "Let's lock the final price at $18.50 per unit."
+    },
+    {
+      "id": "negotiate-supplier-confirm-in-writing",
+      "phrase": "Please confirm in writing",
+      "glossZh": "请书面确认",
+      "example": "Please confirm the final price in writing."
+    },
+    {
+      "id": "negotiate-supplier-sync-internal",
+      "phrase": "I'll sync this with our team",
+      "glossZh": "我会同步给内部",
+      "example": "I'll sync this with our team today."
+    },
+    {
+      "id": "negotiate-supplier-procurement",
+      "phrase": "procurement will update the PO",
+      "glossZh": "采购会更新采购单",
+      "example": "Procurement will update the PO with the new rate."
+    },
+    {
+      "id": "negotiate-supplier-deal",
+      "phrase": "We've got a deal",
+      "glossZh": "成交了",
+      "example": "Great — we've got a deal."
+    },
+    {
+      "id": "negotiate-supplier-thanks",
+      "phrase": "Thanks for working with us on this",
+      "glossZh": "感谢配合谈价",
+      "example": "Thanks for working with us on this pricing."
+    },
+    {
+      "id": "compare-quotes-received",
+      "phrase": "We've received quotes from…",
+      "glossZh": "我们收到了……的报价",
+      "example": "We've received quotes from three suppliers."
+    },
+    {
+      "id": "compare-quotes-scope",
+      "phrase": "What's included in the scope?",
+      "glossZh": "报价包含哪些范围？",
+      "example": "What's included in each supplier's scope?"
+    },
+    {
+      "id": "compare-quotes-line-items",
+      "phrase": "Let's map the line items",
+      "glossZh": "我们整理一下明细项",
+      "example": "Let's map the line items side by side."
+    },
+    {
+      "id": "compare-quotes-price",
+      "phrase": "Compare price, lead time, and support",
+      "glossZh": "对比价格、交付周期和售后",
+      "example": "Compare price, lead time, and after-sales support."
+    },
+    {
+      "id": "compare-quotes-lead-time",
+      "phrase": "lead time / delivery timeline",
+      "glossZh": "交付周期",
+      "example": "Vendor B has the shortest lead time."
+    },
+    {
+      "id": "compare-quotes-warranty",
+      "phrase": "after-sales / warranty terms",
+      "glossZh": "售后条款",
+      "example": "Check the after-sales and warranty terms carefully."
+    },
+    {
+      "id": "compare-quotes-pros",
+      "phrase": "strengths / advantages",
+      "glossZh": "优势",
+      "example": "Vendor A's strength is the lowest unit price."
+    },
+    {
+      "id": "compare-quotes-risks",
+      "phrase": "risks / downsides",
+      "glossZh": "风险点",
+      "example": "A risk is Vendor C's longer lead time."
+    },
+    {
+      "id": "compare-quotes-tradeoff",
+      "phrase": "There's a tradeoff between…",
+      "glossZh": "……之间需要权衡",
+      "example": "There's a tradeoff between price and support."
+    },
+    {
+      "id": "compare-quotes-discuss",
+      "phrase": "Let's discuss the direction",
+      "glossZh": "我们讨论一下选择方向",
+      "example": "Let's discuss the direction as a team."
+    },
+    {
+      "id": "compare-quotes-lean-toward",
+      "phrase": "I'm leaning toward…",
+      "glossZh": "我倾向于……",
+      "example": "I'm leaning toward Vendor B."
+    },
+    {
+      "id": "compare-quotes-clarify",
+      "phrase": "Let's clarify a few details",
+      "glossZh": "我们再确认几个细节",
+      "example": "Let's clarify a few details with the preferred vendor."
+    },
+    {
+      "id": "compare-quotes-confirm",
+      "phrase": "Can you confirm…?",
+      "glossZh": "能否确认……？",
+      "example": "Can you confirm on-site support is included?"
+    },
+    {
+      "id": "compare-quotes-recommendation",
+      "phrase": "Our recommendation is…",
+      "glossZh": "我们的建议是……",
+      "example": "Our recommendation is Vendor B."
+    },
+    {
+      "id": "compare-quotes-report",
+      "phrase": "I'll write up the evaluation",
+      "glossZh": "我会写评估结果",
+      "example": "I'll write up the evaluation for leadership."
+    },
+    {
+      "id": "compare-quotes-escalate",
+      "phrase": "escalate / report up",
+      "glossZh": "上报",
+      "example": "We'll report the evaluation up to leadership."
+    },
+    {
+      "id": "compare-quotes-summary",
+      "phrase": "summary of findings",
+      "glossZh": "评估结论摘要",
+      "example": "Here's a short summary of findings."
+    },
+    {
+      "id": "compare-quotes-decision",
+      "phrase": "pending leadership decision",
+      "glossZh": "待领导拍板",
+      "example": "The choice is pending leadership decision."
+    },
+    {
+      "id": "rs-reach-out",
+      "phrase": "Could we hop on a quick call?",
+      "glossZh": "我们能快速通个电话吗？",
+      "example": "Could we hop on a quick call about the proposal?"
+    },
+    {
+      "id": "rs-appreciate",
+      "phrase": "Thanks for putting this together",
+      "glossZh": "感谢你整理这份方案",
+      "example": "Thanks for putting this together so carefully."
+    },
+    {
+      "id": "rs-proposal",
+      "phrase": "your proposal",
+      "glossZh": "你们的方案",
+      "example": "We've reviewed your proposal in detail."
+    },
+    {
+      "id": "rs-decline",
+      "phrase": "we're not able to move forward",
+      "glossZh": "我们这次无法继续推进",
+      "example": "Unfortunately, we're not able to move forward with this option."
+    },
+    {
+      "id": "rs-fit",
+      "phrase": "not the right fit",
+      "glossZh": "不太匹配",
+      "example": "It's not the right fit for our current needs."
+    },
+    {
+      "id": "rs-mismatch",
+      "phrase": "doesn't align with...",
+      "glossZh": "与……不太一致",
+      "example": "The pricing doesn't align with our budget this quarter."
+    },
+    {
+      "id": "rs-scope",
+      "phrase": "scope and timeline",
+      "glossZh": "范围和时间线",
+      "example": "The scope and timeline don't match our constraints."
+    },
+    {
+      "id": "rs-objective",
+      "phrase": "To be clear and objective...",
+      "glossZh": "客观明确地说……",
+      "example": "To be clear and objective, the gap is mainly on delivery window."
+    },
+    {
+      "id": "rs-effort",
+      "phrase": "I appreciate the effort",
+      "glossZh": "我很感谢你们的付出",
+      "example": "I appreciate the effort your team put into this."
+    },
+    {
+      "id": "rs-thorough",
+      "phrase": "thoughtful and thorough",
+      "glossZh": "用心且周到",
+      "example": "The deck was thoughtful and thorough."
+    },
+    {
+      "id": "rs-future",
+      "phrase": "keep the door open",
+      "glossZh": "保留后续合作可能",
+      "example": "We'd like to keep the door open for future projects."
+    },
+    {
+      "id": "rs-reconnect",
+      "phrase": "reach out again",
+      "glossZh": "再次联系",
+      "example": "We'll reach out again when the timing is better."
+    },
+    {
+      "id": "rs-opportunity",
+      "phrase": "when the opportunity comes up",
+      "glossZh": "有机会的时候",
+      "example": "When the opportunity comes up, we'd love to reconnect."
+    },
+    {
+      "id": "rs-closing",
+      "phrase": "Thanks again for your time",
+      "glossZh": "再次感谢你的时间",
+      "example": "Thanks again for your time and the detailed proposal."
+    },
+    {
+      "id": "rs-wish-well",
+      "phrase": "wishing you all the best",
+      "glossZh": "祝一切顺利",
+      "example": "Wishing you all the best with your other projects."
+    },
+    {
+      "id": "rs-stay-in-touch",
+      "phrase": "Let's stay in touch",
+      "glossZh": "保持联系",
+      "example": "Let's stay in touch."
+    },
+    {
+      "id": "rs-respectfully",
+      "phrase": "respectfully decline",
+      "glossZh": "礼貌婉拒",
+      "example": "We have to respectfully decline this round."
+    },
+    {
+      "id": "rs-criteria",
+      "phrase": "selection criteria",
+      "glossZh": "选型标准",
+      "example": "It didn't meet our selection criteria on lead time."
+    },
+    {
+      "id": "sq-contact",
+      "phrase": "account contact / supplier lead",
+      "glossZh": "供应商对接人",
+      "example": "I'd like to speak with our account contact."
+    },
+    {
+      "id": "sq-open",
+      "phrase": "Thanks for taking my call",
+      "glossZh": "谢谢接听电话",
+      "example": "Hi Chen — thanks for taking my call."
+    },
+    {
+      "id": "sq-issue",
+      "phrase": "We have a quality issue with…",
+      "glossZh": "……出现了质量问题",
+      "example": "We have a quality issue with the latest shipment."
+    },
+    {
+      "id": "sq-defect",
+      "phrase": "defective / below standard",
+      "glossZh": "有缺陷 / 不达标",
+      "example": "About 12% of the units are defective."
+    },
+    {
+      "id": "sq-evidence",
+      "phrase": "I've attached photos and a report",
+      "glossZh": "我附上了照片和报告",
+      "example": "I've attached photos and an inspection report."
+    },
+    {
+      "id": "sq-spec",
+      "phrase": "doesn't meet the agreed spec",
+      "glossZh": "不符合约定标准",
+      "example": "This doesn't meet the agreed spec on finish quality."
+    },
+    {
+      "id": "sq-impact",
+      "phrase": "This is delaying our project",
+      "glossZh": "这耽误了我们的项目",
+      "example": "This is delaying our project by at least a week."
+    },
+    {
+      "id": "sq-risk",
+      "phrase": "We risk missing our launch date",
+      "glossZh": "我们有错过上线日期的风险",
+      "example": "We risk missing our launch date."
+    },
+    {
+      "id": "sq-request",
+      "phrase": "We need a replacement batch",
+      "glossZh": "我们需要换货批次",
+      "example": "We need a replacement batch that meets the spec."
+    },
+    {
+      "id": "sq-deadline",
+      "phrase": "by end of next week",
+      "glossZh": "下周末之前",
+      "example": "Please deliver the replacements by end of next week."
+    },
+    {
+      "id": "sq-listen",
+      "phrase": "What's your remediation plan?",
+      "glossZh": "你们的整改方案是什么？",
+      "example": "What's your remediation plan?"
+    },
+    {
+      "id": "sq-root",
+      "phrase": "root cause",
+      "glossZh": "根本原因",
+      "example": "Can you share the root cause?"
+    },
+    {
+      "id": "sq-accept",
+      "phrase": "acceptance criteria / re-inspection",
+      "glossZh": "验收标准 / 复检",
+      "example": "We'll confirm acceptance criteria before re-inspection."
+    },
+    {
+      "id": "sq-recheck",
+      "phrase": "We'll schedule a quality recheck",
+      "glossZh": "我们会安排质量复查",
+      "example": "We'll schedule a quality recheck once you deliver."
+    },
+    {
+      "id": "sq-date",
+      "phrase": "Let's set a recheck date",
+      "glossZh": "我们定一个复查日期",
+      "example": "Let's set a recheck date for Friday the 18th."
+    },
+    {
+      "id": "sq-confirm",
+      "phrase": "Just to confirm…",
+      "glossZh": "确认一下……",
+      "example": "Just to confirm — replacements by next Friday, recheck on the 18th."
+    },
+    {
+      "id": "supplier-late-contact",
+      "phrase": "reach the supplier contact",
+      "glossZh": "联系供应商对接人",
+      "example": "I need to reach the supplier contact today."
+    },
+    {
+      "id": "supplier-late-delay",
+      "phrase": "delivery delay / overdue",
+      "glossZh": "交付延期 / 逾期",
+      "example": "We're calling about the delivery delay."
+    },
+    {
+      "id": "supplier-late-fact",
+      "phrase": "The shipment is overdue by…",
+      "glossZh": "货物已逾期……",
+      "example": "The shipment is overdue by eight business days."
+    },
+    {
+      "id": "supplier-late-impact",
+      "phrase": "business loss / impact",
+      "glossZh": "业务损失 / 影响",
+      "example": "This delay caused measurable business loss."
+    },
+    {
+      "id": "supplier-late-contract",
+      "phrase": "per the contract",
+      "glossZh": "对照合同",
+      "example": "Per the contract, late delivery triggers penalties."
+    },
+    {
+      "id": "supplier-late-penalty",
+      "phrase": "penalty / compensation",
+      "glossZh": "违约金 / 补偿",
+      "example": "We need to discuss compensation for the delay."
+    },
+    {
+      "id": "supplier-late-remedy",
+      "phrase": "remedy delivery date",
+      "glossZh": "补救交付时间",
+      "example": "What's the remedy delivery date you can commit to?"
+    },
+    {
+      "id": "supplier-late-commit",
+      "phrase": "firm commitment",
+      "glossZh": "明确承诺",
+      "example": "We need a firm commitment in writing."
+    },
+    {
+      "id": "supplier-late-record",
+      "phrase": "record the agreement in writing",
+      "glossZh": "书面记录协商结果",
+      "example": "I'll record the agreement in writing after this call."
+    },
+    {
+      "id": "supplier-late-sla",
+      "phrase": "missed SLA",
+      "glossZh": "未达成服务水平协议",
+      "example": "This is a missed SLA under section 6."
+    },
+    {
+      "id": "supplier-late-credit",
+      "phrase": "service credit",
+      "glossZh": "服务抵扣 / 补偿额度",
+      "example": "We're requesting a 10% service credit."
+    },
+    {
+      "id": "supplier-late-escalate-vendor",
+      "phrase": "escalate within your organization",
+      "glossZh": "在贵方内部升级",
+      "example": "Please escalate within your organization if needed."
+    },
+    {
+      "id": "supplier-late-acknowledge",
+      "phrase": "acknowledge the delay",
+      "glossZh": "承认延期事实",
+      "example": "Please acknowledge the delay on record."
+    },
+    {
+      "id": "supplier-late-follow-up",
+      "phrase": "written follow-up",
+      "glossZh": "书面跟进",
+      "example": "You'll receive a written follow-up within an hour."
+    },
+    {
+      "id": "supplier-late-accept",
+      "phrase": "accept the compensation terms",
+      "glossZh": "接受补偿条款",
+      "example": "Do you accept the compensation terms as discussed?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "negotiate-supplier-s01",
+      "titleZh": "联系供应商对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to speak with your account manager about pricing.",
+          "glossZh": "嗨——我想找客户经理谈一下价格。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "This is Lena, your account manager. Happy to help.",
+          "glossZh": "我是客户经理 Lena。乐意帮忙。"
+        }
+      ],
+      "chapterZh": "和供应商谈价格，争取优惠"
+    },
+    {
+      "id": "negotiate-supplier-s02",
+      "titleZh": "告知预估采购量",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Our estimated purchase volume is 5,000 units this quarter.",
+          "glossZh": "我们本季度预估采购量是 5,000 件。"
+        },
+        {
+          "speaker": "You",
+          "text": "We're forecasting higher volume next half if the rate works.",
+          "glossZh": "如果价格合适，下半年预估还会更高。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "That's helpful context. Thanks for sharing the forecast.",
+          "glossZh": "这个背景很有用。谢谢分享预估。"
+        }
+      ],
+      "chapterZh": "和供应商谈价格，争取优惠"
+    },
+    {
+      "id": "negotiate-supplier-s03",
+      "titleZh": "询问阶梯报价",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you share your tiered pricing? What's the price at each volume tier?",
+          "glossZh": "能给一下阶梯报价吗？各档价格是多少？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "At 1–2k it's $21; 2–4k is $19.50; above 4k is $19.",
+          "glossZh": "1–2 千件 21 美元；2–4 千 19.5；4 千以上 19。"
+        }
+      ],
+      "chapterZh": "和供应商谈价格，争取优惠"
+    },
+    {
+      "id": "negotiate-supplier-s04",
+      "titleZh": "提出希望给到折扣",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're hoping for a discount given the 5,000-unit volume.",
+          "glossZh": "考虑到 5,000 件的量，我们希望能给到折扣。"
+        },
+        {
+          "speaker": "You",
+          "text": "Can you do better on the rate? Would you consider 10% if we prepay 30%?",
+          "glossZh": "价格还能再优惠吗？如果我们预付 30%，能否考虑 9 折？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Let me check with pricing and get back in a minute.",
+          "glossZh": "我跟定价确认一下，马上回复。"
+        }
+      ],
+      "chapterZh": "和供应商谈价格，争取优惠"
+    },
+    {
+      "id": "negotiate-supplier-s05",
+      "titleZh": "对方给出优惠条件",
+      "turns": [
+        {
+          "speaker": "Supplier",
+          "text": "We can offer 8% off above 4,000 units — that lands at $18.50.",
+          "glossZh": "4 千件以上我们可以给 8% 优惠——落到 18.5 美元。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "The discount is conditional on a yearly commitment and the 30% prepay.",
+          "glossZh": "优惠条件是年度承诺，以及 30% 预付。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. Let me weigh the terms.",
+          "glossZh": "明白。我权衡一下条件。"
+        }
+      ],
+      "chapterZh": "和供应商谈价格，争取优惠"
+    },
+    {
+      "id": "negotiate-supplier-s06",
+      "titleZh": "权衡条件，确认是否接受",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We can accept that if MOQ stays flexible month to month.",
+          "glossZh": "如果月度起订量保持灵活，我们可以接受。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Agreed — no rigid monthly MOQ, just the yearly volume target.",
+          "glossZh": "可以——不设死月度起订，只要年度总量目标。"
+        },
+        {
+          "speaker": "You",
+          "text": "Then we're aligned on the conditions.",
+          "glossZh": "那条件上我们一致了。"
+        }
+      ],
+      "chapterZh": "和供应商谈价格，争取优惠"
+    },
+    {
+      "id": "negotiate-supplier-s07",
+      "titleZh": "敲定最终价格，同步给内部",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's lock the final price at $18.50 per unit. Please confirm in writing.",
+          "glossZh": "最终价格敲定每件 18.5 美元。请书面确认。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "I'll email the confirmation today. We've got a deal.",
+          "glossZh": "我今天发邮件确认。成交了。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll sync this with our team — procurement will update the PO. Thanks for working with us.",
+          "glossZh": "我会同步内部——采购会更新采购单。感谢配合。"
+        }
+      ],
+      "chapterZh": "和供应商谈价格，争取优惠"
+    },
+    {
+      "id": "compare-quotes-s01",
+      "titleZh": "收到多家供应商报价",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We've received quotes from three suppliers — A, B, and C.",
+          "glossZh": "我们收到了三家供应商报价——A、B、C。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Great. Let's put them in one comparison sheet.",
+          "glossZh": "很好。放到一张比价表里吧。"
+        }
+      ],
+      "chapterZh": "收到供应商报价，内部比价评估"
+    },
+    {
+      "id": "compare-quotes-s02",
+      "titleZh": "整理每家报价包含的服务范围",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's included in each supplier's scope? Let's map the line items.",
+          "glossZh": "每家范围包含什么？我们整理一下明细项。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "A includes hardware only. B adds install. C adds install plus training.",
+          "glossZh": "A 只有硬件。B 含安装。C 含安装加培训。"
+        },
+        {
+          "speaker": "You",
+          "text": "So C's scope is the broadest on paper.",
+          "glossZh": "那纸面上 C 的范围最全。"
+        }
+      ],
+      "chapterZh": "收到供应商报价，内部比价评估"
+    },
+    {
+      "id": "compare-quotes-s03",
+      "titleZh": "对比价格、交付周期、售后条款",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Compare price, lead time, and after-sales support side by side.",
+          "glossZh": "把价格、交付周期和售后并排对比。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "A is cheapest but 6-week lead time. B is mid-price, 3 weeks, solid warranty.",
+          "glossZh": "A 最便宜但 6 周交期。B 中价、3 周、质保扎实。"
+        },
+        {
+          "speaker": "You",
+          "text": "C is priciest; warranty looks weak beyond 90 days.",
+          "glossZh": "C 最贵；质保超过 90 天就弱了。"
+        }
+      ],
+      "chapterZh": "收到供应商报价，内部比价评估"
+    },
+    {
+      "id": "compare-quotes-s04",
+      "titleZh": "记录各家优势和风险点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Vendor A's strength is the lowest unit price; the risk is slow delivery.",
+          "glossZh": "A 的优势是单价最低；风险是交付慢。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "B balances cost and speed. C's downside is price plus thin after-sales.",
+          "glossZh": "B 成本和速度较均衡。C 的短板是贵且售后薄。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's a tradeoff between price and support — noted.",
+          "glossZh": "价格和售后之间需要权衡——记下了。"
+        }
+      ],
+      "chapterZh": "收到供应商报价，内部比价评估"
+    },
+    {
+      "id": "compare-quotes-s05",
+      "titleZh": "和团队讨论选择方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's discuss the direction as a team. I'm leaning toward Vendor B.",
+          "glossZh": "我们讨论一下选择方向。我倾向于 B。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Agreed — timeline matters more than squeezing the last dollar.",
+          "glossZh": "同意——交期比再抠一点钱更重要。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Direction noted: prefer B, keep A as backup.",
+          "glossZh": "方向记下：优先 B，A 作备选。"
+        }
+      ],
+      "chapterZh": "收到供应商报价，内部比价评估"
+    },
+    {
+      "id": "compare-quotes-s06",
+      "titleZh": "和意向供应商进一步确认细节",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — let's clarify a few details. Can you confirm on-site support is included?",
+          "glossZh": "嗨——我们再确认几个细节。能否确认含上门支持？"
+        },
+        {
+          "speaker": "Vendor B",
+          "text": "Yes — two on-site days are included in the quote.",
+          "glossZh": "是的——报价含两天上门。"
+        },
+        {
+          "speaker": "You",
+          "text": "And the 3-week lead time still holds if we PO this week?",
+          "glossZh": "如果本周下采购单，3 周交期还成立吗？"
+        },
+        {
+          "speaker": "Vendor B",
+          "text": "Correct, as long as the PO lands by Friday.",
+          "glossZh": "对，采购单周五前到位就行。"
+        }
+      ],
+      "chapterZh": "收到供应商报价，内部比价评估"
+    },
+    {
+      "id": "compare-quotes-s07",
+      "titleZh": "输出评估结果上报领导",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll write up the evaluation. Our recommendation is Vendor B.",
+          "glossZh": "我会写评估结果。我们的建议是供应商 B。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's a short summary of findings — we'll report it up to leadership.",
+          "glossZh": "这是评估结论摘要——会上报领导。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Good. The final choice is pending leadership decision.",
+          "glossZh": "好。最终选择待领导拍板。"
+        }
+      ],
+      "chapterZh": "收到供应商报价，内部比价评估"
+    },
+    {
+      "id": "rs-s01",
+      "titleZh": "联系供应商对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Sam — could we hop on a quick call about your proposal?",
+          "glossZh": "你好 Sam——能就你们的方案快速通个电话吗？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Sure. I'm free in ten minutes.",
+          "glossZh": "可以。我十分钟后有空。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. I'll dial you then.",
+          "glossZh": "好。到时我打给你。"
+        }
+      ],
+      "chapterZh": "需要拒绝供应商的方案"
+    },
+    {
+      "id": "rs-s02",
+      "titleZh": "礼貌开场，感谢对方提供方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for putting this together so carefully. We've reviewed your proposal in detail.",
+          "glossZh": "感谢你这么用心整理方案。我们仔细看过了。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Glad to hear. Happy to walk through any section.",
+          "glossZh": "很高兴听到。哪一部分需要我讲解都可以。"
+        }
+      ],
+      "chapterZh": "需要拒绝供应商的方案"
+    },
+    {
+      "id": "rs-s03",
+      "titleZh": "说明本次方案无法选用",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Unfortunately, we're not able to move forward with this option — we have to respectfully decline this round.",
+          "glossZh": "很遗憾，这次我们无法继续推进这个选项——只能礼貌婉拒。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "I see. Could you share a bit more on why?",
+          "glossZh": "明白。能多说一点原因吗？"
+        }
+      ],
+      "chapterZh": "需要拒绝供应商的方案"
+    },
+    {
+      "id": "rs-s04",
+      "titleZh": "客观说明不匹配的原因",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To be clear and objective — the scope and timeline don't match our constraints, and the pricing doesn't align with our budget this quarter.",
+          "glossZh": "客观明确地说——范围和时间线不符合我们的限制，报价也和本季度预算不一致。"
+        },
+        {
+          "speaker": "You",
+          "text": "It's not the right fit against our selection criteria on lead time.",
+          "glossZh": "对照我们的选型标准，交期这块不太匹配。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Understood. Thanks for being direct.",
+          "glossZh": "理解。感谢你说得直接。"
+        }
+      ],
+      "chapterZh": "需要拒绝供应商的方案"
+    },
+    {
+      "id": "rs-s05",
+      "titleZh": "肯定对方的付出",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I appreciate the effort your team put into this. The deck was thoughtful and thorough.",
+          "glossZh": "我很感谢团队的付出。材料很用心，也很周到。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "That means a lot. We wanted to do it properly.",
+          "glossZh": "这话很暖。我们是想认真做好。"
+        }
+      ],
+      "chapterZh": "需要拒绝供应商的方案"
+    },
+    {
+      "id": "rs-s06",
+      "titleZh": "表达后续有机会再合作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'd like to keep the door open. When the opportunity comes up, we'll reach out again.",
+          "glossZh": "我们想保留后续合作可能。有机会时会再联系你们。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Please do. We'll be ready.",
+          "glossZh": "请一定联系。我们随时准备好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's stay in touch.",
+          "glossZh": "保持联系。"
+        }
+      ],
+      "chapterZh": "需要拒绝供应商的方案"
+    },
+    {
+      "id": "rs-s07",
+      "titleZh": "礼貌收尾",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks again for your time and the detailed proposal. Wishing you all the best.",
+          "glossZh": "再次感谢你的时间和这份详细方案。祝一切顺利。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Thank you. Take care.",
+          "glossZh": "谢谢。多保重。"
+        }
+      ],
+      "chapterZh": "需要拒绝供应商的方案"
+    },
+    {
+      "id": "sq-s01",
+      "titleZh": "联系供应商对接人，礼貌开场",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Chen — thanks for taking my call. I'd like to speak with our account contact about the latest shipment.",
+          "glossZh": "你好 Chen——谢谢接听。想和我们的对接人谈谈最新这批货。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Of course. What's going on?",
+          "glossZh": "当然。出什么事了？"
+        }
+      ],
+      "chapterZh": "和供应商沟通交付质量不达标"
+    },
+    {
+      "id": "sq-s02",
+      "titleZh": "清晰指出本次交付出现的质量问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We have a quality issue with the latest shipment. About 12% of the units are defective.",
+          "glossZh": "最新交付出现了质量问题。大约 12% 的产品有缺陷。"
+        }
+      ],
+      "chapterZh": "和供应商沟通交付质量不达标"
+    },
+    {
+      "id": "sq-s03",
+      "titleZh": "附上对应的证据，说明不符合约定标准",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've attached photos and an inspection report. This doesn't meet the agreed spec on finish quality.",
+          "glossZh": "我附上了照片和检验报告。这不符合约定的表面工艺标准。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "We'll review the report right away.",
+          "glossZh": "我们马上看报告。"
+        }
+      ],
+      "chapterZh": "和供应商沟通交付质量不达标"
+    },
+    {
+      "id": "sq-s04",
+      "titleZh": "告知该问题对我方项目造成的影响",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This is delaying our project by at least a week. We risk missing our launch date.",
+          "glossZh": "这至少耽误我们项目一周。我们有错过上线日期的风险。"
+        }
+      ],
+      "chapterZh": "和供应商沟通交付质量不达标"
+    },
+    {
+      "id": "sq-s05",
+      "titleZh": "提出我方希望的整改要求和时间期限",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We need a replacement batch that meets the spec. Please deliver the replacements by end of next week.",
+          "glossZh": "我们需要符合标准的换货批次。请在下周末之前交付换货。"
+        }
+      ],
+      "chapterZh": "和供应商沟通交付质量不达标"
+    },
+    {
+      "id": "sq-s06",
+      "titleZh": "倾听供应商给出的解释和整改方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's your remediation plan? Can you share the root cause?",
+          "glossZh": "你们的整改方案是什么？能说明根本原因吗？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "A coating line drifted out of tolerance. We'll rework and ship replacements by next Friday.",
+          "glossZh": "镀膜线公差偏移了。我们会返工，下周五前发出换货。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. Thanks for explaining.",
+          "glossZh": "明白了。谢谢说明。"
+        }
+      ],
+      "chapterZh": "和供应商沟通交付质量不达标"
+    },
+    {
+      "id": "sq-s07",
+      "titleZh": "确认整改完成后的验收方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll confirm acceptance criteria before re-inspection. We'll schedule a quality recheck once you deliver.",
+          "glossZh": "复检前我们会确认验收标准。你们交付后我们安排质量复查。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Agreed. We'll send the rework checklist with the shipment.",
+          "glossZh": "同意。发货时附上返工清单。"
+        }
+      ],
+      "chapterZh": "和供应商沟通交付质量不达标"
+    },
+    {
+      "id": "sq-s08",
+      "titleZh": "约定时间复查结果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's set a recheck date for Friday the 18th. Just to confirm — replacements by next Friday, recheck on the 18th.",
+          "glossZh": "复查定在 18 号周五。确认一下——换货下周五前，复查 18 号。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Confirmed. We'll meet that timeline.",
+          "glossZh": "确认。我们会按这个时间节点完成。"
+        }
+      ],
+      "chapterZh": "和供应商沟通交付质量不达标"
+    },
+    {
+      "id": "supplier-late-s01",
+      "titleZh": "联系供应商对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Pat — this is Lin from Apex. I need to reach you about PO-4412.",
+          "glossZh": "你好 Pat——我是 Apex 的 Lin。想就 PO-4412 联系你。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Hi Lin. I'm the supplier contact for that order. What's up?",
+          "glossZh": "你好 Lin。我是那单的对接人。什么事？"
+        }
+      ],
+      "chapterZh": "供应商逾期交付，追责并且约定补偿"
+    },
+    {
+      "id": "supplier-late-s02",
+      "titleZh": "指出交付延期事实",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The shipment is overdue by eight business days. Please acknowledge the delay on record.",
+          "glossZh": "货物已逾期八个工作日。请正式承认延期事实。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Yes — we missed the SLA under section 6. I'm sorry.",
+          "glossZh": "是的——我们未达成第 6 条 SLA。抱歉。"
+        }
+      ],
+      "chapterZh": "供应商逾期交付，追责并且约定补偿"
+    },
+    {
+      "id": "supplier-late-s03",
+      "titleZh": "说明延期带来的业务损失",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This delay caused measurable business loss — we had to pause a client rollout.",
+          "glossZh": "这次延期造成了可衡量的业务损失——我们被迫暂停客户上线。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our team burned extra overtime waiting on your parts.",
+          "glossZh": "团队还因等你们的物料加班。"
+        }
+      ],
+      "chapterZh": "供应商逾期交付，追责并且约定补偿"
+    },
+    {
+      "id": "supplier-late-s04",
+      "titleZh": "对照合同沟通违约补偿方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Per the contract, late delivery triggers penalties. We're requesting a 10% service credit.",
+          "glossZh": "对照合同，延期触发违约条款。我们要求 10% 服务抵扣。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "I need to escalate within our organization, but 10% should be workable.",
+          "glossZh": "我需要在内部升级，但 10% 应该可行。"
+        },
+        {
+          "speaker": "You",
+          "text": "Do you accept the compensation terms as discussed?",
+          "glossZh": "你们接受刚才讨论的补偿条款吗？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Yes — pending manager sign-off today.",
+          "glossZh": "接受——今天等经理签核。"
+        }
+      ],
+      "chapterZh": "供应商逾期交付，追责并且约定补偿"
+    },
+    {
+      "id": "supplier-late-s05",
+      "titleZh": "确认补救交付时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the remedy delivery date you can commit to?",
+          "glossZh": "你们能承诺的补救交付时间是哪天？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Firm commitment: full delivery this Wednesday by 5 p.m.",
+          "glossZh": "明确承诺：本周三下午 5 点前全部交齐。"
+        }
+      ],
+      "chapterZh": "供应商逾期交付，追责并且约定补偿"
+    },
+    {
+      "id": "supplier-late-s06",
+      "titleZh": "书面记录本次协商结果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll record the agreement in writing — credit, date, and owners.",
+          "glossZh": "我会书面记录协商结果——补偿、日期和责任人。"
+        },
+        {
+          "speaker": "You",
+          "text": "You'll receive a written follow-up within an hour. Please reply to confirm.",
+          "glossZh": "一小时内你会收到书面跟进。请回复确认。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Understood. We'll confirm by email.",
+          "glossZh": "明白。我们会邮件确认。"
+        }
+      ],
+      "chapterZh": "供应商逾期交付，追责并且约定补偿"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ns-lc1",
+      "promptZh": "本季度预估采购量是？",
+      "options": [
+        "500 件",
+        "5,000 件",
+        "50,000 件"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ns-lc2",
+      "promptZh": "4 千件以上原阶梯价是？",
+      "options": [
+        "$21",
+        "$19.50",
+        "$19"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "ns-lc3",
+      "promptZh": "最终优惠后单价是？",
+      "options": [
+        "$18.50",
+        "$17.00",
+        "$21.00"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "ns-lc4",
+      "promptZh": "优惠附加条件包括？",
+      "options": [
+        "必须当天下单",
+        "年度承诺 + 30% 预付",
+        "只能现金付款"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ns-lc5",
+      "promptZh": "敲定后内部谁更新采购单？",
+      "options": [
+        "法务",
+        "采购",
+        "前台"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cq-lc1",
+      "promptZh": "一共收到几家报价？",
+      "options": [
+        "两家",
+        "三家",
+        "五家"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cq-lc2",
+      "promptZh": "哪家范围含安装加培训？",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "cq-lc3",
+      "promptZh": "团队倾向哪家？",
+      "options": [
+        "Vendor A",
+        "Vendor B",
+        "Vendor C"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

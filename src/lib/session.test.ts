@@ -5,14 +5,14 @@ import { createCard } from "@/lib/srs";
 import { buildSessionPlan } from "@/lib/session";
 
 describe("session plan", () => {
-  it("full plan includes roleplay when time allows and due cards exist", () => {
-    const scene = loadScene("restaurant");
+  it("full plan has srs through summary without roleplay when due cards exist", () => {
+    const scene = loadScene("subway");
     const progress = emptyProgress();
     const card = createCard({
       id: "x",
-      sceneId: "restaurant",
-      phrase: "menu",
-      glossZh: "菜单",
+      sceneId: "subway",
+      phrase: "ticket",
+      glossZh: "车票",
       now: 0,
     });
     progress.cards.x = card;
@@ -25,15 +25,21 @@ describe("session plan", () => {
       "newVocab",
       "listen",
       "shadow",
-      "roleplay",
       "summary",
     ]);
+    expect(plan.map((s) => s.kind)).not.toContain("roleplay");
   });
 
-  it("short plan drops roleplay", () => {
-    const scene = loadScene("restaurant");
+  it("omits srs when no due cards and never includes roleplay", () => {
+    const scene = loadScene("subway");
     const progress = emptyProgress();
-    const plan = buildSessionPlan(scene, progress, { remainingMinutes: 30 });
+    const plan = buildSessionPlan(scene, progress, { remainingMinutes: 60 });
+    expect(plan.map((s) => s.kind)).toEqual([
+      "newVocab",
+      "listen",
+      "shadow",
+      "summary",
+    ]);
     expect(plan.map((s) => s.kind)).not.toContain("roleplay");
     expect(plan.map((s) => s.kind)).toContain("listen");
     expect(plan.map((s) => s.kind)).toContain("newVocab");

@@ -1,0 +1,269 @@
+{
+  "id": "ev-charging",
+  "titleZh": "在自助充电桩给电动车充电",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "ev-charging-spot",
+      "phrase": "charging spot / EV bay",
+      "glossZh": "充电车位 / 充电桩位置",
+      "example": "I'll park in the EV charging spot."
+    },
+    {
+      "id": "ev-charging-station",
+      "phrase": "charging station / charger",
+      "glossZh": "充电桩 / 充电器",
+      "example": "Is this charger available?"
+    },
+    {
+      "id": "ev-charging-scan",
+      "phrase": "scan the QR code",
+      "glossZh": "扫码",
+      "example": "Scan the QR code to start charging."
+    },
+    {
+      "id": "ev-charging-start",
+      "phrase": "start charging / begin session",
+      "glossZh": "启动充电 / 开始充电",
+      "example": "Tap Start charging on the app."
+    },
+    {
+      "id": "ev-charging-plug",
+      "phrase": "plug in / connect the connector",
+      "glossZh": "插枪 / 连接充电枪",
+      "example": "Connect the charging connector firmly."
+    },
+    {
+      "id": "ev-charging-gun",
+      "phrase": "charging gun / connector",
+      "glossZh": "充电枪 / 接头",
+      "example": "Pull the charging gun from the holster."
+    },
+    {
+      "id": "ev-charging-status",
+      "phrase": "charging / charging normally",
+      "glossZh": "充电中 / 充电正常",
+      "example": "The light is green — charging normally."
+    },
+    {
+      "id": "ev-charging-progress",
+      "phrase": "battery level / charge progress",
+      "glossZh": "电量 / 充电进度",
+      "example": "We're at sixty percent now."
+    },
+    {
+      "id": "ev-charging-time",
+      "phrase": "estimated time remaining",
+      "glossZh": "预计剩余时间",
+      "example": "About twenty-five minutes remaining."
+    },
+    {
+      "id": "ev-charging-stop",
+      "phrase": "stop charging / end session",
+      "glossZh": "结束充电",
+      "example": "I'll stop charging in the app."
+    },
+    {
+      "id": "ev-charging-pay",
+      "phrase": "settle the fee / pay",
+      "glossZh": "结算费用 / 付款",
+      "example": "Please settle the fee before unplugging."
+    },
+    {
+      "id": "ev-charging-unplug",
+      "phrase": "unplug / remove the connector",
+      "glossZh": "拔枪 / 取下充电枪",
+      "example": "Unplug the connector and return it to the holster."
+    },
+    {
+      "id": "ev-charging-occupied",
+      "phrase": "occupied / available",
+      "glossZh": "占用中 / 空闲",
+      "example": "This bay is available."
+    },
+    {
+      "id": "ev-charging-fast",
+      "phrase": "fast charger / slow charger",
+      "glossZh": "快充 / 慢充",
+      "example": "This is a fast charger."
+    },
+    {
+      "id": "ev-charging-app",
+      "phrase": "charging app / account balance",
+      "glossZh": "充电 App / 账户余额",
+      "example": "Make sure your charging app has enough balance."
+    },
+    {
+      "id": "ev-charging-leave",
+      "phrase": "drive away / leave the bay",
+      "glossZh": "驾车离开 / 驶离车位",
+      "example": "I'll drive away once the gun is back."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ev-charging-s01",
+      "titleZh": "把车停到充电桩位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This bay is available. I'll park in the EV charging spot.",
+          "glossZh": "这个车位空着。我停到充电桩位置。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "EV charging only. Fast charger. Please reverse in.",
+          "glossZh": "电动车充电专用。快充。请倒车入位。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — lined up with the charger.",
+          "glossZh": "好——车头对准充电桩了。"
+        }
+      ]
+    },
+    {
+      "id": "ev-charging-s02",
+      "titleZh": "扫码启动充电",
+      "turns": [
+        {
+          "speaker": "App",
+          "text": "Scan the QR code to start charging. Confirm connector type CCS.",
+          "glossZh": "扫码启动充电。确认接口类型 CCS。"
+        },
+        {
+          "speaker": "You",
+          "text": "Scanning… account balance looks fine. Tap Start charging.",
+          "glossZh": "扫码中……余额够。点「开始充电」。"
+        }
+      ]
+    },
+    {
+      "id": "ev-charging-s03",
+      "titleZh": "连接充电枪",
+      "turns": [
+        {
+          "speaker": "App",
+          "text": "Please connect the charging connector within sixty seconds.",
+          "glossZh": "请在六十秒内连接充电枪。"
+        },
+        {
+          "speaker": "You",
+          "text": "Pulling the charging gun from the holster… connecting it firmly.",
+          "glossZh": "从枪座拔出充电枪……插紧。"
+        },
+        {
+          "speaker": "You",
+          "text": "Locked in. Good click.",
+          "glossZh": "锁住了。咔哒一声，接好了。"
+        }
+      ]
+    },
+    {
+      "id": "ev-charging-s04",
+      "titleZh": "确认充电正常开始",
+      "turns": [
+        {
+          "speaker": "App",
+          "text": "Charging started. Power output normal.",
+          "glossZh": "已开始充电。功率输出正常。"
+        },
+        {
+          "speaker": "You",
+          "text": "The light is green — charging normally. Perfect.",
+          "glossZh": "指示灯绿灯——充电正常。很好。"
+        }
+      ]
+    },
+    {
+      "id": "ev-charging-s05",
+      "titleZh": "等待充电进度",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're at sixty percent now. About twenty-five minutes remaining.",
+          "glossZh": "现在百分之六十。预计还要大约二十五分钟。"
+        },
+        {
+          "speaker": "App",
+          "text": "Target eighty percent. You'll get a notification when done.",
+          "glossZh": "目标百分之八十。完成后会通知你。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll wait in the lounge nearby.",
+          "glossZh": "我去旁边休息区等着。"
+        }
+      ]
+    },
+    {
+      "id": "ev-charging-s06",
+      "titleZh": "充电结束，结算费用",
+      "turns": [
+        {
+          "speaker": "App",
+          "text": "Charge complete. Session fee: eighteen yuan. Tap to settle.",
+          "glossZh": "充电完成。本次费用：十八元。点击结算。"
+        },
+        {
+          "speaker": "You",
+          "text": "Settling the fee… paid. Now I can stop charging and unplug.",
+          "glossZh": "结算中……付好了。现在可以结束充电并拔枪。"
+        }
+      ]
+    },
+    {
+      "id": "ev-charging-s07",
+      "titleZh": "拔下充电枪，驾车离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Unplugging the connector… returning it to the holster.",
+          "glossZh": "拔下充电枪……放回枪座。"
+        },
+        {
+          "speaker": "App",
+          "text": "Connector returned. Thank you. Drive safely.",
+          "glossZh": "枪已归位。谢谢。一路平安。"
+        },
+        {
+          "speaker": "You",
+          "text": "All set. Time to drive away.",
+          "glossZh": "搞定。可以开走了。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ev-lc1",
+      "promptZh": "启动充电的第一步是什么？",
+      "options": ["扫码启动充电", "先拔枪再扫码", "先付款再停车"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ev-lc2",
+      "promptZh": "充电正常时指示灯是什么颜色？",
+      "options": ["红色", "绿色", "黄色"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ev-lc3",
+      "promptZh": "等待时电量到了多少、还要多久？",
+      "options": ["百分之四十，四十五分钟", "百分之八十，五分钟", "百分之六十，约二十五分钟"],
+      "answerIndex": 2
+    },
+    {
+      "id": "ev-lc4",
+      "promptZh": "本次充电费用是多少？",
+      "options": ["八元", "十八元", "八十元"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ev-lc5",
+      "promptZh": "离开前要把充电枪怎样处理？",
+      "options": ["拔下并放回枪座", "放在车里带走", "插着就开走"],
+      "answerIndex": 0
+    }
+  ]
+}

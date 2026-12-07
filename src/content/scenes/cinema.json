@@ -1,0 +1,96 @@
+{
+  "id": "cinema",
+  "titleZh": "去电影院看电影",
+  "wave": "A",
+  "vocab": [
+    { "id": "cinema-lobby", "phrase": "cinema lobby", "glossZh": "影院大厅", "example": "Meet me in the cinema lobby." },
+    { "id": "cinema-kiosk", "phrase": "ticket kiosk", "glossZh": "自助取票机", "example": "I'll pick up tickets at the kiosk." },
+    { "id": "cinema-counter", "phrase": "ticket counter", "glossZh": "售票柜台", "example": "You can also go to the ticket counter." },
+    { "id": "cinema-booking", "phrase": "booking code", "glossZh": "取票码 / 订单号", "example": "Enter your booking code." },
+    { "id": "cinema-ticket", "phrase": "movie ticket", "glossZh": "电影票", "example": "Here's your movie ticket." },
+    { "id": "cinema-showtime", "phrase": "showtime", "glossZh": "场次时间", "example": "What's the showtime?" },
+    { "id": "cinema-auditorium", "phrase": "auditorium", "glossZh": "影厅", "example": "Auditorium 5 is down the hall." },
+    { "id": "cinema-gate", "phrase": "ticket check / gate", "glossZh": "检票口", "example": "The ticket check is near Gate 3." },
+    { "id": "cinema-wait", "phrase": "wait for boarding", "glossZh": "等候检票", "example": "Please wait here for ticket check." },
+    { "id": "cinema-scan", "phrase": "scan your ticket", "glossZh": "扫票入场", "example": "Please scan your ticket." },
+    { "id": "cinema-seat", "phrase": "seat number", "glossZh": "座位号", "example": "My seat number is F12." },
+    { "id": "cinema-row", "phrase": "row", "glossZh": "排", "example": "Row F is in the middle." },
+    { "id": "cinema-find-seat", "phrase": "find my seat", "glossZh": "找座位", "example": "Excuse me — is this F12?" },
+    { "id": "cinema-trailers", "phrase": "trailers", "glossZh": "预告片", "example": "Trailers start in five minutes." },
+    { "id": "cinema-phone", "phrase": "silence your phone", "glossZh": "手机静音", "example": "Please silence your phone." },
+    { "id": "cinema-end", "phrase": "The movie is over", "glossZh": "电影结束了", "example": "The movie is over. Let's go." },
+    { "id": "cinema-exit", "phrase": "exit the theater", "glossZh": "离场", "example": "Please exit through the side doors." },
+    { "id": "cinema-which-hall", "phrase": "Which auditorium?", "glossZh": "哪个影厅？", "example": "Which auditorium for Avatar?" }
+  ],
+  "steps": [
+    {
+      "id": "cinema-s01",
+      "titleZh": "抵达影院大厅",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — is this the cinema lobby for Screen World?", "glossZh": "打扰一下——这是 Screen World 的影院大厅吗？" },
+        { "speaker": "Staff", "text": "Yes. Tickets and the kiosk are straight ahead.", "glossZh": "是的。取票和自助机就在前面。" },
+        { "speaker": "You", "text": "Thanks. I'll get my tickets.", "glossZh": "谢谢。我去取票。" }
+      ]
+    },
+    {
+      "id": "cinema-s02",
+      "titleZh": "自助机或者柜台取票",
+      "turns": [
+        { "speaker": "You", "text": "I'll pick up tickets at the kiosk. Booking code… done.", "glossZh": "我在自助机取票。输入取票码……好了。" },
+        { "speaker": "Machine", "text": "Print tickets. Auditorium 5, seats F12 and F13.", "glossZh": "打印电影票。5 号厅，座位 F12、F13。" },
+        { "speaker": "Staff", "text": "Or come to the ticket counter if the machine is busy.", "glossZh": "如果机器忙，也可以来柜台。" }
+      ]
+    },
+    {
+      "id": "cinema-s03",
+      "titleZh": "查看检票口和场次时间",
+      "turns": [
+        { "speaker": "You", "text": "What's the showtime, and where is the ticket check?", "glossZh": "场次几点？检票口在哪？" },
+        { "speaker": "Staff", "text": "Showtime 7:30. Ticket check near Gate 3 for Auditorium 5.", "glossZh": "7:30 开场。5 号厅在 3 号检票口附近。" },
+        { "speaker": "You", "text": "7:30, Gate 3. Got it.", "glossZh": "7:30，3 号口。明白了。" }
+      ]
+    },
+    {
+      "id": "cinema-s04",
+      "titleZh": "等候检票",
+      "turns": [
+        { "speaker": "Announcement", "text": "Please wait here. Ticket check for 7:30 shows starts shortly.", "glossZh": "请在此等候。7:30 场次即将开始检票。" },
+        { "speaker": "You", "text": "I'll wait in line until they open the gate.", "glossZh": "我排队等他们开门检票。" }
+      ]
+    },
+    {
+      "id": "cinema-s05",
+      "titleZh": "检票入场，寻找影厅",
+      "turns": [
+        { "speaker": "Usher", "text": "Please scan your ticket.", "glossZh": "请扫票。" },
+        { "speaker": "You", "text": "Here. Which way to Auditorium 5?", "glossZh": "给。5 号厅怎么走？" },
+        { "speaker": "Usher", "text": "Down the hall, then left. Follow the signs.", "glossZh": "沿着走廊走，再左转。跟着标识。" }
+      ]
+    },
+    {
+      "id": "cinema-s06",
+      "titleZh": "进入影厅，对照座位号找位置",
+      "turns": [
+        { "speaker": "Sign", "text": "Auditorium 5 · Silence your phone · Trailers starting soon", "glossZh": "5 号厅 · 请手机静音 · 预告片即将开始" },
+        { "speaker": "You", "text": "Excuse me — is this row F? I'm looking for F12.", "glossZh": "借过——这是 F 排吗？我找 F12。" },
+        { "speaker": "Guest", "text": "Yes. F12 is two seats in.", "glossZh": "是的。F12 再往里两个位子。" },
+        { "speaker": "You", "text": "Thanks. Found it.", "glossZh": "谢谢。找到了。" }
+      ]
+    },
+    {
+      "id": "cinema-s07",
+      "titleZh": "电影结束，起身离场",
+      "turns": [
+        { "speaker": "Announcement", "text": "The movie is over. Please exit through the side doors.", "glossZh": "电影结束了。请从侧门离场。" },
+        { "speaker": "You", "text": "Let's go. Side exit.", "glossZh": "走吧。侧门出口。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "cin-lc1", "promptZh": "座位是哪两个？", "options": ["F12、F13", "E10、E11", "G1、G2"], "answerIndex": 0 },
+    { "id": "cin-lc2", "promptZh": "场次几点开场？", "options": ["6:30", "8:30", "7:30"], "answerIndex": 2 },
+    { "id": "cin-lc3", "promptZh": "检票口在哪附近？", "options": ["Gate 1", "Gate 3", "Gate 5"], "answerIndex": 1 },
+    { "id": "cin-lc4", "promptZh": "电影在几号厅？", "options": ["3 号厅", "7 号厅", "5 号厅"], "answerIndex": 2 },
+    { "id": "cin-lc5", "promptZh": "散场应从哪里离开？", "options": ["侧门", "正门柜台", "停车场闸机"], "answerIndex": 0 }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "id": "onboard-colleague",
+  "titleZh": "给新同事做岗位工作带教",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "onboard-colleague-book-room",
+      "phrase": "I've booked a meeting room",
+      "glossZh": "我订了会议室",
+      "example": "I've booked a meeting room for our onboarding."
+    },
+    {
+      "id": "onboard-colleague-join-online",
+      "phrase": "Can you join the online room?",
+      "glossZh": "能进线上房间吗？",
+      "example": "Can you join the online room at 10?"
+    },
+    {
+      "id": "onboard-colleague-walk-through",
+      "phrase": "I'll walk you through…",
+      "glossZh": "我会带你过一遍……",
+      "example": "I'll walk you through the core duties today."
+    },
+    {
+      "id": "onboard-colleague-agenda",
+      "phrase": "Today's agenda is…",
+      "glossZh": "今天的安排是……",
+      "example": "Today's agenda is goals, tools, and workflow."
+    },
+    {
+      "id": "onboard-colleague-core-goal",
+      "phrase": "The core goal of this role is…",
+      "glossZh": "这个岗位的核心目标是……",
+      "example": "The core goal of this role is keeping delivery on track."
+    },
+    {
+      "id": "onboard-colleague-demo",
+      "phrase": "Let me demo the system",
+      "glossZh": "我演示一下系统",
+      "example": "Let me demo the ticketing system."
+    },
+    {
+      "id": "onboard-colleague-tool",
+      "phrase": "This is the main tool we use",
+      "glossZh": "这是我们主要用的工具",
+      "example": "This is the main tool we use for handoffs."
+    },
+    {
+      "id": "onboard-colleague-workflow",
+      "phrase": "The usual workflow is…",
+      "glossZh": "常规流程是……",
+      "example": "The usual workflow is intake, assign, then close."
+    },
+    {
+      "id": "onboard-colleague-point-of-contact",
+      "phrase": "Your point of contact is…",
+      "glossZh": "你的对接人是……",
+      "example": "Your point of contact for finance is Mei."
+    },
+    {
+      "id": "onboard-colleague-pitfall",
+      "phrase": "A common pitfall is…",
+      "glossZh": "常见的坑是……",
+      "example": "A common pitfall is skipping the status update."
+    },
+    {
+      "id": "onboard-colleague-watch-out",
+      "phrase": "Watch out for…",
+      "glossZh": "要注意……",
+      "example": "Watch out for duplicate tickets."
+    },
+    {
+      "id": "onboard-colleague-try",
+      "phrase": "Why don't you try…?",
+      "glossZh": "你要不试一下……？",
+      "example": "Why don't you try creating a sample ticket?"
+    },
+    {
+      "id": "onboard-colleague-hands-on",
+      "phrase": "Give it a hands-on try",
+      "glossZh": "动手试一下",
+      "example": "Give it a hands-on try while I watch."
+    },
+    {
+      "id": "onboard-colleague-questions",
+      "phrase": "Any questions so far?",
+      "glossZh": "目前有问题吗？",
+      "example": "Any questions so far about the workflow?"
+    },
+    {
+      "id": "onboard-colleague-clarify",
+      "phrase": "Happy to clarify",
+      "glossZh": "我很乐意澄清",
+      "example": "Happy to clarify anything that feels unclear."
+    },
+    {
+      "id": "onboard-colleague-follow-up",
+      "phrase": "Let's schedule a follow-up",
+      "glossZh": "我们约个跟进时间",
+      "example": "Let's schedule a follow-up for Thursday."
+    },
+    {
+      "id": "onboard-colleague-check-in",
+      "phrase": "I'll check in with you",
+      "glossZh": "我会再跟你确认",
+      "example": "I'll check in with you next week."
+    },
+    {
+      "id": "onboard-colleague-next-session",
+      "phrase": "For our next session…",
+      "glossZh": "下次带教……",
+      "example": "For our next session, we'll cover escalations."
+    }
+  ],
+  "steps": [
+    {
+      "id": "onboard-colleague-s01",
+      "titleZh": "约新同事到会议室或者线上房间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Sam — I've booked Meeting Room B at 10. Can you join, or prefer the online room?",
+          "glossZh": "嗨 Sam——我订了 10 点的 B 会议室。你过来，还是进线上房间？"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I'll come to Room B. See you at 10.",
+          "glossZh": "我去 B 会议室。10 点见。"
+        }
+      ]
+    },
+    {
+      "id": "onboard-colleague-s02",
+      "titleZh": "打招呼，说明本次带教内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Welcome aboard. I'll walk you through the role today.",
+          "glossZh": "欢迎加入。今天我会带你过一遍岗位工作。"
+        },
+        {
+          "speaker": "You",
+          "text": "Today's agenda is goals, tools, workflow, and common pitfalls.",
+          "glossZh": "今天的安排是目标、工具、流程和常见坑点。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Sounds good. I'm ready.",
+          "glossZh": "听起来不错。我准备好了。"
+        }
+      ]
+    },
+    {
+      "id": "onboard-colleague-s03",
+      "titleZh": "介绍岗位核心工作目标",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The core goal of this role is keeping client delivery on track.",
+          "glossZh": "这个岗位的核心目标是保障客户交付按计划推进。"
+        },
+        {
+          "speaker": "You",
+          "text": "You own intake quality, clear handoffs, and timely status updates.",
+          "glossZh": "你负责进件质量、清晰交接和及时状态同步。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Got it — delivery health first.",
+          "glossZh": "明白了——交付健康优先。"
+        }
+      ]
+    },
+    {
+      "id": "onboard-colleague-s04",
+      "titleZh": "演示日常工作系统、工具操作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me demo the ticketing system — this is the main tool we use.",
+          "glossZh": "我演示一下工单系统——这是我们主要用的工具。"
+        },
+        {
+          "speaker": "You",
+          "text": "Create a ticket, assign an owner, then set the due date here.",
+          "glossZh": "在这里建工单、指定负责人，再设截止日期。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Okay. Where do I add comments for the handoff?",
+          "glossZh": "好。交接备注加在哪里？"
+        },
+        {
+          "speaker": "You",
+          "text": "In the Activity tab — keep it short and actionable.",
+          "glossZh": "在 Activity 页——写短一点、可执行。"
+        }
+      ]
+    },
+    {
+      "id": "onboard-colleague-s05",
+      "titleZh": "讲解常规工作流程、对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The usual workflow is intake, assign, deliver, then close.",
+          "glossZh": "常规流程是进件、分配、交付，然后关闭。"
+        },
+        {
+          "speaker": "You",
+          "text": "Your point of contact for finance is Mei; for ops, it's Jordan.",
+          "glossZh": "财务对接人是 Mei；运营对接人是 Jordan。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I'll note Mei and Jordan. Thanks.",
+          "glossZh": "我记下 Mei 和 Jordan。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "onboard-colleague-s06",
+      "titleZh": "说明常见风险和坑点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "A common pitfall is skipping the daily status update.",
+          "glossZh": "常见的坑是跳过每日状态更新。"
+        },
+        {
+          "speaker": "You",
+          "text": "Watch out for duplicate tickets — search before you create one.",
+          "glossZh": "注意重复工单——建单前先搜一下。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Search first, then create. Clear.",
+          "glossZh": "先搜再建。清楚了。"
+        }
+      ]
+    },
+    {
+      "id": "onboard-colleague-s07",
+      "titleZh": "让对方尝试简单操作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Why don't you try creating a sample ticket? Give it a hands-on try.",
+          "glossZh": "你要不建一张示例工单？动手试一下。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Done — titled 'Onboarding practice,' assigned to me, due Friday.",
+          "glossZh": "好了——标题是 Onboarding practice，负责人是我，周五到期。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. That's exactly the pattern.",
+          "glossZh": "很好。就是这个套路。"
+        }
+      ]
+    },
+    {
+      "id": "onboard-colleague-s08",
+      "titleZh": "解答对方疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Any questions so far?",
+          "glossZh": "目前有问题吗？"
+        },
+        {
+          "speaker": "Sam",
+          "text": "If a client asks for a same-day change, do I escalate first?",
+          "glossZh": "如果客户要求当天改动，我要先升级吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — ping Jordan before you commit. Happy to clarify anytime.",
+          "glossZh": "对——承诺前先找 Jordan。随时可以问我澄清。"
+        }
+      ]
+    },
+    {
+      "id": "onboard-colleague-s09",
+      "titleZh": "约定下次跟进时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's schedule a follow-up for Thursday at 3.",
+          "glossZh": "我们约周四下午 3 点跟进。"
+        },
+        {
+          "speaker": "You",
+          "text": "For our next session, we'll cover escalations. I'll check in with you before then.",
+          "glossZh": "下次带教会讲升级流程。在那之前我也会再跟你确认。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Thursday at 3 works. Thanks for today.",
+          "glossZh": "周四 3 点可以。今天谢谢你。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "oc-lc1",
+      "promptZh": "本次带教议程包括什么？",
+      "options": ["差旅报销细则", "目标、工具、流程和常见坑点", "招聘面试流程"],
+      "answerIndex": 1
+    },
+    {
+      "id": "oc-lc2",
+      "promptZh": "这个岗位的核心目标是？",
+      "options": ["保障客户交付按计划推进", "只负责写周报", "只做客服电话"],
+      "answerIndex": 0
+    },
+    {
+      "id": "oc-lc3",
+      "promptZh": "财务对接人是谁？",
+      "options": ["Jordan", "Sam", "Mei"],
+      "answerIndex": 2
+    },
+    {
+      "id": "oc-lc4",
+      "promptZh": "建工单前要注意什么？",
+      "options": ["先搜避免重复", "先删旧数据", "先改密码"],
+      "answerIndex": 0
+    },
+    {
+      "id": "oc-lc5",
+      "promptZh": "下次跟进约在什么时候？",
+      "options": ["周一上午", "周四下午 3 点", "周五晚上"],
+      "answerIndex": 1
+    }
+  ]
+}

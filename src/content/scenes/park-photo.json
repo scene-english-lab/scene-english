@@ -1,0 +1,94 @@
+{
+  "id": "park-photo",
+  "titleZh": "在公园散步，请别人帮忙拍照",
+  "wave": "A",
+  "vocab": [
+    { "id": "park-photo-park", "phrase": "park / scenic spot", "glossZh": "公园 / 景区", "example": "This park is beautiful for photos." },
+    { "id": "park-photo-take-photo", "phrase": "take a photo", "glossZh": "拍照", "example": "Could you take a photo for me?" },
+    { "id": "park-photo-excuse", "phrase": "Excuse me", "glossZh": "打扰一下", "example": "Excuse me — do you have a moment?" },
+    { "id": "park-photo-polite", "phrase": "Sorry to bother you", "glossZh": "不好意思打扰", "example": "Sorry to bother you." },
+    { "id": "park-photo-favor", "phrase": "Could you help me…?", "glossZh": "能帮我……吗？", "example": "Could you help me take a picture?" },
+    { "id": "park-photo-hand-phone", "phrase": "hand over the phone", "glossZh": "把手机递过去", "example": "I'll hand you my phone." },
+    { "id": "park-photo-angle", "phrase": "angle / framing", "glossZh": "拍摄角度 / 构图", "example": "A little higher, please — landscape mode." },
+    { "id": "park-photo-background", "phrase": "background", "glossZh": "背景", "example": "Please include the lake in the background." },
+    { "id": "park-photo-portrait", "phrase": "portrait / landscape mode", "glossZh": "竖拍 / 横拍", "example": "Landscape mode is better." },
+    { "id": "park-photo-ready", "phrase": "Ready? Say cheese", "glossZh": "准备好了吗？茄子", "example": "Ready? Say cheese!" },
+    { "id": "park-photo-check", "phrase": "check the photo", "glossZh": "查看照片", "example": "Let me check the photo." },
+    { "id": "park-photo-blurry", "phrase": "blurry / too dark", "glossZh": "模糊 / 太暗", "example": "It's a bit blurry." },
+    { "id": "park-photo-again", "phrase": "one more, please", "glossZh": "再拍一张", "example": "Could you take one more, please?" },
+    { "id": "park-photo-better", "phrase": "This one looks better", "glossZh": "这张更好", "example": "This one looks better. Thank you." },
+    { "id": "park-photo-thanks", "phrase": "Thank you so much", "glossZh": "非常感谢", "example": "Thank you so much for your help." },
+    { "id": "park-photo-goodbye", "phrase": "Have a nice day", "glossZh": "祝你今天愉快", "example": "Have a nice day. Bye!" },
+    { "id": "park-photo-pose", "phrase": "pose", "glossZh": "姿势", "example": "I'll stand here and pose." },
+    { "id": "park-photo-passersby", "phrase": "passerby", "glossZh": "路人", "example": "I'll ask a passerby for help." }
+  ],
+  "steps": [
+    {
+      "id": "park-photo-s01",
+      "titleZh": "在景区 / 公园，想拍照",
+      "turns": [
+        { "speaker": "You", "text": "This park is beautiful. I want a photo with the lake behind me.", "glossZh": "这个公园真漂亮。我想拍一张湖在身后的照片。" },
+        { "speaker": "You", "text": "I'll ask a passerby for help.", "glossZh": "我去请路人帮忙。" }
+      ]
+    },
+    {
+      "id": "park-photo-s02",
+      "titleZh": "走到路人面前，礼貌打招呼",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — sorry to bother you. Do you have a moment?", "glossZh": "打扰一下——不好意思打扰。方便吗？" },
+        { "speaker": "Passerby", "text": "Sure. What's up?", "glossZh": "可以。怎么了？" }
+      ]
+    },
+    {
+      "id": "park-photo-s03",
+      "titleZh": "请求对方帮忙拍照",
+      "turns": [
+        { "speaker": "You", "text": "Could you help me take a picture, please?", "glossZh": "能帮我拍一张照片吗？" },
+        { "speaker": "Passerby", "text": "Of course. Where do you want to stand?", "glossZh": "当然。你想站在哪里？" },
+        { "speaker": "You", "text": "Right here, facing the lake.", "glossZh": "就这里，面朝湖。" }
+      ]
+    },
+    {
+      "id": "park-photo-s04",
+      "titleZh": "把手机递给对方，说明拍摄角度",
+      "turns": [
+        { "speaker": "You", "text": "I'll hand you my phone. A little higher, please — landscape mode. Include the lake in the background.", "glossZh": "我把手机给你。请稍高一点——用横拍。背景要拍进湖。" },
+        { "speaker": "Passerby", "text": "Got it. Ready? Say cheese!", "glossZh": "明白。准备好了吗？茄子！" },
+        { "speaker": "You", "text": "Cheese!", "glossZh": "茄子！" }
+      ]
+    },
+    {
+      "id": "park-photo-s05",
+      "titleZh": "拍完之后拿回手机，查看照片效果",
+      "turns": [
+        { "speaker": "Passerby", "text": "Here you go. Take a look.", "glossZh": "给你。看一下。" },
+        { "speaker": "You", "text": "Let me check the photo… hmm, it's a bit blurry.", "glossZh": "我看一下照片……嗯，有点模糊。" }
+      ]
+    },
+    {
+      "id": "park-photo-s06",
+      "titleZh": "不满意请对方再拍一张",
+      "turns": [
+        { "speaker": "You", "text": "Could you take one more, please? Maybe step back a little.", "glossZh": "能再拍一张吗？或许再退后一点。" },
+        { "speaker": "Passerby", "text": "Sure. One more… okay, try this.", "glossZh": "好。再来一张……好，看这张。" },
+        { "speaker": "You", "text": "This one looks better. Perfect.", "glossZh": "这张好多了。完美。" }
+      ]
+    },
+    {
+      "id": "park-photo-s07",
+      "titleZh": "道谢，分开",
+      "turns": [
+        { "speaker": "You", "text": "Thank you so much for your help. Have a nice day!", "glossZh": "非常感谢你的帮助。祝你今天愉快！" },
+        { "speaker": "Passerby", "text": "You're welcome. Enjoy the park. Bye!", "glossZh": "不客气。好好逛公园。再见！" },
+        { "speaker": "You", "text": "Bye!", "glossZh": "再见！" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "pk-lc1", "promptZh": "顾客想把什么拍进背景？", "options": ["湖", "喷泉", "商店"], "answerIndex": 0 },
+    { "id": "pk-lc2", "promptZh": "递给手机后要求用什么模式？", "options": ["竖拍", "自拍模式", "横拍（landscape）"], "answerIndex": 2 },
+    { "id": "pk-lc3", "promptZh": "第一张照片有什么问题？", "options": ["太亮", "有点模糊", "没有人"], "answerIndex": 1 },
+    { "id": "pk-lc4", "promptZh": "不满意时顾客请对方怎么做？", "options": ["再拍一张并稍退后", "删掉所有照片", "换一台相机"], "answerIndex": 0 },
+    { "id": "pk-lc5", "promptZh": "开头打招呼用了哪句礼貌用语？", "options": ["Hey you", "Take my photo now", "Excuse me / sorry to bother you"], "answerIndex": 2 }
+  ]
+}

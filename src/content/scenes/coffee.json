@@ -1,0 +1,518 @@
+{
+  "id": "coffee",
+  "titleZh": "咖啡馆点单与续杯",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "coffee-counter",
+      "phrase": "counter",
+      "glossZh": "柜台",
+      "example": "Please wait at the counter."
+    },
+    {
+      "id": "coffee-line",
+      "phrase": "wait in line / queue",
+      "glossZh": "排队",
+      "example": "I'll wait in line."
+    },
+    {
+      "id": "coffee-barista",
+      "phrase": "barista",
+      "glossZh": "咖啡师 / 店员",
+      "example": "The barista will take your order."
+    },
+    {
+      "id": "coffee-latte",
+      "phrase": "latte / cappuccino / Americano",
+      "glossZh": "拿铁 / 卡布奇诺 / 美式",
+      "example": "I'd like a latte, please."
+    },
+    {
+      "id": "coffee-size",
+      "phrase": "small / medium / large",
+      "glossZh": "小杯 / 中杯 / 大杯",
+      "example": "A medium, please."
+    },
+    {
+      "id": "coffee-sweet",
+      "phrase": "less sugar / no sugar",
+      "glossZh": "少糖 / 无糖",
+      "example": "Less sugar, please."
+    },
+    {
+      "id": "coffee-ice",
+      "phrase": "iced / hot / less ice",
+      "glossZh": "冰的 / 热的 / 少冰",
+      "example": "Iced, with less ice."
+    },
+    {
+      "id": "coffee-milk",
+      "phrase": "oat milk / soy milk",
+      "glossZh": "燕麦奶 / 豆奶",
+      "example": "With oat milk, please."
+    },
+    {
+      "id": "coffee-to-go",
+      "phrase": "for here or to go?",
+      "glossZh": "堂食还是外带？",
+      "example": "For here or to go?"
+    },
+    {
+      "id": "coffee-takeaway",
+      "phrase": "to go / takeaway",
+      "glossZh": "外带",
+      "example": "To go, please."
+    },
+    {
+      "id": "coffee-pay",
+      "phrase": "pay by card / cash",
+      "glossZh": "刷卡 / 现金付款",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "coffee-total",
+      "phrase": "That'll be…",
+      "glossZh": "一共……",
+      "example": "That'll be five fifty."
+    },
+    {
+      "id": "coffee-number",
+      "phrase": "order number / name for the order",
+      "glossZh": "取餐号 / 点单姓名",
+      "example": "Your order number is 47."
+    },
+    {
+      "id": "coffee-wait",
+      "phrase": "I'll wait over there",
+      "glossZh": "我在那边等",
+      "example": "I'll wait over there."
+    },
+    {
+      "id": "coffee-ready",
+      "phrase": "Order for… is ready",
+      "glossZh": "……的单好了",
+      "example": "Order for Chen is ready."
+    },
+    {
+      "id": "coffee-pick-up",
+      "phrase": "pick up",
+      "glossZh": "取餐",
+      "example": "I'll pick up my drink."
+    },
+    {
+      "id": "coffee-thanks",
+      "phrase": "Enjoy your drink",
+      "glossZh": "请慢用",
+      "example": "Enjoy your drink!"
+    },
+    {
+      "id": "coffee-what",
+      "phrase": "What can I get for you?",
+      "glossZh": "您要点什么？",
+      "example": "Hi! What can I get for you?"
+    },
+    {
+      "id": "coffee-next",
+      "phrase": "Next, please",
+      "glossZh": "下一位",
+      "example": "Next, please!"
+    },
+    {
+      "id": "coffee-receipt",
+      "phrase": "receipt",
+      "glossZh": "小票",
+      "example": "Here's your receipt."
+    },
+    {
+      "id": "cafe-refill-seat",
+      "phrase": "at my seat / working at a table",
+      "glossZh": "坐在座位上办公",
+      "example": "I'm working at my table."
+    },
+    {
+      "id": "cafe-refill-wave",
+      "phrase": "wave / catch the server's eye",
+      "glossZh": "招手示意店员",
+      "example": "I'll wave to catch the barista's eye."
+    },
+    {
+      "id": "cafe-refill-refill",
+      "phrase": "refill / top-up",
+      "glossZh": "续杯",
+      "example": "Could I get a refill, please?"
+    },
+    {
+      "id": "cafe-refill-policy",
+      "phrase": "refill policy",
+      "glossZh": "续杯政策",
+      "example": "What's your refill policy?"
+    },
+    {
+      "id": "cafe-refill-hot-water",
+      "phrase": "hot water",
+      "glossZh": "热水",
+      "example": "Could I have some hot water, please?"
+    },
+    {
+      "id": "cafe-refill-charge",
+      "phrase": "Is there a charge? / Is it free?",
+      "glossZh": "收费吗？ / 免费吗？",
+      "example": "Is there a charge for a refill?"
+    },
+    {
+      "id": "cafe-refill-free",
+      "phrase": "free refill / complimentary",
+      "glossZh": "免费续杯",
+      "example": "Filter coffee refills are free."
+    },
+    {
+      "id": "cafe-refill-same",
+      "phrase": "the same drink / another one",
+      "glossZh": "同样的饮品 / 再来一杯",
+      "example": "The same latte, please — or just hot water."
+    },
+    {
+      "id": "cafe-refill-cup",
+      "phrase": "bring my cup / empty cup",
+      "glossZh": "把杯子拿过去 / 空杯",
+      "example": "Should I bring my empty cup?"
+    },
+    {
+      "id": "cafe-refill-thanks",
+      "phrase": "Thanks so much",
+      "glossZh": "非常感谢",
+      "example": "Thanks so much."
+    },
+    {
+      "id": "cafe-refill-work",
+      "phrase": "get back to work",
+      "glossZh": "继续办公",
+      "example": "I'll get back to work."
+    },
+    {
+      "id": "cafe-refill-barista",
+      "phrase": "barista / server",
+      "glossZh": "店员 / 咖啡师",
+      "example": "The barista is coming over."
+    },
+    {
+      "id": "cafe-refill-filter",
+      "phrase": "filter coffee / drip coffee",
+      "glossZh": "滴滤咖啡",
+      "example": "Filter coffee has free refills."
+    },
+    {
+      "id": "cafe-refill-espresso",
+      "phrase": "espresso drinks",
+      "glossZh": "意式咖啡饮品",
+      "example": "Espresso drinks aren't free to refill."
+    },
+    {
+      "id": "cafe-refill-small",
+      "phrase": "a small pot / a cup of hot water",
+      "glossZh": "一小壶 / 一杯热水",
+      "example": "A cup of hot water is fine."
+    }
+  ],
+  "steps": [
+    {
+      "id": "coffee-s01",
+      "titleZh": "走到柜台前排队",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's a short line. I'll wait in line at the counter.",
+          "glossZh": "人不多。我在柜台前排队。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Please wait here · Order at the counter",
+          "glossZh": "请在此等候 · 柜台点单"
+        }
+      ],
+      "chapterZh": "咖啡店点单流程"
+    },
+    {
+      "id": "coffee-s02",
+      "titleZh": "轮到自己，看向店员",
+      "turns": [
+        {
+          "speaker": "Barista",
+          "text": "Next, please! Hi — what can I get for you?",
+          "glossZh": "下一位！您好——要点什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "Hi. I'd like a coffee, please.",
+          "glossZh": "你好。我想要一杯咖啡。"
+        }
+      ],
+      "chapterZh": "咖啡店点单流程"
+    },
+    {
+      "id": "coffee-s03",
+      "titleZh": "选择饮品、规格、甜度冰度",
+      "turns": [
+        {
+          "speaker": "Barista",
+          "text": "Sure. Latte, cappuccino, or Americano? What size?",
+          "glossZh": "好的。拿铁、卡布奇诺还是美式？多大杯？"
+        },
+        {
+          "speaker": "You",
+          "text": "A medium iced latte, please. Less sugar, and less ice.",
+          "glossZh": "中杯冰拿铁。少糖，少冰。"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Any milk preference?",
+          "glossZh": "牛奶有偏好吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Oat milk, please.",
+          "glossZh": "燕麦奶，谢谢。"
+        }
+      ],
+      "chapterZh": "咖啡店点单流程"
+    },
+    {
+      "id": "coffee-s04",
+      "titleZh": "确认是否需要外带",
+      "turns": [
+        {
+          "speaker": "Barista",
+          "text": "For here or to go?",
+          "glossZh": "堂食还是外带？"
+        },
+        {
+          "speaker": "You",
+          "text": "To go, please.",
+          "glossZh": "外带，谢谢。"
+        }
+      ],
+      "chapterZh": "咖啡店点单流程"
+    },
+    {
+      "id": "coffee-s05",
+      "titleZh": "付款，拿取取餐号",
+      "turns": [
+        {
+          "speaker": "Barista",
+          "text": "That'll be five fifty. Card or cash?",
+          "glossZh": "一共五块五。刷卡还是现金？"
+        },
+        {
+          "speaker": "You",
+          "text": "Card, please. Name is Chen.",
+          "glossZh": "刷卡。名字叫 Chen。"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Got it. Here's your receipt. Order number 47.",
+          "glossZh": "好的。这是小票。取餐号 47。"
+        }
+      ],
+      "chapterZh": "咖啡店点单流程"
+    },
+    {
+      "id": "coffee-s06",
+      "titleZh": "在一旁等候叫号",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll wait over there by the pickup counter.",
+          "glossZh": "我在取餐台那边等。"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Order 45… Order 46…",
+          "glossZh": "45 号……46 号……"
+        }
+      ],
+      "chapterZh": "咖啡店点单流程"
+    },
+    {
+      "id": "coffee-s07",
+      "titleZh": "拿到饮品离开",
+      "turns": [
+        {
+          "speaker": "Barista",
+          "text": "Order for Chen — medium iced oat latte! Number 47.",
+          "glossZh": "Chen 的单——中杯冰燕麦拿铁！47 号。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's me. Thank you!",
+          "glossZh": "是我。谢谢！"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Enjoy your drink!",
+          "glossZh": "请慢用！"
+        }
+      ],
+      "chapterZh": "咖啡店点单流程"
+    },
+    {
+      "id": "cafe-refill-s01",
+      "titleZh": "坐在座位上，招手示意店员",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've been working at this table for a while. I'll wave to catch the barista's eye.",
+          "glossZh": "我在这桌办公有一会儿了。招手示意一下店员。"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Hi — need anything?",
+          "glossZh": "你好——需要点什么吗？"
+        }
+      ],
+      "chapterZh": "在咖啡馆办公，续杯 / 要热水"
+    },
+    {
+      "id": "cafe-refill-s02",
+      "titleZh": "询问饮品续杯政策或者索要热水",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's your refill policy? Or could I just have some hot water, please?",
+          "glossZh": "续杯政策是怎样的？或者可以给我一点热水吗？"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Filter coffee has free refills. Espresso drinks don't. Hot water is fine — bring your cup if you like.",
+          "glossZh": "滴滤咖啡可免费续杯。意式咖啡不行。热水可以——愿意的话把杯子拿过来。"
+        },
+        {
+          "speaker": "You",
+          "text": "Hot water is perfect. Here's my empty cup.",
+          "glossZh": "热水就好。这是我的空杯。"
+        }
+      ],
+      "chapterZh": "在咖啡馆办公，续杯 / 要热水"
+    },
+    {
+      "id": "cafe-refill-s03",
+      "titleZh": "确认是否收费",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is there a charge for hot water?",
+          "glossZh": "热水收费吗？"
+        },
+        {
+          "speaker": "Barista",
+          "text": "No charge. Complimentary.",
+          "glossZh": "不收费。免费的。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great, thanks so much.",
+          "glossZh": "太好了，非常感谢。"
+        }
+      ],
+      "chapterZh": "在咖啡馆办公，续杯 / 要热水"
+    },
+    {
+      "id": "cafe-refill-s04",
+      "titleZh": "拿到饮品，继续办公",
+      "turns": [
+        {
+          "speaker": "Barista",
+          "text": "Here's your hot water. Enjoy.",
+          "glossZh": "热水好了。请慢用。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll get back to work.",
+          "glossZh": "谢谢。我继续办公了。"
+        }
+      ],
+      "chapterZh": "在咖啡馆办公，续杯 / 要热水"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "coffee-lc1",
+      "promptZh": "点的是什么饮品？",
+      "options": [
+        "热美式",
+        "中杯冰拿铁",
+        "大杯卡布奇诺"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "coffee-lc2",
+      "promptZh": "甜度和冰度怎么说的？",
+      "options": [
+        "多糖多冰",
+        "无糖去冰",
+        "少糖少冰"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "coffee-lc3",
+      "promptZh": "用什么奶？",
+      "options": [
+        "普通牛奶",
+        "燕麦奶",
+        "豆奶"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "coffee-lc4",
+      "promptZh": "堂食还是外带？",
+      "options": [
+        "外带",
+        "堂食",
+        "一半一半"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "coffee-lc5",
+      "promptZh": "取餐号是多少？",
+      "options": [
+        "45",
+        "46",
+        "47"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "cr-lc1",
+      "promptZh": "哪种饮品可以免费续杯？",
+      "options": [
+        "意式咖啡",
+        "滴滤咖啡",
+        "所有饮品"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cr-lc2",
+      "promptZh": "顾客最终要的是什么？",
+      "options": [
+        "热水",
+        "再来一杯拿铁",
+        "冰块"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "cr-lc3",
+      "promptZh": "热水收费吗？",
+      "options": [
+        "收五美元",
+        "收两美元",
+        "不收费"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

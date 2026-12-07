@@ -1,0 +1,1023 @@
+{
+  "id": "clinic-visit",
+  "titleZh": "诊所就诊、药店购药与处方药",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "clinic-visit-clinic",
+      "phrase": "community clinic",
+      "glossZh": "社区诊所",
+      "example": "I'm looking for the community clinic."
+    },
+    {
+      "id": "clinic-visit-reception",
+      "phrase": "front desk / reception",
+      "glossZh": "前台",
+      "example": "Please register at the front desk."
+    },
+    {
+      "id": "clinic-visit-register",
+      "phrase": "register / check in",
+      "glossZh": "挂号",
+      "example": "I'd like to register for a general visit."
+    },
+    {
+      "id": "clinic-visit-id",
+      "phrase": "ID / ID card",
+      "glossZh": "证件",
+      "example": "Here's my ID."
+    },
+    {
+      "id": "clinic-visit-waiting",
+      "phrase": "waiting area",
+      "glossZh": "候诊区",
+      "example": "Please wait in the waiting area."
+    },
+    {
+      "id": "clinic-visit-number",
+      "phrase": "call my number / queue number",
+      "glossZh": "叫号",
+      "example": "They're calling my number."
+    },
+    {
+      "id": "clinic-visit-symptoms",
+      "phrase": "describe my symptoms",
+      "glossZh": "描述症状",
+      "example": "I'd like to describe my symptoms."
+    },
+    {
+      "id": "clinic-visit-cough",
+      "phrase": "cough / sore throat / fever",
+      "glossZh": "咳嗽 / 嗓子疼 / 发烧",
+      "example": "I've had a cough and mild fever for two days."
+    },
+    {
+      "id": "clinic-visit-exam",
+      "phrase": "quick exam / check-up",
+      "glossZh": "简单检查",
+      "example": "Let me do a quick exam."
+    },
+    {
+      "id": "clinic-visit-prescription",
+      "phrase": "prescription",
+      "glossZh": "处方",
+      "example": "Here's your prescription."
+    },
+    {
+      "id": "clinic-visit-pay",
+      "phrase": "pay the fee / checkout",
+      "glossZh": "缴费",
+      "example": "I'll pay the fee at the cashier."
+    },
+    {
+      "id": "clinic-visit-pharmacy",
+      "phrase": "pharmacy / dispensary",
+      "glossZh": "药房",
+      "example": "Please pick up your medicine at the pharmacy."
+    },
+    {
+      "id": "clinic-visit-dosage",
+      "phrase": "How should I take this?",
+      "glossZh": "怎么服用？",
+      "example": "How should I take this medicine?"
+    },
+    {
+      "id": "clinic-visit-warnings",
+      "phrase": "side effects / contraindications",
+      "glossZh": "副作用 / 禁忌",
+      "example": "Any side effects or contraindications?"
+    },
+    {
+      "id": "clinic-visit-leave",
+      "phrase": "leave the clinic",
+      "glossZh": "离开诊所",
+      "example": "Thanks — I'll leave the clinic now."
+    },
+    {
+      "id": "clinic-visit-doctor",
+      "phrase": "doctor / physician",
+      "glossZh": "医生",
+      "example": "The doctor will see you next."
+    },
+    {
+      "id": "psym-counter",
+      "phrase": "pharmacy counter",
+      "glossZh": "药店柜台",
+      "example": "I'll go to the pharmacy counter."
+    },
+    {
+      "id": "psym-hello",
+      "phrase": "Hello — could I ask the pharmacist?",
+      "glossZh": "你好——可以请教一下药师吗？",
+      "example": "Hello — could I ask the pharmacist for advice?"
+    },
+    {
+      "id": "psym-symptoms",
+      "phrase": "I've had… for…",
+      "glossZh": "我……已经……了",
+      "example": "I've had a sore throat and mild fever for two days."
+    },
+    {
+      "id": "psym-ache",
+      "phrase": "headache / sore throat / runny nose",
+      "glossZh": "头疼 / 嗓子疼 / 流鼻涕",
+      "example": "I have a headache, a sore throat, and a runny nose."
+    },
+    {
+      "id": "psym-fever",
+      "phrase": "mild fever",
+      "glossZh": "低烧",
+      "example": "I also have a mild fever around 37.8°C."
+    },
+    {
+      "id": "psym-allergy",
+      "phrase": "I'm allergic to…",
+      "glossZh": "我对……过敏",
+      "example": "I'm allergic to penicillin."
+    },
+    {
+      "id": "psym-conditions",
+      "phrase": "I don't have any chronic conditions",
+      "glossZh": "我没有慢性基础疾病",
+      "example": "I don't have any chronic conditions."
+    },
+    {
+      "id": "psym-meds",
+      "phrase": "I'm not on other medications",
+      "glossZh": "我没在吃其他药",
+      "example": "I'm not on other medications right now."
+    },
+    {
+      "id": "psym-recommend",
+      "phrase": "What would you recommend?",
+      "glossZh": "您会推荐什么？",
+      "example": "What would you recommend for these symptoms?"
+    },
+    {
+      "id": "psym-otc",
+      "phrase": "over-the-counter medicine",
+      "glossZh": "非处方药 / 常用药",
+      "example": "Is there a suitable over-the-counter medicine?"
+    },
+    {
+      "id": "psym-dose",
+      "phrase": "How should I take it?",
+      "glossZh": "怎么服用？",
+      "example": "How should I take it — how many times a day?"
+    },
+    {
+      "id": "psym-warning",
+      "phrase": "Any side effects or warnings?",
+      "glossZh": "有副作用或注意事项吗？",
+      "example": "Any side effects or warnings I should know?"
+    },
+    {
+      "id": "psym-avoid",
+      "phrase": "What should I avoid?",
+      "glossZh": "有什么要忌口/避免的？",
+      "example": "What should I avoid while taking this?"
+    },
+    {
+      "id": "psym-pay",
+      "phrase": "I'd like to pay for these",
+      "glossZh": "这些我要付款",
+      "example": "I'd like to pay for these, please."
+    },
+    {
+      "id": "psym-receipt",
+      "phrase": "Could I have a receipt?",
+      "glossZh": "可以要一张收据吗？",
+      "example": "Could I have a receipt?"
+    },
+    {
+      "id": "psym-doctor",
+      "phrase": "If it gets worse, see a doctor",
+      "glossZh": "如果加重请就医",
+      "example": "If it gets worse or lasts over three days, see a doctor."
+    },
+    {
+      "id": "pharmacy-enter",
+      "phrase": "pharmacy / drugstore",
+      "glossZh": "药店",
+      "example": "Is there a pharmacy nearby?"
+    },
+    {
+      "id": "pharmacy-shelf",
+      "phrase": "shelf / aisle",
+      "glossZh": "货架 / 过道",
+      "example": "Cold medicine is on that shelf."
+    },
+    {
+      "id": "pharmacy-self-serve",
+      "phrase": "look for it myself",
+      "glossZh": "自行寻找",
+      "example": "I'll look for it myself on the shelves."
+    },
+    {
+      "id": "pharmacy-pharmacist",
+      "phrase": "pharmacist",
+      "glossZh": "药师",
+      "example": "Could I speak to the pharmacist?"
+    },
+    {
+      "id": "pharmacy-counter",
+      "phrase": "pharmacy counter",
+      "glossZh": "药师柜台",
+      "example": "Please go to the pharmacy counter."
+    },
+    {
+      "id": "pharmacy-symptoms",
+      "phrase": "symptoms",
+      "glossZh": "症状",
+      "example": "I have a sore throat and a mild fever."
+    },
+    {
+      "id": "pharmacy-recommend",
+      "phrase": "recommend / suitable medicine",
+      "glossZh": "推荐 / 适用药品",
+      "example": "What medicine would you recommend?"
+    },
+    {
+      "id": "pharmacy-allergy",
+      "phrase": "allergy / allergic to",
+      "glossZh": "过敏",
+      "example": "I'm allergic to penicillin."
+    },
+    {
+      "id": "pharmacy-contraindication",
+      "phrase": "contraindication / warnings",
+      "glossZh": "禁忌",
+      "example": "Are there any contraindications I should know?"
+    },
+    {
+      "id": "pharmacy-dosage",
+      "phrase": "dosage / how to take",
+      "glossZh": "用法用量",
+      "example": "What's the correct dosage?"
+    },
+    {
+      "id": "pharmacy-otc",
+      "phrase": "over-the-counter / OTC",
+      "glossZh": "非处方药",
+      "example": "This is an over-the-counter medicine."
+    },
+    {
+      "id": "pharmacy-checkout",
+      "phrase": "checkout / cashier",
+      "glossZh": "收银台",
+      "example": "I'll pay at the checkout."
+    },
+    {
+      "id": "pharmacy-label",
+      "phrase": "label / instructions on the box",
+      "glossZh": "药品说明书 / 标签",
+      "example": "Please read the label carefully."
+    },
+    {
+      "id": "pharmacy-side-effects",
+      "phrase": "side effects",
+      "glossZh": "副作用",
+      "example": "Does this have any side effects?"
+    },
+    {
+      "id": "pharmacy-take-with-food",
+      "phrase": "take with food / after meals",
+      "glossZh": "随餐 / 饭后服用",
+      "example": "Take one tablet after meals."
+    },
+    {
+      "id": "rx-prescription",
+      "phrase": "prescription",
+      "glossZh": "处方",
+      "example": "I have a prescription from the doctor."
+    },
+    {
+      "id": "rx-pharmacist",
+      "phrase": "pharmacist",
+      "glossZh": "药师",
+      "example": "The pharmacist will check your prescription."
+    },
+    {
+      "id": "rx-review",
+      "phrase": "review the prescription",
+      "glossZh": "审核处方",
+      "example": "Please wait while I review the prescription."
+    },
+    {
+      "id": "rx-dosage",
+      "phrase": "dosage",
+      "glossZh": "剂量",
+      "example": "The dosage is one tablet twice a day."
+    },
+    {
+      "id": "rx-contraindication",
+      "phrase": "contraindication",
+      "glossZh": "用药禁忌",
+      "example": "Are there any contraindications with my other medicine?"
+    },
+    {
+      "id": "rx-allergy",
+      "phrase": "allergic to",
+      "glossZh": "对……过敏",
+      "example": "I'm allergic to penicillin."
+    },
+    {
+      "id": "rx-in-stock",
+      "phrase": "in stock",
+      "glossZh": "有库存",
+      "example": "Is this medicine in stock?"
+    },
+    {
+      "id": "rx-generic",
+      "phrase": "generic version",
+      "glossZh": "仿制药 / 同成分药",
+      "example": "Do you have a generic version?"
+    },
+    {
+      "id": "rx-checkout",
+      "phrase": "checkout counter",
+      "glossZh": "收银台",
+      "example": "Please pay at the checkout counter."
+    },
+    {
+      "id": "rx-take-with-food",
+      "phrase": "take it with food",
+      "glossZh": "随餐服用",
+      "example": "Take it with food to protect your stomach."
+    },
+    {
+      "id": "rx-side-effects",
+      "phrase": "side effects",
+      "glossZh": "副作用",
+      "example": "It may cause drowsiness as a side effect."
+    },
+    {
+      "id": "rx-finish-course",
+      "phrase": "finish the full course",
+      "glossZh": "吃完整个疗程",
+      "example": "Please finish the full course."
+    },
+    {
+      "id": "rx-refill",
+      "phrase": "refill",
+      "glossZh": "续配",
+      "example": "Can I get a refill next week?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "clinic-visit-s01",
+      "titleZh": "抵达社区诊所",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — is this the community clinic?",
+          "glossZh": "打扰一下——这是社区诊所吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes. Please come in and go to the front desk.",
+          "glossZh": "是的。请进，到前台办理。"
+        }
+      ],
+      "chapterZh": "去诊所看普通门诊"
+    },
+    {
+      "id": "clinic-visit-s02",
+      "titleZh": "前台挂号，出示证件",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to register for a general visit. Here's my ID.",
+          "glossZh": "你好——我想挂普通门诊。这是我的证件。"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Got it. You're number A12. Please wait in the waiting area.",
+          "glossZh": "好了。您是 A12 号。请在候诊区等候。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll wait for my number.",
+          "glossZh": "谢谢。我等叫号。"
+        }
+      ],
+      "chapterZh": "去诊所看普通门诊"
+    },
+    {
+      "id": "clinic-visit-s03",
+      "titleZh": "等候叫号",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Number A12, please go to Room 3.",
+          "glossZh": "A12 号，请到 3 号诊室。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's me. I'll go to Room 3.",
+          "glossZh": "叫到我了。我去 3 号诊室。"
+        }
+      ],
+      "chapterZh": "去诊所看普通门诊"
+    },
+    {
+      "id": "clinic-visit-s04",
+      "titleZh": "进入诊室，跟医生描述症状",
+      "turns": [
+        {
+          "speaker": "Doctor",
+          "text": "Good morning. What brings you in today?",
+          "glossZh": "早上好。今天哪里不舒服？"
+        },
+        {
+          "speaker": "You",
+          "text": "I've had a cough, a sore throat, and a mild fever for two days.",
+          "glossZh": "我咳嗽、嗓子疼，还有低烧，已经两天了。"
+        },
+        {
+          "speaker": "Doctor",
+          "text": "Any chest pain or shortness of breath?",
+          "glossZh": "有胸痛或气短吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "No — just the cough and fever.",
+          "glossZh": "没有——就是咳嗽和发烧。"
+        }
+      ],
+      "chapterZh": "去诊所看普通门诊"
+    },
+    {
+      "id": "clinic-visit-s05",
+      "titleZh": "医生问诊、简单检查",
+      "turns": [
+        {
+          "speaker": "Doctor",
+          "text": "Let me check your throat and listen to your lungs… Looks like a mild infection.",
+          "glossZh": "我看一下喉咙，听听肺部……像是轻度感染。"
+        },
+        {
+          "speaker": "You",
+          "text": "Do I need antibiotics?",
+          "glossZh": "需要吃抗生素吗？"
+        },
+        {
+          "speaker": "Doctor",
+          "text": "I'll prescribe medicine for the cough and fever. Rest and drink water.",
+          "glossZh": "我开止咳和退烧药。多休息，多喝水。"
+        }
+      ],
+      "chapterZh": "去诊所看普通门诊"
+    },
+    {
+      "id": "clinic-visit-s06",
+      "titleZh": "拿到处方，缴费",
+      "turns": [
+        {
+          "speaker": "Doctor",
+          "text": "Here's your prescription. Pay at the cashier, then pick up at the pharmacy.",
+          "glossZh": "这是处方。先去收银台缴费，再到药房取药。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. I'll pay the fee now.",
+          "glossZh": "好。我现在去缴费。"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Total is twenty-eight dollars. Card or cash?",
+          "glossZh": "一共二十八美元。刷卡还是现金？"
+        },
+        {
+          "speaker": "You",
+          "text": "Card, please.",
+          "glossZh": "刷卡。"
+        }
+      ],
+      "chapterZh": "去诊所看普通门诊"
+    },
+    {
+      "id": "clinic-visit-s07",
+      "titleZh": "药房取药，询问用法和禁忌",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Here's your medicine. Twice a day after meals.",
+          "glossZh": "这是您的药。一天两次，饭后服用。"
+        },
+        {
+          "speaker": "You",
+          "text": "How should I take it? Any side effects or contraindications?",
+          "glossZh": "怎么服用？有副作用或禁忌吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Don't drink alcohol. It may make you drowsy — avoid driving if you feel sleepy.",
+          "glossZh": "不要饮酒。可能会犯困——犯困时别开车。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Twice a day after meals, no alcohol.",
+          "glossZh": "明白了。一天两次饭后服，不喝酒。"
+        }
+      ],
+      "chapterZh": "去诊所看普通门诊"
+    },
+    {
+      "id": "clinic-visit-s08",
+      "titleZh": "离开诊所",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for your help. I'll leave the clinic now.",
+          "glossZh": "谢谢帮忙。我现在离开诊所了。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Feel better soon!",
+          "glossZh": "早日康复！"
+        }
+      ],
+      "chapterZh": "去诊所看普通门诊"
+    },
+    {
+      "id": "psym-s01",
+      "titleZh": "走到药店柜台，和药师打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hello — could I ask the pharmacist for advice? I'll go to the pharmacy counter.",
+          "glossZh": "你好——可以请教一下药师吗？我到柜台这边。"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Of course. How can I help?",
+          "glossZh": "当然。有什么可以帮您？"
+        }
+      ],
+      "chapterZh": "去药店买常用药品，描述不适"
+    },
+    {
+      "id": "psym-s02",
+      "titleZh": "描述自己身体不舒服的症状",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've had a sore throat and mild fever for two days. I also have a headache and a runny nose.",
+          "glossZh": "嗓子疼和低烧已经两天了。还有头疼和流鼻涕。"
+        },
+        {
+          "speaker": "You",
+          "text": "The mild fever is around 37.8°C.",
+          "glossZh": "低烧大概 37.8℃。"
+        }
+      ],
+      "chapterZh": "去药店买常用药品，描述不适"
+    },
+    {
+      "id": "psym-s03",
+      "titleZh": "说明有没有过敏史、基础疾病",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Any allergies or chronic conditions? Are you on other medications?",
+          "glossZh": "有过敏或慢性病吗？在吃其他药吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm allergic to penicillin. I don't have any chronic conditions, and I'm not on other medications right now.",
+          "glossZh": "我对青霉素过敏。没有慢性基础疾病，目前也没在吃其他药。"
+        }
+      ],
+      "chapterZh": "去药店买常用药品，描述不适"
+    },
+    {
+      "id": "psym-s04",
+      "titleZh": "询问药师推荐合适的药品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What would you recommend for these symptoms? Is there a suitable over-the-counter medicine?",
+          "glossZh": "针对这些症状您会推荐什么？有合适的非处方药吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "A cold-and-flu combo for adults, plus throat lozenges. Avoid anything with penicillin-related ingredients — this set is fine.",
+          "glossZh": "成人感帽复方药，再加润喉糖。避开与青霉素相关成分——这一套没问题。"
+        }
+      ],
+      "chapterZh": "去药店买常用药品，描述不适"
+    },
+    {
+      "id": "psym-s05",
+      "titleZh": "确认服用方法、禁忌和注意事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How should I take it — how many times a day? Any side effects or warnings I should know?",
+          "glossZh": "怎么服用——一天几次？有副作用或注意事项吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "What should I avoid while taking this?",
+          "glossZh": "服药期间有什么要避免的？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "One tablet every six hours, max four a day. Don't mix with alcohol. If it gets worse or lasts over three days, see a doctor.",
+          "glossZh": "每六小时一片，一天最多四片。不要和酒精同服。若加重或超过三天，请就医。"
+        }
+      ],
+      "chapterZh": "去药店买常用药品，描述不适"
+    },
+    {
+      "id": "psym-s06",
+      "titleZh": "付款拿药",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to pay for these, please. Could I have a receipt?",
+          "glossZh": "这些我要付款。可以要一张收据吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Sure. Card or cash?",
+          "glossZh": "好的。刷卡还是现金？"
+        },
+        {
+          "speaker": "You",
+          "text": "Card, please. Thanks for your help.",
+          "glossZh": "刷卡。谢谢帮忙。"
+        }
+      ],
+      "chapterZh": "去药店买常用药品，描述不适"
+    },
+    {
+      "id": "pharmacy-s01",
+      "titleZh": "进入药店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — is this the pharmacy entrance?",
+          "glossZh": "打扰一下——这是药店入口吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes. Come in. Cold and flu aisle is on the left.",
+          "glossZh": "是的。请进。感冒药在左边过道。"
+        }
+      ],
+      "chapterZh": "在药店自助买药 + 咨询药师"
+    },
+    {
+      "id": "pharmacy-s02",
+      "titleZh": "先自行在货架寻找药品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll look for something myself on the shelves first.",
+          "glossZh": "我先自己在货架上找找。"
+        },
+        {
+          "speaker": "You",
+          "text": "Hmm… I see painkillers, but not what I need for a sore throat.",
+          "glossZh": "嗯……有止痛药，但找不到治嗓子痛的。"
+        }
+      ],
+      "chapterZh": "在药店自助买药 + 咨询药师"
+    },
+    {
+      "id": "pharmacy-s03",
+      "titleZh": "找不到，前往药师柜台咨询",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — I can't find what I need. Could I speak to the pharmacist?",
+          "glossZh": "打扰一下——找不到需要的药。能咨询一下药师吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. Please go to the pharmacy counter — she'll help you.",
+          "glossZh": "可以。请到药师柜台——她会帮您。"
+        }
+      ],
+      "chapterZh": "在药店自助买药 + 咨询药师"
+    },
+    {
+      "id": "pharmacy-s04",
+      "titleZh": "描述症状，询问适用药品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have a sore throat and a mild fever since yesterday.",
+          "glossZh": "我从昨天开始嗓子痛，还有点低烧。"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "I'd recommend this throat lozenge and an OTC fever reducer.",
+          "glossZh": "我建议这种润喉糖，再加一种非处方退烧药。"
+        },
+        {
+          "speaker": "You",
+          "text": "Do I need a prescription for either of them?",
+          "glossZh": "这两种需要处方吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "No — both are over-the-counter.",
+          "glossZh": "不需要——都是非处方药。"
+        }
+      ],
+      "chapterZh": "在药店自助买药 + 咨询药师"
+    },
+    {
+      "id": "pharmacy-s05",
+      "titleZh": "确认禁忌、用法用量",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm allergic to penicillin. Any contraindications? And what's the dosage?",
+          "glossZh": "我对青霉素过敏。有什么禁忌吗？用法用量呢？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "These are fine with a penicillin allergy. Take one tablet after meals, up to three times a day. Don't drink alcohol.",
+          "glossZh": "青霉素过敏没问题。饭后一片，一天最多三次。不要喝酒。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it — after meals, max three times a day, no alcohol.",
+          "glossZh": "明白了——饭后服，一天最多三次，不喝酒。"
+        }
+      ],
+      "chapterZh": "在药店自助买药 + 咨询药师"
+    },
+    {
+      "id": "pharmacy-s06",
+      "titleZh": "拿到药品，前往收银台结算",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Here you go. Please take them to the checkout.",
+          "glossZh": "给您。请拿到收银台结账。"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "That'll be fifteen dollars.",
+          "glossZh": "一共十五美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's my card. Thank you!",
+          "glossZh": "刷卡。谢谢！"
+        }
+      ],
+      "chapterZh": "在药店自助买药 + 咨询药师"
+    },
+    {
+      "id": "rx-s01",
+      "titleZh": "带着处方前往药店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have a prescription from the doctor. Can I get it filled here?",
+          "glossZh": "我有医生的处方。能在这里配药吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes. Please take it to the pharmacist at the back counter.",
+          "glossZh": "可以。请拿到后面柜台的药师那里。"
+        }
+      ],
+      "chapterZh": "在药店购买处方药"
+    },
+    {
+      "id": "rx-s02",
+      "titleZh": "把处方给到药师审核",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the prescription. It's for a throat infection.",
+          "glossZh": "这是处方。是喉咙感染。"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Thank you. Please wait a few minutes while I review it.",
+          "glossZh": "谢谢。请稍等几分钟，我审核一下。"
+        }
+      ],
+      "chapterZh": "在药店购买处方药"
+    },
+    {
+      "id": "rx-s03",
+      "titleZh": "药师核对处方信息、用药禁忌",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Are you allergic to any medicine?",
+          "glossZh": "您对什么药过敏吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm allergic to penicillin. I'm also taking blood pressure medicine.",
+          "glossZh": "我对青霉素过敏。我还在吃降压药。"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "This prescription doesn't contain penicillin, and it's safe with your other medicine.",
+          "glossZh": "这个处方不含青霉素，和您的降压药也不冲突。"
+        }
+      ],
+      "chapterZh": "在药店购买处方药"
+    },
+    {
+      "id": "rx-s04",
+      "titleZh": "确认药品库存",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "We have the tablets in stock, but only the brand version.",
+          "glossZh": "片剂有库存，但只有原厂品牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's fine. How many tablets are in a box?",
+          "glossZh": "可以。一盒多少片？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Twelve tablets — enough for six days.",
+          "glossZh": "十二片——够吃六天。"
+        }
+      ],
+      "chapterZh": "在药店购买处方药"
+    },
+    {
+      "id": "rx-s05",
+      "titleZh": "收银台结算",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll take one box. How much is it?",
+          "glossZh": "我要一盒。多少钱？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "It's 46. You can pay at the checkout counter.",
+          "glossZh": "46 元。请到收银台付款。"
+        }
+      ],
+      "chapterZh": "在药店购买处方药"
+    },
+    {
+      "id": "rx-s06",
+      "titleZh": "药师交代服用方法、注意事项",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Take one tablet twice a day, with food. Finish the full course.",
+          "glossZh": "每天两次，每次一片，随餐服用。吃完整个疗程。"
+        },
+        {
+          "speaker": "You",
+          "text": "Any side effects I should watch for?",
+          "glossZh": "有什么副作用要注意吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "It may make you sleepy. Don't drive if you feel drowsy.",
+          "glossZh": "可能会犯困。如果困就不要开车。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Thanks for the clear instructions.",
+          "glossZh": "明白了。谢谢讲解。"
+        }
+      ],
+      "chapterZh": "在药店购买处方药"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "clinic-visit-lc1",
+      "promptZh": "患者的挂号号码是？",
+      "options": [
+        "A12",
+        "A08",
+        "B03"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "clinic-visit-lc2",
+      "promptZh": "患者主要有哪些症状？",
+      "options": [
+        "胸痛和气短",
+        "咳嗽、嗓子疼和低烧",
+        "只是失眠"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "clinic-visit-lc3",
+      "promptZh": "诊室在几号？",
+      "options": [
+        "1 号诊室",
+        "5 号诊室",
+        "3 号诊室"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "clinic-visit-lc4",
+      "promptZh": "缴费金额是多少？",
+      "options": [
+        "二十八美元",
+        "十八美元",
+        "三十八美元"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "clinic-visit-lc5",
+      "promptZh": "服药时要注意什么？",
+      "options": [
+        "空腹、可饮酒",
+        "饭后服、不饮酒、犯困别开车",
+        "一天一次、可开车"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "psym-lc1",
+      "promptZh": "主要症状持续多久了？",
+      "options": [
+        "两天",
+        "两周",
+        "两个月"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "psym-lc2",
+      "promptZh": "对什么过敏？",
+      "options": [
+        "花粉",
+        "青霉素",
+        "海鲜"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "psym-lc3",
+      "promptZh": "药师推荐了什么？",
+      "options": [
+        "仅处方抗生素",
+        "成人感帽复方药加润喉糖",
+        "手术"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rx-lc1",
+      "promptZh": "处方应该交给谁？",
+      "options": [
+        "收银员",
+        "药师",
+        "医生"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rx-lc2",
+      "promptZh": "客户对什么药过敏？",
+      "options": [
+        "青霉素",
+        "阿司匹林",
+        "布洛芬"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rx-lc3",
+      "promptZh": "一盒有多少片？",
+      "options": [
+        "6 片",
+        "12 片",
+        "24 片"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rx-lc4",
+      "promptZh": "药应该怎么吃？",
+      "options": [
+        "每天一次空腹",
+        "每天两次随餐",
+        "睡前一次"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

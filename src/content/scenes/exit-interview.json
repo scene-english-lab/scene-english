@@ -1,0 +1,273 @@
+{
+  "id": "exit-interview",
+  "titleZh": "离职面谈",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "ei-exit-interview",
+      "phrase": "exit interview",
+      "glossZh": "离职面谈",
+      "example": "HR scheduled an exit interview for Friday."
+    },
+    {
+      "id": "ei-resignation",
+      "phrase": "resignation",
+      "glossZh": "离职",
+      "example": "I've submitted my resignation."
+    },
+    {
+      "id": "ei-reason",
+      "phrase": "reason for leaving",
+      "glossZh": "离职原因",
+      "example": "My reason for leaving is career growth."
+    },
+    {
+      "id": "ei-opportunity",
+      "phrase": "new opportunity",
+      "glossZh": "新机会",
+      "example": "I've accepted a new opportunity."
+    },
+    {
+      "id": "ei-last-day",
+      "phrase": "last working day",
+      "glossZh": "最后工作日",
+      "example": "My last working day will be March 31."
+    },
+    {
+      "id": "ei-annual-leave",
+      "phrase": "unused annual leave",
+      "glossZh": "未休年假",
+      "example": "I have five days of unused annual leave."
+    },
+    {
+      "id": "ei-final-pay",
+      "phrase": "final payment",
+      "glossZh": "薪资结算",
+      "example": "Final payment will be in next month's payroll."
+    },
+    {
+      "id": "ei-handover",
+      "phrase": "handover",
+      "glossZh": "工作交接",
+      "example": "I'll complete the handover before I leave."
+    },
+    {
+      "id": "ei-handover-plan",
+      "phrase": "handover plan",
+      "glossZh": "交接计划",
+      "example": "Let's agree on a handover plan."
+    },
+    {
+      "id": "ei-non-compete",
+      "phrase": "non-compete agreement",
+      "glossZh": "竞业协议",
+      "example": "Does my non-compete agreement still apply?"
+    },
+    {
+      "id": "ei-confidentiality",
+      "phrase": "confidentiality",
+      "glossZh": "保密义务",
+      "example": "Confidentiality continues after you leave."
+    },
+    {
+      "id": "ei-equipment",
+      "phrase": "return the laptop",
+      "glossZh": "归还电脑",
+      "example": "Please return the laptop on your last day."
+    },
+    {
+      "id": "ei-feedback",
+      "phrase": "share my feedback",
+      "glossZh": "分享我的反馈",
+      "example": "I'd like to share some feedback before I go."
+    },
+    {
+      "id": "ei-thank",
+      "phrase": "thank you for the opportunity",
+      "glossZh": "感谢这个机会",
+      "example": "Thank you for the opportunity to work here."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ei-s01",
+      "titleZh": "准时进入面谈房间",
+      "turns": [
+        {
+          "speaker": "HR",
+          "text": "Good morning. Please come in and have a seat.",
+          "glossZh": "早上好。请进，请坐。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good morning. Thanks for setting up this exit interview.",
+          "glossZh": "早上好。谢谢安排这次离职面谈。"
+        }
+      ]
+    },
+    {
+      "id": "ei-s02",
+      "titleZh": "HR / 主管开场，说明本次谈话目的",
+      "turns": [
+        {
+          "speaker": "HR",
+          "text": "This is an informal conversation. We'd like to understand your experience and make the transition smooth.",
+          "glossZh": "这是一次非正式沟通。我们想了解你的感受，让过渡更顺利。"
+        },
+        {
+          "speaker": "You",
+          "text": "I appreciate that. I'm happy to share my thoughts.",
+          "glossZh": "谢谢。我很愿意分享想法。"
+        }
+      ]
+    },
+    {
+      "id": "ei-s03",
+      "titleZh": "对方询问离职原因",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "What's your main reason for leaving?",
+          "glossZh": "你离职的主要原因是什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "I've accepted a new opportunity with more responsibility in a different industry.",
+          "glossZh": "我接受了一个新机会，跨行业，职责更大。"
+        }
+      ]
+    },
+    {
+      "id": "ei-s04",
+      "titleZh": "客观表达自己的想法",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To be objective, I've enjoyed the team and learned a lot here.",
+          "glossZh": "客观说，我很喜欢这个团队，也学到很多。"
+        },
+        {
+          "speaker": "You",
+          "text": "One thing that could improve is clearer career paths for senior specialists.",
+          "glossZh": "可以改进的一点是，资深专家的职业路径更清晰些。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "That's useful feedback. Thank you for being direct.",
+          "glossZh": "这个反馈很有用。谢谢你的直接。"
+        }
+      ]
+    },
+    {
+      "id": "ei-s05",
+      "titleZh": "沟通离职日期、未休年假、薪资结算",
+      "turns": [
+        {
+          "speaker": "HR",
+          "text": "What's your proposed last working day?",
+          "glossZh": "你建议的最后工作日是哪天？"
+        },
+        {
+          "speaker": "You",
+          "text": "March 31, after my notice period. I have five days of unused annual leave.",
+          "glossZh": "通知期后，3 月 31 日。我还有五天未休年假。"
+        },
+        {
+          "speaker": "HR",
+          "text": "We'll pay out the unused leave with your final payment.",
+          "glossZh": "未休年假会随最后一笔工资结算。"
+        }
+      ]
+    },
+    {
+      "id": "ei-s06",
+      "titleZh": "确认工作交接要求",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Please write a handover plan covering your projects, contacts, and open issues.",
+          "glossZh": "请写一份交接计划，包含项目、联系人和未结事项。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll hand over to Sarah and schedule two knowledge-transfer sessions next week.",
+          "glossZh": "我交接给 Sarah，下周安排两次知识转移会。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Good. Please also return your laptop and access card on the last day.",
+          "glossZh": "好。最后一天也请归还电脑和门禁卡。"
+        }
+      ]
+    },
+    {
+      "id": "ei-s07",
+      "titleZh": "了解竞业、保密相关事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Does my non-compete agreement still apply to my new role?",
+          "glossZh": "我的竞业协议对新岗位还有效吗？"
+        },
+        {
+          "speaker": "HR",
+          "text": "Your new company isn't a direct competitor, so it doesn't apply. Confidentiality continues, though.",
+          "glossZh": "新公司不是直接竞争对手，所以不适用。但保密义务继续有效。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. I'll keep company information confidential.",
+          "glossZh": "明白。我会对公司信息保密。"
+        }
+      ]
+    },
+    {
+      "id": "ei-s08",
+      "titleZh": "结束谈话",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thank you for the conversation and for the opportunity to work here.",
+          "glossZh": "谢谢这次沟通，也谢谢在这里工作的机会。"
+        },
+        {
+          "speaker": "HR",
+          "text": "Thank you. We wish you all the best.",
+          "glossZh": "谢谢。祝你一切顺利。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ei-lc1",
+      "promptZh": "这次谈话的性质是什么？",
+      "options": ["正式绩效评估", "非正式离职沟通", "薪资谈判"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ei-lc2",
+      "promptZh": "客户的最后工作日是哪天？",
+      "options": ["3 月 15 日", "3 月 31 日", "4 月 30 日"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ei-lc3",
+      "promptZh": "客户还有几天未休年假？",
+      "options": ["三天", "五天", "十天"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ei-lc4",
+      "promptZh": "交接对象是谁？",
+      "options": ["Sarah", "HR", "经理本人"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ei-lc5",
+      "promptZh": "竞业协议为什么不适用？",
+      "options": ["新公司不是直接竞争对手", "协议已过期", "客户没有签过"],
+      "answerIndex": 0
+    }
+  ]
+}

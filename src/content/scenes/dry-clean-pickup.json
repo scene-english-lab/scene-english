@@ -1,0 +1,265 @@
+{
+  "id": "dry-clean-pickup",
+  "titleZh": "去干洗店取回洗好的衣服",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "dcp-return",
+      "phrase": "come back / return",
+      "glossZh": "再来 / 回来",
+      "example": "I'm back to pick up my clothes."
+    },
+    {
+      "id": "dcp-pickup",
+      "phrase": "pick up clothes",
+      "glossZh": "取衣服",
+      "example": "I'm here to pick up my clothes."
+    },
+    {
+      "id": "dcp-ticket",
+      "phrase": "claim ticket",
+      "glossZh": "取件小票",
+      "example": "Here's my claim ticket."
+    },
+    {
+      "id": "dcp-show",
+      "phrase": "show / present",
+      "glossZh": "出示",
+      "example": "Please show your claim ticket."
+    },
+    {
+      "id": "dcp-ready",
+      "phrase": "They're ready",
+      "glossZh": "已经洗好了",
+      "example": "Your clothes are ready."
+    },
+    {
+      "id": "dcp-cleaned",
+      "phrase": "cleaned / dry-cleaned",
+      "glossZh": "清洗好的",
+      "example": "Here are your dry-cleaned items."
+    },
+    {
+      "id": "dcp-check",
+      "phrase": "check / inspect",
+      "glossZh": "检查",
+      "example": "Please check the cleaning result."
+    },
+    {
+      "id": "dcp-stain-gone",
+      "phrase": "The stain is gone",
+      "glossZh": "污渍去掉了",
+      "example": "Good — the stain is gone."
+    },
+    {
+      "id": "dcp-looks-good",
+      "phrase": "looks good / looks fine",
+      "glossZh": "看起来不错",
+      "example": "Everything looks good."
+    },
+    {
+      "id": "dcp-problem",
+      "phrase": "Is there a problem?",
+      "glossZh": "有问题吗？",
+      "example": "Is there a problem with the coat?"
+    },
+    {
+      "id": "dcp-pay",
+      "phrase": "pay / settle the bill",
+      "glossZh": "付款",
+      "example": "I'll pay now if I haven't already."
+    },
+    {
+      "id": "dcp-unpaid",
+      "phrase": "if not paid yet",
+      "glossZh": "如未付",
+      "example": "Pay at pickup if not paid yet."
+    },
+    {
+      "id": "dcp-total",
+      "phrase": "total",
+      "glossZh": "合计",
+      "example": "Your total is 80 yuan."
+    },
+    {
+      "id": "dcp-take",
+      "phrase": "take them / take away",
+      "glossZh": "拿走",
+      "example": "I'll take them with me."
+    },
+    {
+      "id": "dcp-hanger",
+      "phrase": "on a hanger",
+      "glossZh": "挂在衣架上",
+      "example": "We hung the suit on a hanger."
+    },
+    {
+      "id": "dcp-bag",
+      "phrase": "garment bag",
+      "glossZh": "防尘袋",
+      "example": "It's in a garment bag."
+    },
+    {
+      "id": "dcp-thanks",
+      "phrase": "Thank you for your help",
+      "glossZh": "谢谢帮忙",
+      "example": "Thank you for your help."
+    },
+    {
+      "id": "dcp-all-set",
+      "phrase": "All set",
+      "glossZh": "都好了",
+      "example": "All set. Have a nice day."
+    }
+  ],
+  "steps": [
+    {
+      "id": "dcp-s01",
+      "titleZh": "再次来到干洗店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm back to pick up my clothes.",
+          "glossZh": "你好——我来取衣服。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Welcome back. Do you have your ticket?",
+          "glossZh": "欢迎再来。带小票了吗？"
+        }
+      ]
+    },
+    {
+      "id": "dcp-s02",
+      "titleZh": "出示取件小票",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Yes. Here's my claim ticket.",
+          "glossZh": "带了。这是取件小票。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Thanks. Let me look it up.",
+          "glossZh": "谢谢。我查一下。"
+        }
+      ]
+    },
+    {
+      "id": "dcp-s03",
+      "titleZh": "店员拿出清洗好的衣物",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "Your clothes are ready. Suit and coat — both on hangers.",
+          "glossZh": "衣服好了。西装和大衣——都挂在衣架上。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "They're in garment bags.",
+          "glossZh": "都装在防尘袋里了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. Let me take a look.",
+          "glossZh": "太好了。我看一下。"
+        }
+      ]
+    },
+    {
+      "id": "dcp-s04",
+      "titleZh": "检查衣物清洗效果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The stain on the sleeve is gone. Looks good.",
+          "glossZh": "袖子上的污渍去掉了。看起来不错。"
+        },
+        {
+          "speaker": "You",
+          "text": "The collar mark is gone too.",
+          "glossZh": "领口痕迹也没了。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Glad everything looks fine.",
+          "glossZh": "很高兴都没问题。"
+        }
+      ]
+    },
+    {
+      "id": "dcp-s05",
+      "titleZh": "确认没问题，付款（如未付）",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Everything looks fine. Do I still need to pay?",
+          "glossZh": "都没问题。还需要付款吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes — not paid yet. Total is 80 yuan.",
+          "glossZh": "要的——还没付。合计 80 元。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll pay by card.",
+          "glossZh": "我刷卡付。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Payment received. All set.",
+          "glossZh": "收到付款。都好了。"
+        }
+      ]
+    },
+    {
+      "id": "dcp-s06",
+      "titleZh": "拿走衣物离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll take them with me. Thank you for your help.",
+          "glossZh": "我拿走了。谢谢帮忙。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "You're welcome. Have a nice day.",
+          "glossZh": "不客气。祝你今天愉快。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "dcp-lc1",
+      "promptZh": "取衣服时需要出示什么？",
+      "options": ["身份证", "取件小票", "银行卡"],
+      "answerIndex": 1
+    },
+    {
+      "id": "dcp-lc2",
+      "promptZh": "洗好的衣物是怎么给的？",
+      "options": ["挂在衣架上、装防尘袋", "散着塞进袋子", "叠在柜台上"],
+      "answerIndex": 0
+    },
+    {
+      "id": "dcp-lc3",
+      "promptZh": "检查后污渍怎么样了？",
+      "options": ["还在", "更深了", "去掉了"],
+      "answerIndex": 2
+    },
+    {
+      "id": "dcp-lc4",
+      "promptZh": "付款情况如何？",
+      "options": ["还没付，合计 80 元", "已经付过了", "可以下次再付"],
+      "answerIndex": 0
+    },
+    {
+      "id": "dcp-lc5",
+      "promptZh": "确认没问题后做什么？",
+      "options": ["再留一天", "付款后拿走离开", "要求重洗"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "id": "trade-show",
+  "titleZh": "商务展会（搭话与展位接待）",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "ts-booth",
+      "phrase": "booth / stand",
+      "glossZh": "展位",
+      "example": "Welcome to our booth."
+    },
+    {
+      "id": "ts-browsing",
+      "phrase": "I see you're looking at…",
+      "glossZh": "看您在留意……",
+      "example": "I see you're looking at our new sensor."
+    },
+    {
+      "id": "ts-hello",
+      "phrase": "Hi, welcome",
+      "glossZh": "您好，欢迎",
+      "example": "Hi, welcome — feel free to take a look."
+    },
+    {
+      "id": "ts-introduce",
+      "phrase": "I'm… from…",
+      "glossZh": "我是……，来自……",
+      "example": "I'm Maya from BrightTech."
+    },
+    {
+      "id": "ts-company",
+      "phrase": "Which company are you with?",
+      "glossZh": "您是哪家公司的？",
+      "example": "Which company are you with?"
+    },
+    {
+      "id": "ts-looking-for",
+      "phrase": "What are you looking for today?",
+      "glossZh": "您今天主要想了解什么？",
+      "example": "What are you looking for today?"
+    },
+    {
+      "id": "ts-need",
+      "phrase": "What's your biggest need?",
+      "glossZh": "您目前最主要的需求是？",
+      "example": "What's your biggest need right now?"
+    },
+    {
+      "id": "ts-highlight",
+      "phrase": "One highlight is…",
+      "glossZh": "一个亮点是……",
+      "example": "One highlight is our real-time dashboard."
+    },
+    {
+      "id": "ts-saves",
+      "phrase": "It helps you…",
+      "glossZh": "它能帮您……",
+      "example": "It helps you cut setup time in half."
+    },
+    {
+      "id": "ts-demo",
+      "phrase": "Would you like a quick demo?",
+      "glossZh": "要不要快速演示一下？",
+      "example": "Would you like a quick demo?"
+    },
+    {
+      "id": "ts-card",
+      "phrase": "Here's my card",
+      "glossZh": "这是我的名片",
+      "example": "Here's my card — email and WeChat are on it."
+    },
+    {
+      "id": "ts-exchange",
+      "phrase": "Could I get your contact?",
+      "glossZh": "方便留一下您的联系方式吗？",
+      "example": "Could I get your contact for a follow-up?"
+    },
+    {
+      "id": "ts-follow-up",
+      "phrase": "follow up after the show",
+      "glossZh": "展会后跟进",
+      "example": "I'll follow up after the show with a case study."
+    },
+    {
+      "id": "ts-schedule",
+      "phrase": "Shall we schedule a call?",
+      "glossZh": "我们约个线上通话好吗？",
+      "example": "Shall we schedule a call next week?"
+    },
+    {
+      "id": "ts-send",
+      "phrase": "I'll send you…",
+      "glossZh": "我会发给您……",
+      "example": "I'll send you our product sheet and pricing."
+    },
+    {
+      "id": "ts-nice-meeting",
+      "phrase": "Nice meeting you",
+      "glossZh": "很高兴认识您",
+      "example": "Nice meeting you — enjoy the rest of the show."
+    },
+    {
+      "id": "ts-take-care",
+      "phrase": "Take care / See you online",
+      "glossZh": "保重 / 线上见",
+      "example": "Take care. See you online next week."
+    },
+    {
+      "id": "ts-brochure",
+      "phrase": "Feel free to take a brochure",
+      "glossZh": "请随意拿一份宣传册",
+      "example": "Feel free to take a brochure."
+    },
+    {
+      "id": "ts-pain",
+      "phrase": "Does that sound relevant?",
+      "glossZh": "这跟您的需求相关吗？",
+      "example": "Does that sound relevant to your team?"
+    },
+    {
+      "id": "ts-busy",
+      "phrase": "I won't keep you long",
+      "glossZh": "不多耽误您时间",
+      "example": "I won't keep you long — just thirty seconds."
+    },
+    {
+      "id": "bh-booth",
+      "phrase": "booth / stand",
+      "glossZh": "展位",
+      "example": "I'm staffing our booth this afternoon."
+    },
+    {
+      "id": "bh-notice",
+      "phrase": "I see you're looking at…",
+      "glossZh": "看您在留意……",
+      "example": "I see you're looking at our new sensor."
+    },
+    {
+      "id": "bh-welcome",
+      "phrase": "Welcome — feel free to take a look",
+      "glossZh": "欢迎——请随便看看",
+      "example": "Welcome — feel free to take a look."
+    },
+    {
+      "id": "bh-introduce",
+      "phrase": "I'm… from…",
+      "glossZh": "我是……，来自……",
+      "example": "I'm Maya from BrightTech."
+    },
+    {
+      "id": "bh-company",
+      "phrase": "Which company are you with?",
+      "glossZh": "您是哪家公司的？",
+      "example": "Which company are you with?"
+    },
+    {
+      "id": "bh-need",
+      "phrase": "What are you looking for today?",
+      "glossZh": "您今天主要想了解什么？",
+      "example": "What are you looking for today?"
+    },
+    {
+      "id": "bh-fit",
+      "phrase": "Based on what you need…",
+      "glossZh": "根据您的需求……",
+      "example": "Based on what you need, this model fits best."
+    },
+    {
+      "id": "bh-advantage",
+      "phrase": "One advantage is…",
+      "glossZh": "一个优势是……",
+      "example": "One advantage is real-time alerts."
+    },
+    {
+      "id": "bh-brochure",
+      "phrase": "Here's a brochure",
+      "glossZh": "这是宣传资料",
+      "example": "Here's a brochure with the specs."
+    },
+    {
+      "id": "bh-answer",
+      "phrase": "Great question — here's how it works…",
+      "glossZh": "好问题——原理是这样……",
+      "example": "Great question — here's how it works in practice."
+    },
+    {
+      "id": "bh-exchange",
+      "phrase": "Could we exchange contacts?",
+      "glossZh": "可以交换一下联系方式吗？",
+      "example": "Could we exchange contacts for a follow-up?"
+    },
+    {
+      "id": "bh-card",
+      "phrase": "Here's my card",
+      "glossZh": "这是我的名片",
+      "example": "Here's my card — email and WeChat are on it."
+    },
+    {
+      "id": "bh-follow-up",
+      "phrase": "follow up online after the show",
+      "glossZh": "会后线上跟进",
+      "example": "Shall we follow up online after the show?"
+    },
+    {
+      "id": "bh-schedule",
+      "phrase": "Would next week work for a call?",
+      "glossZh": "下周约个电话方便吗？",
+      "example": "Would next week work for a short call?"
+    },
+    {
+      "id": "bh-thanks",
+      "phrase": "Thanks for stopping by",
+      "glossZh": "谢谢您过来看",
+      "example": "Thanks for stopping by."
+    },
+    {
+      "id": "bh-goodbye",
+      "phrase": "Enjoy the rest of the show",
+      "glossZh": "祝展会剩余时间顺利",
+      "example": "Enjoy the rest of the show — hope to talk soon."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ts-s01",
+      "titleZh": "在展位看到客户驻足观看产品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Someone's stopping at our booth — they're looking at the new sensor demo.",
+          "glossZh": "有人在展位前停下来了——在看新传感器演示。"
+        }
+      ],
+      "chapterZh": "商务展会和潜在客户搭话"
+    },
+    {
+      "id": "ts-s02",
+      "titleZh": "主动上前打招呼，自我介绍",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi, welcome — I see you're looking at our new sensor. I'm Maya from BrightTech.",
+          "glossZh": "您好，欢迎——看您在留意我们的新传感器。我是 BrightTech 的 Maya。"
+        },
+        {
+          "speaker": "Prospect",
+          "text": "Hi Maya. Nice booth.",
+          "glossZh": "你好 Maya。展位不错。"
+        }
+      ],
+      "chapterZh": "商务展会和潜在客户搭话"
+    },
+    {
+      "id": "ts-s03",
+      "titleZh": "询问对方公司和需求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Which company are you with? And what are you looking for today?",
+          "glossZh": "您是哪家公司的？今天主要想了解什么？"
+        },
+        {
+          "speaker": "Prospect",
+          "text": "I'm with Nova Logistics. We're looking for better warehouse tracking.",
+          "glossZh": "我是 Nova Logistics 的。我们在找更好的仓储追踪方案。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. What's your biggest need right now — accuracy, speed, or cost?",
+          "glossZh": "明白。目前最主要的需求是准确度、速度，还是成本？"
+        },
+        {
+          "speaker": "Prospect",
+          "text": "Mostly accuracy. We lose too many items in transit.",
+          "glossZh": "主要是准确度。在途丢件太多了。"
+        }
+      ],
+      "chapterZh": "商务展会和潜在客户搭话"
+    },
+    {
+      "id": "ts-s04",
+      "titleZh": "简单介绍我们产品亮点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "One highlight is our real-time dashboard. It helps you cut blind spots and spot delays early.",
+          "glossZh": "一个亮点是实时看板。能帮您减少盲区，更早发现延误。"
+        },
+        {
+          "speaker": "You",
+          "text": "Would you like a quick demo? I won't keep you long — about thirty seconds. Does that sound relevant?",
+          "glossZh": "要不要快速演示一下？不多耽误——大概三十秒。跟您需求相关吗？"
+        },
+        {
+          "speaker": "Prospect",
+          "text": "Yes, please. That sounds useful.",
+          "glossZh": "好的，麻烦演示一下。听起来有用。"
+        }
+      ],
+      "chapterZh": "商务展会和潜在客户搭话"
+    },
+    {
+      "id": "ts-s05",
+      "titleZh": "交换联系方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's my card — email and WeChat are on it. Could I get your contact for a follow-up?",
+          "glossZh": "这是我的名片——邮箱和微信都在上面。方便留一下联系方式方便会后跟进吗？"
+        },
+        {
+          "speaker": "Prospect",
+          "text": "Sure. Here's mine. Feel free to email me.",
+          "glossZh": "好的。这是我的。发邮件给我就行。"
+        },
+        {
+          "speaker": "You",
+          "text": "Feel free to take a brochure too.",
+          "glossZh": "也请随意拿一份宣传册。"
+        }
+      ],
+      "chapterZh": "商务展会和潜在客户搭话"
+    },
+    {
+      "id": "ts-s06",
+      "titleZh": "约定会后线上跟进",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Shall we schedule a call next week? I'll follow up after the show and send you our product sheet and a short case study.",
+          "glossZh": "下周约个线上通话好吗？展会后我会跟进，并发送产品单页和一份简短案例。"
+        },
+        {
+          "speaker": "Prospect",
+          "text": "Tuesday afternoon works. Looking forward to it.",
+          "glossZh": "周二下午可以。期待交流。"
+        }
+      ],
+      "chapterZh": "商务展会和潜在客户搭话"
+    },
+    {
+      "id": "ts-s07",
+      "titleZh": "礼貌道别",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Nice meeting you — enjoy the rest of the show. Take care. See you online next week.",
+          "glossZh": "很高兴认识您——祝展会剩下的时间愉快。保重。下周线上见。"
+        },
+        {
+          "speaker": "Prospect",
+          "text": "Thanks, Maya. See you then.",
+          "glossZh": "谢谢 Maya。到时见。"
+        }
+      ],
+      "chapterZh": "商务展会和潜在客户搭话"
+    },
+    {
+      "id": "bh-s01",
+      "titleZh": "站在展位，留意路过的访客",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll stay near the front of the booth and watch for visitors.",
+          "glossZh": "我站在展位前方，留意路过的访客。"
+        },
+        {
+          "speaker": "You",
+          "text": "Someone's slowing down by the display — time to engage.",
+          "glossZh": "有人在展品前放慢脚步——该上前了。"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    },
+    {
+      "id": "bh-s02",
+      "titleZh": "访客停下看产品，主动上前打招呼自我介绍",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — welcome. I see you're looking at our new sensor. I'm Maya from BrightTech.",
+          "glossZh": "您好——欢迎。看您在留意我们的新传感器。我是 BrightTech 的 Maya。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Hi Maya. Just browsing for now.",
+          "glossZh": "嗨 Maya。先随便看看。"
+        },
+        {
+          "speaker": "You",
+          "text": "Of course — feel free to take a look. Happy to answer anything.",
+          "glossZh": "当然——请随便看。有问题随时问。"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    },
+    {
+      "id": "bh-s03",
+      "titleZh": "询问对方来自哪家公司，有什么需求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Which company are you with, if you don't mind me asking?",
+          "glossZh": "方便问一下，您是哪家公司的？"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "NorthPeak Logistics. We're exploring warehouse sensors.",
+          "glossZh": "NorthPeak Logistics。我们在看仓库传感器。"
+        },
+        {
+          "speaker": "You",
+          "text": "What are you looking for today — accuracy, range, or ease of install?",
+          "glossZh": "您今天主要想了解什么——精度、覆盖范围，还是安装简便？"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    },
+    {
+      "id": "bh-s04",
+      "titleZh": "根据对方需求介绍对应的产品优势",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Based on what you need, this model fits best for large warehouses.",
+          "glossZh": "根据您的需求，这款最适合大型仓库。"
+        },
+        {
+          "speaker": "You",
+          "text": "One advantage is real-time alerts with a simple wall-mount install.",
+          "glossZh": "一个优势是实时告警，而且墙装很简单。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Interesting — that could save us a lot of wiring time.",
+          "glossZh": "有意思——能省我们不少布线时间。"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    },
+    {
+      "id": "bh-s05",
+      "titleZh": "拿出宣传资料给到对方",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's a brochure with the specs and case studies.",
+          "glossZh": "这是宣传资料，有参数和案例。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Thanks — I'll skim this on the plane.",
+          "glossZh": "谢谢——飞机上我翻一翻。"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    },
+    {
+      "id": "bh-s06",
+      "titleZh": "解答对方提出的疑问",
+      "turns": [
+        {
+          "speaker": "Visitor",
+          "text": "How does battery life look in cold storage?",
+          "glossZh": "在冷库里电池寿命怎么样？"
+        },
+        {
+          "speaker": "You",
+          "text": "Great question — here's how it works: cold-rated packs last about 18 months.",
+          "glossZh": "好问题——原理是这样：耐寒电池大约能用 18 个月。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Good enough for our sites. Appreciate the detail.",
+          "glossZh": "对我们站点够用。谢谢讲这么细。"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    },
+    {
+      "id": "bh-s07",
+      "titleZh": "询问是否可以交换联系方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could we exchange contacts for a follow-up? Here's my card.",
+          "glossZh": "可以交换一下联系方式方便跟进吗？这是我的名片。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Sure — here's mine. Email works best.",
+          "glossZh": "可以——这是我的。邮件最好。"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    },
+    {
+      "id": "bh-s08",
+      "titleZh": "约定会后线上进一步沟通",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Shall we follow up online after the show? Would next week work for a short call?",
+          "glossZh": "会后线上再跟进？下周约个短电话方便吗？"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Tuesday afternoon works. Send a calendar invite.",
+          "glossZh": "周二下午可以。发个日历邀请吧。"
+        },
+        {
+          "speaker": "You",
+          "text": "Will do — I'll include a one-pager too.",
+          "glossZh": "好——我也会附上一页摘要。"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    },
+    {
+      "id": "bh-s09",
+      "titleZh": "礼貌送别访客",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for stopping by. Enjoy the rest of the show — hope to talk soon.",
+          "glossZh": "谢谢您过来看。祝展会剩余时间顺利——期待再聊。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Thanks, Maya. See you online next week.",
+          "glossZh": "谢谢，Maya。下周线上见。"
+        }
+      ],
+      "chapterZh": "参加线下商务展会，接待来访客户"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ts-lc1",
+      "promptZh": "销售自我介绍时来自哪家公司？",
+      "options": [
+        "Nova Logistics",
+        "BrightTech",
+        "WeChat"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ts-lc2",
+      "promptZh": "潜在客户来自哪家公司？",
+      "options": [
+        "BrightTech",
+        "Nova Logistics",
+        "不详"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ts-lc3",
+      "promptZh": "客户目前最主要的需求是？",
+      "options": [
+        "降低成本",
+        "提高准确度",
+        "加快发货速度"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ts-lc4",
+      "promptZh": "产品介绍中提到的亮点是？",
+      "options": [
+        "实时看板",
+        "免费硬件",
+        "线下门店"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "ts-lc5",
+      "promptZh": "双方约定何时线上跟进？",
+      "options": [
+        "展会当天晚上",
+        "下周二下午",
+        "下个月"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bh-lc1",
+      "promptZh": "访客停下看产品时，主人应做什么？",
+      "options": [
+        "继续看手机",
+        "主动打招呼并自我介绍",
+        "立刻报价逼单"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bh-lc2",
+      "promptZh": "访客来自哪家公司？",
+      "options": [
+        "NorthPeak Logistics",
+        "BrightTech",
+        "机场贵宾室"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bh-lc3",
+      "promptZh": "针对仓库需求强调的产品优势是？",
+      "options": [
+        "实时告警且易安装",
+        "免费午餐",
+        "无限退货"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

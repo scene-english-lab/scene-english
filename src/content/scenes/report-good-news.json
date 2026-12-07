@@ -1,0 +1,265 @@
+{
+  "id": "report-good-news",
+  "titleZh": "主动向领导汇报项目利好消息",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "report-good-news-availability",
+      "phrase": "Do you have a few minutes?",
+      "glossZh": "您有几分钟吗？",
+      "example": "Do you have a few minutes to sync?"
+    },
+    {
+      "id": "report-good-news-catch",
+      "phrase": "Caught you at a good time?",
+      "glossZh": "现在方便吗？",
+      "example": "Caught you at a good time?"
+    },
+    {
+      "id": "report-good-news-opener",
+      "phrase": "I have some good news to share",
+      "glossZh": "有好消息要同步",
+      "example": "I have some good news to share on the pilot."
+    },
+    {
+      "id": "report-good-news-headline",
+      "phrase": "The headline is…",
+      "glossZh": "一句话结论是……",
+      "example": "The headline is we closed the enterprise pilot."
+    },
+    {
+      "id": "report-good-news-result",
+      "phrase": "We achieved…",
+      "glossZh": "我们达成了……",
+      "example": "We achieved a signed pilot with Apex."
+    },
+    {
+      "id": "report-good-news-metric",
+      "phrase": "Key metric…",
+      "glossZh": "关键指标……",
+      "example": "Key metric: 120 seats committed."
+    },
+    {
+      "id": "report-good-news-value",
+      "phrase": "The business value is…",
+      "glossZh": "业务价值是……",
+      "example": "The business value is a clear path to the annual contract."
+    },
+    {
+      "id": "report-good-news-impact",
+      "phrase": "This unlocks…",
+      "glossZh": "这能解锁……",
+      "example": "This unlocks expansion into their APAC teams."
+    },
+    {
+      "id": "report-good-news-next-plan",
+      "phrase": "Next, we plan to…",
+      "glossZh": "下一步我们计划……",
+      "example": "Next, we plan to kick off onboarding next week."
+    },
+    {
+      "id": "report-good-news-timeline",
+      "phrase": "on this timeline…",
+      "glossZh": "按这个时间线……",
+      "example": "On this timeline, go-live is in three weeks."
+    },
+    {
+      "id": "report-good-news-listen",
+      "phrase": "I'd love your thoughts",
+      "glossZh": "想听听您的想法",
+      "example": "I'd love your thoughts on priority."
+    },
+    {
+      "id": "report-good-news-guidance",
+      "phrase": "Any guidance from you?",
+      "glossZh": "您有什么指示吗？",
+      "example": "Any guidance from you before we proceed?"
+    },
+    {
+      "id": "report-good-news-direction",
+      "phrase": "We'll follow your direction",
+      "glossZh": "我们按您的指示执行",
+      "example": "We'll follow your direction on staffing."
+    },
+    {
+      "id": "report-good-news-thanks",
+      "phrase": "Thanks for the support",
+      "glossZh": "感谢支持",
+      "example": "Thanks for the support along the way."
+    },
+    {
+      "id": "report-good-news-credit",
+      "phrase": "The team delivered…",
+      "glossZh": "团队交付了……",
+      "example": "The team delivered a clean pilot close."
+    },
+    {
+      "id": "report-good-news-risk-note",
+      "phrase": "One watch-out is…",
+      "glossZh": "需要留意的是……",
+      "example": "One watch-out is onboarding capacity."
+    },
+    {
+      "id": "report-good-news-align",
+      "phrase": "Want me to align…?",
+      "glossZh": "需要我去对齐……吗？",
+      "example": "Want me to align with sales on the annual path?"
+    },
+    {
+      "id": "report-good-news-update",
+      "phrase": "I'll keep you posted",
+      "glossZh": "我会持续同步",
+      "example": "I'll keep you posted as onboarding starts."
+    }
+  ],
+  "steps": [
+    {
+      "id": "report-good-news-s01",
+      "titleZh": "找领导空闲时间沟通",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — do you have a few minutes? Caught you at a good time?",
+          "glossZh": "嗨——您有几分钟吗？现在方便吗？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "I've got five before my next call. What's up?",
+          "glossZh": "下个会前还有五分钟。什么事？"
+        }
+      ]
+    },
+    {
+      "id": "report-good-news-s02",
+      "titleZh": "开场说明有好消息同步",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have some good news to share on the Apex pilot.",
+          "glossZh": "有关于 Apex 试点的好消息要同步。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Great — hit me with the headline.",
+          "glossZh": "很好——先说结论。"
+        }
+      ]
+    },
+    {
+      "id": "report-good-news-s03",
+      "titleZh": "清晰说明达成的成果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The headline is we closed the enterprise pilot. We achieved a signed pilot with Apex.",
+          "glossZh": "一句话：企业试点成交了。我们和 Apex 签下了试点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Key metric: 120 seats committed. The team delivered a clean pilot close.",
+          "glossZh": "关键指标：承诺 120 个席位。团队干净利落地完成了试点签约。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "That's solid. Well done.",
+          "glossZh": "很扎实。干得好。"
+        }
+      ]
+    },
+    {
+      "id": "report-good-news-s04",
+      "titleZh": "说明这个成果带来的业务价值",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The business value is a clear path to the annual contract.",
+          "glossZh": "业务价值是通向年框合同的清晰路径。"
+        },
+        {
+          "speaker": "You",
+          "text": "This unlocks expansion into their APAC teams if the pilot goes well.",
+          "glossZh": "试点顺利的话，能解锁他们亚太团队的扩展。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "That aligns with our H2 pipeline goals.",
+          "glossZh": "这和下半年管道目标一致。"
+        }
+      ]
+    },
+    {
+      "id": "report-good-news-s05",
+      "titleZh": "同步下一步计划",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Next, we plan to kick off onboarding next week. On this timeline, go-live is in three weeks.",
+          "glossZh": "下一步计划下周启动实施。按这个时间线，三周后上线。"
+        },
+        {
+          "speaker": "You",
+          "text": "One watch-out is onboarding capacity — Want me to align with sales on the annual path?",
+          "glossZh": "需要留意实施产能——要我去和销售对齐年框路径吗？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Yes — align with sales, and flag capacity early.",
+          "glossZh": "要——和销售对齐，产能问题尽早标出来。"
+        }
+      ]
+    },
+    {
+      "id": "report-good-news-s06",
+      "titleZh": "倾听领导的意见和指示",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd love your thoughts. Any guidance from you before we proceed?",
+          "glossZh": "想听听您的想法。推进前您有什么指示吗？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Prioritize SSO readiness and send me a one-pager for leadership Friday.",
+          "glossZh": "优先保障 SSO 就绪，周五给我一份给高层看的一页纸。"
+        },
+        {
+          "speaker": "You",
+          "text": "We'll follow your direction. Thanks for the support — I'll keep you posted.",
+          "glossZh": "我们按您的指示执行。感谢支持——我会持续同步。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rg-lc1",
+      "promptZh": "好消息的主题是？",
+      "options": ["裁员通知", "Apex 企业试点成交", "办公室搬迁"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rg-lc2",
+      "promptZh": "承诺席位数是？",
+      "options": ["12", "120", "1200"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rg-lc3",
+      "promptZh": "业务价值主要是？",
+      "options": ["省下一台打印机", "通向年框合同的路径", "取消所有会议"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rg-lc4",
+      "promptZh": "计划多久后上线？",
+      "options": ["三周", "一年", "当天"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rg-lc5",
+      "promptZh": "领导要求周五交什么？",
+      "options": ["差旅报销单", "给高层看的一页纸", "辞职信"],
+      "answerIndex": 1
+    }
+  ]
+}

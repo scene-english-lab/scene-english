@@ -1,0 +1,308 @@
+{
+  "id": "office-tour",
+  "titleZh": "接待外籍同事参观公司",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "office-tour-entrance",
+      "phrase": "company entrance / lobby",
+      "glossZh": "公司门口 / 大堂",
+      "example": "I'll wait at the company entrance."
+    },
+    {
+      "id": "office-tour-meet",
+      "phrase": "Nice to meet you",
+      "glossZh": "很高兴见到你",
+      "example": "Hi Alex — nice to meet you!"
+    },
+    {
+      "id": "office-tour-this-way",
+      "phrase": "This way, please",
+      "glossZh": "请这边走",
+      "example": "This way, please."
+    },
+    {
+      "id": "office-tour-visitor",
+      "phrase": "visitor registration / sign in",
+      "glossZh": "访客登记",
+      "example": "Please sign in at reception."
+    },
+    {
+      "id": "office-tour-badge",
+      "phrase": "visitor badge",
+      "glossZh": "访客证",
+      "example": "Here's your visitor badge."
+    },
+    {
+      "id": "office-tour-reception",
+      "phrase": "reception / front desk",
+      "glossZh": "前台",
+      "example": "Let's stop at reception first."
+    },
+    {
+      "id": "office-tour-office-area",
+      "phrase": "office area / open space",
+      "glossZh": "办公区 / 开放式工位",
+      "example": "This is our open office area."
+    },
+    {
+      "id": "office-tour-team",
+      "phrase": "team / department",
+      "glossZh": "团队 / 部门",
+      "example": "This is the product team."
+    },
+    {
+      "id": "office-tour-pantry",
+      "phrase": "pantry / kitchenette",
+      "glossZh": "茶水间",
+      "example": "The pantry is over there."
+    },
+    {
+      "id": "office-tour-meeting-room",
+      "phrase": "meeting room / conference room",
+      "glossZh": "会议室",
+      "example": "Our meeting is in Conference Room B."
+    },
+    {
+      "id": "office-tour-introduce",
+      "phrase": "Let me introduce…",
+      "glossZh": "我来介绍一下……",
+      "example": "Let me introduce our design team."
+    },
+    {
+      "id": "office-tour-water",
+      "phrase": "Would you like some water?",
+      "glossZh": "要不要喝点水？",
+      "example": "Would you like some water or coffee?"
+    },
+    {
+      "id": "office-tour-ready",
+      "phrase": "Shall we get started?",
+      "glossZh": "我们开始吧？",
+      "example": "Shall we get started?"
+    },
+    {
+      "id": "office-tour-follow",
+      "phrase": "Please follow me",
+      "glossZh": "请跟我来",
+      "example": "Please follow me."
+    },
+    {
+      "id": "office-tour-welcome",
+      "phrase": "Welcome to our office",
+      "glossZh": "欢迎来到我们公司",
+      "example": "Welcome to our office!"
+    },
+    {
+      "id": "office-tour-seat",
+      "phrase": "Have a seat",
+      "glossZh": "请坐",
+      "example": "Have a seat. We'll start soon."
+    },
+    {
+      "id": "office-tour-wifi",
+      "phrase": "guest Wi‑Fi",
+      "glossZh": "访客 Wi‑Fi",
+      "example": "Here's the guest Wi‑Fi password."
+    },
+    {
+      "id": "office-tour-restroom",
+      "phrase": "restroom / bathroom",
+      "glossZh": "洗手间",
+      "example": "The restroom is next to the pantry."
+    },
+    {
+      "id": "office-tour-floor",
+      "phrase": "We're on the… floor",
+      "glossZh": "我们在……楼",
+      "example": "We're on the 5th floor."
+    },
+    {
+      "id": "office-tour-glad",
+      "phrase": "Glad you could make it",
+      "glossZh": "很高兴你能来",
+      "example": "Glad you could make it today."
+    }
+  ],
+  "steps": [
+    {
+      "id": "office-tour-s01",
+      "titleZh": "在公司门口等候同事",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll wait at the company entrance. Alex should be here soon.",
+          "glossZh": "我在公司门口等。Alex 应该快到了。"
+        },
+        {
+          "speaker": "You",
+          "text": "There they are.",
+          "glossZh": "来了。"
+        }
+      ]
+    },
+    {
+      "id": "office-tour-s02",
+      "titleZh": "见面打招呼，引导进门",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Alex — nice to meet you! Welcome to our office.",
+          "glossZh": "嗨 Alex——很高兴见到你！欢迎来到我们公司。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Nice to meet you too. Thanks for meeting me.",
+          "glossZh": "也很高兴见到你。谢谢来接我。"
+        },
+        {
+          "speaker": "You",
+          "text": "Of course. This way, please. Follow me inside.",
+          "glossZh": "当然。请这边走。跟我进门。"
+        }
+      ]
+    },
+    {
+      "id": "office-tour-s03",
+      "titleZh": "前台访客登记",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's stop at reception first. Please sign in as a visitor.",
+          "glossZh": "我们先去前台。请做一下访客登记。"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Hi. Name and company, please. Here's your visitor badge.",
+          "glossZh": "您好。请报姓名和公司。这是访客证。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Alex Morgan, from Northwind. Thank you.",
+          "glossZh": "Alex Morgan，来自 Northwind。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "office-tour-s04",
+      "titleZh": "带着对方参观办公区",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're on the 5th floor. This is our open office area.",
+          "glossZh": "我们在 5 楼。这是开放式办公区。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Nice space. How many people work here?",
+          "glossZh": "空间不错。这里有多少人办公？"
+        },
+        {
+          "speaker": "You",
+          "text": "About forty on this floor. Please follow me.",
+          "glossZh": "这层大概四十人。请跟我来。"
+        }
+      ]
+    },
+    {
+      "id": "office-tour-s05",
+      "titleZh": "介绍各个团队区域、茶水间、会议室",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me introduce the teams. This is product; design is by the windows.",
+          "glossZh": "我来介绍一下团队。这边是产品；设计在靠窗那边。"
+        },
+        {
+          "speaker": "You",
+          "text": "The pantry is over there — coffee and snacks. Restroom next to it.",
+          "glossZh": "茶水间在那边——有咖啡和小吃。洗手间就在旁边。"
+        },
+        {
+          "speaker": "You",
+          "text": "And these are the meeting rooms. We'll use Conference Room B.",
+          "glossZh": "这些是会议室。我们用 B 会议室。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Got it. Thanks for the tour.",
+          "glossZh": "明白了。谢谢带我参观。"
+        }
+      ]
+    },
+    {
+      "id": "office-tour-s06",
+      "titleZh": "带到会议室，准备开会",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here we are — Conference Room B. Have a seat.",
+          "glossZh": "到了——B 会议室。请坐。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's the guest Wi‑Fi password. Shall we get started in a minute?",
+          "glossZh": "这是访客 Wi‑Fi 密码。一分钟后开始，可以吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yes. I'm ready when you are.",
+          "glossZh": "好。你准备好了我就行。"
+        }
+      ]
+    },
+    {
+      "id": "office-tour-s07",
+      "titleZh": "中途询问对方要不要喝水",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Would you like some water or coffee before we begin?",
+          "glossZh": "开始前要不要喝点水或咖啡？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Water would be great. Thank you.",
+          "glossZh": "水就好。谢谢。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure — I'll grab a bottle from the pantry.",
+          "glossZh": "好——我去茶水间拿一瓶。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ot-lc1",
+      "promptZh": "访客叫什么名字、来自哪家公司？",
+      "options": ["Alex Morgan，Northwind", "Chen Wei，Acme", "Sam Lee，Skyline"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ot-lc2",
+      "promptZh": "办公区在几楼、大约多少人？",
+      "options": ["3 楼，二十人", "5 楼，大约四十人", "8 楼，一百人"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ot-lc3",
+      "promptZh": "开会用哪间会议室？",
+      "options": ["A 会议室", "大厅", "B 会议室"],
+      "answerIndex": 2
+    },
+    {
+      "id": "ot-lc4",
+      "promptZh": "茶水间旁边是什么？",
+      "options": ["洗手间", "电梯", "打印室"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ot-lc5",
+      "promptZh": "同事想喝什么？",
+      "options": ["咖啡", "茶", "水"],
+      "answerIndex": 2
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "id": "resignation-handoff",
+  "titleZh": "离职面谈与团队交接",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "rh-docs",
+      "phrase": "I've prepared the project docs",
+      "glossZh": "我已整理好项目文档",
+      "example": "I've prepared the project docs in Notion."
+    },
+    {
+      "id": "rh-inventory",
+      "phrase": "full inventory of open work",
+      "glossZh": "手上全部在办事项清单",
+      "example": "Here's a full inventory of open work."
+    },
+    {
+      "id": "rh-todo",
+      "phrase": "outstanding to-dos",
+      "glossZh": "未完成待办",
+      "example": "These are the outstanding to-dos."
+    },
+    {
+      "id": "rh-contacts",
+      "phrase": "key contacts",
+      "glossZh": "关键对接人",
+      "example": "I've listed the key contacts for each project."
+    },
+    {
+      "id": "rh-milestones",
+      "phrase": "critical milestones",
+      "glossZh": "关键时间节点",
+      "example": "Watch these critical milestones."
+    },
+    {
+      "id": "rh-walkthrough",
+      "phrase": "Can we schedule a handoff walkthrough?",
+      "glossZh": "我们能约一次交接讲解吗？",
+      "example": "Can we schedule a handoff walkthrough this week?"
+    },
+    {
+      "id": "rh-background",
+      "phrase": "Quick background on this project",
+      "glossZh": "这个项目的简要背景",
+      "example": "Quick background on this project."
+    },
+    {
+      "id": "rh-risks",
+      "phrase": "Watch out for these risks",
+      "glossZh": "注意这些风险",
+      "example": "Watch out for these risks before launch."
+    },
+    {
+      "id": "rh-gotchas",
+      "phrase": "One gotcha to know",
+      "glossZh": "有个容易踩坑的点",
+      "example": "One gotcha to know — staging resets nightly."
+    },
+    {
+      "id": "rh-access",
+      "phrase": "I'll transfer access / permissions",
+      "glossZh": "我会交接账号和权限",
+      "example": "I'll transfer access and permissions today."
+    },
+    {
+      "id": "rh-credentials",
+      "phrase": "accounts and credentials",
+      "glossZh": "账号和凭证",
+      "example": "All accounts and credentials are in the vault."
+    },
+    {
+      "id": "rh-questions",
+      "phrase": "Any questions so far?",
+      "glossZh": "目前有什么问题吗？",
+      "example": "Any questions so far?"
+    },
+    {
+      "id": "rh-happy-clarify",
+      "phrase": "Happy to clarify",
+      "glossZh": "乐意澄清",
+      "example": "Happy to clarify anything that's fuzzy."
+    },
+    {
+      "id": "rh-farewell",
+      "phrase": "It's been a pleasure working with you",
+      "glossZh": "和大家共事很愉快",
+      "example": "It's been a pleasure working with you all."
+    },
+    {
+      "id": "rh-thanks",
+      "phrase": "Thanks for everything",
+      "glossZh": "感谢一路以来的一切",
+      "example": "Thanks for everything these past two years."
+    },
+    {
+      "id": "rh-stay-touch",
+      "phrase": "Let's stay in touch",
+      "glossZh": "保持联系",
+      "example": "Let's stay in touch."
+    },
+    {
+      "id": "rh-owner",
+      "phrase": "You'll be the new owner",
+      "glossZh": "你将是新的负责人",
+      "example": "You'll be the new owner starting Monday."
+    },
+    {
+      "id": "rh-runbook",
+      "phrase": "runbook / playbook",
+      "glossZh": "操作手册 / 预案",
+      "example": "The incident runbook is linked in the handoff doc."
+    },
+    {
+      "id": "ei-exit-interview",
+      "phrase": "exit interview",
+      "glossZh": "离职面谈",
+      "example": "HR scheduled an exit interview for Friday."
+    },
+    {
+      "id": "ei-resignation",
+      "phrase": "resignation",
+      "glossZh": "离职",
+      "example": "I've submitted my resignation."
+    },
+    {
+      "id": "ei-reason",
+      "phrase": "reason for leaving",
+      "glossZh": "离职原因",
+      "example": "My reason for leaving is career growth."
+    },
+    {
+      "id": "ei-opportunity",
+      "phrase": "new opportunity",
+      "glossZh": "新机会",
+      "example": "I've accepted a new opportunity."
+    },
+    {
+      "id": "ei-last-day",
+      "phrase": "last working day",
+      "glossZh": "最后工作日",
+      "example": "My last working day will be March 31."
+    },
+    {
+      "id": "ei-annual-leave",
+      "phrase": "unused annual leave",
+      "glossZh": "未休年假",
+      "example": "I have five days of unused annual leave."
+    },
+    {
+      "id": "ei-final-pay",
+      "phrase": "final payment",
+      "glossZh": "薪资结算",
+      "example": "Final payment will be in next month's payroll."
+    },
+    {
+      "id": "ei-handover",
+      "phrase": "handover",
+      "glossZh": "工作交接",
+      "example": "I'll complete the handover before I leave."
+    },
+    {
+      "id": "ei-handover-plan",
+      "phrase": "handover plan",
+      "glossZh": "交接计划",
+      "example": "Let's agree on a handover plan."
+    },
+    {
+      "id": "ei-non-compete",
+      "phrase": "non-compete agreement",
+      "glossZh": "竞业协议",
+      "example": "Does my non-compete agreement still apply?"
+    },
+    {
+      "id": "ei-confidentiality",
+      "phrase": "confidentiality",
+      "glossZh": "保密义务",
+      "example": "Confidentiality continues after you leave."
+    },
+    {
+      "id": "ei-equipment",
+      "phrase": "return the laptop",
+      "glossZh": "归还电脑",
+      "example": "Please return the laptop on your last day."
+    },
+    {
+      "id": "ei-feedback",
+      "phrase": "share my feedback",
+      "glossZh": "分享我的反馈",
+      "example": "I'd like to share some feedback before I go."
+    },
+    {
+      "id": "ei-thank",
+      "phrase": "thank you for the opportunity",
+      "glossZh": "感谢这个机会",
+      "example": "Thank you for the opportunity to work here."
+    }
+  ],
+  "steps": [
+    {
+      "id": "rh-s01",
+      "titleZh": "提前整理手上全部项目文档",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've prepared the project docs in Notion — folders for Portal, Billing, and Vendor SDK.",
+          "glossZh": "我已在 Notion 整理好项目文档——门户、计费和供应商 SDK 分了文件夹。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's a full inventory of open work so nothing gets lost.",
+          "glossZh": "这是手上全部在办事项清单，避免遗漏。"
+        }
+      ]
+    },
+    {
+      "id": "rh-s02",
+      "titleZh": "整理待办清单、对接人、关键时间节点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "These are the outstanding to-dos, key contacts, and critical milestones — launch Friday, vendor call Monday, invoice review Wednesday.",
+          "glossZh": "这些是未完成待办、关键对接人和关键节点——周五上线、周一供应商会、周三账单复核。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "This table helps a lot. Thanks for structuring it.",
+          "glossZh": "这张表很有用。谢谢你整理清楚。"
+        }
+      ]
+    },
+    {
+      "id": "rh-s03",
+      "titleZh": "约接手同事开会交接",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can we schedule a handoff walkthrough this week? You'll be the new owner starting Monday.",
+          "glossZh": "这周能约一次交接讲解吗？从周一起你是新负责人。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Thursday 2 p.m. works. Ninety minutes?",
+          "glossZh": "周四下午两点可以。九十分钟？"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. I'll send an invite with the handoff doc linked.",
+          "glossZh": "好。我发邀请并附上交接文档链接。"
+        }
+      ]
+    },
+    {
+      "id": "rh-s04",
+      "titleZh": "逐项讲解每个项目背景、风险、注意事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Quick background on Portal: we own checkout and auth. Watch out for these risks — the payment SDK may slip.",
+          "glossZh": "门户简要背景：我们负责结账和认证。注意风险——支付 SDK 可能延期。"
+        },
+        {
+          "speaker": "You",
+          "text": "One gotcha to know — staging resets nightly. The incident runbook is linked in the handoff doc.",
+          "glossZh": "有个易踩坑点——预发环境每晚重置。故障预案链在交接文档里。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Noted on staging. What about Billing?",
+          "glossZh": "预发记下了。计费呢？"
+        },
+        {
+          "speaker": "You",
+          "text": "Billing is quieter — monthly reconciliation with Finance, contact is Jordan.",
+          "glossZh": "计费较稳——每月和财务对账，对接人是 Jordan。"
+        }
+      ]
+    },
+    {
+      "id": "rh-s05",
+      "titleZh": "把账号、资料权限交接好",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll transfer access and permissions today. All accounts and credentials are in the vault — I've added you as admin.",
+          "glossZh": "我今天交接账号和权限。凭证都在保险库——已把你加为管理员。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "I can open Notion, Jira, and the staging VPN. Looks good.",
+          "glossZh": "Notion、Jira 和预发 VPN 都能开。看起来没问题。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll revoke my access Friday after your confirmation.",
+          "glossZh": "你确认后，周五我会注销我的权限。"
+        }
+      ]
+    },
+    {
+      "id": "rh-s06",
+      "titleZh": "对方提出疑问，耐心解答",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "Who do I escalate to if the vendor misses Monday?",
+          "glossZh": "如果供应商周一没赶上，我找谁升级？"
+        },
+        {
+          "speaker": "You",
+          "text": "Happy to clarify — ping Jordan first, then our manager if it's a launch blocker. Any questions so far?",
+          "glossZh": "乐意澄清——先找 Jordan，若阻塞上线再找主管。目前还有问题吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "One more — where are the API keys for Vendor SDK?",
+          "glossZh": "还有一个——供应商 SDK 的 API key 在哪？"
+        },
+        {
+          "speaker": "You",
+          "text": "Vault path is written in the handoff doc under Vendor SDK → Credentials. I'll stay reachable on Slack through Friday.",
+          "glossZh": "路径写在交接文档 Vendor SDK → Credentials。周五前我在 Slack 都联系得到。"
+        }
+      ]
+    },
+    {
+      "id": "rh-s07",
+      "titleZh": "和团队道别，感谢过往一起工作的时光",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It's been a pleasure working with you all. Thanks for everything these past two years.",
+          "glossZh": "和大家共事很愉快。感谢这两年一路以来的一切。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "We'll miss you. Thanks for such a clean handoff.",
+          "glossZh": "我们会想你的。谢谢交接得这么干净。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's stay in touch. Wishing the team a smooth launch.",
+          "glossZh": "保持联系。祝团队上线顺利。"
+        }
+      ]
+    },
+    {
+      "id": "ei-s01",
+      "titleZh": "准时进入面谈房间",
+      "turns": [
+        {
+          "speaker": "HR",
+          "text": "Good morning. Please come in and have a seat.",
+          "glossZh": "早上好。请进，请坐。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good morning. Thanks for setting up this exit interview.",
+          "glossZh": "早上好。谢谢安排这次离职面谈。"
+        }
+      ],
+      "chapterZh": "离职面谈"
+    },
+    {
+      "id": "ei-s02",
+      "titleZh": "HR / 主管开场，说明本次谈话目的",
+      "turns": [
+        {
+          "speaker": "HR",
+          "text": "This is an informal conversation. We'd like to understand your experience and make the transition smooth.",
+          "glossZh": "这是一次非正式沟通。我们想了解你的感受，让过渡更顺利。"
+        },
+        {
+          "speaker": "You",
+          "text": "I appreciate that. I'm happy to share my thoughts.",
+          "glossZh": "谢谢。我很愿意分享想法。"
+        }
+      ],
+      "chapterZh": "离职面谈"
+    },
+    {
+      "id": "ei-s03",
+      "titleZh": "对方询问离职原因",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "What's your main reason for leaving?",
+          "glossZh": "你离职的主要原因是什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "I've accepted a new opportunity with more responsibility in a different industry.",
+          "glossZh": "我接受了一个新机会，跨行业，职责更大。"
+        }
+      ],
+      "chapterZh": "离职面谈"
+    },
+    {
+      "id": "ei-s04",
+      "titleZh": "客观表达自己的想法",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To be objective, I've enjoyed the team and learned a lot here.",
+          "glossZh": "客观说，我很喜欢这个团队，也学到很多。"
+        },
+        {
+          "speaker": "You",
+          "text": "One thing that could improve is clearer career paths for senior specialists.",
+          "glossZh": "可以改进的一点是，资深专家的职业路径更清晰些。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "That's useful feedback. Thank you for being direct.",
+          "glossZh": "这个反馈很有用。谢谢你的直接。"
+        }
+      ],
+      "chapterZh": "离职面谈"
+    },
+    {
+      "id": "ei-s05",
+      "titleZh": "沟通离职日期、未休年假、薪资结算",
+      "turns": [
+        {
+          "speaker": "HR",
+          "text": "What's your proposed last working day?",
+          "glossZh": "你建议的最后工作日是哪天？"
+        },
+        {
+          "speaker": "You",
+          "text": "March 31, after my notice period. I have five days of unused annual leave.",
+          "glossZh": "通知期后，3 月 31 日。我还有五天未休年假。"
+        },
+        {
+          "speaker": "HR",
+          "text": "We'll pay out the unused leave with your final payment.",
+          "glossZh": "未休年假会随最后一笔工资结算。"
+        }
+      ],
+      "chapterZh": "离职面谈"
+    },
+    {
+      "id": "ei-s06",
+      "titleZh": "确认工作交接要求",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Please write a handover plan covering your projects, contacts, and open issues.",
+          "glossZh": "请写一份交接计划，包含项目、联系人和未结事项。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll hand over to Sarah and schedule two knowledge-transfer sessions next week.",
+          "glossZh": "我交接给 Sarah，下周安排两次知识转移会。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Good. Please also return your laptop and access card on the last day.",
+          "glossZh": "好。最后一天也请归还电脑和门禁卡。"
+        }
+      ],
+      "chapterZh": "离职面谈"
+    },
+    {
+      "id": "ei-s07",
+      "titleZh": "了解竞业、保密相关事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Does my non-compete agreement still apply to my new role?",
+          "glossZh": "我的竞业协议对新岗位还有效吗？"
+        },
+        {
+          "speaker": "HR",
+          "text": "Your new company isn't a direct competitor, so it doesn't apply. Confidentiality continues, though.",
+          "glossZh": "新公司不是直接竞争对手，所以不适用。但保密义务继续有效。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. I'll keep company information confidential.",
+          "glossZh": "明白。我会对公司信息保密。"
+        }
+      ],
+      "chapterZh": "离职面谈"
+    },
+    {
+      "id": "ei-s08",
+      "titleZh": "结束谈话",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thank you for the conversation and for the opportunity to work here.",
+          "glossZh": "谢谢这次沟通，也谢谢在这里工作的机会。"
+        },
+        {
+          "speaker": "HR",
+          "text": "Thank you. We wish you all the best.",
+          "glossZh": "谢谢。祝你一切顺利。"
+        }
+      ],
+      "chapterZh": "离职面谈"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rh-lc1",
+      "promptZh": "交接讲解约在什么时候？",
+      "options": [
+        "周四下午两点",
+        "立刻下班",
+        "下个季度"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rh-lc2",
+      "promptZh": "预发环境有什么要注意？",
+      "options": [
+        "每晚重置",
+        "可以随便删库",
+        "没有预发"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rh-lc3",
+      "promptZh": "账号权限如何交接？",
+      "options": [
+        "口头告诉密码",
+        "保险库移交并把接手人设为管理员",
+        "不交接"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rh-lc4",
+      "promptZh": "供应商延期时先找谁？",
+      "options": [
+        "先找 Jordan，阻塞上线再找主管",
+        "直接公开投诉",
+        "不管"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rh-lc5",
+      "promptZh": "道别时学习者表达了什么？",
+      "options": [
+        "抱怨团队",
+        "感谢共事并祝上线顺利",
+        "要求涨薪"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ei-lc1",
+      "promptZh": "这次谈话的性质是什么？",
+      "options": [
+        "正式绩效评估",
+        "非正式离职沟通",
+        "薪资谈判"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ei-lc2",
+      "promptZh": "客户的最后工作日是哪天？",
+      "options": [
+        "3 月 15 日",
+        "3 月 31 日",
+        "4 月 30 日"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ei-lc3",
+      "promptZh": "客户还有几天未休年假？",
+      "options": [
+        "三天",
+        "五天",
+        "十天"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ei-lc4",
+      "promptZh": "交接对象是谁？",
+      "options": [
+        "Sarah",
+        "HR",
+        "经理本人"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "ei-lc5",
+      "promptZh": "竞业协议为什么不适用？",
+      "options": [
+        "新公司不是直接竞争对手",
+        "协议已过期",
+        "客户没有签过"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

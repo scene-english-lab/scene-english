@@ -1,0 +1,83 @@
+{
+  "id": "train-reschedule",
+  "titleZh": "买火车票改签",
+  "wave": "A",
+  "vocab": [
+    { "id": "train-reschedule-station", "phrase": "train station", "glossZh": "火车站", "example": "I'm at the train station." },
+    { "id": "train-reschedule-kiosk", "phrase": "self-service machine / ticket window", "glossZh": "自助机 / 窗口", "example": "I'll use the self-service machine." },
+    { "id": "train-reschedule-id", "phrase": "ID card / passport", "glossZh": "身份证 / 证件", "example": "Please show your ID card." },
+    { "id": "train-reschedule-ticket", "phrase": "ticket details / booking", "glossZh": "车票信息", "example": "Pull up your ticket details." },
+    { "id": "train-reschedule-change", "phrase": "reschedule / change the ticket", "glossZh": "改签", "example": "I'd like to reschedule my ticket." },
+    { "id": "train-reschedule-availability", "phrase": "available seats / remaining tickets", "glossZh": "余票", "example": "Are there seats available on the 3:30 train?" },
+    { "id": "train-reschedule-select", "phrase": "select a new train / new departure", "glossZh": "选定新班次", "example": "I'll select the 3:30 departure." },
+    { "id": "train-reschedule-fare-diff", "phrase": "fare difference / pay the difference", "glossZh": "补差价", "example": "You need to pay a fifteen-dollar fare difference." },
+    { "id": "train-reschedule-refund", "phrase": "refund / credit back", "glossZh": "退款", "example": "You'll get a ten-dollar refund." },
+    { "id": "train-reschedule-confirm", "phrase": "confirm the change", "glossZh": "确认改签", "example": "Please confirm the change." },
+    { "id": "train-reschedule-new-ticket", "phrase": "new ticket / boarding pass", "glossZh": "新的乘车凭证", "example": "Here's your new ticket." },
+    { "id": "train-reschedule-original", "phrase": "original train / original departure", "glossZh": "原班次", "example": "My original train is at 1:00 p.m." },
+    { "id": "train-reschedule-print", "phrase": "print the ticket", "glossZh": "打印车票", "example": "Please print the new ticket." },
+    { "id": "train-reschedule-fee", "phrase": "change fee", "glossZh": "改签手续费", "example": "Is there a change fee?" },
+    { "id": "train-reschedule-same-day", "phrase": "same-day change", "glossZh": "当日改签", "example": "Same-day changes are allowed." },
+    { "id": "train-reschedule-seat", "phrase": "seat number / car number", "glossZh": "座位号 / 车厢号", "example": "Car 5, seat 12A." }
+  ],
+  "steps": [
+    {
+      "id": "train-reschedule-s01",
+      "titleZh": "抵达火车站自助机 / 窗口",
+      "turns": [
+        { "speaker": "You", "text": "I'm at the train station. I'll use the self-service machine to change my ticket.", "glossZh": "我到火车站了。用自助机改签。" },
+        { "speaker": "Sign", "text": "Ticket changes · Self-service machines · Window 4 for assistance", "glossZh": "改签 · 自助机 · 需人工请到 4 号窗口" }
+      ]
+    },
+    {
+      "id": "train-reschedule-s02",
+      "titleZh": "出示身份证，调出车票信息",
+      "turns": [
+        { "speaker": "Machine", "text": "Please scan your ID card to pull up your ticket details.", "glossZh": "请扫描身份证以调出车票信息。" },
+        { "speaker": "You", "text": "Okay — ID scanned. Here's my booking: 1:00 p.m. to Riverside.", "glossZh": "好——身份证已扫。订单是下午一点去 Riverside。" }
+      ]
+    },
+    {
+      "id": "train-reschedule-s03",
+      "titleZh": "选择改签，查看余票",
+      "turns": [
+        { "speaker": "You", "text": "I'd like to reschedule. Show available trains this afternoon.", "glossZh": "我要改签。看看今天下午还有哪些车。" },
+        { "speaker": "Machine", "text": "Available: 2:15 — few seats; 3:30 — seats available; 4:45 — seats available.", "glossZh": "余票：2:15 余票紧张；3:30 有票；4:45 有票。" },
+        { "speaker": "You", "text": "Are there seats on the 3:30 train?", "glossZh": "3:30 那班有座吗？" },
+        { "speaker": "Machine", "text": "Yes. Seats available in Car 5.", "glossZh": "有。5 车厢有座。" }
+      ]
+    },
+    {
+      "id": "train-reschedule-s04",
+      "titleZh": "选定新班次",
+      "turns": [
+        { "speaker": "You", "text": "I'll select the 3:30 departure — Car 5, any window seat.", "glossZh": "我选 3:30 那班——5 车厢，靠窗座位都行。" },
+        { "speaker": "Machine", "text": "Selected: 3:30 to Riverside, Car 5, seat 12A. Please confirm.", "glossZh": "已选：3:30 开往 Riverside，5 车 12A。请确认。" }
+      ]
+    },
+    {
+      "id": "train-reschedule-s05",
+      "titleZh": "确认补差价或者退款",
+      "turns": [
+        { "speaker": "Machine", "text": "Fare difference: fifteen dollars. No separate change fee for same-day changes. Pay to confirm.", "glossZh": "需补差价十五美元。当日改签无额外手续费。支付后确认。" },
+        { "speaker": "You", "text": "Fifteen dollars difference. I'll pay by card.", "glossZh": "补差价十五美元。刷卡支付。" },
+        { "speaker": "Machine", "text": "Payment received. Change confirmed.", "glossZh": "付款成功。改签已确认。" }
+      ]
+    },
+    {
+      "id": "train-reschedule-s06",
+      "titleZh": "拿到新的乘车凭证",
+      "turns": [
+        { "speaker": "Machine", "text": "Please take your new ticket. Car 5, seat 12A. Have a good trip.", "glossZh": "请取新票。5 车 12A。旅途愉快。" },
+        { "speaker": "You", "text": "New ticket printed. All set.", "glossZh": "新票打出来了。搞定。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "tr-lc1", "promptZh": "原班次是几点？", "options": ["上午十点", "下午一点", "下午四点"], "answerIndex": 1 },
+    { "id": "tr-lc2", "promptZh": "最终选定的新班次是？", "options": ["2:15", "3:30", "4:45"], "answerIndex": 1 },
+    { "id": "tr-lc3", "promptZh": "新座位是？", "options": ["5 车 12A", "3 车 8B", "1 车 1A"], "answerIndex": 0 },
+    { "id": "tr-lc4", "promptZh": "需要补多少差价？", "options": ["免费", "五美元", "十五美元"], "answerIndex": 2 },
+    { "id": "tr-lc5", "promptZh": "当日改签另收手续费吗？", "options": ["另收二十美元", "不另收手续费", "只退款不改签"], "answerIndex": 1 }
+  ]
+}

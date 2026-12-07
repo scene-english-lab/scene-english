@@ -1,0 +1,312 @@
+{
+  "id": "pet-clinic",
+  "titleZh": "宠物医院带宠物就诊",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "pet-clinic-vet",
+      "phrase": "vet / veterinary clinic",
+      "glossZh": "宠物医院 / 兽医诊所",
+      "example": "I'm taking my dog to the vet."
+    },
+    {
+      "id": "pet-clinic-appointment",
+      "phrase": "appointment",
+      "glossZh": "预约",
+      "example": "I have an appointment at three."
+    },
+    {
+      "id": "pet-clinic-check-in",
+      "phrase": "check in / register",
+      "glossZh": "登记 / 报到",
+      "example": "I'd like to check in for my appointment."
+    },
+    {
+      "id": "pet-clinic-pet-name",
+      "phrase": "pet's name",
+      "glossZh": "宠物名字",
+      "example": "My dog's name is Milo."
+    },
+    {
+      "id": "pet-clinic-waiting-room",
+      "phrase": "waiting room",
+      "glossZh": "候诊区",
+      "example": "Please take a seat in the waiting room."
+    },
+    {
+      "id": "pet-clinic-called",
+      "phrase": "Your name will be called",
+      "glossZh": "会叫到你的名字",
+      "example": "We'll call your name when the doctor is ready."
+    },
+    {
+      "id": "pet-clinic-symptoms",
+      "phrase": "symptoms",
+      "glossZh": "症状",
+      "example": "What symptoms has your pet been showing?"
+    },
+    {
+      "id": "pet-clinic-not-eating",
+      "phrase": "not eating / throwing up",
+      "glossZh": "不吃东西 / 呕吐",
+      "example": "He's not eating and threw up twice."
+    },
+    {
+      "id": "pet-clinic-exam",
+      "phrase": "exam / checkup",
+      "glossZh": "检查",
+      "example": "I'd like to do a quick exam."
+    },
+    {
+      "id": "pet-clinic-test",
+      "phrase": "blood test / X-ray",
+      "glossZh": "抽血化验 / 拍 X 光",
+      "example": "We may need a blood test."
+    },
+    {
+      "id": "pet-clinic-diagnosis",
+      "phrase": "diagnosis / treatment plan",
+      "glossZh": "诊断 / 治疗方案",
+      "example": "Here's the treatment plan I recommend."
+    },
+    {
+      "id": "pet-clinic-medication",
+      "phrase": "medication / medicine",
+      "glossZh": "药物",
+      "example": "Give this medication twice a day."
+    },
+    {
+      "id": "pet-clinic-dosage",
+      "phrase": "dosage / how often",
+      "glossZh": "剂量 / 服用频率",
+      "example": "What's the dosage?"
+    },
+    {
+      "id": "pet-clinic-cost",
+      "phrase": "How much will this cost?",
+      "glossZh": "大概要多少钱？",
+      "example": "How much will the exam and medicine cost?"
+    },
+    {
+      "id": "pet-clinic-pay",
+      "phrase": "pay at the front desk",
+      "glossZh": "在前台缴费",
+      "example": "You can pay at the front desk."
+    },
+    {
+      "id": "pet-clinic-care",
+      "phrase": "care instructions",
+      "glossZh": "护理 / 喂养注意事项",
+      "example": "Any special care instructions at home?"
+    },
+    {
+      "id": "pet-clinic-follow-up",
+      "phrase": "follow-up visit",
+      "glossZh": "复诊",
+      "example": "Come back for a follow-up in a week."
+    },
+    {
+      "id": "pet-clinic-leash",
+      "phrase": "keep on a leash",
+      "glossZh": "拴好牵引绳",
+      "example": "Please keep your dog on a leash."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pet-clinic-s01",
+      "titleZh": "抵达宠物医院",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay, Milo — we're at the veterinary clinic.",
+          "glossZh": "好了，Milo——我们到宠物医院了。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Please keep pets on a leash. Check in at the front desk.",
+          "glossZh": "请给宠物拴好牵引绳。请到前台登记。"
+        }
+      ]
+    },
+    {
+      "id": "pet-clinic-s02",
+      "titleZh": "前台登记信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to check in. I have a three o'clock appointment for Milo.",
+          "glossZh": "你好——我来登记。三点预约，宠物叫 Milo。"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Got it. Dog, right? Any new phone number or address to update?",
+          "glossZh": "好的。是狗吧？电话或地址有要更新的吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Same info as last time. Thanks.",
+          "glossZh": "还是上次的信息。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "pet-clinic-s03",
+      "titleZh": "等候叫号",
+      "turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "Please take a seat in the waiting room. We'll call your name.",
+          "glossZh": "请在候诊区坐一下。到时候会叫你的名字。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. We'll wait here.",
+          "glossZh": "好的。我们在这儿等。"
+        }
+      ]
+    },
+    {
+      "id": "pet-clinic-s04",
+      "titleZh": "进入诊室，和医生描述宠物症状",
+      "turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "Milo? You can come into exam room two.",
+          "glossZh": "Milo？请进二号诊室。"
+        },
+        {
+          "speaker": "Vet",
+          "text": "Hi. What symptoms has Milo been showing?",
+          "glossZh": "你好。Milo 有什么症状？"
+        },
+        {
+          "speaker": "You",
+          "text": "He's not eating well, and he threw up twice this morning.",
+          "glossZh": "他不太吃东西，今天早上还吐了两次。"
+        },
+        {
+          "speaker": "Vet",
+          "text": "How long has this been going on?",
+          "glossZh": "这种情况多久了？"
+        }
+      ]
+    },
+    {
+      "id": "pet-clinic-s05",
+      "titleZh": "听从医生建议做检查",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Since yesterday afternoon.",
+          "glossZh": "从昨天下午开始。"
+        },
+        {
+          "speaker": "Vet",
+          "text": "I'd like to do a quick exam and a blood test, just to be safe.",
+          "glossZh": "我想先做个简单检查，再抽个血化验，保险一点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. Please go ahead.",
+          "glossZh": "好的。请检查吧。"
+        }
+      ]
+    },
+    {
+      "id": "pet-clinic-s06",
+      "titleZh": "确认诊疗方案和费用",
+      "turns": [
+        {
+          "speaker": "Vet",
+          "text": "Nothing serious. I'll prescribe medicine for his stomach. Come back for a follow-up in a week if he's not better.",
+          "glossZh": "没什么大问题。我开点护胃药。如果没好转，一周后再来复诊。"
+        },
+        {
+          "speaker": "You",
+          "text": "How much will the exam and medicine cost?",
+          "glossZh": "检查和药大概多少钱？"
+        },
+        {
+          "speaker": "Vet",
+          "text": "About one twenty for today, including the blood test.",
+          "glossZh": "今天大概一百二十，含化验。"
+        }
+      ]
+    },
+    {
+      "id": "pet-clinic-s07",
+      "titleZh": "缴费，拿药，询问喂养注意事项",
+      "turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "You can pay at the front desk. Here's the medicine.",
+          "glossZh": "请在前台缴费。药在这里。"
+        },
+        {
+          "speaker": "You",
+          "text": "What's the dosage? And any special care instructions at home?",
+          "glossZh": "剂量怎么给？家里有什么喂养注意事项吗？"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Give one pill twice a day with food. Keep him on a light diet for two days — no treats.",
+          "glossZh": "一天两次，每次一粒，跟饭一起吃。清淡饮食两天——别给零食。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Light diet, no treats. I'll pay by card.",
+          "glossZh": "明白了。清淡饮食，不给零食。我刷卡。"
+        }
+      ]
+    },
+    {
+      "id": "pet-clinic-s08",
+      "titleZh": "带宠物离开",
+      "turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "All set. Feel better, Milo. Call us if anything changes.",
+          "glossZh": "好了。Milo 快点好起来。有变化随时打电话。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks so much. Let's go home, Milo.",
+          "glossZh": "非常感谢。走吧 Milo，回家。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pc-lc1",
+      "promptZh": "预约时间是几点？",
+      "options": ["三点", "两点", "四点"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pc-lc2",
+      "promptZh": "Milo 的主要症状是什么？",
+      "options": ["腿瘸了", "不太吃东西还呕吐", "一直叫"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pc-lc3",
+      "promptZh": "医生建议做哪些检查？",
+      "options": ["只拍 X 光", "立刻手术", "简单检查加抽血"],
+      "answerIndex": 2
+    },
+    {
+      "id": "pc-lc4",
+      "promptZh": "今天费用大约多少？",
+      "options": ["一百二十", "八十", "二百"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pc-lc5",
+      "promptZh": "用药和喂养要注意什么？",
+      "options": ["一天一次空腹吃", "一天两次随餐，清淡两天不给零食", "随便吃零食"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "shared-bike",
+  "titleZh": "共享单车开锁、骑行、停车",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "shared-bike-find",
+      "phrase": "find a shared bike",
+      "glossZh": "找到共享单车",
+      "example": "There's a shared bike by the curb."
+    },
+    {
+      "id": "shared-bike-scan",
+      "phrase": "scan the QR code",
+      "glossZh": "扫码",
+      "example": "I'll scan the QR code to unlock."
+    },
+    {
+      "id": "shared-bike-status",
+      "phrase": "bike status / condition",
+      "glossZh": "车辆状态",
+      "example": "Let me check the bike status in the app."
+    },
+    {
+      "id": "shared-bike-unlock",
+      "phrase": "unlock",
+      "glossZh": "开锁",
+      "example": "The bike is unlocked."
+    },
+    {
+      "id": "shared-bike-brakes",
+      "phrase": "check the brakes",
+      "glossZh": "检查刹车",
+      "example": "I'll check the brakes first."
+    },
+    {
+      "id": "shared-bike-tires",
+      "phrase": "check the tires",
+      "glossZh": "检查轮胎",
+      "example": "Are the tires okay?"
+    },
+    {
+      "id": "shared-bike-ride",
+      "phrase": "ride to… / head to…",
+      "glossZh": "骑行前往",
+      "example": "I'll ride to the subway station."
+    },
+    {
+      "id": "shared-bike-parking",
+      "phrase": "parking zone / designated area",
+      "glossZh": "停车区域",
+      "example": "Park only in the designated parking zone."
+    },
+    {
+      "id": "shared-bike-park",
+      "phrase": "park properly / park neatly",
+      "glossZh": "规范停车",
+      "example": "Please park properly inside the lines."
+    },
+    {
+      "id": "shared-bike-lock",
+      "phrase": "lock the bike / end the ride",
+      "glossZh": "锁车",
+      "example": "I'll lock the bike to end the ride."
+    },
+    {
+      "id": "shared-bike-payment",
+      "phrase": "payment successful / trip settled",
+      "glossZh": "结算成功",
+      "example": "Payment successful. Trip settled."
+    },
+    {
+      "id": "shared-bike-app",
+      "phrase": "bike-share app",
+      "glossZh": "共享单车 App",
+      "example": "Open the bike-share app to scan."
+    },
+    {
+      "id": "shared-bike-available",
+      "phrase": "available / in good condition",
+      "glossZh": "可用 / 车况良好",
+      "example": "This bike is available and in good condition."
+    },
+    {
+      "id": "shared-bike-fee",
+      "phrase": "ride fee / trip cost",
+      "glossZh": "骑行费用",
+      "example": "The ride fee is two dollars."
+    },
+    {
+      "id": "shared-bike-arrive",
+      "phrase": "arrive / reach the destination",
+      "glossZh": "到达目的地",
+      "example": "I've arrived at my destination."
+    }
+  ],
+  "steps": [
+    {
+      "id": "shared-bike-s01",
+      "titleZh": "路边找到共享单车",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's a shared bike by the curb. Perfect.",
+          "glossZh": "路边有一辆共享单车。正好。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll open the bike-share app.",
+          "glossZh": "我打开共享单车 App。"
+        }
+      ]
+    },
+    {
+      "id": "shared-bike-s02",
+      "titleZh": "扫码，确认车辆状态",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Scanning the QR code…",
+          "glossZh": "扫一下二维码……"
+        },
+        {
+          "speaker": "App",
+          "text": "Bike available. Battery and status OK. Tap to unlock.",
+          "glossZh": "车辆可用。电量和状态正常。点击开锁。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good — status looks fine.",
+          "glossZh": "好——状态没问题。"
+        }
+      ]
+    },
+    {
+      "id": "shared-bike-s03",
+      "titleZh": "开锁，检查刹车、轮胎",
+      "turns": [
+        {
+          "speaker": "App",
+          "text": "Unlocked. Please check brakes and tires before riding.",
+          "glossZh": "已开锁。骑行前请检查刹车和轮胎。"
+        },
+        {
+          "speaker": "You",
+          "text": "Brakes work. Tires feel firm. Ready to go.",
+          "glossZh": "刹车正常。轮胎够硬。可以出发了。"
+        }
+      ]
+    },
+    {
+      "id": "shared-bike-s04",
+      "titleZh": "骑行前往目的地",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll ride to the subway station — about ten minutes.",
+          "glossZh": "我骑到地铁站——大约十分钟。"
+        },
+        {
+          "speaker": "You",
+          "text": "Stay in the bike lane… almost there.",
+          "glossZh": "走非机动车道……快到了。"
+        }
+      ]
+    },
+    {
+      "id": "shared-bike-s05",
+      "titleZh": "到达停车区域，规范停车",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Shared-bike parking zone. Park inside the white lines.",
+          "glossZh": "共享单车停车区。请停在白线内。"
+        },
+        {
+          "speaker": "You",
+          "text": "I've arrived. I'll park properly inside the lines.",
+          "glossZh": "到了。我规范停在线内。"
+        }
+      ]
+    },
+    {
+      "id": "shared-bike-s06",
+      "titleZh": "锁车，确认结算成功",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Locking the bike to end the ride…",
+          "glossZh": "锁车结束行程……"
+        },
+        {
+          "speaker": "App",
+          "text": "Locked. Ride fee two dollars. Payment successful.",
+          "glossZh": "已锁车。骑行费两美元。结算成功。"
+        },
+        {
+          "speaker": "You",
+          "text": "Payment confirmed. All set.",
+          "glossZh": "付款确认了。搞定。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "shared-bike-lc1",
+      "promptZh": "扫码后 App 显示车辆如何？",
+      "options": [
+        "可用，状态正常",
+        "故障需报修",
+        "电量耗尽"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "shared-bike-lc2",
+      "promptZh": "开锁后要检查什么？",
+      "options": [
+        "只看铃铛",
+        "刹车和轮胎",
+        "只看车座高度"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "shared-bike-lc3",
+      "promptZh": "骑行目的地是？",
+      "options": [
+        "商场",
+        "机场",
+        "地铁站"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "shared-bike-lc4",
+      "promptZh": "应如何停车？",
+      "options": [
+        "停在白线内的停车区",
+        "随便停路边",
+        "停进人行道"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "shared-bike-lc5",
+      "promptZh": "骑行费用是多少？结算结果？",
+      "options": [
+        "五美元，失败",
+        "两美元，结算成功",
+        "免费"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

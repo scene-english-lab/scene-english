@@ -1,0 +1,263 @@
+{
+  "id": "swim-membership",
+  "titleZh": "去游泳馆前台办理会员",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "swim-membership-front-desk",
+      "phrase": "front desk / reception",
+      "glossZh": "前台",
+      "example": "Please go to the front desk to sign up."
+    },
+    {
+      "id": "swim-membership-ask",
+      "phrase": "ask about membership",
+      "glossZh": "咨询会员",
+      "example": "I'd like to ask about membership plans."
+    },
+    {
+      "id": "swim-membership-plan",
+      "phrase": "membership plan / package",
+      "glossZh": "会员套餐",
+      "example": "Which membership plan is most popular?"
+    },
+    {
+      "id": "swim-membership-compare",
+      "phrase": "compare plans",
+      "glossZh": "对比套餐",
+      "example": "Can I compare the monthly and yearly plans?"
+    },
+    {
+      "id": "swim-membership-validity",
+      "phrase": "validity period",
+      "glossZh": "有效期",
+      "example": "What's the validity period of this plan?"
+    },
+    {
+      "id": "swim-membership-benefits",
+      "phrase": "benefits / perks",
+      "glossZh": "权益",
+      "example": "What benefits are included?"
+    },
+    {
+      "id": "swim-membership-price",
+      "phrase": "price / fee",
+      "glossZh": "价格",
+      "example": "How much is the annual membership?"
+    },
+    {
+      "id": "swim-membership-register",
+      "phrase": "fill in registration info",
+      "glossZh": "填写登记信息",
+      "example": "Please fill in your registration info here."
+    },
+    {
+      "id": "swim-membership-pay",
+      "phrase": "pay the fee",
+      "glossZh": "缴费",
+      "example": "I'll pay the fee by card."
+    },
+    {
+      "id": "swim-membership-wristband",
+      "phrase": "membership wristband",
+      "glossZh": "会员手环",
+      "example": "Here's your membership wristband."
+    },
+    {
+      "id": "swim-membership-rules",
+      "phrase": "usage rules",
+      "glossZh": "使用规则",
+      "example": "What are the usage rules after I join?"
+    },
+    {
+      "id": "swim-membership-hours",
+      "phrase": "opening hours / business hours",
+      "glossZh": "营业时间",
+      "example": "What are your opening hours?"
+    },
+    {
+      "id": "swim-membership-locker",
+      "phrase": "locker access",
+      "glossZh": "储物柜权限",
+      "example": "Does the plan include locker access?"
+    },
+    {
+      "id": "swim-membership-activate",
+      "phrase": "activate the card / open the membership",
+      "glossZh": "开卡",
+      "example": "Your membership is activated today."
+    },
+    {
+      "id": "swim-membership-leave",
+      "phrase": "leave the desk",
+      "glossZh": "离开前台",
+      "example": "Thanks — I'll leave the desk now."
+    }
+  ],
+  "steps": [
+    {
+      "id": "swim-membership-s01",
+      "titleZh": "来到游泳馆前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to sign up for a swim membership.",
+          "glossZh": "你好——我想办游泳会员。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Welcome. Please come to the front desk.",
+          "glossZh": "欢迎。请到前台这边。"
+        }
+      ]
+    },
+    {
+      "id": "swim-membership-s02",
+      "titleZh": "向前台咨询会员套餐",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you tell me about your membership plans?",
+          "glossZh": "能介绍一下你们的会员套餐吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "We have monthly, quarterly, and annual plans. Which interest you?",
+          "glossZh": "我们有月卡、季卡和年卡。您对哪种感兴趣？"
+        }
+      ]
+    },
+    {
+      "id": "swim-membership-s03",
+      "titleZh": "对比不同套餐有效期、价格权益",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I compare the validity, price, and benefits?",
+          "glossZh": "能对比一下有效期、价格和权益吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Monthly is eighty dollars — pool only. Annual is seven hundred, with locker access and guest passes.",
+          "glossZh": "月卡八十美元——仅泳池。年卡七百，含储物柜和嘉宾券。"
+        },
+        {
+          "speaker": "You",
+          "text": "The annual plan looks better. I'll take that.",
+          "glossZh": "年卡更划算。我办年卡。"
+        }
+      ]
+    },
+    {
+      "id": "swim-membership-s04",
+      "titleZh": "填写登记信息",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Please fill in your name, phone, and emergency contact on this form.",
+          "glossZh": "请在这张表上填写姓名、电话和紧急联系人。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — registration info is done.",
+          "glossZh": "好——登记信息填完了。"
+        }
+      ]
+    },
+    {
+      "id": "swim-membership-s05",
+      "titleZh": "缴费，领取会员手环",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll pay by card. Here's my ID.",
+          "glossZh": "我刷卡付款。这是我的证件。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Payment received. Here's your membership wristband — tap it at the gate.",
+          "glossZh": "已收款。这是您的会员手环——进门时轻触闸机。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Is it activated now?",
+          "glossZh": "谢谢。现在已经开卡了吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes — your membership is active from today.",
+          "glossZh": "是的——会员从今天起生效。"
+        }
+      ]
+    },
+    {
+      "id": "swim-membership-s06",
+      "titleZh": "询问开卡后使用规则、营业时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What are the usage rules? And what are your opening hours?",
+          "glossZh": "使用规则是什么？营业时间呢？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "We're open six a.m. to ten p.m. Shower before entering the pool. No diving in the shallow end.",
+          "glossZh": "早上六点到晚上十点。入池前先淋浴。浅水区禁止跳水。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Shower first, and no diving in the shallow end.",
+          "glossZh": "明白了。先淋浴，浅水区不跳水。"
+        }
+      ]
+    },
+    {
+      "id": "swim-membership-s07",
+      "titleZh": "离开前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for your help. I'll head to the locker room now.",
+          "glossZh": "谢谢帮忙。我现在去更衣室了。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Enjoy your swim!",
+          "glossZh": "游泳愉快！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "swim-membership-lc1",
+      "promptZh": "游泳馆有哪几种会员套餐？",
+      "options": ["日卡和周卡", "月卡、季卡和年卡", "只办年卡"],
+      "answerIndex": 1
+    },
+    {
+      "id": "swim-membership-lc2",
+      "promptZh": "年卡价格和主要权益是？",
+      "options": ["七百美元，含储物柜和嘉宾券", "八十美元，仅泳池", "五百美元，不含储物柜"],
+      "answerIndex": 0
+    },
+    {
+      "id": "swim-membership-lc3",
+      "promptZh": "顾客最终选择了哪种套餐？",
+      "options": ["月卡", "季卡", "年卡"],
+      "answerIndex": 2
+    },
+    {
+      "id": "swim-membership-lc4",
+      "promptZh": "营业时间是？",
+      "options": ["早上六点到晚上十点", "中午十二点到六点", "全天二十四小时"],
+      "answerIndex": 0
+    },
+    {
+      "id": "swim-membership-lc5",
+      "promptZh": "入池前需要做什么？",
+      "options": ["先买饮料", "先淋浴", "先拍照"],
+      "answerIndex": 1
+    }
+  ]
+}

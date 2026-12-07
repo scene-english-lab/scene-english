@@ -1,0 +1,232 @@
+{
+  "id": "post-launch-feedback",
+  "titleZh": "项目上线之后，做线上用户问题收集",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "post-launch-feedback-live",
+      "phrase": "we're live",
+      "glossZh": "已经上线",
+      "example": "We're live — please watch for user feedback."
+    },
+    {
+      "id": "post-launch-feedback-monitor",
+      "phrase": "monitor incoming feedback",
+      "glossZh": "留意反馈",
+      "example": "Support and Ops should monitor incoming feedback."
+    },
+    {
+      "id": "post-launch-feedback-collect",
+      "phrase": "collect user reports",
+      "glossZh": "收集用户报错",
+      "example": "I'll collect user reports from the help desk."
+    },
+    {
+      "id": "post-launch-feedback-questions",
+      "phrase": "user questions / confusion",
+      "glossZh": "用户疑问",
+      "example": "We're also seeing user questions about the new flow."
+    },
+    {
+      "id": "post-launch-feedback-frequent",
+      "phrase": "high-frequency issues list",
+      "glossZh": "高频问题清单",
+      "example": "Here's the high-frequency issues list from day one."
+    },
+    {
+      "id": "post-launch-feedback-sync",
+      "phrase": "sync with Product and Eng",
+      "glossZh": "同步给产品和开发",
+      "example": "Please sync with Product and Eng for triage."
+    },
+    {
+      "id": "post-launch-feedback-triage",
+      "phrase": "triage / assess",
+      "glossZh": "评估分流",
+      "example": "Let's triage: fix now vs. explain only."
+    },
+    {
+      "id": "post-launch-feedback-fix",
+      "phrase": "hotfix / fix plan",
+      "glossZh": "修复方案",
+      "example": "Eng will ship a hotfix for the login loop."
+    },
+    {
+      "id": "post-launch-feedback-script",
+      "phrase": "talking points / response script",
+      "glossZh": "解释口径",
+      "example": "Here's the response script for Support."
+    },
+    {
+      "id": "post-launch-feedback-broadcast",
+      "phrase": "share outward to Support",
+      "glossZh": "对外同步给客服",
+      "example": "I'll share the script outward to the Support team."
+    },
+    {
+      "id": "post-launch-feedback-ticket",
+      "phrase": "ticket volume",
+      "glossZh": "工单量",
+      "example": "Ticket volume spiked on password reset."
+    },
+    {
+      "id": "post-launch-feedback-known",
+      "phrase": "known issue",
+      "glossZh": "已知问题",
+      "example": "Mark this as a known issue with ETA."
+    },
+    {
+      "id": "post-launch-feedback-eta",
+      "phrase": "ETA for the fix",
+      "glossZh": "修复预计时间",
+      "example": "ETA for the fix is this evening."
+    },
+    {
+      "id": "post-launch-feedback-align",
+      "phrase": "align on messaging",
+      "glossZh": "统一口径",
+      "example": "We need to align on messaging before Support replies."
+    },
+    {
+      "id": "post-launch-feedback-channel",
+      "phrase": "feedback channel",
+      "glossZh": "反馈渠道",
+      "example": "Use the #launch-feedback channel for raw reports."
+    }
+  ],
+  "steps": [
+    {
+      "id": "post-launch-feedback-s01",
+      "titleZh": "上线完成，通知客服、运营留意反馈",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're live. Support and Ops — please monitor incoming feedback in #launch-feedback.",
+          "glossZh": "已经上线。客服、运营——请在 #launch-feedback 留意反馈。"
+        },
+        {
+          "speaker": "Support",
+          "text": "Watching the channel. We'll flag anything urgent.",
+          "glossZh": "盯着频道。紧急的会标出来。"
+        }
+      ]
+    },
+    {
+      "id": "post-launch-feedback-s02",
+      "titleZh": "收集用户报错、疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll collect user reports from the help desk — errors and questions.",
+          "glossZh": "我从客服台收集用户报错和疑问。"
+        },
+        {
+          "speaker": "Support",
+          "text": "Ticket volume spiked on password reset. Also confusion on the new checkout step.",
+          "glossZh": "密码重置工单量骤增。新结账步骤也有人困惑。"
+        }
+      ]
+    },
+    {
+      "id": "post-launch-feedback-s03",
+      "titleZh": "整理高频问题清单",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the high-frequency issues list from day one.",
+          "glossZh": "这是上线首日高频问题清单。"
+        },
+        {
+          "speaker": "You",
+          "text": "Top three: login loop, reset email delay, unclear checkout copy.",
+          "glossZh": "前三：登录死循环、重置邮件延迟、结账文案不清。"
+        }
+      ]
+    },
+    {
+      "id": "post-launch-feedback-s04",
+      "titleZh": "同步给产品和开发评估",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Syncing with Product and Eng for triage — fix now vs. explain only.",
+          "glossZh": "同步产品和开发做评估——立刻修还是先解释。"
+        },
+        {
+          "speaker": "Product",
+          "text": "Login loop is a known issue — Eng owns it. Copy we can explain.",
+          "glossZh": "登录死循环是已知问题——开发负责。文案可以先解释。"
+        },
+        {
+          "speaker": "Eng",
+          "text": "ETA for the fix is this evening.",
+          "glossZh": "修复预计今晚。"
+        }
+      ]
+    },
+    {
+      "id": "post-launch-feedback-s05",
+      "titleZh": "制定修复或者解释口径",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Plan: Eng hotfix for the login loop; response script for reset delay and checkout copy.",
+          "glossZh": "方案：开发热修登录死循环；重置延迟和结账文案用解释口径。"
+        },
+        {
+          "speaker": "You",
+          "text": "We need to align on messaging before Support replies at scale.",
+          "glossZh": "客服大规模回复前要统一口径。"
+        }
+      ]
+    },
+    {
+      "id": "post-launch-feedback-s06",
+      "titleZh": "对外同步给客服团队",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Sharing the script outward to the Support team now — known issues and ETAs included.",
+          "glossZh": "现在把口径同步给客服团队——含已知问题和预计修复时间。"
+        },
+        {
+          "speaker": "Support",
+          "text": "Received. We'll use this for all matching tickets.",
+          "glossZh": "收到。匹配工单都按这个回。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "post-launch-feedback-lc1",
+      "promptZh": "上线后先通知谁留意反馈？",
+      "options": ["客服和运营", "仅财务", "仅行政"],
+      "answerIndex": 0
+    },
+    {
+      "id": "post-launch-feedback-lc2",
+      "promptZh": "需要收集什么？",
+      "options": ["用户报错和疑问", "员工午餐偏好", "竞品股价"],
+      "answerIndex": 0
+    },
+    {
+      "id": "post-launch-feedback-lc3",
+      "promptZh": "整理成什么再同步？",
+      "options": ["高频问题清单", "随机截图一堆", "不做整理"],
+      "answerIndex": 0
+    },
+    {
+      "id": "post-launch-feedback-lc4",
+      "promptZh": "评估后登录死循环怎么处理？",
+      "options": ["忽略", "开发热修，预计今晚", "永久关闭登录"],
+      "answerIndex": 1
+    },
+    {
+      "id": "post-launch-feedback-lc5",
+      "promptZh": "口径最终同步给谁？",
+      "options": ["仅创始人私人邮箱", "客服团队", "全体用户群发广告"],
+      "answerIndex": 1
+    }
+  ]
+}

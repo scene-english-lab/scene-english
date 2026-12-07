@@ -1,0 +1,317 @@
+{
+  "id": "project-retro",
+  "titleZh": "项目结束，做项目复盘会",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "project-retro-assemble",
+      "phrase": "Let's gather the whole project team",
+      "glossZh": "召集全部项目成员",
+      "example": "Let's gather the whole project team for a retro."
+    },
+    {
+      "id": "project-retro-purpose",
+      "phrase": "The purpose of this retro is…",
+      "glossZh": "本次复盘目的是……",
+      "example": "The purpose of this retro is to learn, not to blame."
+    },
+    {
+      "id": "project-retro-goals",
+      "phrase": "Let's revisit the project goals",
+      "glossZh": "回顾项目目标",
+      "example": "Let's revisit the project goals and final results."
+    },
+    {
+      "id": "project-retro-outcome",
+      "phrase": "final results / outcome",
+      "glossZh": "最终结果",
+      "example": "The final outcome met the launch date."
+    },
+    {
+      "id": "project-retro-went-well",
+      "phrase": "What went well?",
+      "glossZh": "哪些做得好？",
+      "example": "What went well on this project?"
+    },
+    {
+      "id": "project-retro-win",
+      "phrase": "A clear win was…",
+      "glossZh": "一个明显亮点是……",
+      "example": "A clear win was the cross-team handoff."
+    },
+    {
+      "id": "project-retro-pitfalls",
+      "phrase": "What didn't go well?",
+      "glossZh": "哪些不顺利？",
+      "example": "What didn't go well that we should unpack?"
+    },
+    {
+      "id": "project-retro-root-cause",
+      "phrase": "root cause",
+      "glossZh": "失败 / 问题根因",
+      "example": "The root cause was unclear ownership."
+    },
+    {
+      "id": "project-retro-lesson",
+      "phrase": "lesson learned",
+      "glossZh": "经验教训",
+      "example": "One lesson learned is to lock scope earlier."
+    },
+    {
+      "id": "project-retro-improve",
+      "phrase": "improvement actions",
+      "glossZh": "改进措施",
+      "example": "Let's distill improvement actions for next time."
+    },
+    {
+      "id": "project-retro-action-plan",
+      "phrase": "action plan",
+      "glossZh": "行动计划",
+      "example": "We'll record the action plan with owners."
+    },
+    {
+      "id": "project-retro-owner",
+      "phrase": "Who owns this action?",
+      "glossZh": "这项行动谁负责？",
+      "example": "Who owns this action item?"
+    },
+    {
+      "id": "project-retro-due",
+      "phrase": "due by…",
+      "glossZh": "截止日期……",
+      "example": "This action is due by next Friday."
+    },
+    {
+      "id": "project-retro-capture",
+      "phrase": "Let's capture that in the notes",
+      "glossZh": "我们记到纪要里",
+      "example": "Let's capture that in the notes."
+    },
+    {
+      "id": "project-retro-wrap",
+      "phrase": "Let's wrap up",
+      "glossZh": "我们收尾吧",
+      "example": "Let's wrap up — thanks everyone."
+    },
+    {
+      "id": "project-retro-thanks",
+      "phrase": "Thanks for the candid feedback",
+      "glossZh": "感谢坦诚反馈",
+      "example": "Thanks for the candid feedback today."
+    },
+    {
+      "id": "project-retro-blameless",
+      "phrase": "blameless retro",
+      "glossZh": "无指责复盘",
+      "example": "This is a blameless retro — focus on systems."
+    },
+    {
+      "id": "project-retro-next-time",
+      "phrase": "Next time we should…",
+      "glossZh": "下次我们应该……",
+      "example": "Next time we should freeze scope one week earlier."
+    }
+  ],
+  "steps": [
+    {
+      "id": "project-retro-s01",
+      "titleZh": "召集全部项目成员开会",
+      "turns": [
+        {
+          "speaker": "Facilitator",
+          "text": "Let's gather the whole project team for a retro — everyone here?",
+          "glossZh": "召集全部项目成员做复盘——人都到了吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Design, eng, and ops are on the call. Ready when you are.",
+          "glossZh": "设计、研发和运营都在。可以开始。"
+        }
+      ]
+    },
+    {
+      "id": "project-retro-s02",
+      "titleZh": "主持人说明复盘目的",
+      "turns": [
+        {
+          "speaker": "Facilitator",
+          "text": "The purpose of this retro is to learn, not to blame — a blameless retro.",
+          "glossZh": "本次复盘目的是学习，不是指责——无指责复盘。"
+        },
+        {
+          "speaker": "Facilitator",
+          "text": "We'll cover wins, pitfalls, and concrete improvements.",
+          "glossZh": "我们会过亮点、坑点，以及具体改进。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. Focusing on systems, not people.",
+          "glossZh": "好。聚焦系统，不针对个人。"
+        }
+      ]
+    },
+    {
+      "id": "project-retro-s03",
+      "titleZh": "回顾项目目标、最终结果",
+      "turns": [
+        {
+          "speaker": "Facilitator",
+          "text": "Let's revisit the project goals and final results.",
+          "glossZh": "我们回顾项目目标和最终结果。"
+        },
+        {
+          "speaker": "You",
+          "text": "Goal was a May 1 launch with under 1% critical defects. We hit the date.",
+          "glossZh": "目标是 5 月 1 日上线且严重缺陷低于 1%。日期达成了。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "The final outcome met the launch date; defect rate landed at 0.6%.",
+          "glossZh": "最终结果赶上线；缺陷率 0.6%。"
+        }
+      ]
+    },
+    {
+      "id": "project-retro-s04",
+      "titleZh": "大家分享做得好的地方",
+      "turns": [
+        {
+          "speaker": "Facilitator",
+          "text": "What went well? Let's share wins.",
+          "glossZh": "哪些做得好？分享一下亮点。"
+        },
+        {
+          "speaker": "You",
+          "text": "A clear win was the cross-team handoff checklist — fewer dropped tasks.",
+          "glossZh": "一个明显亮点是跨团队交接清单——漏项少了。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Daily risk standups kept blockers visible early.",
+          "glossZh": "每日风险站会让阻塞早点被看到。"
+        }
+      ]
+    },
+    {
+      "id": "project-retro-s05",
+      "titleZh": "梳理踩过的坑、失败原因",
+      "turns": [
+        {
+          "speaker": "Facilitator",
+          "text": "What didn't go well that we should unpack?",
+          "glossZh": "哪些不顺利需要拆开看？"
+        },
+        {
+          "speaker": "You",
+          "text": "Late scope adds in week three hurt QA buffer.",
+          "glossZh": "第三周晚加范围挤掉了测试缓冲。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "The root cause was unclear ownership on change requests.",
+          "glossZh": "根因是变更请求归属不清。"
+        },
+        {
+          "speaker": "You",
+          "text": "One lesson learned is to lock scope earlier.",
+          "glossZh": "一条教训是更早锁定范围。"
+        }
+      ]
+    },
+    {
+      "id": "project-retro-s06",
+      "titleZh": "提炼后续改进措施",
+      "turns": [
+        {
+          "speaker": "Facilitator",
+          "text": "Let's distill improvement actions for next time.",
+          "glossZh": "我们提炼下次的改进措施。"
+        },
+        {
+          "speaker": "You",
+          "text": "Next time we should freeze scope one week earlier and require a change owner.",
+          "glossZh": "下次应提前一周冻结范围，并要求变更有负责人。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Also add a mid-project scope checkpoint with leadership.",
+          "glossZh": "再加一个与领导的中期范围检查点。"
+        }
+      ]
+    },
+    {
+      "id": "project-retro-s07",
+      "titleZh": "记录改进行动计划",
+      "turns": [
+        {
+          "speaker": "Facilitator",
+          "text": "We'll record the action plan with owners. Who owns the scope-freeze rule?",
+          "glossZh": "我们记录带负责人的行动计划。范围冻结规则谁负责？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll own documenting the freeze rule — due by next Friday.",
+          "glossZh": "我负责写冻结规则——下周五截止。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "I'll own the mid-project checkpoint template. Let's capture that in the notes.",
+          "glossZh": "我负责中期检查模板。记到纪要里。"
+        }
+      ]
+    },
+    {
+      "id": "project-retro-s08",
+      "titleZh": "会议收尾",
+      "turns": [
+        {
+          "speaker": "Facilitator",
+          "text": "Let's wrap up. Thanks for the candid feedback today.",
+          "glossZh": "我们收尾。感谢今天的坦诚反馈。"
+        },
+        {
+          "speaker": "You",
+          "text": "Notes will go out within an hour with the action plan.",
+          "glossZh": "一小时内发纪要，附行动计划。"
+        },
+        {
+          "speaker": "Facilitator",
+          "text": "Great work, everyone. Meeting closed.",
+          "glossZh": "大家辛苦了。会议结束。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pr-lc1",
+      "promptZh": "复盘目的是？",
+      "options": ["追究个人责任", "学习而非指责", "当场改 KPI"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pr-lc2",
+      "promptZh": "最终严重缺陷率是？",
+      "options": ["0.6%", "5%", "未达标"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pr-lc3",
+      "promptZh": "提到的一个亮点是？",
+      "options": ["取消所有会议", "跨团队交接清单", "无限加范围"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pr-lc4",
+      "promptZh": "晚加范围问题的根因是？",
+      "options": ["服务器宕机", "变更请求归属不清", "客户失联"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pr-lc5",
+      "promptZh": "范围冻结规则谁负责、何时截止？",
+      "options": ["你负责，下周五", "无人负责", "下季度再说"],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "buffet",
+  "titleZh": "自助餐厅就餐",
+  "wave": "A",
+  "vocab": [
+    { "id": "buffet-entrance", "phrase": "buffet entrance", "glossZh": "自助餐厅入口", "example": "Where is the buffet entrance?" },
+    { "id": "buffet-front-desk", "phrase": "front desk", "glossZh": "前台", "example": "Please pay at the front desk." },
+    { "id": "buffet-meal-fee", "phrase": "meal fee", "glossZh": "餐费", "example": "How much is the meal fee?" },
+    { "id": "buffet-tray", "phrase": "tray", "glossZh": "餐盘", "example": "Here's your tray." },
+    { "id": "buffet-utensils", "phrase": "utensils", "glossZh": "餐具", "example": "Grab utensils from the shelf." },
+    { "id": "buffet-line", "phrase": "food line", "glossZh": "取餐线 / 餐台", "example": "Follow the food line." },
+    { "id": "buffet-help-yourself", "phrase": "help yourself", "glossZh": "请自取", "example": "Help yourself to the hot dishes." },
+    { "id": "buffet-serving-spoon", "phrase": "serving spoon", "glossZh": "公用勺", "example": "Use a clean serving spoon." },
+    { "id": "buffet-queue", "phrase": "wait in line", "glossZh": "排队", "example": "Please wait in line." },
+    { "id": "buffet-take-turns", "phrase": "one at a time", "glossZh": "一次一位", "example": "One at a time at the soup station." },
+    { "id": "buffet-seat", "phrase": "empty seat", "glossZh": "空位", "example": "Is this seat taken?" },
+    { "id": "buffet-table", "phrase": "table for one", "glossZh": "单人桌", "example": "There's a table for one by the window." },
+    { "id": "buffet-enjoy", "phrase": "Enjoy your meal", "glossZh": "用餐愉快", "example": "Enjoy your meal." },
+    { "id": "buffet-finished", "phrase": "I'm finished", "glossZh": "我吃完了", "example": "I'm finished. Where do I put the tray?" },
+    { "id": "buffet-return", "phrase": "tray return", "glossZh": "餐盘回收处", "example": "Please put trays at the tray return." },
+    { "id": "buffet-recycling", "phrase": "recycling station", "glossZh": "回收台", "example": "The recycling station is near the exit." },
+    { "id": "buffet-exit", "phrase": "exit", "glossZh": "出口", "example": "The exit is straight ahead." },
+    { "id": "buffet-all-you-can-eat", "phrase": "all-you-can-eat", "glossZh": "自助不限量", "example": "This is an all-you-can-eat buffet." }
+  ],
+  "steps": [
+    {
+      "id": "buffet-s01",
+      "titleZh": "走到自助餐厅入口",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — where is the buffet entrance?", "glossZh": "打扰一下——自助餐厅入口在哪里？" },
+        { "speaker": "Passerby", "text": "Right ahead. Follow the “Buffet” sign.", "glossZh": "就在前面。跟着“Buffet”标识走。" },
+        { "speaker": "You", "text": "Thanks. I'll head that way.", "glossZh": "谢谢。我往那边走。" }
+      ]
+    },
+    {
+      "id": "buffet-s02",
+      "titleZh": "前台结算餐费，领取餐盘",
+      "turns": [
+        { "speaker": "Staff", "text": "Hi. One person? The meal fee is twenty dollars.", "glossZh": "你好。一位吗？餐费二十美元。" },
+        { "speaker": "You", "text": "Yes, one. I'll pay by card.", "glossZh": "是的，一位。我刷卡。" },
+        { "speaker": "Staff", "text": "Here's your tray. Help yourself inside.", "glossZh": "这是餐盘。进去请自取。" }
+      ]
+    },
+    {
+      "id": "buffet-s03",
+      "titleZh": "拿好餐盘、餐具",
+      "turns": [
+        { "speaker": "Sign", "text": "Trays and utensils here. Please take one set.", "glossZh": "餐盘和餐具在此。请取一套。" },
+        { "speaker": "You", "text": "Okay — tray, fork, knife, and spoon.", "glossZh": "好——餐盘、叉子、刀和勺子。" }
+      ]
+    },
+    {
+      "id": "buffet-s04",
+      "titleZh": "沿着餐台挑选食物",
+      "turns": [
+        { "speaker": "You", "text": "I'll follow the food line and pick a few dishes.", "glossZh": "我沿着餐台挑几样菜。" },
+        { "speaker": "Staff", "text": "Hot dishes first, then salad and dessert. Use clean serving spoons.", "glossZh": "先热菜，再沙拉和甜点。请用干净的公用勺。" }
+      ]
+    },
+    {
+      "id": "buffet-s05",
+      "titleZh": "取餐，注意排队",
+      "turns": [
+        { "speaker": "Staff", "text": "Please wait in line. One at a time at the soup station.", "glossZh": "请排队。汤台一次一位。" },
+        { "speaker": "You", "text": "Sorry — go ahead. I'll wait.", "glossZh": "抱歉——您先。我等一下。" },
+        { "speaker": "Guest", "text": "Thanks. There's more soup in the back pan.", "glossZh": "谢谢。后面锅里还有汤。" }
+      ]
+    },
+    {
+      "id": "buffet-s06",
+      "titleZh": "找到空位坐下用餐",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — is this seat taken?", "glossZh": "打扰一下——这个位子有人吗？" },
+        { "speaker": "Guest", "text": "No, it's free. There's also a table for one by the window.", "glossZh": "没有，空的。窗边还有一张单人桌。" },
+        { "speaker": "You", "text": "I'll take this one. Thanks.", "glossZh": "我就坐这里。谢谢。" },
+        { "speaker": "Staff", "text": "Enjoy your meal.", "glossZh": "用餐愉快。" }
+      ]
+    },
+    {
+      "id": "buffet-s07",
+      "titleZh": "吃完起身，把餐盘放到回收处",
+      "turns": [
+        { "speaker": "You", "text": "I'm finished. Where do I put the tray?", "glossZh": "我吃完了。餐盘放哪里？" },
+        { "speaker": "Staff", "text": "Please put trays at the tray return near the exit.", "glossZh": "请把餐盘放到出口附近的回收处。" },
+        { "speaker": "You", "text": "Got it. Tray return — thanks.", "glossZh": "明白了。回收处——谢谢。" }
+      ]
+    },
+    {
+      "id": "buffet-s08",
+      "titleZh": "离开餐厅",
+      "turns": [
+        { "speaker": "Sign", "text": "Exit · Thank you for dining with us", "glossZh": "出口 · 感谢光临" },
+        { "speaker": "You", "text": "All set. Time to leave.", "glossZh": "好了。该离开了。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "buf-lc1", "promptZh": "餐费多少钱？", "options": ["二十美元", "十美元", "三十美元"], "answerIndex": 0 },
+    { "id": "buf-lc2", "promptZh": "前台给你什么？", "options": ["菜单", "钥匙", "餐盘"], "answerIndex": 2 },
+    { "id": "buf-lc3", "promptZh": "取汤时应怎么做？", "options": ["插队取餐", "一次一位排队", "把公用勺拿走"], "answerIndex": 1 },
+    { "id": "buf-lc4", "promptZh": "吃完餐盘放哪里？", "options": ["出口附近回收处", "桌上", "厨房里"], "answerIndex": 0 },
+    { "id": "buf-lc5", "promptZh": "热菜和沙拉的顺序建议是？", "options": ["先甜点", "随便乱拿", "先热菜再沙拉甜点"], "answerIndex": 2 }
+  ]
+}

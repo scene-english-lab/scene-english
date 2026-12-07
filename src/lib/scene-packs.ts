@@ -1,0 +1,278 @@
+import airport from "@/content/scenes/airport.json";
+import subway from "@/content/scenes/subway.json";
+import hotel from "@/content/scenes/hotel.json";
+import businessMeal from "@/content/scenes/business-meal.json";
+import rideshare from "@/content/scenes/rideshare.json";
+import coffee from "@/content/scenes/coffee.json";
+import officeTour from "@/content/scenes/office-tour.json";
+import dinnerFarewell from "@/content/scenes/dinner-farewell.json";
+import buffet from "@/content/scenes/buffet.json";
+import cinema from "@/content/scenes/cinema.json";
+import swimming from "@/content/scenes/swimming.json";
+import parcelLogistics from "@/content/scenes/parcel-logistics.json";
+import dryClean from "@/content/scenes/dry-clean.json";
+import haircut from "@/content/scenes/haircut.json";
+import gym from "@/content/scenes/gym.json";
+import parkPhoto from "@/content/scenes/park-photo.json";
+import bus from "@/content/scenes/bus.json";
+import supermarket from "@/content/scenes/supermarket.json";
+import mallRestroom from "@/content/scenes/mall-restroom.json";
+import mallClerk from "@/content/scenes/mall-clerk.json";
+import coachBus from "@/content/scenes/coach-bus.json";
+import highSpeedRail from "@/content/scenes/high-speed-rail.json";
+import convenienceStore from "@/content/scenes/convenience-store.json";
+import buyUmbrella from "@/content/scenes/buy-umbrella.json";
+import petCare from "@/content/scenes/pet-care.json";
+import houseCleaning from "@/content/scenes/house-cleaning.json";
+import cakeShop from "@/content/scenes/cake-shop.json";
+import bar from "@/content/scenes/bar.json";
+import askRestroom from "@/content/scenes/ask-restroom.json";
+import lostAndFound from "@/content/scenes/lost-and-found.json";
+import ferry from "@/content/scenes/ferry.json";
+import glassesOrder from "@/content/scenes/glasses-order.json";
+import propertyDesk from "@/content/scenes/property-desk.json";
+import parking from "@/content/scenes/parking.json";
+import florist from "@/content/scenes/florist.json";
+import photoStudio from "@/content/scenes/photo-studio.json";
+import printShop from "@/content/scenes/print-shop.json";
+import clinicVisit from "@/content/scenes/clinic-visit.json";
+import visaCenter from "@/content/scenes/visa-center.json";
+import campingGear from "@/content/scenes/camping-gear.json";
+import bikeRepair from "@/content/scenes/bike-repair.json";
+import visitorCenter from "@/content/scenes/visitor-center.json";
+import crowdedElevator from "@/content/scenes/crowded-elevator.json";
+import phoneRepair from "@/content/scenes/phone-repair.json";
+import stationLostFound from "@/content/scenes/station-lost-found.json";
+import evCharging from "@/content/scenes/ev-charging.json";
+import birthdayParty from "@/content/scenes/birthday-party.json";
+import beach from "@/content/scenes/beach.json";
+import libraryBorrow from "@/content/scenes/library-borrow.json";
+import libraryReturn from "@/content/scenes/library-return.json";
+import rentalCar from "@/content/scenes/rental-car.json";
+import foodDelivery from "@/content/scenes/food-delivery.json";
+import sharedBike from "@/content/scenes/shared-bike.json";
+import restaurantReplace from "@/content/scenes/restaurant-replace.json";
+import amusementQueue from "@/content/scenes/amusement-queue.json";
+import luggageLocker from "@/content/scenes/luggage-locker.json";
+import museum from "@/content/scenes/museum.json";
+import apartmentViewing from "@/content/scenes/apartment-viewing.json";
+import applianceRepair from "@/content/scenes/appliance-repair.json";
+import bankBranch from "@/content/scenes/bank-branch.json";
+import insuranceConsult from "@/content/scenes/insurance-consult.json";
+import gasStation from "@/content/scenes/gas-station.json";
+import giftShop from "@/content/scenes/gift-shop.json";
+import weddingBanquet from "@/content/scenes/wedding-banquet.json";
+import skiResort from "@/content/scenes/ski-resort.json";
+import manager1on1 from "@/content/scenes/manager-1on1.json";
+import crossTeamAlignment from "@/content/scenes/cross-team-alignment.json";
+import weeklySync from "@/content/scenes/weekly-sync.json";
+import disagreeInMeeting from "@/content/scenes/disagree-in-meeting.json";
+import teamsInvite from "@/content/scenes/teams-invite.json";
+import clientDelay from "@/content/scenes/client-delay.json";
+import miniPresentation from "@/content/scenes/mini-presentation.json";
+import negativeFeedback from "@/content/scenes/negative-feedback.json";
+import askForSupport from "@/content/scenes/ask-for-support.json";
+import interview from "@/content/scenes/interview.json";
+import reportMistake from "@/content/scenes/report-mistake.json";
+import asyncTimezone from "@/content/scenes/async-timezone.json";
+import askToRepeat from "@/content/scenes/ask-to-repeat.json";
+import timeOffHandoff from "@/content/scenes/time-off-handoff.json";
+import tradeShow from "@/content/scenes/trade-show.json";
+import teamOnboarding from "@/content/scenes/team-onboarding.json";
+import contracts from "@/content/scenes/contracts.json";
+import chasePayment from "@/content/scenes/chase-payment.json";
+import supplierDealings from "@/content/scenes/supplier-dealings.json";
+import sendInvitation from "@/content/scenes/send-invitation.json";
+import eventCheckin from "@/content/scenes/event-checkin.json";
+import projectRetro from "@/content/scenes/project-retro.json";
+import timezoneStandup from "@/content/scenes/timezone-standup.json";
+import reportGoodNews from "@/content/scenes/report-good-news.json";
+import announcePolicy from "@/content/scenes/announce-policy.json";
+import partnerVisit from "@/content/scenes/partner-visit.json";
+import leaveMeetingEarly from "@/content/scenes/leave-meeting-early.json";
+import sendDeliverables from "@/content/scenes/send-deliverables.json";
+import performanceTalk from "@/content/scenes/performance-talk.json";
+import brainstorm from "@/content/scenes/brainstorm.json";
+import outsourceHandoff from "@/content/scenes/outsource-handoff.json";
+import farewellVisitor from "@/content/scenes/farewell-visitor.json";
+import chairProjectMeeting from "@/content/scenes/chair-project-meeting.json";
+import performanceAnnual from "@/content/scenes/performance-annual.json";
+import productDemo from "@/content/scenes/product-demo.json";
+import handleComplaint from "@/content/scenes/handle-complaint.json";
+import requestDelay from "@/content/scenes/request-delay.json";
+import busyHelpRequest from "@/content/scenes/busy-help-request.json";
+import businessPhone from "@/content/scenes/business-phone.json";
+import pantryChat from "@/content/scenes/pantry-chat.json";
+import tempLeaveMsg from "@/content/scenes/temp-leave-msg.json";
+import waitToSpeak from "@/content/scenes/wait-to-speak.json";
+import followUpQuote from "@/content/scenes/follow-up-quote.json";
+import requestResources from "@/content/scenes/request-resources.json";
+import clientLunch from "@/content/scenes/client-lunch.json";
+import replyEmail from "@/content/scenes/reply-email.json";
+import receiveVisitor from "@/content/scenes/receive-visitor.json";
+import meetingMinutes from "@/content/scenes/meeting-minutes.json";
+import declineExtraWork from "@/content/scenes/decline-extra-work.json";
+import timezoneSchedule from "@/content/scenes/timezone-schedule.json";
+import interviewQuestions from "@/content/scenes/interview-questions.json";
+import thankColleague from "@/content/scenes/thank-colleague.json";
+import elevatorBoss from "@/content/scenes/elevator-boss.json";
+import clientChangeReq from "@/content/scenes/client-change-req.json";
+import networkGlitch from "@/content/scenes/network-glitch.json";
+import resignationHandoff from "@/content/scenes/resignation-handoff.json";
+import aftercareCall from "@/content/scenes/aftercare-call.json";
+import escalateRisk from "@/content/scenes/escalate-risk.json";
+import eventSetup from "@/content/scenes/event-setup.json";
+import confirmVerbal from "@/content/scenes/confirm-verbal.json";
+import interviewAsInterviewer from "@/content/scenes/interview-as-interviewer.json";
+import weeklyReport from "@/content/scenes/weekly-report.json";
+import launchReview from "@/content/scenes/launch-review.json";
+import meetingRecord from "@/content/scenes/meeting-record.json";
+import refuseDiscount from "@/content/scenes/refuse-discount.json";
+import expenseClaim from "@/content/scenes/expense-claim.json";
+import holidayGreeting from "@/content/scenes/holiday-greeting.json";
+import bidSubmission from "@/content/scenes/bid-submission.json";
+import concessionNegotiation from "@/content/scenes/concession-negotiation.json";
+import productLaunch from "@/content/scenes/product-launch.json";
+import headhunterCall from "@/content/scenes/headhunter-call.json";
+import externalTraining from "@/content/scenes/external-training.json";
+import type { ScenePack } from "@/lib/types";
+
+export const SCENE_PACKS: Record<string, ScenePack> = {
+  "airport": airport as ScenePack,
+  "subway": subway as ScenePack,
+  "hotel": hotel as ScenePack,
+  "business-meal": businessMeal as ScenePack,
+  "rideshare": rideshare as ScenePack,
+  "coffee": coffee as ScenePack,
+  "office-tour": officeTour as ScenePack,
+  "dinner-farewell": dinnerFarewell as ScenePack,
+  "buffet": buffet as ScenePack,
+  "cinema": cinema as ScenePack,
+  "swimming": swimming as ScenePack,
+  "parcel-logistics": parcelLogistics as ScenePack,
+  "dry-clean": dryClean as ScenePack,
+  "haircut": haircut as ScenePack,
+  "gym": gym as ScenePack,
+  "park-photo": parkPhoto as ScenePack,
+  "bus": bus as ScenePack,
+  "supermarket": supermarket as ScenePack,
+  "mall-restroom": mallRestroom as ScenePack,
+  "mall-clerk": mallClerk as ScenePack,
+  "coach-bus": coachBus as ScenePack,
+  "high-speed-rail": highSpeedRail as ScenePack,
+  "convenience-store": convenienceStore as ScenePack,
+  "buy-umbrella": buyUmbrella as ScenePack,
+  "pet-care": petCare as ScenePack,
+  "house-cleaning": houseCleaning as ScenePack,
+  "cake-shop": cakeShop as ScenePack,
+  "bar": bar as ScenePack,
+  "ask-restroom": askRestroom as ScenePack,
+  "lost-and-found": lostAndFound as ScenePack,
+  "ferry": ferry as ScenePack,
+  "glasses-order": glassesOrder as ScenePack,
+  "property-desk": propertyDesk as ScenePack,
+  "parking": parking as ScenePack,
+  "florist": florist as ScenePack,
+  "photo-studio": photoStudio as ScenePack,
+  "print-shop": printShop as ScenePack,
+  "clinic-visit": clinicVisit as ScenePack,
+  "visa-center": visaCenter as ScenePack,
+  "camping-gear": campingGear as ScenePack,
+  "bike-repair": bikeRepair as ScenePack,
+  "visitor-center": visitorCenter as ScenePack,
+  "crowded-elevator": crowdedElevator as ScenePack,
+  "phone-repair": phoneRepair as ScenePack,
+  "station-lost-found": stationLostFound as ScenePack,
+  "ev-charging": evCharging as ScenePack,
+  "birthday-party": birthdayParty as ScenePack,
+  "beach": beach as ScenePack,
+  "library-borrow": libraryBorrow as ScenePack,
+  "library-return": libraryReturn as ScenePack,
+  "rental-car": rentalCar as ScenePack,
+  "food-delivery": foodDelivery as ScenePack,
+  "shared-bike": sharedBike as ScenePack,
+  "restaurant-replace": restaurantReplace as ScenePack,
+  "amusement-queue": amusementQueue as ScenePack,
+  "luggage-locker": luggageLocker as ScenePack,
+  "museum": museum as ScenePack,
+  "apartment-viewing": apartmentViewing as ScenePack,
+  "appliance-repair": applianceRepair as ScenePack,
+  "bank-branch": bankBranch as ScenePack,
+  "insurance-consult": insuranceConsult as ScenePack,
+  "gas-station": gasStation as ScenePack,
+  "gift-shop": giftShop as ScenePack,
+  "wedding-banquet": weddingBanquet as ScenePack,
+  "ski-resort": skiResort as ScenePack,
+  "manager-1on1": manager1on1 as ScenePack,
+  "cross-team-alignment": crossTeamAlignment as ScenePack,
+  "weekly-sync": weeklySync as ScenePack,
+  "disagree-in-meeting": disagreeInMeeting as ScenePack,
+  "teams-invite": teamsInvite as ScenePack,
+  "client-delay": clientDelay as ScenePack,
+  "mini-presentation": miniPresentation as ScenePack,
+  "negative-feedback": negativeFeedback as ScenePack,
+  "ask-for-support": askForSupport as ScenePack,
+  "interview": interview as ScenePack,
+  "report-mistake": reportMistake as ScenePack,
+  "async-timezone": asyncTimezone as ScenePack,
+  "ask-to-repeat": askToRepeat as ScenePack,
+  "time-off-handoff": timeOffHandoff as ScenePack,
+  "trade-show": tradeShow as ScenePack,
+  "team-onboarding": teamOnboarding as ScenePack,
+  "contracts": contracts as ScenePack,
+  "chase-payment": chasePayment as ScenePack,
+  "supplier-dealings": supplierDealings as ScenePack,
+  "send-invitation": sendInvitation as ScenePack,
+  "event-checkin": eventCheckin as ScenePack,
+  "project-retro": projectRetro as ScenePack,
+  "timezone-standup": timezoneStandup as ScenePack,
+  "report-good-news": reportGoodNews as ScenePack,
+  "announce-policy": announcePolicy as ScenePack,
+  "partner-visit": partnerVisit as ScenePack,
+  "leave-meeting-early": leaveMeetingEarly as ScenePack,
+  "send-deliverables": sendDeliverables as ScenePack,
+  "performance-talk": performanceTalk as ScenePack,
+  "brainstorm": brainstorm as ScenePack,
+  "outsource-handoff": outsourceHandoff as ScenePack,
+  "farewell-visitor": farewellVisitor as ScenePack,
+  "chair-project-meeting": chairProjectMeeting as ScenePack,
+  "performance-annual": performanceAnnual as ScenePack,
+  "product-demo": productDemo as ScenePack,
+  "handle-complaint": handleComplaint as ScenePack,
+  "request-delay": requestDelay as ScenePack,
+  "busy-help-request": busyHelpRequest as ScenePack,
+  "business-phone": businessPhone as ScenePack,
+  "pantry-chat": pantryChat as ScenePack,
+  "temp-leave-msg": tempLeaveMsg as ScenePack,
+  "wait-to-speak": waitToSpeak as ScenePack,
+  "follow-up-quote": followUpQuote as ScenePack,
+  "request-resources": requestResources as ScenePack,
+  "client-lunch": clientLunch as ScenePack,
+  "reply-email": replyEmail as ScenePack,
+  "receive-visitor": receiveVisitor as ScenePack,
+  "meeting-minutes": meetingMinutes as ScenePack,
+  "decline-extra-work": declineExtraWork as ScenePack,
+  "timezone-schedule": timezoneSchedule as ScenePack,
+  "interview-questions": interviewQuestions as ScenePack,
+  "thank-colleague": thankColleague as ScenePack,
+  "elevator-boss": elevatorBoss as ScenePack,
+  "client-change-req": clientChangeReq as ScenePack,
+  "network-glitch": networkGlitch as ScenePack,
+  "resignation-handoff": resignationHandoff as ScenePack,
+  "aftercare-call": aftercareCall as ScenePack,
+  "escalate-risk": escalateRisk as ScenePack,
+  "event-setup": eventSetup as ScenePack,
+  "confirm-verbal": confirmVerbal as ScenePack,
+  "interview-as-interviewer": interviewAsInterviewer as ScenePack,
+  "weekly-report": weeklyReport as ScenePack,
+  "launch-review": launchReview as ScenePack,
+  "meeting-record": meetingRecord as ScenePack,
+  "refuse-discount": refuseDiscount as ScenePack,
+  "expense-claim": expenseClaim as ScenePack,
+  "holiday-greeting": holidayGreeting as ScenePack,
+  "bid-submission": bidSubmission as ScenePack,
+  "concession-negotiation": concessionNegotiation as ScenePack,
+  "product-launch": productLaunch as ScenePack,
+  "headhunter-call": headhunterCall as ScenePack,
+  "external-training": externalTraining as ScenePack,
+};

@@ -1,0 +1,198 @@
+{
+  "id": "dinner-farewell",
+  "titleZh": "商务聚餐告别流程",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "dinner-farewell-over",
+      "phrase": "That was a great dinner",
+      "glossZh": "今晚饭很好",
+      "example": "That was a great dinner."
+    },
+    {
+      "id": "dinner-farewell-stand",
+      "phrase": "Shall we get going?",
+      "glossZh": "我们走吧？",
+      "example": "Shall we get going?"
+    },
+    {
+      "id": "dinner-farewell-thanks",
+      "phrase": "Thank you for dinner / tonight",
+      "glossZh": "谢谢今晚的饭 / 聚餐",
+      "example": "Thank you for dinner tonight."
+    },
+    {
+      "id": "dinner-farewell-pleasure",
+      "phrase": "It was my pleasure",
+      "glossZh": "我很乐意 / 不客气",
+      "example": "It was my pleasure."
+    },
+    {
+      "id": "dinner-farewell-enjoyed",
+      "phrase": "I really enjoyed tonight",
+      "glossZh": "今晚很开心",
+      "example": "I really enjoyed tonight."
+    },
+    {
+      "id": "dinner-farewell-goodbye",
+      "phrase": "Goodbye / Take care",
+      "glossZh": "再见 / 保重",
+      "example": "Goodbye. Take care!"
+    },
+    {
+      "id": "dinner-farewell-see-soon",
+      "phrase": "See you soon / See you next week",
+      "glossZh": "回头见 / 下周见",
+      "example": "See you next week."
+    },
+    {
+      "id": "dinner-farewell-stay-touch",
+      "phrase": "Let's stay in touch",
+      "glossZh": "保持联系",
+      "example": "Let's stay in touch."
+    },
+    {
+      "id": "dinner-farewell-email",
+      "phrase": "I'll email you",
+      "glossZh": "我会给你发邮件",
+      "example": "I'll email you tomorrow."
+    },
+    {
+      "id": "dinner-farewell-call",
+      "phrase": "I'll give you a call",
+      "glossZh": "我会给你打电话",
+      "example": "I'll give you a call next week."
+    },
+    {
+      "id": "dinner-farewell-safe",
+      "phrase": "Have a safe trip home",
+      "glossZh": "一路平安 / 回家注意安全",
+      "example": "Have a safe trip home."
+    },
+    {
+      "id": "dinner-farewell-wave",
+      "phrase": "wave goodbye",
+      "glossZh": "挥手道别",
+      "example": "I'll wave goodbye from here."
+    },
+    {
+      "id": "dinner-farewell-cab",
+      "phrase": "I'm taking a cab / rideshare",
+      "glossZh": "我打车走",
+      "example": "I'm taking a rideshare home."
+    },
+    {
+      "id": "dinner-farewell-host",
+      "phrase": "Thanks for hosting",
+      "glossZh": "谢谢招待",
+      "example": "Thanks for hosting tonight."
+    }
+  ],
+  "steps": [
+    {
+      "id": "dinner-farewell-s01",
+      "titleZh": "饭局结束，大家起身",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That was a great dinner. Shall we get going?",
+          "glossZh": "今晚饭很好。我们走吧？"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Yes. Let's head out.",
+          "glossZh": "好。我们出去吧。"
+        }
+      ]
+    },
+    {
+      "id": "dinner-farewell-s02",
+      "titleZh": "互相表达感谢今天的聚餐",
+      "turns": [
+        {
+          "speaker": "Guest",
+          "text": "Thank you for dinner tonight. I really enjoyed it.",
+          "glossZh": "谢谢今晚的饭。我很开心。"
+        },
+        {
+          "speaker": "You",
+          "text": "It was my pleasure. Thanks for joining us.",
+          "glossZh": "我很乐意。谢谢你能来。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Thanks for hosting. The food was wonderful.",
+          "glossZh": "谢谢招待。菜很好吃。"
+        }
+      ]
+    },
+    {
+      "id": "dinner-farewell-s03",
+      "titleZh": "互相道别，约定后续联系",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's stay in touch. I'll email you tomorrow about next steps.",
+          "glossZh": "保持联系。明天我发邮件说后续安排。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Perfect. See you next week — or I'll give you a call.",
+          "glossZh": "很好。下周见——或者我打电话给你。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. Take care!",
+          "glossZh": "好。保重！"
+        }
+      ]
+    },
+    {
+      "id": "dinner-farewell-s04",
+      "titleZh": "目送对方离开，各自返程",
+      "turns": [
+        {
+          "speaker": "Guest",
+          "text": "I'm taking a rideshare. Have a safe trip home!",
+          "glossZh": "我打车走。你回家注意安全！"
+        },
+        {
+          "speaker": "You",
+          "text": "You too. Goodbye — I'll wave from here.",
+          "glossZh": "你也是。再见——我在这边挥手。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Bye! See you soon.",
+          "glossZh": "再见！回头见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "df-lc1",
+      "promptZh": "对方感谢的是什么？",
+      "options": ["今早的会议", "今晚的聚餐", "上周的邮件"],
+      "answerIndex": 1
+    },
+    {
+      "id": "df-lc2",
+      "promptZh": "你说明天会做什么？",
+      "options": ["发邮件谈后续", "再订一桌饭", "去机场接人"],
+      "answerIndex": 0
+    },
+    {
+      "id": "df-lc3",
+      "promptZh": "对方打算怎么回去？",
+      "options": ["走路", "坐地铁", "打网约车"],
+      "answerIndex": 2
+    },
+    {
+      "id": "df-lc4",
+      "promptZh": "双方约定怎么保持联系？",
+      "options": ["不再联系", "邮件或电话、下周见", "只发短信"],
+      "answerIndex": 1
+    }
+  ]
+}

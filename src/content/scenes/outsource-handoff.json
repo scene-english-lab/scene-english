@@ -1,0 +1,286 @@
+{
+  "id": "outsource-handoff",
+  "titleZh": "对接第三方外包团队",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "oh-kickoff",
+      "phrase": "Let's kick off the handoff",
+      "glossZh": "我们开始对接开场",
+      "example": "Let's kick off the handoff and align on expectations."
+    },
+    {
+      "id": "oh-align",
+      "phrase": "align on roles",
+      "glossZh": "对齐角色分工",
+      "example": "First, let's align on roles and owners."
+    },
+    {
+      "id": "oh-requirements",
+      "phrase": "requirements document",
+      "glossZh": "需求文档",
+      "example": "I'm sharing the requirements document now."
+    },
+    {
+      "id": "oh-acceptance",
+      "phrase": "acceptance criteria",
+      "glossZh": "验收标准",
+      "example": "Please review the acceptance criteria carefully."
+    },
+    {
+      "id": "oh-deliverable",
+      "phrase": "expected deliverables",
+      "glossZh": "预期交付物",
+      "example": "Expected deliverables are listed in section three."
+    },
+    {
+      "id": "oh-milestone",
+      "phrase": "delivery milestones",
+      "glossZh": "交付时间节点",
+      "example": "Here are the delivery milestones through May."
+    },
+    {
+      "id": "oh-deadline",
+      "phrase": "hard deadline",
+      "glossZh": "硬性截止日期",
+      "example": "May 20 is a hard deadline for UAT."
+    },
+    {
+      "id": "oh-comms",
+      "phrase": "day-to-day communication",
+      "glossZh": "日常沟通方式",
+      "example": "For day-to-day communication, we'll use Teams."
+    },
+    {
+      "id": "oh-cadence",
+      "phrase": "weekly sync cadence",
+      "glossZh": "周会节奏",
+      "example": "We'll keep a weekly sync cadence on Tuesdays."
+    },
+    {
+      "id": "oh-escalation",
+      "phrase": "escalation path",
+      "glossZh": "升级路径",
+      "example": "Here's the escalation path if blockers appear."
+    },
+    {
+      "id": "oh-emergency",
+      "phrase": "emergency contact",
+      "glossZh": "紧急联系人",
+      "example": "Priya is the emergency contact on our side."
+    },
+    {
+      "id": "oh-on-call",
+      "phrase": "on-call owner",
+      "glossZh": "值班对接人",
+      "example": "I'm the weekday on-call owner for questions."
+    },
+    {
+      "id": "oh-clear",
+      "phrase": "Are the requirements clear?",
+      "glossZh": "需求都清楚了吗？",
+      "example": "Are the requirements clear on your side?"
+    },
+    {
+      "id": "oh-confirm",
+      "phrase": "Please confirm you understand...",
+      "glossZh": "请确认你已理解……",
+      "example": "Please confirm you understand all acceptance criteria."
+    },
+    {
+      "id": "oh-start",
+      "phrase": "We're good to start",
+      "glossZh": "可以正式开工了",
+      "example": "We're good to start the project today."
+    },
+    {
+      "id": "oh-access",
+      "phrase": "repo and tool access",
+      "glossZh": "仓库与工具权限",
+      "example": "You'll get repo and tool access this afternoon."
+    },
+    {
+      "id": "oh-sla",
+      "phrase": "response-time expectations",
+      "glossZh": "响应时效预期",
+      "example": "Response-time expectations: within four business hours."
+    },
+    {
+      "id": "oh-handoff-pack",
+      "phrase": "handoff pack",
+      "glossZh": "交接材料包",
+      "example": "The handoff pack includes specs, mockups, and criteria."
+    }
+  ],
+  "steps": [
+    {
+      "id": "oh-s01",
+      "titleZh": "和外包负责人开场对齐",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Ravi — let's kick off the handoff and align on roles and owners.",
+          "glossZh": "你好 Ravi——我们开始对接，先对齐角色和负责人。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Sounds good. I'm the delivery lead on our side.",
+          "glossZh": "好。我是我方交付负责人。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I'll be your main counterpart for scope questions.",
+          "glossZh": "好。范围问题我这边主对接。"
+        }
+      ]
+    },
+    {
+      "id": "oh-s02",
+      "titleZh": "交付需求文档、验收标准",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm sharing the requirements document now. The handoff pack includes specs, mockups, and criteria.",
+          "glossZh": "我现在发需求文档。交接材料包含规格、原型和标准。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please review the acceptance criteria carefully. Expected deliverables are listed in section three.",
+          "glossZh": "请仔细看验收标准。预期交付物在第三节。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Received. We'll read through today.",
+          "glossZh": "收到。我们今天看完。"
+        }
+      ]
+    },
+    {
+      "id": "oh-s03",
+      "titleZh": "明确交付时间节点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here are the delivery milestones through May. May 20 is a hard deadline for UAT.",
+          "glossZh": "这是到五月的交付节点。5 月 20 日是用户验收的硬性截止日期。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Understood. We'll reverse-plan from May 20.",
+          "glossZh": "明白。我们从 5 月 20 日倒排。"
+        }
+      ]
+    },
+    {
+      "id": "oh-s04",
+      "titleZh": "约定日常沟通方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "For day-to-day communication, we'll use Teams. We'll keep a weekly sync cadence on Tuesdays.",
+          "glossZh": "日常沟通用 Teams。周会定在每周二。"
+        },
+        {
+          "speaker": "You",
+          "text": "Response-time expectations: within four business hours on open questions.",
+          "glossZh": "响应时效：未决问题四个工作小时内回复。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Works for us. We'll mirror that SLA.",
+          "glossZh": "可以。我们按同样时效执行。"
+        }
+      ]
+    },
+    {
+      "id": "oh-s05",
+      "titleZh": "说明对接的紧急联系人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the escalation path if blockers appear. Priya is the emergency contact on our side.",
+          "glossZh": "出现阻塞时按这个升级路径。我方紧急联系人是 Priya。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm the weekday on-call owner for questions; after hours, ping Priya.",
+          "glossZh": "工作日问题找我值班对接；非工作时间联系 Priya。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Noted — Priya for emergencies, you for weekday questions.",
+          "glossZh": "记下了——紧急找 Priya，工作日问题找你。"
+        }
+      ]
+    },
+    {
+      "id": "oh-s06",
+      "titleZh": "确认对方清楚全部要求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Are the requirements clear on your side? Please confirm you understand all acceptance criteria.",
+          "glossZh": "需求你们都清楚了吗？请确认已理解全部验收标准。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Yes — criteria, milestones, and contacts are clear. No open questions.",
+          "glossZh": "是——标准、节点和联系人都清楚。没有未决问题。"
+        }
+      ]
+    },
+    {
+      "id": "oh-s07",
+      "titleZh": "开启项目",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're good to start the project today. You'll get repo and tool access this afternoon.",
+          "glossZh": "今天可以正式开工。仓库与工具权限下午会开通。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Perfect. We'll begin setup as soon as access lands.",
+          "glossZh": "很好。权限一到我们就开始环境搭建。"
+        },
+        {
+          "speaker": "You",
+          "text": "Welcome aboard — talk Tuesday.",
+          "glossZh": "欢迎加入——周二见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "oh-lc1",
+      "promptZh": "验收相关材料在交接包的哪里？",
+      "options": ["没有文档", "第三节列了交付物与标准", "只口头说说"],
+      "answerIndex": 1
+    },
+    {
+      "id": "oh-lc2",
+      "promptZh": "UAT 的硬性截止日期是？",
+      "options": ["明年春天", "没有截止日期", "5 月 20 日"],
+      "answerIndex": 2
+    },
+    {
+      "id": "oh-lc3",
+      "promptZh": "日常沟通用什么工具？",
+      "options": ["Teams", "传真", "只靠短信"],
+      "answerIndex": 0
+    },
+    {
+      "id": "oh-lc4",
+      "promptZh": "紧急联系人是谁？",
+      "options": ["随机路人", "Priya", "不设联系人"],
+      "answerIndex": 1
+    },
+    {
+      "id": "oh-lc5",
+      "promptZh": "权限何时开通？",
+      "options": ["三年后", "今天下午", "永不开放"],
+      "answerIndex": 1
+    }
+  ]
+}

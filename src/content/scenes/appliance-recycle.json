@@ -1,0 +1,238 @@
+{
+  "id": "appliance-recycle",
+  "titleZh": "旧家电回收，上门回收",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "arc-recycle",
+      "phrase": "recycle / trade in",
+      "glossZh": "回收",
+      "example": "I want to recycle my old refrigerator."
+    },
+    {
+      "id": "arc-pickup",
+      "phrase": "door-to-door pickup",
+      "glossZh": "上门回收",
+      "example": "Do you offer door-to-door pickup?"
+    },
+    {
+      "id": "arc-type",
+      "phrase": "what kind of appliance",
+      "glossZh": "什么类型的家电",
+      "example": "What kind of appliance is it?"
+    },
+    {
+      "id": "arc-condition",
+      "phrase": "condition",
+      "glossZh": "成色",
+      "example": "The condition is fair."
+    },
+    {
+      "id": "arc-working",
+      "phrase": "It still works",
+      "glossZh": "还能用",
+      "example": "It still works, but it's old."
+    },
+    {
+      "id": "arc-price",
+      "phrase": "What's your best price?",
+      "glossZh": "你最高能给多少？",
+      "example": "What's your best price for it?"
+    },
+    {
+      "id": "arc-deal",
+      "phrase": "That works for me",
+      "glossZh": "我可以接受",
+      "example": "Eighty yuan? That works for me."
+    },
+    {
+      "id": "arc-move",
+      "phrase": "move it out",
+      "glossZh": "搬走",
+      "example": "They will move it out this afternoon."
+    },
+    {
+      "id": "arc-stairs",
+      "phrase": "no elevator",
+      "glossZh": "没有电梯",
+      "example": "There's no elevator in the building."
+    },
+    {
+      "id": "arc-payment",
+      "phrase": "cash or mobile payment",
+      "glossZh": "现金或手机支付",
+      "example": "Do you pay cash or by mobile?"
+    },
+    {
+      "id": "arc-done",
+      "phrase": "Deal done",
+      "glossZh": "交易完成",
+      "example": "Deal done. Thank you."
+    }
+  ],
+  "steps": [
+    {
+      "id": "arc-s01",
+      "titleZh": "线上联系回收商家，说明家电品类",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi, do you recycle old appliances? I have a refrigerator and a washing machine.",
+          "glossZh": "你好，你们回收旧家电吗？我有一台冰箱和一台洗衣机。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, we do door-to-door pickup. How old are they?",
+          "glossZh": "收的，可以上门。用了多久了？"
+        },
+        {
+          "speaker": "You",
+          "text": "About eight years. The fridge still works.",
+          "glossZh": "大概八年。冰箱还能用。"
+        }
+      ]
+    },
+    {
+      "id": "arc-s02",
+      "titleZh": "约定上门时间",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "We can come tomorrow between ten and twelve.",
+          "glossZh": "我们明天十点到十二点可以上门。"
+        },
+        {
+          "speaker": "You",
+          "text": "That works. I'm on the fifth floor, and there's no elevator.",
+          "glossZh": "可以。我住五楼，没有电梯。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Got it. Please send me the address.",
+          "glossZh": "明白，请把地址发我。"
+        }
+      ]
+    },
+    {
+      "id": "arc-s03",
+      "titleZh": "回收人员上门，查看家电成色",
+      "turns": [
+        {
+          "speaker": "Worker",
+          "text": "We're here for the pickup. Is this the fridge?",
+          "glossZh": "我们来回收，这是冰箱吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, and the washing machine is in the bathroom.",
+          "glossZh": "对，洗衣机在卫生间。"
+        },
+        {
+          "speaker": "Worker",
+          "text": "Let me take a look at the condition and check if it works.",
+          "glossZh": "我看看成色，再试试能不能用。"
+        }
+      ]
+    },
+    {
+      "id": "arc-s04",
+      "titleZh": "双方确认回收价格",
+      "turns": [
+        {
+          "speaker": "Worker",
+          "text": "The fridge is in fair condition. We can offer eighty for both.",
+          "glossZh": "冰箱成色一般。两台一共给八十。"
+        },
+        {
+          "speaker": "You",
+          "text": "Eighty for both? The washing machine still works. How about one hundred?",
+          "glossZh": "两台八十？洗衣机还能用。一百可以吗？"
+        },
+        {
+          "speaker": "Worker",
+          "text": "Ninety is our best price, including carrying them downstairs.",
+          "glossZh": "九十是最高价，包含搬下楼。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay, ninety works for me.",
+          "glossZh": "好，九十可以。"
+        }
+      ]
+    },
+    {
+      "id": "arc-s05",
+      "titleZh": "工人搬运家电",
+      "turns": [
+        {
+          "speaker": "Worker",
+          "text": "We'll take the fridge first. Please clear the hallway.",
+          "glossZh": "我们先搬冰箱。请把走廊清一下。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. Do you need me to unplug anything?",
+          "glossZh": "好的。需要我拔掉电源吗？"
+        },
+        {
+          "speaker": "Worker",
+          "text": "We've unplugged both. We'll be careful on the stairs.",
+          "glossZh": "两台都拔了。楼梯上我们会小心。"
+        }
+      ]
+    },
+    {
+      "id": "arc-s06",
+      "titleZh": "收款，确认交易完成",
+      "turns": [
+        {
+          "speaker": "Worker",
+          "text": "All done. Do you want cash or mobile payment?",
+          "glossZh": "都搬完了。现金还是手机支付？"
+        },
+        {
+          "speaker": "You",
+          "text": "Mobile is fine. Let me confirm the amount — ninety, right?",
+          "glossZh": "手机支付吧。我确认下金额——九十，对吧？"
+        },
+        {
+          "speaker": "Worker",
+          "text": "Yes, ninety. Payment sent. Thanks for the business.",
+          "glossZh": "对，九十。转好了。谢谢成交。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "arc-lc1",
+      "promptZh": "要回收哪两件家电？",
+      "options": ["冰箱和洗衣机", "电视和空调", "微波炉和烤箱"],
+      "answerIndex": 0
+    },
+    {
+      "id": "arc-lc2",
+      "promptZh": "上门回收有什么额外情况？",
+      "options": ["住五楼且无电梯", "需要拆门", "只有早上在家"],
+      "answerIndex": 0
+    },
+    {
+      "id": "arc-lc3",
+      "promptZh": "双方最终成交价是多少？",
+      "options": ["80", "90", "100"],
+      "answerIndex": 1
+    },
+    {
+      "id": "arc-lc4",
+      "promptZh": "报价是否包含搬下楼？",
+      "options": ["包含", "不包含", "需另加 50"],
+      "answerIndex": 0
+    },
+    {
+      "id": "arc-lc5",
+      "promptZh": "如何收款？",
+      "options": ["现金", "手机支付", "银行卡转账"],
+      "answerIndex": 1
+    }
+  ]
+}

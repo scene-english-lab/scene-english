@@ -1,0 +1,214 @@
+{
+  "id": "roadside-parking",
+  "titleZh": "路边停车，扫码缴费",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "rp-pull-in",
+      "phrase": "pull into a spot",
+      "glossZh": "驶入车位",
+      "example": "Pull into the spot and turn off the engine."
+    },
+    {
+      "id": "rp-roadside",
+      "phrase": "roadside parking",
+      "glossZh": "路边停车",
+      "example": "Roadside parking is paid from 8 a.m. to 8 p.m."
+    },
+    {
+      "id": "rp-scan",
+      "phrase": "scan the QR code",
+      "glossZh": "扫二维码",
+      "example": "Scan the QR code on the sign."
+    },
+    {
+      "id": "rp-plate",
+      "phrase": "license plate",
+      "glossZh": "车牌",
+      "example": "Confirm your license plate number."
+    },
+    {
+      "id": "rp-start-time",
+      "phrase": "parking start time",
+      "glossZh": "停放开始时间",
+      "example": "Check the parking start time."
+    },
+    {
+      "id": "rp-duration",
+      "phrase": "parking duration",
+      "glossZh": "停车时长",
+      "example": "Choose a parking duration."
+    },
+    {
+      "id": "rp-auto-pay",
+      "phrase": "auto-charge on exit",
+      "glossZh": "离场自动扣费",
+      "example": "You can choose auto-charge on exit."
+    },
+    {
+      "id": "rp-order",
+      "phrase": "confirm the order",
+      "glossZh": "确认订单",
+      "example": "Confirm the order in the app."
+    },
+    {
+      "id": "rp-active",
+      "phrase": "parking session is active",
+      "glossZh": "停车订单已开始",
+      "example": "Your parking session is active."
+    },
+    {
+      "id": "rp-extend",
+      "phrase": "extend the time",
+      "glossZh": "延长时间",
+      "example": "You can extend the time in the app."
+    },
+    {
+      "id": "rp-charge",
+      "phrase": "payment completed",
+      "glossZh": "扣费完成",
+      "example": "Payment completed when you leave."
+    },
+    {
+      "id": "rp-fine",
+      "phrase": "parking fine",
+      "glossZh": "违停罚单",
+      "example": "Don't park here, or you'll get a fine."
+    }
+  ],
+  "steps": [
+    {
+      "id": "rp-s01",
+      "titleZh": "开车驶入路边车位，停好车辆",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's a spot on the right. I'll pull in and park.",
+          "glossZh": "右边有个车位。我开进去停好。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Paid parking · 8 a.m. to 8 p.m. · Scan to pay",
+          "glossZh": "收费停车 · 早 8 点到晚 8 点 · 扫码缴费"
+        }
+      ]
+    },
+    {
+      "id": "rp-s02",
+      "titleZh": "扫码车位上的二维码",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll scan the QR code on the parking sign.",
+          "glossZh": "我扫停车牌上的二维码。"
+        },
+        {
+          "speaker": "App",
+          "text": "Welcome. Your current location is spot 218.",
+          "glossZh": "欢迎。您当前的位置是 218 号车位。"
+        }
+      ]
+    },
+    {
+      "id": "rp-s03",
+      "titleZh": "确认车牌、停放开始时间",
+      "turns": [
+        {
+          "speaker": "App",
+          "text": "Please confirm your license plate and start time.",
+          "glossZh": "请确认车牌和开始时间。"
+        },
+        {
+          "speaker": "You",
+          "text": "The plate is A12345, and the start time is 2:10 p.m. That's right.",
+          "glossZh": "车牌 A12345，开始时间下午 2:10。没错。"
+        }
+      ]
+    },
+    {
+      "id": "rp-s04",
+      "titleZh": "选择停车时长或者离场自动扣费",
+      "turns": [
+        {
+          "speaker": "App",
+          "text": "Choose a duration, or select auto-charge on exit.",
+          "glossZh": "选择停车时长，或选择离场自动扣费。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm not sure how long I'll be. I'll use auto-charge on exit.",
+          "glossZh": "不确定停多久。我用离场自动扣费。"
+        }
+      ]
+    },
+    {
+      "id": "rp-s05",
+      "titleZh": "确认订单",
+      "turns": [
+        {
+          "speaker": "App",
+          "text": "Rate: five yuan per hour. Confirm the order?",
+          "glossZh": "费率每小时五元。确认订单？"
+        },
+        {
+          "speaker": "You",
+          "text": "Confirmed. The parking session is active.",
+          "glossZh": "确认。停车订单已开始。"
+        }
+      ]
+    },
+    {
+      "id": "rp-s06",
+      "titleZh": "离开时确认扣费完成",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm leaving now. I paid for two hours and ten minutes.",
+          "glossZh": "我要走了。停了两小时十分钟。"
+        },
+        {
+          "speaker": "App",
+          "text": "Payment completed — 15 yuan. Your session is closed.",
+          "glossZh": "扣费完成——15 元。订单已结束。"
+        },
+        {
+          "speaker": "You",
+          "text": "Payment confirmed. I'll drive off.",
+          "glossZh": "扣费确认。我开走了。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rp-lc1",
+      "promptZh": "路边停车收费时段是什么？",
+      "options": ["全天", "早 8 点到晚 8 点", "只在工作日"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rp-lc2",
+      "promptZh": "客户停的是几号车位？",
+      "options": ["208", "218", "281"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rp-lc3",
+      "promptZh": "客户选择哪种计费方式？",
+      "options": ["买固定时长", "离场自动扣费", "包月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rp-lc4",
+      "promptZh": "停车费率是多少？",
+      "options": ["每小时 5 元", "每小时 10 元", "每次 15 元"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rp-lc5",
+      "promptZh": "最后扣了多少钱？",
+      "options": ["10 元", "15 元", "20 元"],
+      "answerIndex": 1
+    }
+  ]
+}

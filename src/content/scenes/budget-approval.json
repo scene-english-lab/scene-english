@@ -1,0 +1,263 @@
+{
+  "id": "budget-approval",
+  "titleZh": "跨部门申请预算",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "bd-budget",
+      "phrase": "budget",
+      "glossZh": "预算",
+      "example": "I'm requesting a budget of 200,000."
+    },
+    {
+      "id": "bd-request",
+      "phrase": "budget request",
+      "glossZh": "预算申请",
+      "example": "Here's the budget request for Q3."
+    },
+    {
+      "id": "bd-purpose",
+      "phrase": "what it's for",
+      "glossZh": "用途",
+      "example": "Let me explain what it's for."
+    },
+    {
+      "id": "bd-breakdown",
+      "phrase": "cost breakdown",
+      "glossZh": "预算明细",
+      "example": "This is the cost breakdown by item."
+    },
+    {
+      "id": "bd-return",
+      "phrase": "return on investment",
+      "glossZh": "投入回报",
+      "example": "The expected return on investment is high."
+    },
+    {
+      "id": "bd-value",
+      "phrase": "business value",
+      "glossZh": "商业价值",
+      "example": "The business value is faster delivery."
+    },
+    {
+      "id": "bd-savings",
+      "phrase": "cost savings",
+      "glossZh": "成本节省",
+      "example": "It will generate cost savings next year."
+    },
+    {
+      "id": "bd-review",
+      "phrase": "review meeting",
+      "glossZh": "评审会",
+      "example": "The budget review meeting is on Monday."
+    },
+    {
+      "id": "bd-finance",
+      "phrase": "finance team",
+      "glossZh": "财务团队",
+      "example": "Finance will review the numbers."
+    },
+    {
+      "id": "bd-justify",
+      "phrase": "justify the cost",
+      "glossZh": "说明成本合理性",
+      "example": "Can you justify the cost per unit?"
+    },
+    {
+      "id": "bd-question",
+      "phrase": "good question",
+      "glossZh": "好问题",
+      "example": "That's a good question — let me explain."
+    },
+    {
+      "id": "bd-adjust",
+      "phrase": "adjust the budget",
+      "glossZh": "调整预算",
+      "example": "We can adjust the budget for phase one."
+    },
+    {
+      "id": "bd-approval",
+      "phrase": "approval",
+      "glossZh": "审批",
+      "example": "We're waiting for approval."
+    },
+    {
+      "id": "bd-decision",
+      "phrase": "decision",
+      "glossZh": "决定",
+      "example": "When can we expect a decision?"
+    },
+    {
+      "id": "bd-next-step",
+      "phrase": "next step",
+      "glossZh": "下一步",
+      "example": "The next step is the finance review."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bd-s01",
+      "titleZh": "整理预算申请方案，写明用途、收益",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll put together the budget request with the purpose, cost breakdown, and expected benefits.",
+          "glossZh": "我来整理预算申请，写明用途、明细和预期收益。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Don't forget the cost savings from automating the warehouse check.",
+          "glossZh": "别忘了仓库盘点自动化带来的成本节省。"
+        }
+      ]
+    },
+    {
+      "id": "bd-s02",
+      "titleZh": "预约财务和部门负责人评审时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could we book a review meeting with finance and the department head on Monday?",
+          "glossZh": "我们周一能和财务及部门负责人开评审会吗？"
+        },
+        {
+          "speaker": "Finance",
+          "text": "Monday at ten works. Please send the budget file in advance.",
+          "glossZh": "周一十点可以。请提前发预算文件。"
+        }
+      ]
+    },
+    {
+      "id": "bd-s03",
+      "titleZh": "介绍项目计划、预算明细",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The project is a warehouse automation pilot. The total budget is 200,000.",
+          "glossZh": "项目是仓库自动化试点。总预算二十万。"
+        },
+        {
+          "speaker": "You",
+          "text": "That covers equipment, software licenses, and three months of support.",
+          "glossZh": "包括设备、软件许可和三个月支持。"
+        }
+      ]
+    },
+    {
+      "id": "bd-s04",
+      "titleZh": "说明投入之后可以带来的价值",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We expect a 30 percent reduction in stock-check time and about 80,000 in annual savings.",
+          "glossZh": "预计盘点时间减少 30%，每年节省约八万。"
+        },
+        {
+          "speaker": "Department Head",
+          "text": "So the payback is under three years?",
+          "glossZh": "所以三年内能回本？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, about two and a half years, and it reduces manual errors.",
+          "glossZh": "对，大约两年半，还能减少人工错误。"
+        }
+      ]
+    },
+    {
+      "id": "bd-s05",
+      "titleZh": "回答评审提出的疑问",
+      "turns": [
+        {
+          "speaker": "Finance",
+          "text": "Can you justify the cost per unit? It seems high.",
+          "glossZh": "能说明单件成本吗？看起来偏高。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's a good question. The price includes installation and training, not just hardware.",
+          "glossZh": "好问题。价格包含安装和培训，不只是硬件。"
+        },
+        {
+          "speaker": "Finance",
+          "text": "Could we start with one warehouse instead of two?",
+          "glossZh": "能不能先做一个仓库，而不是两个？"
+        }
+      ]
+    },
+    {
+      "id": "bd-s06",
+      "titleZh": "根据反馈调整预算方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We can adjust the budget to phase one and start with one warehouse.",
+          "glossZh": "我们可以调整为第一期，先做一个仓库。"
+        },
+        {
+          "speaker": "You",
+          "text": "That brings the request down to 120,000 this year.",
+          "glossZh": "这样今年的申请降到十二万。"
+        },
+        {
+          "speaker": "Department Head",
+          "text": "That's more reasonable. Please resend the revised plan.",
+          "glossZh": "这样更合理。请重新发修改后的方案。"
+        }
+      ]
+    },
+    {
+      "id": "bd-s07",
+      "titleZh": "等待审批结果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "When can we expect a decision on the revised budget?",
+          "glossZh": "修改后的预算什么时候能有结果？"
+        },
+        {
+          "speaker": "Finance",
+          "text": "Finance will review it Thursday. We'll confirm by Friday.",
+          "glossZh": "财务周四审核，周五前确认。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll wait for the approval and keep the team updated.",
+          "glossZh": "谢谢。我等审批结果，并同步团队。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bd-lc1",
+      "promptZh": "项目总预算是多少？",
+      "options": ["12 万", "20 万", "30 万"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bd-lc2",
+      "promptZh": "预计每年节省多少？",
+      "options": ["3 万", "8 万", "20 万"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bd-lc3",
+      "promptZh": "财务质疑什么？",
+      "options": ["单件成本偏高", "工期太长", "供应商资质"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bd-lc4",
+      "promptZh": "最终调整为先做几个仓库？",
+      "options": ["一个", "两个", "三个"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bd-lc5",
+      "promptZh": "调整后的预算申请是多少？",
+      "options": ["8 万", "12 万", "20 万"],
+      "answerIndex": 1
+    }
+  ]
+}

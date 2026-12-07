@@ -67,7 +67,7 @@ export function RoleplayStage({ scene, unlocked, onDone, onSkip }: Props) {
         你在「{scene.titleZh}」情景里练习。尽量用英语；卡住了可以点提示句。
       </p>
 
-      {showHints && (
+      {showHints && scene.roleplay && (
         <div className="flex flex-wrap gap-2">
           {scene.roleplay.hintPhrases.map((hint) => (
             <button

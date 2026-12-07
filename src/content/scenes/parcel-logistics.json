@@ -1,0 +1,1003 @@
+{
+  "id": "parcel-logistics",
+  "titleZh": "快递物流（取件 / 寄件 / 上门 / 国际）",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "parcel-pickup-station",
+      "phrase": "parcel station / pickup point",
+      "glossZh": "快递驿站",
+      "example": "Where is the parcel station?"
+    },
+    {
+      "id": "parcel-pickup-code",
+      "phrase": "pickup code",
+      "glossZh": "取件码",
+      "example": "My pickup code is 5821."
+    },
+    {
+      "id": "parcel-pickup-phone",
+      "phrase": "phone number",
+      "glossZh": "手机号",
+      "example": "I can also give my phone number."
+    },
+    {
+      "id": "parcel-pickup-staff",
+      "phrase": "staff / clerk",
+      "glossZh": "工作人员",
+      "example": "The clerk will find your package."
+    },
+    {
+      "id": "parcel-pickup-package",
+      "phrase": "package / parcel",
+      "glossZh": "包裹",
+      "example": "I'm here to pick up a package."
+    },
+    {
+      "id": "parcel-pickup-find",
+      "phrase": "find my parcel",
+      "glossZh": "找出包裹",
+      "example": "Could you find my parcel, please?"
+    },
+    {
+      "id": "parcel-pickup-shelf",
+      "phrase": "shelf",
+      "glossZh": "货架",
+      "example": "It's on the middle shelf."
+    },
+    {
+      "id": "parcel-pickup-check",
+      "phrase": "check the packaging",
+      "glossZh": "检查外包装",
+      "example": "Let me check the packaging."
+    },
+    {
+      "id": "parcel-pickup-damaged",
+      "phrase": "damaged / torn",
+      "glossZh": "破损 / 撕破",
+      "example": "Is the box damaged?"
+    },
+    {
+      "id": "parcel-pickup-intact",
+      "phrase": "intact / in good condition",
+      "glossZh": "完好",
+      "example": "The packaging looks intact."
+    },
+    {
+      "id": "parcel-pickup-confirm",
+      "phrase": "confirm / looks fine",
+      "glossZh": "确认无误",
+      "example": "Everything looks fine. I'll take it."
+    },
+    {
+      "id": "parcel-pickup-sign",
+      "phrase": "sign for it",
+      "glossZh": "签收",
+      "example": "Please sign for it here."
+    },
+    {
+      "id": "parcel-pickup-name",
+      "phrase": "name on the label",
+      "glossZh": "面单姓名",
+      "example": "Is the name on the label correct?"
+    },
+    {
+      "id": "parcel-pickup-weight",
+      "phrase": "heavy / light",
+      "glossZh": "重 / 轻",
+      "example": "It's a bit heavy. I'll use both hands."
+    },
+    {
+      "id": "parcel-pickup-take",
+      "phrase": "take the parcel",
+      "glossZh": "拿走包裹",
+      "example": "I'll take the parcel now."
+    },
+    {
+      "id": "parcel-pickup-thanks",
+      "phrase": "Thank you",
+      "glossZh": "谢谢",
+      "example": "Thank you for your help."
+    },
+    {
+      "id": "parcel-pickup-notification",
+      "phrase": "pickup notice",
+      "glossZh": "取件通知",
+      "example": "I got a pickup notice on my phone."
+    },
+    {
+      "id": "parcel-pickup-wrong",
+      "phrase": "wrong package",
+      "glossZh": "拿错件",
+      "example": "This might be the wrong package."
+    },
+    {
+      "id": "send-parcel-station",
+      "phrase": "courier station / shipping office",
+      "glossZh": "快递站点",
+      "example": "Where is the nearest courier station?"
+    },
+    {
+      "id": "send-parcel-item",
+      "phrase": "item to ship",
+      "glossZh": "要寄出的物品",
+      "example": "I'd like to ship this item."
+    },
+    {
+      "id": "send-parcel-address",
+      "phrase": "delivery address",
+      "glossZh": "收件地址",
+      "example": "Here's the delivery address."
+    },
+    {
+      "id": "send-parcel-recipient",
+      "phrase": "recipient / contact person",
+      "glossZh": "收件人 / 联系人",
+      "example": "The recipient is Wang Mei."
+    },
+    {
+      "id": "send-parcel-phone",
+      "phrase": "contact phone",
+      "glossZh": "联系电话",
+      "example": "Her phone number is on this note."
+    },
+    {
+      "id": "send-parcel-weigh",
+      "phrase": "weigh the package",
+      "glossZh": "称重",
+      "example": "We'll weigh the package first."
+    },
+    {
+      "id": "send-parcel-shipping-fee",
+      "phrase": "shipping fee",
+      "glossZh": "运费",
+      "example": "The shipping fee is twelve dollars."
+    },
+    {
+      "id": "send-parcel-waybill",
+      "phrase": "waybill / shipping label",
+      "glossZh": "快递面单",
+      "example": "Please fill out the waybill."
+    },
+    {
+      "id": "send-parcel-fill-in",
+      "phrase": "fill in the form",
+      "glossZh": "填写表格",
+      "example": "Fill in the sender and recipient details."
+    },
+    {
+      "id": "send-parcel-prohibited",
+      "phrase": "prohibited items",
+      "glossZh": "禁寄品",
+      "example": "Are there any prohibited items?"
+    },
+    {
+      "id": "send-parcel-batteries",
+      "phrase": "batteries / liquids",
+      "glossZh": "电池 / 液体",
+      "example": "No batteries or liquids inside."
+    },
+    {
+      "id": "send-parcel-declare",
+      "phrase": "declare the contents",
+      "glossZh": "申报内物",
+      "example": "Please declare the contents."
+    },
+    {
+      "id": "send-parcel-pay",
+      "phrase": "pay the fee",
+      "glossZh": "付款",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "send-parcel-tracking",
+      "phrase": "tracking number",
+      "glossZh": "快递单号",
+      "example": "Here's your tracking number."
+    },
+    {
+      "id": "send-parcel-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Keep this receipt."
+    },
+    {
+      "id": "send-parcel-fragile",
+      "phrase": "fragile",
+      "glossZh": "易碎",
+      "example": "Please mark it as fragile."
+    },
+    {
+      "id": "send-parcel-box",
+      "phrase": "shipping box",
+      "glossZh": "快递箱",
+      "example": "Do you need a shipping box?"
+    },
+    {
+      "id": "send-parcel-estimate",
+      "phrase": "delivery time",
+      "glossZh": "送达时间",
+      "example": "It should arrive in two to three days."
+    },
+    {
+      "id": "courier-home-pickup-book",
+      "phrase": "schedule a pickup / book a pickup",
+      "glossZh": "预约上门取件",
+      "example": "I'd like to schedule a home pickup online."
+    },
+    {
+      "id": "courier-home-pickup-app",
+      "phrase": "courier app / shipping app",
+      "glossZh": "快递 App",
+      "example": "I booked it on the courier app."
+    },
+    {
+      "id": "courier-home-pickup-wait",
+      "phrase": "wait at home",
+      "glossZh": "在家等候",
+      "example": "I'll wait at home for the courier."
+    },
+    {
+      "id": "courier-home-pickup-courier",
+      "phrase": "courier / delivery person",
+      "glossZh": "快递员",
+      "example": "The courier will arrive soon."
+    },
+    {
+      "id": "courier-home-pickup-package",
+      "phrase": "package / parcel",
+      "glossZh": "包裹",
+      "example": "Here's the package."
+    },
+    {
+      "id": "courier-home-pickup-hand-over",
+      "phrase": "hand over the package",
+      "glossZh": "把包裹交给……",
+      "example": "I'll hand over the package to you."
+    },
+    {
+      "id": "courier-home-pickup-address",
+      "phrase": "delivery address / recipient address",
+      "glossZh": "收件地址",
+      "example": "The delivery address is 12 Oak Street."
+    },
+    {
+      "id": "courier-home-pickup-weigh",
+      "phrase": "weigh the package",
+      "glossZh": "称重",
+      "example": "Let me weigh the package."
+    },
+    {
+      "id": "courier-home-pickup-shipping-fee",
+      "phrase": "shipping fee / postage",
+      "glossZh": "运费",
+      "example": "What's the shipping fee?"
+    },
+    {
+      "id": "courier-home-pickup-allowed",
+      "phrase": "allowed items / compliant",
+      "glossZh": "物品合规",
+      "example": "Are these items allowed for shipping?"
+    },
+    {
+      "id": "courier-home-pickup-prohibited",
+      "phrase": "prohibited items",
+      "glossZh": "违禁品",
+      "example": "No liquids or batteries — those are prohibited items."
+    },
+    {
+      "id": "courier-home-pickup-tracking",
+      "phrase": "tracking number / waybill number",
+      "glossZh": "运单号",
+      "example": "Here's your tracking number."
+    },
+    {
+      "id": "courier-home-pickup-label",
+      "phrase": "shipping label",
+      "glossZh": "运单标签",
+      "example": "I'll stick the shipping label on the box."
+    },
+    {
+      "id": "courier-home-pickup-goodbye",
+      "phrase": "goodbye / see you",
+      "glossZh": "道别",
+      "example": "Thanks — goodbye!"
+    },
+    {
+      "id": "courier-home-pickup-recipient",
+      "phrase": "recipient / addressee",
+      "glossZh": "收件人",
+      "example": "The recipient is Li Ming."
+    },
+    {
+      "id": "intl-parcel-counter",
+      "phrase": "international shipping counter",
+      "glossZh": "国际快递柜台 / 网点",
+      "example": "Where is the international shipping counter?"
+    },
+    {
+      "id": "intl-parcel-destination",
+      "phrase": "destination country",
+      "glossZh": "收件国家",
+      "example": "The destination country is Canada."
+    },
+    {
+      "id": "intl-parcel-contents",
+      "phrase": "contents / what's inside",
+      "glossZh": "物品内容",
+      "example": "The contents are clothes and a book."
+    },
+    {
+      "id": "intl-parcel-waybill",
+      "phrase": "English waybill / shipping label",
+      "glossZh": "英文面单",
+      "example": "Please fill out the English waybill."
+    },
+    {
+      "id": "intl-parcel-customs",
+      "phrase": "customs declaration",
+      "glossZh": "报关 / 海关申报",
+      "example": "Do I need a customs declaration?"
+    },
+    {
+      "id": "intl-parcel-declare",
+      "phrase": "declare the value",
+      "glossZh": "申报价值",
+      "example": "Please declare the value of the items."
+    },
+    {
+      "id": "intl-parcel-shipping-fee",
+      "phrase": "shipping fee / postage",
+      "glossZh": "运费",
+      "example": "What's the shipping fee to Canada?"
+    },
+    {
+      "id": "intl-parcel-transit-time",
+      "phrase": "transit time / delivery time",
+      "glossZh": "时效 / 运送时间",
+      "example": "Transit time is five to seven business days."
+    },
+    {
+      "id": "intl-parcel-prohibited",
+      "phrase": "prohibited items",
+      "glossZh": "禁运物品",
+      "example": "Are there any prohibited items?"
+    },
+    {
+      "id": "intl-parcel-batteries",
+      "phrase": "batteries / liquids / aerosols",
+      "glossZh": "电池 / 液体 / 喷雾",
+      "example": "No batteries, liquids, or aerosols."
+    },
+    {
+      "id": "intl-parcel-weigh",
+      "phrase": "weigh the package",
+      "glossZh": "称重",
+      "example": "We'll weigh the package first."
+    },
+    {
+      "id": "intl-parcel-pay",
+      "phrase": "pay the fee",
+      "glossZh": "付款",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "intl-parcel-tracking",
+      "phrase": "tracking number",
+      "glossZh": "快递单号",
+      "example": "Here's your tracking number."
+    },
+    {
+      "id": "intl-parcel-save",
+      "phrase": "save / keep the tracking number",
+      "glossZh": "保存单号",
+      "example": "Please save the tracking number."
+    },
+    {
+      "id": "intl-parcel-fragile",
+      "phrase": "fragile",
+      "glossZh": "易碎",
+      "example": "Please mark it as fragile."
+    },
+    {
+      "id": "intl-parcel-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Keep this receipt with the tracking number."
+    }
+  ],
+  "steps": [
+    {
+      "id": "parcel-pickup-s01",
+      "titleZh": "走到快递驿站",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the parcel pickup point?",
+          "glossZh": "打扰一下——快递驿站在哪里？"
+        },
+        {
+          "speaker": "Passerby",
+          "text": "Next to the convenience store. Look for the blue sign.",
+          "glossZh": "在便利店旁边。找蓝色招牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I got a pickup notice on my phone.",
+          "glossZh": "谢谢。我手机收到取件通知了。"
+        }
+      ],
+      "chapterZh": "快递驿站取件"
+    },
+    {
+      "id": "parcel-pickup-s02",
+      "titleZh": "出示取件码或者手机号",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Hi. Pickup code or phone number, please.",
+          "glossZh": "你好。请出示取件码或手机号。"
+        },
+        {
+          "speaker": "You",
+          "text": "My pickup code is 5821. Or my number ending in 7761.",
+          "glossZh": "取件码是 5821。或者尾号 7761 的手机号。"
+        }
+      ],
+      "chapterZh": "快递驿站取件"
+    },
+    {
+      "id": "parcel-pickup-s03",
+      "titleZh": "工作人员帮你找出包裹",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "One moment… found it. Middle shelf, brown box for Li.",
+          "glossZh": "稍等……找到了。中间货架，李先生的棕色箱子。"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, that's mine. Thank you.",
+          "glossZh": "对，是我的。谢谢。"
+        }
+      ],
+      "chapterZh": "快递驿站取件"
+    },
+    {
+      "id": "parcel-pickup-s04",
+      "titleZh": "当场检查包裹外包装是否完好",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me check the packaging. Is anything damaged or torn?",
+          "glossZh": "我检查一下外包装。有没有破损或撕破？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Looks intact from here. Check the corners and the tape.",
+          "glossZh": "看起来完好。您再看边角和胶带。"
+        },
+        {
+          "speaker": "You",
+          "text": "Corners are fine. Name on the label is correct.",
+          "glossZh": "边角没问题。面单姓名也对。"
+        }
+      ],
+      "chapterZh": "快递驿站取件"
+    },
+    {
+      "id": "parcel-pickup-s05",
+      "titleZh": "确认无误，拿走包裹",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Everything looks fine. I'll take it.",
+          "glossZh": "都没问题。我拿走了。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Please sign for it here. Have a good day.",
+          "glossZh": "请在这里签收。祝你今天愉快。"
+        },
+        {
+          "speaker": "You",
+          "text": "Signed. Thanks for your help.",
+          "glossZh": "签好了。谢谢帮忙。"
+        }
+      ],
+      "chapterZh": "快递驿站取件"
+    },
+    {
+      "id": "send-parcel-s01",
+      "titleZh": "到快递站点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — is this the courier station? I'd like to send a parcel.",
+          "glossZh": "你好——这里是快递站点吗？我想寄件。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes. Please come to the counter.",
+          "glossZh": "是的。请到柜台这边。"
+        }
+      ],
+      "chapterZh": "寄快递"
+    },
+    {
+      "id": "send-parcel-s02",
+      "titleZh": "拿出要寄出的物品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the item to ship. Do you need a shipping box?",
+          "glossZh": "这是要寄的东西。需要快递箱吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Your own box is fine. We'll tape it if needed.",
+          "glossZh": "您自己的箱子可以。需要的话我们帮您封箱。"
+        }
+      ],
+      "chapterZh": "寄快递"
+    },
+    {
+      "id": "send-parcel-s03",
+      "titleZh": "告知收件地址、联系人、电话",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Delivery address, recipient, and contact phone, please.",
+          "glossZh": "请提供收件地址、联系人和电话。"
+        },
+        {
+          "speaker": "You",
+          "text": "Address is 18 Oak Street, Boston. Recipient: Wang Mei. Phone is on this note.",
+          "glossZh": "地址是波士顿橡树街 18 号。收件人：王梅。电话写在这张纸条上。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Got it. Wang Mei, 18 Oak Street.",
+          "glossZh": "记下了。王梅，橡树街 18 号。"
+        }
+      ],
+      "chapterZh": "寄快递"
+    },
+    {
+      "id": "send-parcel-s04",
+      "titleZh": "工作人员称重，确认运费",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "We'll weigh the package first… 1.8 kilos. Shipping fee is twelve dollars.",
+          "glossZh": "先称重……1.8 公斤。运费十二美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Twelve dollars. How long will delivery take?",
+          "glossZh": "十二美元。大概多久到？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Two to three days.",
+          "glossZh": "两到三天。"
+        }
+      ],
+      "chapterZh": "寄快递"
+    },
+    {
+      "id": "send-parcel-s05",
+      "titleZh": "填写快递面单",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Please fill out the waybill — sender and recipient details.",
+          "glossZh": "请填写面单——寄件人和收件人信息。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. I'll fill in the form. Please mark it as fragile.",
+          "glossZh": "好。我来填。请标注易碎。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Fragile sticker added.",
+          "glossZh": "已贴上易碎标签。"
+        }
+      ],
+      "chapterZh": "寄快递"
+    },
+    {
+      "id": "send-parcel-s06",
+      "titleZh": "确认物品是否属于禁寄品",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Any prohibited items? Batteries, liquids, or aerosols?",
+          "glossZh": "有禁寄品吗？电池、液体或喷雾？"
+        },
+        {
+          "speaker": "You",
+          "text": "No. Just clothes and a small gift. No batteries or liquids.",
+          "glossZh": "没有。只有衣服和一个小礼物。没有电池或液体。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Please declare the contents on the form — clothing and gift.",
+          "glossZh": "请在表格上申报内物——衣物和礼物。"
+        }
+      ],
+      "chapterZh": "寄快递"
+    },
+    {
+      "id": "send-parcel-s07",
+      "titleZh": "付款，拿到快递单号",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll pay by card.",
+          "glossZh": "我刷卡支付。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Payment received. Here's your tracking number and receipt. Keep them.",
+          "glossZh": "付款成功。这是快递单号和收据。请收好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Tracking number saved. Thank you.",
+          "glossZh": "单号存好了。谢谢。"
+        }
+      ],
+      "chapterZh": "寄快递"
+    },
+    {
+      "id": "courier-home-pickup-s01",
+      "titleZh": "线上预约快递上门取件",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll schedule a home pickup on the courier app for this afternoon.",
+          "glossZh": "我在快递 App 上预约今天下午上门取件。"
+        },
+        {
+          "speaker": "App",
+          "text": "Pickup booked for 2–4 p.m. Please keep your phone on.",
+          "glossZh": "已预约下午两点到四点取件。请保持手机畅通。"
+        }
+      ],
+      "chapterZh": "快递上门取件"
+    },
+    {
+      "id": "courier-home-pickup-s02",
+      "titleZh": "在家等候快递员",
+      "turns": [
+        {
+          "speaker": "Phone",
+          "text": "Your courier is nearby. Please wait at home.",
+          "glossZh": "快递员即将到达。请在家等候。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'm ready with the package.",
+          "glossZh": "好——包裹已经准备好了。"
+        }
+      ],
+      "chapterZh": "快递上门取件"
+    },
+    {
+      "id": "courier-home-pickup-s03",
+      "titleZh": "把包裹交给快递员",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "Hi — I'm here for your pickup.",
+          "glossZh": "你好——我来取件。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I'll hand over the package to you.",
+          "glossZh": "好。我把包裹交给您。"
+        }
+      ],
+      "chapterZh": "快递上门取件"
+    },
+    {
+      "id": "courier-home-pickup-s04",
+      "titleZh": "告知收件地址",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "What's the delivery address and recipient's name?",
+          "glossZh": "收件地址和收件人姓名是？"
+        },
+        {
+          "speaker": "You",
+          "text": "12 Oak Street, Apt 3B. Recipient is Li Ming. Phone ending 6688.",
+          "glossZh": "橡树街 12 号 3B。收件人李明。电话尾号 6688。"
+        },
+        {
+          "speaker": "Courier",
+          "text": "Got it — I've entered the address.",
+          "glossZh": "好了——地址已录入。"
+        }
+      ],
+      "chapterZh": "快递上门取件"
+    },
+    {
+      "id": "courier-home-pickup-s05",
+      "titleZh": "快递员称重，确认运费",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "Let me weigh it… two kilograms. Shipping fee is eight dollars.",
+          "glossZh": "我称一下……两公斤。运费八美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Eight dollars is fine. I'll pay on the app.",
+          "glossZh": "八美元可以。我在 App 上付款。"
+        }
+      ],
+      "chapterZh": "快递上门取件"
+    },
+    {
+      "id": "courier-home-pickup-s06",
+      "titleZh": "确认物品合规，拿到运单号",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "Any liquids, batteries, or prohibited items inside?",
+          "glossZh": "里面有液体、电池或违禁品吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "No — just clothes and a book. Everything is allowed.",
+          "glossZh": "没有——只有衣服和一本书。都是合规物品。"
+        },
+        {
+          "speaker": "Courier",
+          "text": "Good. Here's your tracking number — save it.",
+          "glossZh": "好。这是运单号——请保存。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Thanks!",
+          "glossZh": "收到了。谢谢！"
+        }
+      ],
+      "chapterZh": "快递上门取件"
+    },
+    {
+      "id": "courier-home-pickup-s07",
+      "titleZh": "道别",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "All set. Have a good day!",
+          "glossZh": "都办好了。祝您愉快！"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — goodbye!",
+          "glossZh": "谢谢——再见！"
+        }
+      ],
+      "chapterZh": "快递上门取件"
+    },
+    {
+      "id": "intl-parcel-s01",
+      "titleZh": "到国际快递网点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — is this the international shipping counter? I'd like to send a parcel abroad.",
+          "glossZh": "你好——这里是国际快递柜台吗？我想寄国际件。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes. Please come to counter three.",
+          "glossZh": "是的。请到三号柜台。"
+        }
+      ],
+      "chapterZh": "寄国际快递"
+    },
+    {
+      "id": "intl-parcel-s02",
+      "titleZh": "告知收件国家、物品内容",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Destination country and contents, please.",
+          "glossZh": "请告诉我收件国家和物品内容。"
+        },
+        {
+          "speaker": "You",
+          "text": "Canada. The contents are clothes and a book — no batteries or liquids.",
+          "glossZh": "加拿大。内容是衣服和一本书——没有电池或液体。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Got it. Canada, clothing and a book.",
+          "glossZh": "记下了。加拿大，衣物和书。"
+        }
+      ],
+      "chapterZh": "寄国际快递"
+    },
+    {
+      "id": "intl-parcel-s03",
+      "titleZh": "填写英文面单",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Please fill out the English waybill — sender, recipient, and address in English.",
+          "glossZh": "请填写英文面单——寄件人、收件人和地址用英文写。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. I'll fill in the form. Please mark it as fragile.",
+          "glossZh": "好。我来填。请标注易碎。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Fragile sticker added.",
+          "glossZh": "已贴上易碎标签。"
+        }
+      ],
+      "chapterZh": "寄国际快递"
+    },
+    {
+      "id": "intl-parcel-s04",
+      "titleZh": "确认是否需要报关",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do I need a customs declaration for this?",
+          "glossZh": "这个需要报关吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes. Please declare the contents and the value — say about forty dollars.",
+          "glossZh": "需要。请申报内容和价值——大约四十美元即可。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. I'll declare clothing and a book, value forty dollars.",
+          "glossZh": "明白了。我申报衣物和书，价值四十美元。"
+        }
+      ],
+      "chapterZh": "寄国际快递"
+    },
+    {
+      "id": "intl-parcel-s05",
+      "titleZh": "确认运费、时效、禁运要求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the shipping fee and transit time to Canada?",
+          "glossZh": "寄到加拿大运费和时效分别是多少？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Forty-eight dollars. Five to seven business days. No prohibited items — batteries, liquids, or aerosols.",
+          "glossZh": "四十八美元。五到七个工作日。禁运电池、液体或喷雾。"
+        },
+        {
+          "speaker": "You",
+          "text": "None of those. That works for me.",
+          "glossZh": "那些都没有。可以。"
+        }
+      ],
+      "chapterZh": "寄国际快递"
+    },
+    {
+      "id": "intl-parcel-s06",
+      "titleZh": "称重，付款，保存单号",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "We'll weigh the package… 2.1 kilos. Total is forty-eight dollars.",
+          "glossZh": "先称重……2.1 公斤。合计四十八美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll pay by card.",
+          "glossZh": "我刷卡支付。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Payment received. Here's your tracking number and receipt. Please save them.",
+          "glossZh": "付款成功。这是单号和收据。请保存好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Tracking number saved. Thank you.",
+          "glossZh": "单号存好了。谢谢。"
+        }
+      ],
+      "chapterZh": "寄国际快递"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pp-lc1",
+      "promptZh": "取件码是多少？",
+      "options": [
+        "5821",
+        "7761",
+        "4218"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "pp-lc2",
+      "promptZh": "包裹在货架的哪一层？",
+      "options": [
+        "顶层",
+        "地板上",
+        "中间货架"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "pp-lc3",
+      "promptZh": "检查外包装时应留意什么？",
+      "options": [
+        "气味",
+        "边角和胶带",
+        "快递公司 logo"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "pp-lc4",
+      "promptZh": "确认无误后工作人员让你做什么？",
+      "options": [
+        "再付一次钱",
+        "拆开验货",
+        "签收"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "pp-lc5",
+      "promptZh": "驿站在什么旁边？",
+      "options": [
+        "便利店旁边",
+        "地铁站里",
+        "公园门口"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "sp-lc1",
+      "promptZh": "收件人是谁？",
+      "options": [
+        "Li Wei",
+        "Wang Mei",
+        "Oak Street"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sp-lc2",
+      "promptZh": "包裹多重、运费多少？",
+      "options": [
+        "1.8 公斤，十二美元",
+        "2.8 公斤，二十美元",
+        "0.8 公斤，五美元"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "sp-lc3",
+      "promptZh": "预计几天能到？",
+      "options": [
+        "当天",
+        "一周",
+        "两到三天"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

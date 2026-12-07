@@ -1,0 +1,248 @@
+{
+  "id": "decline-extra-work",
+  "titleZh": "想要拒绝别人提出的额外工作请求",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "dew-thanks-ask",
+      "phrase": "Thanks for thinking of me",
+      "glossZh": "谢谢你想到我",
+      "example": "Thanks for thinking of me for this."
+    },
+    {
+      "id": "dew-acknowledge",
+      "phrase": "I appreciate you reaching out",
+      "glossZh": "感谢你来找我",
+      "example": "I appreciate you reaching out."
+    },
+    {
+      "id": "dew-current-load",
+      "phrase": "I'm currently tied up with...",
+      "glossZh": "我目前正忙于……",
+      "example": "I'm currently tied up with the portal launch."
+    },
+    {
+      "id": "dew-deadline",
+      "phrase": "I have a hard deadline on...",
+      "glossZh": "我在……上有硬截止时间",
+      "example": "I have a hard deadline on Friday."
+    },
+    {
+      "id": "dew-bandwidth",
+      "phrase": "I don't have the bandwidth",
+      "glossZh": "我现在没有余力",
+      "example": "I don't have the bandwidth this week."
+    },
+    {
+      "id": "dew-risk",
+      "phrase": "If I take this on, we risk...",
+      "glossZh": "如果我再接这个，会有……风险",
+      "example": "If I take this on, we risk slipping the launch."
+    },
+    {
+      "id": "dew-quality",
+      "phrase": "quality would suffer",
+      "glossZh": "质量会受影响",
+      "example": "I'm worried quality would suffer."
+    },
+    {
+      "id": "dew-want-to-help",
+      "phrase": "I'd love to help, but...",
+      "glossZh": "我很想帮忙，但是……",
+      "example": "I'd love to help, but my calendar is full."
+    },
+    {
+      "id": "dew-conflict",
+      "phrase": "There's a timing conflict",
+      "glossZh": "时间上有冲突",
+      "example": "There's a timing conflict with my current sprint."
+    },
+    {
+      "id": "dew-alternative",
+      "phrase": "Have you considered...?",
+      "glossZh": "你有没有考虑过……？",
+      "example": "Have you considered asking the design team?"
+    },
+    {
+      "id": "dew-suggest",
+      "phrase": "One option could be...",
+      "glossZh": "一个办法是……",
+      "example": "One option could be splitting the scope."
+    },
+    {
+      "id": "dew-refer",
+      "phrase": "I can introduce you to...",
+      "glossZh": "我可以帮你介绍……",
+      "example": "I can introduce you to Maya — she might have capacity."
+    },
+    {
+      "id": "dew-understand",
+      "phrase": "Does that make sense?",
+      "glossZh": "这样说得通吗？",
+      "example": "Does that make sense on your side?"
+    },
+    {
+      "id": "dew-confirm",
+      "phrase": "Just want to make sure we're aligned",
+      "glossZh": "只是想确认我们理解一致",
+      "example": "Just want to make sure we're aligned."
+    },
+    {
+      "id": "dew-later",
+      "phrase": "Happy to revisit after...",
+      "glossZh": "……之后很乐意再聊",
+      "example": "Happy to revisit after the launch."
+    },
+    {
+      "id": "dew-priority",
+      "phrase": "My manager asked me to prioritize...",
+      "glossZh": "主管让我优先做……",
+      "example": "My manager asked me to prioritize the launch."
+    }
+  ],
+  "steps": [
+    {
+      "id": "dew-s01",
+      "titleZh": "收到同事的请求，先回应对方",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "Hey — could you take on the competitor research deck this week? It'd be a huge help.",
+          "glossZh": "嗨——这周能接手竞品调研汇报吗？会帮大忙。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for thinking of me. I appreciate you reaching out.",
+          "glossZh": "谢谢你想到我。感谢你来找我。"
+        }
+      ]
+    },
+    {
+      "id": "dew-s02",
+      "titleZh": "说明自己当前手上已有任务和截止时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm currently tied up with the portal launch. My manager asked me to prioritize that through Friday.",
+          "glossZh": "我目前正忙门户上线。主管让我优先做这个，一直到周五。"
+        },
+        {
+          "speaker": "You",
+          "text": "I have a hard deadline on Friday, and I don't have the bandwidth this week.",
+          "glossZh": "周五有硬截止，这周没有余力。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Ah — I didn't realize you were that loaded.",
+          "glossZh": "啊——我没意识到你这么满。"
+        }
+      ]
+    },
+    {
+      "id": "dew-s03",
+      "titleZh": "客观说明如果再接这个任务会带来的风险",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "If I take this on, we risk slipping the launch — and I'm worried quality would suffer on both sides.",
+          "glossZh": "如果我再接，上线可能延期——而且两边质量都会受影响。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yeah, that makes sense. Better not to half-do it.",
+          "glossZh": "确实。与其两头做不好，还不如不做。"
+        }
+      ]
+    },
+    {
+      "id": "dew-s04",
+      "titleZh": "表达很想帮忙但是时间冲突",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd love to help, but there's a timing conflict with my current sprint.",
+          "glossZh": "我很想帮忙，但和当前迭代时间冲突。"
+        },
+        {
+          "speaker": "You",
+          "text": "Happy to revisit after the launch if you still need a hand.",
+          "glossZh": "上线之后如果还需要，我很乐意再聊。"
+        }
+      ]
+    },
+    {
+      "id": "dew-s05",
+      "titleZh": "如果可行，给对方一个替代解决思路",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Have you considered asking Maya? One option could be splitting the scope — she does market scans well.",
+          "glossZh": "你有没有考虑找 Maya？一个办法是拆分范围——她做市场扫描很在行。"
+        },
+        {
+          "speaker": "You",
+          "text": "I can introduce you to her — she might have capacity mid-week.",
+          "glossZh": "我可以帮你介绍——她周中可能有空。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "That would help a lot. Yes, please intro me.",
+          "glossZh": "那太有帮助了。拜托介绍一下。"
+        }
+      ]
+    },
+    {
+      "id": "dew-s06",
+      "titleZh": "确认对方理解你的情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just want to make sure we're aligned — I can't own the deck this week, but I'll connect you with Maya today. Does that make sense?",
+          "glossZh": "确认一下——这周我没法负责这份汇报，但今天会帮你对接 Maya。这样说得通吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Totally. Thanks for being clear — and for the intro.",
+          "glossZh": "完全理解。谢谢你说清楚——也谢谢介绍。"
+        },
+        {
+          "speaker": "You",
+          "text": "Of course. Good luck with the research.",
+          "glossZh": "当然。调研顺利。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "dew-lc1",
+      "promptZh": "同事希望学习者接手什么？",
+      "options": ["门户上线", "竞品调研汇报", "招聘面试"],
+      "answerIndex": 1
+    },
+    {
+      "id": "dew-lc2",
+      "promptZh": "学习者当前优先任务的截止时间是？",
+      "options": ["周五", "下个月", "没有期限"],
+      "answerIndex": 0
+    },
+    {
+      "id": "dew-lc3",
+      "promptZh": "再接任务的主要风险是什么？",
+      "options": ["会议室冲突", "上线延期且质量下降", "工资减少"],
+      "answerIndex": 1
+    },
+    {
+      "id": "dew-lc4",
+      "promptZh": "学习者提出的替代人选是谁？",
+      "options": ["Maya", "Jordan", "客户"],
+      "answerIndex": 0
+    },
+    {
+      "id": "dew-lc5",
+      "promptZh": "最终双方对齐的结果是？",
+      "options": ["学习者本周接汇报", "本周不接，介绍 Maya", "直接拒绝且不给建议"],
+      "answerIndex": 1
+    }
+  ]
+}

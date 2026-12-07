@@ -1,0 +1,288 @@
+{
+  "id": "time-off-handoff",
+  "titleZh": "申请休假，交接工作",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "toh-dates",
+      "phrase": "I'd like to take time off from… to…",
+      "glossZh": "我想从……到……请假",
+      "example": "I'd like to take time off from March 10 to March 14."
+    },
+    {
+      "id": "toh-pto",
+      "phrase": "PTO / annual leave",
+      "glossZh": "带薪年假",
+      "example": "I'll use three days of PTO."
+    },
+    {
+      "id": "toh-submit",
+      "phrase": "submit a leave request",
+      "glossZh": "提交休假申请",
+      "example": "I'll submit a leave request in the system."
+    },
+    {
+      "id": "toh-approval",
+      "phrase": "pending approval",
+      "glossZh": "待审批",
+      "example": "The request is pending your approval."
+    },
+    {
+      "id": "toh-inform",
+      "phrase": "I wanted to let you know",
+      "glossZh": "我想提前跟您说一声",
+      "example": "I wanted to let you know I'll be out next week."
+    },
+    {
+      "id": "toh-out-of-office",
+      "phrase": "I'll be out of office",
+      "glossZh": "我将不在办公室 / 休假中",
+      "example": "I'll be out of office March 10–14."
+    },
+    {
+      "id": "toh-coverage",
+      "phrase": "coverage",
+      "glossZh": "顶班 / 替班安排",
+      "example": "Alex will provide coverage while I'm away."
+    },
+    {
+      "id": "toh-emergency-contact",
+      "phrase": "emergency contact",
+      "glossZh": "紧急联系人",
+      "example": "For emergencies, please contact Alex."
+    },
+    {
+      "id": "toh-reachable",
+      "phrase": "reachable for emergencies only",
+      "glossZh": "仅紧急情况可联系",
+      "example": "I'll be reachable for emergencies only."
+    },
+    {
+      "id": "toh-handoff",
+      "phrase": "hand off / hand over",
+      "glossZh": "交接",
+      "example": "Let me hand off my open tasks to you."
+    },
+    {
+      "id": "toh-open-items",
+      "phrase": "open items / to-dos",
+      "glossZh": "待办事项",
+      "example": "Here are my open items for this week."
+    },
+    {
+      "id": "toh-owner",
+      "phrase": "you'll own… while I'm away",
+      "glossZh": "我不在时由你负责……",
+      "example": "You'll own the client emails while I'm away."
+    },
+    {
+      "id": "toh-status-doc",
+      "phrase": "handoff doc / status notes",
+      "glossZh": "交接文档 / 状态说明",
+      "example": "I put everything in a short handoff doc."
+    },
+    {
+      "id": "toh-ooo-reply",
+      "phrase": "out-of-office auto-reply",
+      "glossZh": "自动回复（休假留言）",
+      "example": "I'll set an out-of-office auto-reply."
+    },
+    {
+      "id": "toh-teams-status",
+      "phrase": "set my Teams status",
+      "glossZh": "设置 Teams 状态",
+      "example": "I'll set my Teams status to Out of office."
+    },
+    {
+      "id": "toh-back-on",
+      "phrase": "I'll be back on…",
+      "glossZh": "我将于……回来",
+      "example": "I'll be back on Monday, March 17."
+    },
+    {
+      "id": "toh-sync",
+      "phrase": "quick sync before I leave",
+      "glossZh": "走之前快速同步一下",
+      "example": "Can we do a quick sync before I leave?"
+    },
+    {
+      "id": "toh-anything-else",
+      "phrase": "Anything else I should cover?",
+      "glossZh": "还有什么需要我交接的吗？",
+      "example": "Anything else I should cover before Friday?"
+    },
+    {
+      "id": "toh-thanks",
+      "phrase": "Thanks for covering",
+      "glossZh": "谢谢你帮忙顶班",
+      "example": "Thanks for covering while I'm out."
+    },
+    {
+      "id": "toh-approved",
+      "phrase": "Your leave is approved",
+      "glossZh": "你的休假已批准",
+      "example": "Your leave is approved. Enjoy your time off."
+    }
+  ],
+  "steps": [
+    {
+      "id": "toh-s01",
+      "titleZh": "确认休假时间段",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to take time off from March 10 to March 14 — three days of PTO.",
+          "glossZh": "我想从 3 月 10 日到 14 日请假——三天年假。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll be back on Monday, March 17. Let me check the calendar for conflicts… looks clear.",
+          "glossZh": "3 月 17 日周一回来。看一下日历有没有冲突……看起来没问题。"
+        }
+      ]
+    },
+    {
+      "id": "toh-s02",
+      "titleZh": "打开系统提交休假申请",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll submit a leave request in the system now.",
+          "glossZh": "我现在在系统里提交休假申请。"
+        },
+        {
+          "speaker": "System",
+          "text": "Leave request submitted. Status: pending approval.",
+          "glossZh": "休假申请已提交。状态：待审批。"
+        }
+      ]
+    },
+    {
+      "id": "toh-s03",
+      "titleZh": "当面或者消息告知直属领导",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I wanted to let you know — I'll be out of office March 10–14. I submitted the leave request.",
+          "glossZh": "想跟您说一声——我 3 月 10–14 日不在。休假申请已提交。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Your leave is approved. Who's covering?",
+          "glossZh": "休假已批准。谁顶班？"
+        }
+      ]
+    },
+    {
+      "id": "toh-s04",
+      "titleZh": "说明休假期间紧急联系人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Alex will provide coverage. For emergencies, please contact Alex — I'll be reachable for emergencies only.",
+          "glossZh": "Alex 会顶班。紧急情况请联系 Alex——我仅紧急情况可联系。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Perfect. Make sure Alex has what they need.",
+          "glossZh": "很好。确保 Alex 拿到该有的信息。"
+        }
+      ]
+    },
+    {
+      "id": "toh-s05",
+      "titleZh": "把手上待办事项交接给同事",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Alex, let me hand off my open items. You'll own the client emails and the Friday report while I'm away.",
+          "glossZh": "Alex，我把待办交接给你。我不在时客户邮件和周五报告由你负责。"
+        },
+        {
+          "speaker": "You",
+          "text": "I put everything in a short handoff doc — status, owners, and links.",
+          "glossZh": "我写了一份简短交接文档——状态、负责人和链接都在里面。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Got it. Thanks for the clear notes.",
+          "glossZh": "收到了。谢谢你写得这么清楚。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for covering while I'm out. Anything else I should cover before Friday?",
+          "glossZh": "谢谢你帮忙顶班。周五前还有什么需要我交接的吗？"
+        }
+      ]
+    },
+    {
+      "id": "toh-s06",
+      "titleZh": "设置邮箱、Teams 自动回复",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll set an out-of-office auto-reply and set my Teams status to Out of office.",
+          "glossZh": "我来设置邮箱自动回复，并把 Teams 状态设为外出。"
+        },
+        {
+          "speaker": "You",
+          "text": "Auto-reply: I'm out March 10–14. Back March 17. For urgent matters, contact Alex.",
+          "glossZh": "自动回复：我 3 月 10–14 日休假，17 日回来。紧急事务请联系 Alex。"
+        }
+      ]
+    },
+    {
+      "id": "toh-s07",
+      "titleZh": "休假前和团队同步完毕",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can we do a quick sync before I leave? Handoff is done, OOO is set, Alex has coverage.",
+          "glossZh": "走之前快速同步一下？交接完成，自动回复已设，Alex 顶班安排好了。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Looks good. Enjoy your time off.",
+          "glossZh": "没问题。好好休息。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. See you March 17.",
+          "glossZh": "谢谢。3 月 17 见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "toh-lc1",
+      "promptZh": "休假时间段是？",
+      "options": ["3 月 10–14 日", "3 月 17–21 日", "3 月 1–5 日"],
+      "answerIndex": 0
+    },
+    {
+      "id": "toh-lc2",
+      "promptZh": "休假期间紧急联系人是谁？",
+      "options": ["直属领导", "Alex", "客户"],
+      "answerIndex": 1
+    },
+    {
+      "id": "toh-lc3",
+      "promptZh": "交接给同事的工作包括？",
+      "options": ["客户邮件和周五报告", "只交接日历", "采购合同"],
+      "answerIndex": 0
+    },
+    {
+      "id": "toh-lc4",
+      "promptZh": "休假前需要设置什么？",
+      "options": ["新密码", "邮箱与 Teams 自动回复 / 外出状态", "会议室预订"],
+      "answerIndex": 1
+    },
+    {
+      "id": "toh-lc5",
+      "promptZh": "预计哪天回来？",
+      "options": ["3 月 14 日", "3 月 17 日", "3 月 20 日"],
+      "answerIndex": 1
+    }
+  ]
+}

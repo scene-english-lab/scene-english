@@ -1,0 +1,563 @@
+{
+  "id": "receive-visitor",
+  "titleZh": "商务接待（来访接待与行程安排）",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "rv-lobby",
+      "phrase": "company lobby / front desk",
+      "glossZh": "公司前台 / 大堂",
+      "example": "I'll wait in the company lobby by the front desk."
+    },
+    {
+      "id": "rv-arrive",
+      "phrase": "Your visitor has arrived",
+      "glossZh": "您的访客到了",
+      "example": "Front desk: your visitor has arrived."
+    },
+    {
+      "id": "rv-greet",
+      "phrase": "Welcome — thanks for coming",
+      "glossZh": "欢迎——谢谢过来",
+      "example": "Welcome — thanks for coming today."
+    },
+    {
+      "id": "rv-handshake",
+      "phrase": "Nice to meet you in person",
+      "glossZh": "很高兴当面见面",
+      "example": "Nice to meet you in person at last."
+    },
+    {
+      "id": "rv-guide",
+      "phrase": "Please follow me to the meeting room",
+      "glossZh": "请跟我到会议室",
+      "example": "Please follow me to the meeting room."
+    },
+    {
+      "id": "rv-seat",
+      "phrase": "Please have a seat",
+      "glossZh": "请坐",
+      "example": "Please have a seat — make yourself comfortable."
+    },
+    {
+      "id": "rv-water",
+      "phrase": "Would you like some water?",
+      "glossZh": "需要喝点水吗？",
+      "example": "Would you like some water or coffee?"
+    },
+    {
+      "id": "rv-drink",
+      "phrase": "coffee / tea / water",
+      "glossZh": "咖啡 / 茶 / 水",
+      "example": "We have coffee, tea, or water."
+    },
+    {
+      "id": "rv-intro",
+      "phrase": "Let me introduce today's attendees",
+      "glossZh": "我介绍一下今天的参会人员",
+      "example": "Let me introduce today's attendees briefly."
+    },
+    {
+      "id": "rv-role",
+      "phrase": "This is…, our…",
+      "glossZh": "这位是……，我们的……",
+      "example": "This is Priya, our product lead."
+    },
+    {
+      "id": "rv-start",
+      "phrase": "Shall we get started?",
+      "glossZh": "我们开始吧？",
+      "example": "Shall we get started on the partnership agenda?"
+    },
+    {
+      "id": "rv-agenda",
+      "phrase": "Today we'll cover…",
+      "glossZh": "今天我们会讨论……",
+      "example": "Today we'll cover timeline, scope, and next steps."
+    },
+    {
+      "id": "rv-wrap",
+      "phrase": "That covers our discussion for today",
+      "glossZh": "今天的讨论到这里",
+      "example": "That covers our discussion for today."
+    },
+    {
+      "id": "rv-escort",
+      "phrase": "I'll walk you out",
+      "glossZh": "我送您出去",
+      "example": "I'll walk you out to the front entrance."
+    },
+    {
+      "id": "rv-bye",
+      "phrase": "Safe trip back — talk soon",
+      "glossZh": "回程一路顺风——稍后联系",
+      "example": "Safe trip back — talk soon."
+    },
+    {
+      "id": "rv-thanks",
+      "phrase": "Thanks for visiting our office",
+      "glossZh": "谢谢来访我们办公室",
+      "example": "Thanks for visiting our office today."
+    },
+    {
+      "id": "ci-itinerary",
+      "phrase": "itinerary",
+      "glossZh": "行程",
+      "example": "I'll prepare a two-day itinerary."
+    },
+    {
+      "id": "ci-arrival",
+      "phrase": "arrival time",
+      "glossZh": "抵达时间",
+      "example": "Please confirm your arrival time."
+    },
+    {
+      "id": "ci-transport",
+      "phrase": "transportation",
+      "glossZh": "交通方式",
+      "example": "How will you be traveling?"
+    },
+    {
+      "id": "ci-pickup",
+      "phrase": "airport pickup",
+      "glossZh": "接机",
+      "example": "We'll arrange airport pickup."
+    },
+    {
+      "id": "ci-driver",
+      "phrase": "driver",
+      "glossZh": "司机",
+      "example": "The driver will wait at exit three."
+    },
+    {
+      "id": "ci-hotel",
+      "phrase": "book a hotel",
+      "glossZh": "预定酒店",
+      "example": "We've booked a hotel near the office."
+    },
+    {
+      "id": "ci-restaurant",
+      "phrase": "business restaurant",
+      "glossZh": "商务餐厅",
+      "example": "I'll reserve a table at a business restaurant."
+    },
+    {
+      "id": "ci-visit",
+      "phrase": "office visit",
+      "glossZh": "拜访",
+      "example": "The office visit starts at ten."
+    },
+    {
+      "id": "ci-tour",
+      "phrase": "factory tour",
+      "glossZh": "参观",
+      "example": "We'll arrange a factory tour in the afternoon."
+    },
+    {
+      "id": "ci-schedule",
+      "phrase": "schedule",
+      "glossZh": "日程安排",
+      "example": "Here's the schedule for your visit."
+    },
+    {
+      "id": "ci-send",
+      "phrase": "send the itinerary",
+      "glossZh": "发行程表",
+      "example": "I'll send the itinerary to you."
+    },
+    {
+      "id": "ci-confirm",
+      "phrase": "Does this work for you?",
+      "glossZh": "这样安排可以吗？",
+      "example": "Does this schedule work for you?"
+    },
+    {
+      "id": "ci-adjust",
+      "phrase": "adjust the plan",
+      "glossZh": "调整安排",
+      "example": "We can adjust the plan if needed."
+    },
+    {
+      "id": "ci-see-off",
+      "phrase": "see you off",
+      "glossZh": "送别",
+      "example": "We'll see you off at the airport."
+    },
+    {
+      "id": "ci-safe-travel",
+      "phrase": "safe travels",
+      "glossZh": "一路平安",
+      "example": "Thank you for visiting. Safe travels!"
+    }
+  ],
+  "steps": [
+    {
+      "id": "rv-s01",
+      "titleZh": "在公司前台等候访客",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll wait in the company lobby by the front desk. Our partner should arrive at 2.",
+          "glossZh": "我在公司前台大堂等候。合作方应该 2 点到。"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "Your visitor has arrived — Jordan from NorthPeak.",
+          "glossZh": "您的访客到了——NorthPeak 的 Jordan。"
+        }
+      ]
+    },
+    {
+      "id": "rv-s02",
+      "titleZh": "访客抵达，上前迎接打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Welcome — thanks for coming today. Nice to meet you in person at last.",
+          "glossZh": "欢迎——谢谢今天过来。很高兴终于当面见面。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Thanks for having me. Glad we could meet on site.",
+          "glossZh": "谢谢接待。很高兴能到现场见面。"
+        }
+      ]
+    },
+    {
+      "id": "rv-s03",
+      "titleZh": "引导访客到会议室，请对方坐下",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please follow me to the meeting room. Please have a seat — make yourself comfortable.",
+          "glossZh": "请跟我到会议室。请坐——随便一点。"
+        }
+      ]
+    },
+    {
+      "id": "rv-s04",
+      "titleZh": "询问访客是否需要饮用水",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Would you like some water or coffee? We have coffee, tea, or water.",
+          "glossZh": "需要喝点水或咖啡吗？我们有咖啡、茶和水。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Water would be great, thanks.",
+          "glossZh": "水就好，谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "rv-s05",
+      "titleZh": "简单介绍今天参会人员",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me introduce today's attendees briefly. This is Priya, our product lead. And this is Sam from partnerships.",
+          "glossZh": "我简单介绍一下今天的参会人员。这位是 Priya，产品负责人。这位是合作团队的 Sam。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Nice to meet you, Jordan.",
+          "glossZh": "幸会，Jordan。"
+        }
+      ]
+    },
+    {
+      "id": "rv-s06",
+      "titleZh": "正式开启业务沟通",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Shall we get started on the partnership agenda? Today we'll cover timeline, scope, and next steps.",
+          "glossZh": "我们开始谈合作议程吧？今天会讨论时间线、范围和下一步。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Perfect — let's dive in.",
+          "glossZh": "很好——开始吧。"
+        },
+        {
+          "speaker": "You",
+          "text": "First, here's our proposed timeline for the pilot.",
+          "glossZh": "首先，这是试点的拟议时间线。"
+        }
+      ]
+    },
+    {
+      "id": "rv-s07",
+      "titleZh": "沟通结束，送访客到公司门口道别",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That covers our discussion for today. I'll walk you out to the front entrance.",
+          "glossZh": "今天的讨论到这里。我送您到正门。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for visiting our office today. Safe trip back — talk soon.",
+          "glossZh": "谢谢今天来访。回程一路顺风——稍后联系。"
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Thanks for hosting. Looking forward to the follow-up.",
+          "glossZh": "谢谢接待。期待后续跟进。"
+        }
+      ]
+    },
+    {
+      "id": "ci-s01",
+      "titleZh": "提前确认客户抵达时间、交通方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you confirm your arrival time and how you'll be traveling?",
+          "glossZh": "能确认您的抵达时间和交通方式吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "I land at Pudong at 9:40 a.m. on Tuesday, by China Eastern.",
+          "glossZh": "我周二上午 9:40 落地浦东，坐东航。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. I'll arrange everything from the airport.",
+          "glossZh": "明白。我从机场开始安排。"
+        }
+      ],
+      "chapterZh": "商务接待，安排客户行程"
+    },
+    {
+      "id": "ci-s02",
+      "titleZh": "安排人员接送",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll ask our driver to meet you at exit three with a name sign.",
+          "glossZh": "我让司机在三号出口举牌接您。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Great. How will I recognize him?",
+          "glossZh": "好。我怎么认出他？"
+        },
+        {
+          "speaker": "You",
+          "text": "He'll hold a sign with your name and our company logo.",
+          "glossZh": "他会举着写有您名字和公司标志的牌子。"
+        }
+      ],
+      "chapterZh": "商务接待，安排客户行程"
+    },
+    {
+      "id": "ci-s03",
+      "titleZh": "预定酒店、商务餐厅",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We've booked a hotel near the office and a table for dinner on Tuesday.",
+          "glossZh": "我们订了办公室附近的酒店，周二晚餐也订了位。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Thanks. Is the hotel within walking distance?",
+          "glossZh": "谢谢。酒店能步行到办公室吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, it's a ten-minute walk. The restaurant is next to the hotel.",
+          "glossZh": "可以，步行十分钟。餐厅就在酒店旁边。"
+        }
+      ],
+      "chapterZh": "商务接待，安排客户行程"
+    },
+    {
+      "id": "ci-s04",
+      "titleZh": "规划拜访、会议、参观顺序",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "On Tuesday morning we'll have the office visit, then lunch, then a factory tour.",
+          "glossZh": "周二上午拜访办公室，然后午餐，再参观工厂。"
+        },
+        {
+          "speaker": "You",
+          "text": "Wednesday morning is the contract meeting, and your flight is at four.",
+          "glossZh": "周三上午合同会议，您四点的航班。"
+        }
+      ],
+      "chapterZh": "商务接待，安排客户行程"
+    },
+    {
+      "id": "ci-s05",
+      "titleZh": "把行程表发给客户",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll send the full itinerary by email now. Does this work for you?",
+          "glossZh": "我现在把完整行程邮件发您。这样安排可以吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "It looks good. Could we move the factory tour to Wednesday?",
+          "glossZh": "看起来不错。能把工厂参观改到周三吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Of course. I'll adjust the plan and resend it.",
+          "glossZh": "当然。我调整后重新发您。"
+        }
+      ],
+      "chapterZh": "商务接待，安排客户行程"
+    },
+    {
+      "id": "ci-s06",
+      "titleZh": "客户抵达后，按行程依次接待",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Welcome! I hope the flight was comfortable. The hotel is twenty minutes away.",
+          "glossZh": "欢迎！航班还顺利吧？酒店二十分钟车程。"
+        },
+        {
+          "speaker": "Client",
+          "text": "It was fine, thanks. I'm ready for the office visit.",
+          "glossZh": "挺好的，谢谢。我准备好去办公室了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. We'll check you in first, then meet the team at ten.",
+          "glossZh": "好。先办入住，十点见团队。"
+        }
+      ],
+      "chapterZh": "商务接待，安排客户行程"
+    },
+    {
+      "id": "ci-s07",
+      "titleZh": "客户行程结束，送别客户",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The driver will take you to the airport at one. It's been a productive visit.",
+          "glossZh": "司机一点送您去机场。这次拜访很有成效。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Thank you for the thoughtful arrangements.",
+          "glossZh": "谢谢周到的安排。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our pleasure. Safe travels, and let's follow up next week.",
+          "glossZh": "不客气。一路平安，下周再联系。"
+        }
+      ],
+      "chapterZh": "商务接待，安排客户行程"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rv-lc1",
+      "promptZh": "在哪里等候访客？",
+      "options": [
+        "停车场远处",
+        "公司前台大堂",
+        "客户自己的办公室"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rv-lc2",
+      "promptZh": "访客到会议室后先做什么？",
+      "options": [
+        "请对方坐下",
+        "立刻结束会面",
+        "让对方自己找座位离开"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rv-lc3",
+      "promptZh": "饮品选项提到了哪些？",
+      "options": [
+        "只有汽水",
+        "咖啡、茶或水",
+        "没有饮品"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rv-lc4",
+      "promptZh": "今天议程覆盖什么？",
+      "options": [
+        "时间线、范围和下一步",
+        "仅聚餐",
+        "辞退员工"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rv-lc5",
+      "promptZh": "沟通结束后应做什么？",
+      "options": [
+        "让访客自己找路",
+        "送到公司门口道别",
+        "要求对方加班"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ci-lc1",
+      "promptZh": "客户什么时候抵达？",
+      "options": [
+        "周一晚",
+        "周二上午 9:40",
+        "周三下午"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ci-lc2",
+      "promptZh": "司机在哪里接客户？",
+      "options": [
+        "一号出口",
+        "三号出口",
+        "酒店大堂"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ci-lc3",
+      "promptZh": "酒店到办公室步行多久？",
+      "options": [
+        "五分钟",
+        "十分钟",
+        "二十分钟"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ci-lc4",
+      "promptZh": "客户想把什么改到周三？",
+      "options": [
+        "办公室拜访",
+        "工厂参观",
+        "合同会议"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ci-lc5",
+      "promptZh": "送机时间是什么时候？",
+      "options": [
+        "上午十点",
+        "下午一点",
+        "下午四点"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

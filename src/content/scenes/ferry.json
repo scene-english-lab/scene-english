@@ -1,0 +1,302 @@
+{
+  "id": "ferry",
+  "titleZh": "坐船轮渡",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "ferry-terminal",
+      "phrase": "ferry terminal",
+      "glossZh": "轮渡码头",
+      "example": "Where is the ferry terminal?"
+    },
+    {
+      "id": "ferry-ticket",
+      "phrase": "ferry ticket",
+      "glossZh": "船票",
+      "example": "I'd like one ferry ticket, please."
+    },
+    {
+      "id": "ferry-window",
+      "phrase": "ticket window",
+      "glossZh": "售票窗口",
+      "example": "You can buy tickets at the ticket window."
+    },
+    {
+      "id": "ferry-online",
+      "phrase": "book online",
+      "glossZh": "线上购票",
+      "example": "I already booked online."
+    },
+    {
+      "id": "ferry-departure",
+      "phrase": "departure time",
+      "glossZh": "开船 / 登船时间",
+      "example": "What is the next departure time?"
+    },
+    {
+      "id": "ferry-gate",
+      "phrase": "boarding gate",
+      "glossZh": "登船口",
+      "example": "Which boarding gate for the island ferry?"
+    },
+    {
+      "id": "ferry-queue",
+      "phrase": "wait in line / queue",
+      "glossZh": "排队等候",
+      "example": "Please wait in line for boarding."
+    },
+    {
+      "id": "ferry-check",
+      "phrase": "ticket check",
+      "glossZh": "检票",
+      "example": "Have your ticket ready for the check."
+    },
+    {
+      "id": "ferry-board",
+      "phrase": "board the ferry",
+      "glossZh": "登船",
+      "example": "You may board the ferry now."
+    },
+    {
+      "id": "ferry-seat",
+      "phrase": "find a seat",
+      "glossZh": "找位置",
+      "example": "Let's find a seat by the window."
+    },
+    {
+      "id": "ferry-deck",
+      "phrase": "outdoor deck",
+      "glossZh": "露天甲板",
+      "example": "The outdoor deck has great views."
+    },
+    {
+      "id": "ferry-scenery",
+      "phrase": "enjoy the view / scenery",
+      "glossZh": "欣赏风景",
+      "example": "I'll enjoy the scenery on the way."
+    },
+    {
+      "id": "ferry-announcement",
+      "phrase": "We will be docking soon",
+      "glossZh": "即将靠岸",
+      "example": "Attention: we will be docking soon."
+    },
+    {
+      "id": "ferry-dock",
+      "phrase": "dock / arrive at the pier",
+      "glossZh": "靠岸",
+      "example": "The ferry is docking now."
+    },
+    {
+      "id": "ferry-disembark",
+      "phrase": "disembark / get off",
+      "glossZh": "下船",
+      "example": "Please wait to disembark."
+    },
+    {
+      "id": "ferry-exit",
+      "phrase": "exit the terminal",
+      "glossZh": "离港 / 走出码头",
+      "example": "Follow the signs to exit the terminal."
+    },
+    {
+      "id": "ferry-round-trip",
+      "phrase": "one-way / round-trip",
+      "glossZh": "单程 / 往返",
+      "example": "One-way or round-trip?"
+    },
+    {
+      "id": "ferry-next",
+      "phrase": "next sailing",
+      "glossZh": "下一班船",
+      "example": "When is the next sailing?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "ferry-s01",
+      "titleZh": "抵达轮渡码头",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the ferry terminal?",
+          "glossZh": "打扰一下——轮渡码头在哪里？"
+        },
+        {
+          "speaker": "Passerby",
+          "text": "Straight ahead, past the parking lot.",
+          "glossZh": "一直往前，过停车场就到。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll head that way.",
+          "glossZh": "谢谢。我往那边走。"
+        }
+      ]
+    },
+    {
+      "id": "ferry-s02",
+      "titleZh": "窗口或者线上买船票",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "One-way or round-trip?",
+          "glossZh": "单程还是往返？"
+        },
+        {
+          "speaker": "You",
+          "text": "One adult ticket, one-way, please. Or I can book online.",
+          "glossZh": "一张成人单程票。或者我也可以线上买。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Window is fine. Here's your ticket.",
+          "glossZh": "窗口买也可以。这是您的票。"
+        }
+      ]
+    },
+    {
+      "id": "ferry-s03",
+      "titleZh": "查看登船时间、登船口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What is the next departure time? Which boarding gate?",
+          "glossZh": "下一班船什么时候开？登船口是哪个？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Next sailing at 2:30. Boarding gate 3.",
+          "glossZh": "下一班 2:30。登船口 3 号。"
+        },
+        {
+          "speaker": "You",
+          "text": "2:30, gate 3. Got it.",
+          "glossZh": "2:30，3 号口。明白了。"
+        }
+      ]
+    },
+    {
+      "id": "ferry-s04",
+      "titleZh": "排队等候登船",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Please wait in line. Keep your ticket ready.",
+          "glossZh": "请排队等候。请准备好船票。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll join the queue for boarding.",
+          "glossZh": "我去登船队伍排队。"
+        }
+      ]
+    },
+    {
+      "id": "ferry-s05",
+      "titleZh": "检票上船，找位置",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Ticket check. You may board the ferry now.",
+          "glossZh": "检票。可以登船了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. Let's find a seat by the window.",
+          "glossZh": "谢谢。我们找个靠窗的位置。"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "The outdoor deck is upstairs if you want the view.",
+          "glossZh": "想看风景可以上露天甲板。"
+        }
+      ]
+    },
+    {
+      "id": "ferry-s06",
+      "titleZh": "船航行，欣赏风景",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Nice. I'll enjoy the scenery on the outdoor deck.",
+          "glossZh": "不错。我到露天甲板欣赏风景。"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "The harbor looks beautiful today.",
+          "glossZh": "今天港口风景真美。"
+        }
+      ]
+    },
+    {
+      "id": "ferry-s07",
+      "titleZh": "广播通知即将靠岸",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Attention: we will be docking soon. Please return to your seats.",
+          "glossZh": "请注意：即将靠岸。请回到座位。"
+        },
+        {
+          "speaker": "You",
+          "text": "We're almost there. I'll get my bag ready.",
+          "glossZh": "快到了。我准备好行李。"
+        }
+      ]
+    },
+    {
+      "id": "ferry-s08",
+      "titleZh": "靠岸后下船，离港",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "We have docked. Please wait to disembark.",
+          "glossZh": "已靠岸。请等候下船。"
+        },
+        {
+          "speaker": "You",
+          "text": "Follow the signs to exit the terminal.",
+          "glossZh": "跟着标识走出码头离港。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Exit is straight ahead. Have a good day.",
+          "glossZh": "出口一直往前。祝您愉快。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "fer-lc1",
+      "promptZh": "下一班船几点开、几号登船口？",
+      "options": ["1:30，2 号口", "2:30，3 号口", "3:30，1 号口"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fer-lc2",
+      "promptZh": "乘客买的是哪种票？",
+      "options": ["成人单程", "儿童往返", "团体票"],
+      "answerIndex": 0
+    },
+    {
+      "id": "fer-lc3",
+      "promptZh": "想看风景可以去哪里？",
+      "options": ["机舱", "售票窗口", "露天甲板"],
+      "answerIndex": 2
+    },
+    {
+      "id": "fer-lc4",
+      "promptZh": "广播说即将靠岸时要做什么？",
+      "options": ["回到座位", "立刻跳下水", "去买第二张票"],
+      "answerIndex": 0
+    },
+    {
+      "id": "fer-lc5",
+      "promptZh": "靠岸后如何离港？",
+      "options": ["原路回船舱", "跟着标识走出码头", "等下一班船"],
+      "answerIndex": 1
+    }
+  ]
+}

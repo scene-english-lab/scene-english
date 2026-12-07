@@ -1,0 +1,105 @@
+{
+  "id": "haircut",
+  "titleZh": "去理发店剪头发",
+  "wave": "A",
+  "vocab": [
+    { "id": "haircut-salon", "phrase": "hair salon / barbershop", "glossZh": "理发店", "example": "Is this the hair salon?" },
+    { "id": "haircut-greet", "phrase": "Hello / Hi there", "glossZh": "打招呼", "example": "Hi there. I'd like a haircut." },
+    { "id": "haircut-walk-in", "phrase": "walk-in", "glossZh": "现场排队 / 未预约", "example": "Do you take walk-ins?" },
+    { "id": "haircut-wait", "phrase": "wait for a seat", "glossZh": "等待空位", "example": "Please take a seat. About ten minutes." },
+    { "id": "haircut-chair", "phrase": "barber chair", "glossZh": "理发椅", "example": "Please sit in the barber chair." },
+    { "id": "haircut-style", "phrase": "hairstyle", "glossZh": "发型", "example": "What hairstyle would you like?" },
+    { "id": "haircut-length", "phrase": "length", "glossZh": "长度", "example": "Keep a little length on top." },
+    { "id": "haircut-trim", "phrase": "trim", "glossZh": "修剪", "example": "Just a trim, please." },
+    { "id": "haircut-bangs", "phrase": "bangs / fringe", "glossZh": "刘海", "example": "Do you want bangs?" },
+    { "id": "haircut-layers", "phrase": "layers", "glossZh": "层次", "example": "A little layering around the sides." },
+    { "id": "haircut-sides", "phrase": "sides and back", "glossZh": "两侧和后脑", "example": "Shorten the sides and back." },
+    { "id": "haircut-check", "phrase": "How does it look?", "glossZh": "效果怎么样？", "example": "How does it look so far?" },
+    { "id": "haircut-shorter", "phrase": "a bit shorter", "glossZh": "再短一点", "example": "Could you take a bit more off the top?" },
+    { "id": "haircut-wash", "phrase": "wash my hair", "glossZh": "洗头", "example": "I'll wash your hair now." },
+    { "id": "haircut-pay", "phrase": "check out / pay", "glossZh": "结账", "example": "I'll pay at the front." },
+    { "id": "haircut-price", "phrase": "How much is it?", "glossZh": "多少钱？", "example": "How much is the haircut?" },
+    { "id": "haircut-mirror", "phrase": "check the mirror", "glossZh": "照镜子看", "example": "Take a look in the mirror." },
+    { "id": "haircut-stylist", "phrase": "stylist / barber", "glossZh": "理发师", "example": "The stylist will be with you shortly." }
+  ],
+  "steps": [
+    {
+      "id": "haircut-s01",
+      "titleZh": "走进理发店",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — is this the hair salon? Do you take walk-ins?", "glossZh": "打扰一下——这是理发店吗？接受未预约吗？" },
+        { "speaker": "Staff", "text": "Yes. Come on in.", "glossZh": "是的。请进。" }
+      ]
+    },
+    {
+      "id": "haircut-s02",
+      "titleZh": "和店员打招呼，说明剪发",
+      "turns": [
+        { "speaker": "You", "text": "Hi there. I'd like a haircut, please.", "glossZh": "你好。我想剪发。" },
+        { "speaker": "Staff", "text": "Sure. Just a trim, or a new style?", "glossZh": "好的。只是修剪，还是换新发型？" },
+        { "speaker": "You", "text": "Mostly a trim. I'll explain the style in the chair.", "glossZh": "主要是修剪。坐上椅子再细说发型。" }
+      ]
+    },
+    {
+      "id": "haircut-s03",
+      "titleZh": "等待空位",
+      "turns": [
+        { "speaker": "Staff", "text": "Please take a seat. About ten minutes.", "glossZh": "请先坐一下。大约十分钟。" },
+        { "speaker": "You", "text": "No problem. I'll wait.", "glossZh": "没问题。我等着。" }
+      ]
+    },
+    {
+      "id": "haircut-s04",
+      "titleZh": "坐到理发椅上",
+      "turns": [
+        { "speaker": "Stylist", "text": "You're next. Please sit in the barber chair.", "glossZh": "到你了。请坐到理发椅上。" },
+        { "speaker": "You", "text": "Okay. Thanks.", "glossZh": "好。谢谢。" }
+      ]
+    },
+    {
+      "id": "haircut-s05",
+      "titleZh": "和理发师描述想要的发型、长度",
+      "turns": [
+        { "speaker": "Stylist", "text": "What hairstyle would you like? Any length in mind?", "glossZh": "想要什么发型？长度有想法吗？" },
+        { "speaker": "You", "text": "Keep a little length on top. Shorten the sides and back.", "glossZh": "头顶留一点长度。两侧和后脑剪短。" },
+        { "speaker": "Stylist", "text": "Got it — longer on top, shorter sides and back.", "glossZh": "明白——上面长一点，两侧和后面短一点。" }
+      ]
+    },
+    {
+      "id": "haircut-s06",
+      "titleZh": "沟通要不要刘海、层次",
+      "turns": [
+        { "speaker": "Stylist", "text": "Do you want bangs? And any layers?", "glossZh": "要刘海吗？要不要层次？" },
+        { "speaker": "You", "text": "No bangs. A little layering around the sides is fine.", "glossZh": "不要刘海。两侧稍微做一点层次就好。" },
+        { "speaker": "Stylist", "text": "No fringe, light layers. Perfect.", "glossZh": "无刘海，轻微层次。好的。" }
+      ]
+    },
+    {
+      "id": "haircut-s07",
+      "titleZh": "理发师开始修剪，中途确认效果",
+      "turns": [
+        { "speaker": "Stylist", "text": "I'll start trimming. How does it look so far?", "glossZh": "我开始剪了。目前效果怎么样？" },
+        { "speaker": "You", "text": "Good — but could you take a bit more off the top?", "glossZh": "不错——不过头顶能再剪短一点吗？" },
+        { "speaker": "Stylist", "text": "Sure. A bit shorter on top. Check the mirror again.", "glossZh": "好。头顶再短一点。再照镜子看一下。" },
+        { "speaker": "You", "text": "That's better. Thanks.", "glossZh": "这样就好多了。谢谢。" }
+      ]
+    },
+    {
+      "id": "haircut-s08",
+      "titleZh": "剪完，洗头，结账离开",
+      "turns": [
+        { "speaker": "Stylist", "text": "All done. I'll wash your hair now.", "glossZh": "剪完了。现在给你洗头。" },
+        { "speaker": "You", "text": "Great. How much is it?", "glossZh": "太好了。多少钱？" },
+        { "speaker": "Staff", "text": "Thirty dollars. You can pay at the front.", "glossZh": "三十美元。请到前台结账。" },
+        { "speaker": "You", "text": "Paid. Thanks — looks good. Bye.", "glossZh": "付好了。谢谢——看起来不错。再见。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "hc-lc1", "promptZh": "等待空位大约多久？", "options": ["十分钟", "五分钟", "半小时"], "answerIndex": 0 },
+    { "id": "hc-lc2", "promptZh": "顾客希望头顶和两侧怎么剪？", "options": ["全部剃光", "只要刘海", "头顶留长、两侧后脑剪短"], "answerIndex": 2 },
+    { "id": "hc-lc3", "promptZh": "要不要刘海？", "options": ["要厚刘海", "不要刘海", "只要一侧刘海"], "answerIndex": 1 },
+    { "id": "hc-lc4", "promptZh": "中途顾客提出什么调整？", "options": ["头顶再短一点", "染发", "加烫发"], "answerIndex": 0 },
+    { "id": "hc-lc5", "promptZh": "剪发多少钱？", "options": ["二十美元", "五十美元", "三十美元"], "answerIndex": 2 }
+  ]
+}

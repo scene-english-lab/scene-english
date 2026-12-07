@@ -1,0 +1,247 @@
+{
+  "id": "event-setup",
+  "titleZh": "商务活动前，和供应商确认现场布置",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "event-setup-vendor",
+      "phrase": "event setup vendor",
+      "glossZh": "活动搭建供应商",
+      "example": "I'll contact the event setup vendor today."
+    },
+    {
+      "id": "event-setup-arrival",
+      "phrase": "on-site arrival time",
+      "glossZh": "到场时间",
+      "example": "What's your on-site arrival time?"
+    },
+    {
+      "id": "event-setup-materials",
+      "phrase": "materials checklist",
+      "glossZh": "物料清单",
+      "example": "Please confirm the materials checklist."
+    },
+    {
+      "id": "event-setup-venue",
+      "phrase": "venue dimensions",
+      "glossZh": "场地尺寸",
+      "example": "Can you verify the venue dimensions?"
+    },
+    {
+      "id": "event-setup-av",
+      "phrase": "AV equipment",
+      "glossZh": "音响视频设备",
+      "example": "We'll need AV equipment — sound and projection."
+    },
+    {
+      "id": "event-setup-sound",
+      "phrase": "sound system",
+      "glossZh": "音响系统",
+      "example": "Is the sound system included?"
+    },
+    {
+      "id": "event-setup-projector",
+      "phrase": "projector / screen",
+      "glossZh": "投影 / 屏幕",
+      "example": "Please bring a projector and screen."
+    },
+    {
+      "id": "event-setup-contact",
+      "phrase": "on-site contact person",
+      "glossZh": "现场对接人",
+      "example": "Who is the on-site contact person?"
+    },
+    {
+      "id": "event-setup-emergency",
+      "phrase": "emergency contact number",
+      "glossZh": "紧急联系号码",
+      "example": "Please share an emergency contact number."
+    },
+    {
+      "id": "event-setup-walkthrough",
+      "phrase": "site walkthrough / acceptance",
+      "glossZh": "现场验收",
+      "example": "Let's schedule a site walkthrough for acceptance."
+    },
+    {
+      "id": "event-setup-strike",
+      "phrase": "strike / tear-down time",
+      "glossZh": "撤场时间",
+      "example": "What's the planned strike time after the event?"
+    },
+    {
+      "id": "event-setup-confirm",
+      "phrase": "Please confirm…",
+      "glossZh": "请确认……",
+      "example": "Please confirm arrival by 8 a.m."
+    },
+    {
+      "id": "event-setup-load-in",
+      "phrase": "load-in",
+      "glossZh": "进场卸货",
+      "example": "Load-in starts at 7:30 a.m."
+    },
+    {
+      "id": "event-setup-ready",
+      "phrase": "ready for guest arrival",
+      "glossZh": "准备好迎接来宾",
+      "example": "We need the room ready for guest arrival at 1 p.m."
+    },
+    {
+      "id": "event-setup-checklist",
+      "phrase": "double-check the list",
+      "glossZh": "再核对一遍清单",
+      "example": "Let's double-check the list before we lock it."
+    }
+  ],
+  "steps": [
+    {
+      "id": "event-setup-s01",
+      "titleZh": "联系活动搭建供应商",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — this is Lin from Apex. Calling about Thursday's event setup.",
+          "glossZh": "您好——我是 Apex 的 Lin。打来确认周四活动搭建。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Hi Lin. We're the event setup vendor for your hall. How can we help?",
+          "glossZh": "您好 Lin。我们是你们会场的搭建供应商。有什么需要？"
+        }
+      ]
+    },
+    {
+      "id": "event-setup-s02",
+      "titleZh": "确认到场时间、物料清单",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's your on-site arrival time? Load-in should start at 7:30 a.m.",
+          "glossZh": "你们到场时间是几点？进场卸货应在早上 7:30 开始。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please confirm the materials checklist — banners, booth frames, and cables.",
+          "glossZh": "请确认物料清单——横幅、展架和线材。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Arrival 7:30. Checklist looks good; we'll double-check the list tonight.",
+          "glossZh": "7:30 到场。清单没问题；我们今晚再核对一遍。"
+        }
+      ]
+    },
+    {
+      "id": "event-setup-s03",
+      "titleZh": "核对场地尺寸、设备（音响、投影）",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can you verify the venue dimensions against your floor plan?",
+          "glossZh": "能否对照平面图核对场地尺寸？"
+        },
+        {
+          "speaker": "You",
+          "text": "We'll need AV equipment — sound system, projector, and screen.",
+          "glossZh": "我们需要音视频设备——音响、投影和屏幕。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Dimensions match. Sound and projection are included.",
+          "glossZh": "尺寸对得上。音响和投影都包含。"
+        }
+      ]
+    },
+    {
+      "id": "event-setup-s04",
+      "titleZh": "确认对接人、紧急联系号码",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Who is the on-site contact person, and what's the emergency contact number?",
+          "glossZh": "现场对接人是谁？紧急联系号码是多少？"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Sam will be on site. Emergency line: 555-0188.",
+          "glossZh": "Sam 在现场。紧急电话：555-0188。"
+        }
+      ]
+    },
+    {
+      "id": "event-setup-s05",
+      "titleZh": "约定现场验收时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's schedule a site walkthrough for acceptance at 11:30 a.m.",
+          "glossZh": "我们约上午 11:30 做现场验收。"
+        },
+        {
+          "speaker": "You",
+          "text": "We need the room ready for guest arrival at 1 p.m.",
+          "glossZh": "要在下午 1 点前准备好迎接来宾。"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "11:30 walkthrough works.",
+          "glossZh": "11:30 验收可以。"
+        }
+      ]
+    },
+    {
+      "id": "event-setup-s06",
+      "titleZh": "确认收尾撤场时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the planned strike time after the event?",
+          "glossZh": "活动结束后计划几点撤场？"
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Tear-down starts at 6 p.m. We should clear by 8.",
+          "glossZh": "下午 6 点开始撤场。预计 8 点清完。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please confirm that in writing. Thanks.",
+          "glossZh": "请书面确认一下。谢谢。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "event-setup-lc1",
+      "promptZh": "供应商到场 / 进场时间是？",
+      "options": ["中午 12 点", "早上 7:30", "晚上 9 点"],
+      "answerIndex": 1
+    },
+    {
+      "id": "event-setup-lc2",
+      "promptZh": "需要核对哪些设备？",
+      "options": ["音响和投影", "仅咖啡机", "仅桌椅"],
+      "answerIndex": 0
+    },
+    {
+      "id": "event-setup-lc3",
+      "promptZh": "紧急联系电话是？",
+      "options": ["555-0000", "555-9999", "555-0188"],
+      "answerIndex": 2
+    },
+    {
+      "id": "event-setup-lc4",
+      "promptZh": "现场验收约定在几点？",
+      "options": ["上午 11:30", "下午 3 点", "晚上 7 点"],
+      "answerIndex": 0
+    },
+    {
+      "id": "event-setup-lc5",
+      "promptZh": "撤场大约何时清完？",
+      "options": ["中午", "晚上 8 点前", "第二天早上"],
+      "answerIndex": 1
+    }
+  ]
+}

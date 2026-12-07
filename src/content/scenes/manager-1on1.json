@@ -1,0 +1,365 @@
+{
+  "id": "manager-1on1",
+  "titleZh": "和经理 1:1 一对一沟通",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "manager-1on1-join",
+      "phrase": "I'll join a few minutes early",
+      "glossZh": "我会提前几分钟进入",
+      "example": "I'll join the Teams room a few minutes early."
+    },
+    {
+      "id": "manager-1on1-conference",
+      "phrase": "conference room",
+      "glossZh": "会议室",
+      "example": "I'm already in the conference room."
+    },
+    {
+      "id": "manager-1on1-hows-week",
+      "phrase": "How's your week going?",
+      "glossZh": "这周怎么样？",
+      "example": "How's your week going?"
+    },
+    {
+      "id": "manager-1on1-update",
+      "phrase": "quick update on this week",
+      "glossZh": "本周进展简要同步",
+      "example": "I'd like to give a quick update on this week."
+    },
+    {
+      "id": "manager-1on1-shipped",
+      "phrase": "I shipped…",
+      "glossZh": "我交付了……",
+      "example": "I shipped the checkout redesign."
+    },
+    {
+      "id": "manager-1on1-on-track",
+      "phrase": "We're on track",
+      "glossZh": "进度正常",
+      "example": "We're on track for Friday's release."
+    },
+    {
+      "id": "manager-1on1-blocker",
+      "phrase": "There's a blocker",
+      "glossZh": "有个卡点",
+      "example": "There's a blocker with the payment vendor."
+    },
+    {
+      "id": "manager-1on1-risk",
+      "phrase": "There's a potential risk",
+      "glossZh": "有个潜在风险",
+      "example": "There's a potential risk to the launch date."
+    },
+    {
+      "id": "manager-1on1-workaround",
+      "phrase": "One workaround is…",
+      "glossZh": "一个变通办法是……",
+      "example": "One workaround is to ship without Apple Pay first."
+    },
+    {
+      "id": "manager-1on1-option",
+      "phrase": "Another option is…",
+      "glossZh": "另一个选项是……",
+      "example": "Another option is to pull in extra QA help."
+    },
+    {
+      "id": "manager-1on1-ask-support",
+      "phrase": "Could I get support from…?",
+      "glossZh": "能否从……获得支持？",
+      "example": "Could I get support from the platform team?"
+    },
+    {
+      "id": "manager-1on1-advice",
+      "phrase": "I'd appreciate your advice",
+      "glossZh": "想听听你的建议",
+      "example": "I'd appreciate your advice on prioritization."
+    },
+    {
+      "id": "manager-1on1-feedback",
+      "phrase": "Here's my feedback",
+      "glossZh": "这是我的反馈",
+      "example": "Here's my feedback on the plan."
+    },
+    {
+      "id": "manager-1on1-priority",
+      "phrase": "Let's prioritize…",
+      "glossZh": "我们优先……",
+      "example": "Let's prioritize the blocker first."
+    },
+    {
+      "id": "manager-1on1-action-item",
+      "phrase": "action item",
+      "glossZh": "行动项",
+      "example": "My action item is to ping the vendor today."
+    },
+    {
+      "id": "manager-1on1-deadline",
+      "phrase": "What's the deadline?",
+      "glossZh": "截止日期是？",
+      "example": "What's the deadline for the risk update?"
+    },
+    {
+      "id": "manager-1on1-confirm",
+      "phrase": "Just to confirm…",
+      "glossZh": "确认一下……",
+      "example": "Just to confirm — I'll send the status by Thursday."
+    },
+    {
+      "id": "manager-1on1-follow-up",
+      "phrase": "I'll follow up on…",
+      "glossZh": "我会跟进……",
+      "example": "I'll follow up on the vendor reply."
+    },
+    {
+      "id": "manager-1on1-thanks",
+      "phrase": "Thanks for your time",
+      "glossZh": "谢谢你抽时间",
+      "example": "Thanks for your time today."
+    },
+    {
+      "id": "manager-1on1-wrap",
+      "phrase": "That covers it for me",
+      "glossZh": "我这边就这些",
+      "example": "That covers it for me. Thanks again."
+    }
+  ],
+  "steps": [
+    {
+      "id": "manager-1on1-s01",
+      "titleZh": "提前进入线下会议室 / Teams 线上房间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll join the Teams room a few minutes early.",
+          "glossZh": "我会提前几分钟进入 Teams 房间。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'm in. Camera on, notes ready.",
+          "glossZh": "好——我进来了。摄像头开着，笔记准备好了。"
+        }
+      ]
+    },
+    {
+      "id": "manager-1on1-s02",
+      "titleZh": "经理到场，简单寒暄几句",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Hey — sorry I'm a minute late. How's your week going?",
+          "glossZh": "嗨——抱歉晚了一分钟。这周怎么样？"
+        },
+        {
+          "speaker": "You",
+          "text": "Pretty good, thanks. Busy but productive. How about you?",
+          "glossZh": "挺好的，谢谢。忙但高效。你呢？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Same here. Ready when you are.",
+          "glossZh": "我也是。你准备好了就开始。"
+        }
+      ]
+    },
+    {
+      "id": "manager-1on1-s03",
+      "titleZh": "你主动同步本周工作进展",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to give a quick update on this week.",
+          "glossZh": "我想简要同步一下本周进展。"
+        },
+        {
+          "speaker": "You",
+          "text": "I shipped the checkout redesign, and we're on track for Friday's release.",
+          "glossZh": "我交付了结账页改版，周五上线进度正常。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Nice work. Anything else on your plate?",
+          "glossZh": "干得好。手上还有别的吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — I'm also wrapping up the analytics dashboard.",
+          "glossZh": "有——分析看板也快收尾了。"
+        }
+      ]
+    },
+    {
+      "id": "manager-1on1-s04",
+      "titleZh": "说出当前遇到的卡点和潜在风险",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's a blocker with the payment vendor — their API keeps timing out.",
+          "glossZh": "支付供应商那边有卡点——他们的 API 一直超时。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's also a potential risk to the launch date if they don't fix it by Wednesday.",
+          "glossZh": "如果周三前不修好，上线日期也有潜在风险。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Got it. How likely is the delay?",
+          "glossZh": "明白了。延期的可能性大吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Medium — I'd say about fifty-fifty without extra help.",
+          "glossZh": "中等——没有额外支持的话大概五五开。"
+        }
+      ]
+    },
+    {
+      "id": "manager-1on1-s05",
+      "titleZh": "讲你想到的备选解决方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "One workaround is to ship without Apple Pay first.",
+          "glossZh": "一个变通办法是先不上线 Apple Pay。"
+        },
+        {
+          "speaker": "You",
+          "text": "Another option is to pull in extra QA help so we keep the full scope.",
+          "glossZh": "另一个选项是多拉一点测试支持，保住完整范围。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Both are reasonable. Which do you lean toward?",
+          "glossZh": "两个都合理。你更倾向哪个？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd lean toward the workaround if the vendor stays slow.",
+          "glossZh": "如果供应商还是慢，我更倾向变通方案。"
+        }
+      ]
+    },
+    {
+      "id": "manager-1on1-s06",
+      "titleZh": "向经理申请资源或者寻求建议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could I get support from the platform team for a day or two?",
+          "glossZh": "能否请平台组支援一两天？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd also appreciate your advice on prioritization — full scope vs. on-time launch.",
+          "glossZh": "也想听听你对优先级的建议——保完整范围还是保按时上线。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "I can loan you one engineer from platform. Prefer on-time over full scope.",
+          "glossZh": "我可以从平台借你一位工程师。优先按时，范围可以砍。"
+        }
+      ]
+    },
+    {
+      "id": "manager-1on1-s07",
+      "titleZh": "听取经理给出的反馈和要求",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Here's my feedback: escalate the vendor today, and document the risk in the weekly note.",
+          "glossZh": "这是我的反馈：今天升级供应商问题，并在周报里写上风险。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Let's prioritize the blocker first. Keep me posted by end of day Wednesday.",
+          "glossZh": "先优先处理卡点。周三下班前同步我。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. Escalate today, risk note, update by Wednesday EOD.",
+          "glossZh": "明白。今天升级、写风险说明、周三下班前更新。"
+        }
+      ]
+    },
+    {
+      "id": "manager-1on1-s08",
+      "titleZh": "确认后续行动项、截止时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to confirm the action items — I ping the vendor today and write the risk note.",
+          "glossZh": "确认一下行动项——我今天联系供应商并写风险说明。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Yes. And I'll assign the platform engineer by tomorrow morning.",
+          "glossZh": "对。我明天上午前安排平台工程师。"
+        },
+        {
+          "speaker": "You",
+          "text": "What's the deadline for the risk update to leadership?",
+          "glossZh": "给管理层的风险更新截止日期是？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Thursday noon. I'll follow up if I don't hear from you.",
+          "glossZh": "周四中午。如果你没动静我会跟进。"
+        }
+      ]
+    },
+    {
+      "id": "manager-1on1-s09",
+      "titleZh": "感谢经理，结束会议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That covers it for me. Thanks for your time today.",
+          "glossZh": "我这边就这些。谢谢你今天抽时间。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Anytime. Good sync — talk soon.",
+          "glossZh": "随时。同步得不错——回头聊。"
+        },
+        {
+          "speaker": "You",
+          "text": "Talk soon. Bye.",
+          "glossZh": "回头聊。再见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "m1on1-lc1",
+      "promptZh": "本周已交付什么？",
+      "options": ["结账页改版", "新招聘流程", "办公室搬迁"],
+      "answerIndex": 0
+    },
+    {
+      "id": "m1on1-lc2",
+      "promptZh": "卡点出在哪里？",
+      "options": ["设计评审", "支付供应商 API", "差旅报销"],
+      "answerIndex": 1
+    },
+    {
+      "id": "m1on1-lc3",
+      "promptZh": "经理更倾向什么？",
+      "options": ["完整范围优先", "取消上线", "按时上线优先"],
+      "answerIndex": 2
+    },
+    {
+      "id": "m1on1-lc4",
+      "promptZh": "风险更新的截止时间？",
+      "options": ["周四中午", "下周五", "下个月"],
+      "answerIndex": 0
+    },
+    {
+      "id": "m1on1-lc5",
+      "promptZh": "经理会提供什么资源？",
+      "options": ["一位平台工程师", "额外预算", "外包团队"],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": "leave-meeting-early",
+  "titleZh": "线上会议，需要临时提前离场",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "lme-gap",
+      "phrase": "Sorry to jump in between speakers",
+      "glossZh": "抱歉在发言间隙插一句",
+      "example": "Sorry to jump in between speakers for a moment."
+    },
+    {
+      "id": "lme-excuse",
+      "phrase": "Excuse me for a second",
+      "glossZh": "打扰一下",
+      "example": "Excuse me for a second — quick note."
+    },
+    {
+      "id": "lme-urgent",
+      "phrase": "I have an urgent matter",
+      "glossZh": "我有紧急事务",
+      "example": "I have an urgent matter I need to handle."
+    },
+    {
+      "id": "lme-step-out",
+      "phrase": "I need to step out early",
+      "glossZh": "我需要提前离开",
+      "example": "I'm sorry — I need to step out early today."
+    },
+    {
+      "id": "lme-apologize",
+      "phrase": "Sorry for the interruption",
+      "glossZh": "抱歉打断",
+      "example": "Sorry for the interruption."
+    },
+    {
+      "id": "lme-caught-up",
+      "phrase": "I've caught the key points so far",
+      "glossZh": "目前要点我已了解",
+      "example": "I've caught the key points so far on the launch plan."
+    },
+    {
+      "id": "lme-aligned",
+      "phrase": "I'm aligned on...",
+      "glossZh": "关于……我已对齐",
+      "example": "I'm aligned on the timeline and owners."
+    },
+    {
+      "id": "lme-sync",
+      "phrase": "Could you sync me afterward?",
+      "glossZh": "会后能帮我同步吗？",
+      "example": "Could you sync me afterward on the decisions?"
+    },
+    {
+      "id": "lme-notes",
+      "phrase": "please share the notes",
+      "glossZh": "请分享会议纪要",
+      "example": "Please share the notes once the meeting wraps."
+    },
+    {
+      "id": "lme-conclusion",
+      "phrase": "final conclusions",
+      "glossZh": "最终结论",
+      "example": "I'd appreciate a quick summary of the final conclusions."
+    },
+    {
+      "id": "lme-contact",
+      "phrase": "You can reach me at...",
+      "glossZh": "你可以这样联系我……",
+      "example": "You can reach me at this number if anything urgent comes up."
+    },
+    {
+      "id": "lme-ping",
+      "phrase": "Feel free to ping me",
+      "glossZh": "随时找我",
+      "example": "Feel free to ping me on Teams."
+    },
+    {
+      "id": "lme-thanks",
+      "phrase": "Thanks for understanding",
+      "glossZh": "感谢理解",
+      "example": "Thanks for understanding."
+    },
+    {
+      "id": "lme-bye",
+      "phrase": "I'll drop off now",
+      "glossZh": "我先退出了",
+      "example": "I'll drop off now — talk soon."
+    },
+    {
+      "id": "lme-hand-off",
+      "phrase": "Alex can cover for me",
+      "glossZh": "Alex 可以替我跟",
+      "example": "Alex can cover for me on the remaining items."
+    },
+    {
+      "id": "lme-back",
+      "phrase": "I'll catch up offline",
+      "glossZh": "我会线下补齐信息",
+      "example": "I'll catch up offline after I handle this."
+    },
+    {
+      "id": "lme-remain",
+      "phrase": "for the rest of the agenda",
+      "glossZh": "议程剩余部分",
+      "example": "Please continue for the rest of the agenda without me."
+    }
+  ],
+  "steps": [
+    {
+      "id": "lme-s01",
+      "titleZh": "在轮到别人发言间隙开口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Sorry to jump in between speakers for a moment — excuse me for a second.",
+          "glossZh": "抱歉在发言间隙插一句——打扰一下。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Go ahead.",
+          "glossZh": "请说。"
+        }
+      ]
+    },
+    {
+      "id": "lme-s02",
+      "titleZh": "礼貌说明自己有紧急事务需要提前离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Sorry for the interruption. I have an urgent matter — I need to step out early today.",
+          "glossZh": "抱歉打断。我有紧急事务——今天需要提前离开。"
+        },
+        {
+          "speaker": "Host",
+          "text": "No problem. Thanks for flagging it.",
+          "glossZh": "没关系。谢谢你提前说明。"
+        }
+      ]
+    },
+    {
+      "id": "lme-s03",
+      "titleZh": "说明自己已经了解的内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've caught the key points so far on the launch plan, and I'm aligned on the timeline and owners.",
+          "glossZh": "目前发布计划的要点我已了解，时间线和负责人也已对齐。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Good — that covers the first half.",
+          "glossZh": "好——前半段就是这些。"
+        }
+      ]
+    },
+    {
+      "id": "lme-s04",
+      "titleZh": "请同事帮忙同步会后结论",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Alex, could you sync me afterward on the decisions? Please share the notes once the meeting wraps.",
+          "glossZh": "Alex，会后能帮我同步决议吗？会议结束后请分享纪要。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Sure — I'll send a quick summary of the final conclusions.",
+          "glossZh": "可以——我会发一份最终结论的简短摘要。"
+        },
+        {
+          "speaker": "You",
+          "text": "Alex can cover for me on the remaining items. Please continue for the rest of the agenda without me.",
+          "glossZh": "剩余事项 Alex 可以替我跟。议程后面请继续，不用等我。"
+        }
+      ]
+    },
+    {
+      "id": "lme-s05",
+      "titleZh": "留下自己的联系方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "You can reach me at this number if anything urgent comes up. Feel free to ping me on Teams.",
+          "glossZh": "如有紧急情况可打这个电话。也可以随时在 Teams 找我。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Got it. We'll ping you only if needed.",
+          "glossZh": "收到。有需要再找你。"
+        }
+      ]
+    },
+    {
+      "id": "lme-s06",
+      "titleZh": "和大家道别，退出会议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for understanding. I'll catch up offline — I'll drop off now. Talk soon.",
+          "glossZh": "感谢理解。我会线下补齐信息——我先退出了。回头聊。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Thanks, take care.",
+          "glossZh": "谢谢，多保重。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Bye!",
+          "glossZh": "再见！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "lme-lc1",
+      "promptZh": "你为什么提前离场？",
+      "options": ["无聊了", "有紧急事务", "网络断了"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lme-lc2",
+      "promptZh": "你表示已经对齐了什么？",
+      "options": ["时间线和负责人", "年终奖方案", "食堂菜单"],
+      "answerIndex": 0
+    },
+    {
+      "id": "lme-lc3",
+      "promptZh": "你会后请谁同步结论？",
+      "options": ["客户", "Alex", "前台"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lme-lc4",
+      "promptZh": "紧急情况可以用什么联系你？",
+      "options": ["只能写信", "电话或 Teams", "不能联系"],
+      "answerIndex": 1
+    }
+  ]
+}

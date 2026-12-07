@@ -1,0 +1,252 @@
+{
+  "id": "hotel-phone",
+  "titleZh": "在酒店拨打前台电话求助",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "hotel-phone-room",
+      "phrase": "in my room / guest room",
+      "glossZh": "在房间内",
+      "example": "There's a problem in my room."
+    },
+    {
+      "id": "hotel-phone-phone",
+      "phrase": "room phone / landline",
+      "glossZh": "座机",
+      "example": "I'll pick up the room phone."
+    },
+    {
+      "id": "hotel-phone-dial",
+      "phrase": "dial the front desk",
+      "glossZh": "拨打前台",
+      "example": "I'll dial the front desk."
+    },
+    {
+      "id": "hotel-phone-front-desk",
+      "phrase": "front desk / reception",
+      "glossZh": "前台",
+      "example": "Hello, front desk?"
+    },
+    {
+      "id": "hotel-phone-introduce",
+      "phrase": "This is room…",
+      "glossZh": "我是……房",
+      "example": "This is room 1208."
+    },
+    {
+      "id": "hotel-phone-describe",
+      "phrase": "describe the problem",
+      "glossZh": "描述问题",
+      "example": "I'd like to describe the problem."
+    },
+    {
+      "id": "hotel-phone-ac",
+      "phrase": "air conditioning / AC not working",
+      "glossZh": "空调坏了",
+      "example": "The air conditioning isn't working."
+    },
+    {
+      "id": "hotel-phone-leak",
+      "phrase": "leak / no hot water / broken…",
+      "glossZh": "漏水 / 没有热水 / ……坏了",
+      "example": "There's no hot water, and the AC won't turn on."
+    },
+    {
+      "id": "hotel-phone-send",
+      "phrase": "send someone / come up",
+      "glossZh": "派人上来",
+      "example": "Could you send someone up?"
+    },
+    {
+      "id": "hotel-phone-eta",
+      "phrase": "How long will it take? / When can you come?",
+      "glossZh": "多久能来？",
+      "example": "How long will it take for someone to come?"
+    },
+    {
+      "id": "hotel-phone-hang-up",
+      "phrase": "hang up",
+      "glossZh": "挂断电话",
+      "example": "Okay — I'll hang up and wait."
+    },
+    {
+      "id": "hotel-phone-wait",
+      "phrase": "wait in the room",
+      "glossZh": "在房间等待",
+      "example": "I'll wait in the room."
+    },
+    {
+      "id": "hotel-phone-help",
+      "phrase": "I need help / assistance",
+      "glossZh": "需要帮助",
+      "example": "I need some help with a room issue."
+    },
+    {
+      "id": "hotel-phone-maintenance",
+      "phrase": "maintenance / engineer",
+      "glossZh": "维修人员",
+      "example": "We'll send maintenance up shortly."
+    },
+    {
+      "id": "hotel-phone-thanks",
+      "phrase": "Thank you / Appreciate it",
+      "glossZh": "谢谢",
+      "example": "Thank you — I appreciate it."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hotel-phone-s01",
+      "titleZh": "房间内遇到问题，拿起座机",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The AC won't turn on, and there's no hot water. I'll pick up the room phone.",
+          "glossZh": "空调打不开，也没有热水。我拿起座机。"
+        }
+      ]
+    },
+    {
+      "id": "hotel-phone-s02",
+      "titleZh": "拨通前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Dialing the front desk…",
+          "glossZh": "拨打前台……"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "Front desk, how may I help you?",
+          "glossZh": "前台，有什么可以帮您？"
+        }
+      ]
+    },
+    {
+      "id": "hotel-phone-s03",
+      "titleZh": "自我介绍房号",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — this is room 1208. I need some help.",
+          "glossZh": "你好——我是 1208 房。需要帮忙。"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "Room 1208, go ahead.",
+          "glossZh": "1208 房，请说。"
+        }
+      ]
+    },
+    {
+      "id": "hotel-phone-s04",
+      "titleZh": "描述遇到的问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The air conditioning isn't working, and there's no hot water in the bathroom.",
+          "glossZh": "空调不工作，浴室也没有热水。"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "I'm sorry about that. We'll send maintenance up.",
+          "glossZh": "非常抱歉。我们会派维修上来。"
+        },
+        {
+          "speaker": "You",
+          "text": "Could you send someone as soon as possible?",
+          "glossZh": "能尽快派人来吗？"
+        }
+      ]
+    },
+    {
+      "id": "hotel-phone-s05",
+      "titleZh": "确认对方过来处理的时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How long will it take for someone to come?",
+          "glossZh": "大概多久能来？"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "About ten to fifteen minutes. Please stay in your room.",
+          "glossZh": "大约十到十五分钟。请待在房间里。"
+        },
+        {
+          "speaker": "You",
+          "text": "Ten to fifteen minutes — got it. Thank you.",
+          "glossZh": "十到十五分钟——明白了。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "hotel-phone-s06",
+      "titleZh": "挂断电话等待",
+      "turns": [
+        {
+          "speaker": "Front desk",
+          "text": "We'll see you shortly. Goodbye.",
+          "glossZh": "我们很快就到。再见。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'll hang up and wait in the room.",
+          "glossZh": "好——我挂电话，在房间等着。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "hotel-phone-lc1",
+      "promptZh": "房间里出了什么问题？",
+      "options": [
+        "空调不工作且没有热水",
+        "电视没信号",
+        "门锁打不开"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "hotel-phone-lc2",
+      "promptZh": "房号是多少？",
+      "options": [
+        "1008",
+        "1208",
+        "1802"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "hotel-phone-lc3",
+      "promptZh": "前台会派谁上来？",
+      "options": [
+        "清洁阿姨",
+        "经理用餐",
+        "维修人员"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "hotel-phone-lc4",
+      "promptZh": "预计多久能到？",
+      "options": [
+        "十到十五分钟",
+        "马上到，一两分钟",
+        "一小时以后"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "hotel-phone-lc5",
+      "promptZh": "挂断电话后顾客做什么？",
+      "options": [
+        "下楼去前台",
+        "在房间等待",
+        "换酒店"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "id": "contracts",
+  "titleZh": "合同签约、变更与法务确认",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "contract-signing-meet",
+      "phrase": "Shall we meet in person or online?",
+      "glossZh": "我们线下见还是线上？",
+      "example": "Shall we meet in person or online to sign?"
+    },
+    {
+      "id": "contract-signing-key-terms",
+      "phrase": "Let's quickly recheck the key terms",
+      "glossZh": "我们再快速核对关键条款",
+      "example": "Let's quickly recheck the key terms before signing."
+    },
+    {
+      "id": "contract-signing-payment-terms",
+      "phrase": "payment terms",
+      "glossZh": "付款条款",
+      "example": "The payment terms are net 30."
+    },
+    {
+      "id": "contract-signing-scope",
+      "phrase": "scope of work",
+      "glossZh": "工作范围",
+      "example": "The scope of work covers Phase 1 and Phase 2."
+    },
+    {
+      "id": "contract-signing-no-questions",
+      "phrase": "Any remaining questions?",
+      "glossZh": "还有剩余疑问吗？",
+      "example": "Any remaining questions on either side?"
+    },
+    {
+      "id": "contract-signing-clear",
+      "phrase": "We're clear on our side",
+      "glossZh": "我们这边没有疑问了",
+      "example": "We're clear on our side."
+    },
+    {
+      "id": "contract-signing-sign",
+      "phrase": "Please sign here",
+      "glossZh": "请在这里签字",
+      "example": "Please sign here on each copy."
+    },
+    {
+      "id": "contract-signing-hard-copy",
+      "phrase": "hard-copy contract",
+      "glossZh": "纸质版合同",
+      "example": "We'll sign the hard-copy contract first."
+    },
+    {
+      "id": "contract-signing-initial",
+      "phrase": "Please initial each page",
+      "glossZh": "请每页签姓名缩写",
+      "example": "Please initial each page at the bottom."
+    },
+    {
+      "id": "contract-signing-exchange",
+      "phrase": "Let's exchange the stamped copies",
+      "glossZh": "我们交换盖章版本",
+      "example": "Let's exchange the stamped copies now."
+    },
+    {
+      "id": "contract-signing-company-seal",
+      "phrase": "company seal / stamp",
+      "glossZh": "公司印章",
+      "example": "We'll apply the company seal on the last page."
+    },
+    {
+      "id": "contract-signing-distribute",
+      "phrase": "How should we distribute the copies?",
+      "glossZh": "合同怎么分发？",
+      "example": "How should we distribute the signed copies?"
+    },
+    {
+      "id": "contract-signing-archive",
+      "phrase": "We'll archive our copy",
+      "glossZh": "我们会存档我们的版本",
+      "example": "We'll archive our copy in the contract vault."
+    },
+    {
+      "id": "contract-signing-scan",
+      "phrase": "I'll send a scanned PDF",
+      "glossZh": "我会发扫描版 PDF",
+      "example": "I'll send a scanned PDF to both teams today."
+    },
+    {
+      "id": "contract-signing-next-steps",
+      "phrase": "Next steps for rollout",
+      "glossZh": "后续落地事项",
+      "example": "Let's align on next steps for rollout."
+    },
+    {
+      "id": "contract-signing-kickoff",
+      "phrase": "kickoff after signing",
+      "glossZh": "签约后启动",
+      "example": "We'll schedule the kickoff after signing."
+    },
+    {
+      "id": "contract-signing-pleasure",
+      "phrase": "Pleasure working with you",
+      "glossZh": "合作愉快",
+      "example": "Pleasure working with you on this deal."
+    },
+    {
+      "id": "contract-signing-goodbye",
+      "phrase": "Looking forward to the rollout",
+      "glossZh": "期待后续落地",
+      "example": "Looking forward to the rollout next week."
+    },
+    {
+      "id": "cc-reach-out",
+      "phrase": "I'm reaching out about the contract",
+      "glossZh": "我联系你是想核对合同",
+      "example": "I'm reaching out about a few contract details."
+    },
+    {
+      "id": "cc-clarify",
+      "phrase": "I'd like to clarify...",
+      "glossZh": "我想澄清一下……",
+      "example": "I'd like to clarify section 4.2."
+    },
+    {
+      "id": "cc-clause",
+      "phrase": "clause / section",
+      "glossZh": "条款 / 章节",
+      "example": "The payment clause in section 4.2 is unclear."
+    },
+    {
+      "id": "cc-unclear",
+      "phrase": "This wording is a bit unclear",
+      "glossZh": "这段表述有点不清楚",
+      "example": "This wording is a bit unclear on our side."
+    },
+    {
+      "id": "cc-my-reading",
+      "phrase": "My reading is that...",
+      "glossZh": "我的理解是……",
+      "example": "My reading is that payment is due within 30 days."
+    },
+    {
+      "id": "cc-understand",
+      "phrase": "As I understand it...",
+      "glossZh": "据我理解……",
+      "example": "As I understand it, renewals are automatic."
+    },
+    {
+      "id": "cc-intent",
+      "phrase": "What was the intended meaning?",
+      "glossZh": "原本想表达的含义是什么？",
+      "example": "What was the intended meaning of this clause?"
+    },
+    {
+      "id": "cc-confirm-align",
+      "phrase": "Are we aligned on this?",
+      "glossZh": "我们理解一致吗？",
+      "example": "Are we aligned on the payment terms?"
+    },
+    {
+      "id": "cc-same-page",
+      "phrase": "Just want to make sure we're on the same page",
+      "glossZh": "只是想确保我们理解一致",
+      "example": "Just want to make sure we're on the same page."
+    },
+    {
+      "id": "cc-propose",
+      "phrase": "Could we adjust the wording to...?",
+      "glossZh": "我们能否把表述改成……？",
+      "example": "Could we adjust the wording to 'net 30 from invoice'?"
+    },
+    {
+      "id": "cc-revise",
+      "phrase": "revise the language",
+      "glossZh": "修改措辞",
+      "example": "Happy to revise the language together."
+    },
+    {
+      "id": "cc-amendment",
+      "phrase": "send an updated draft",
+      "glossZh": "发送更新后的草稿",
+      "example": "I'll send an updated draft this afternoon."
+    },
+    {
+      "id": "cc-track-changes",
+      "phrase": "with track changes",
+      "glossZh": "带修订标记",
+      "example": "I'll mark edits with track changes."
+    },
+    {
+      "id": "cc-counterpart",
+      "phrase": "commercial counterpart",
+      "glossZh": "商务对接人",
+      "example": "Thanks for being our commercial counterpart on this."
+    },
+    {
+      "id": "cc-dispute",
+      "phrase": "There's a slight mismatch",
+      "glossZh": "有一点理解不一致",
+      "example": "There's a slight mismatch between our readings."
+    },
+    {
+      "id": "cc-final",
+      "phrase": "Once we agree, we'll update the contract",
+      "glossZh": "双方同意后我们会更新合同",
+      "example": "Once we agree, we'll update the contract."
+    },
+    {
+      "id": "cc-net-terms",
+      "phrase": "net 30 / payment terms",
+      "glossZh": "净 30 天 / 付款条款",
+      "example": "We prefer net 30 payment terms."
+    },
+    {
+      "id": "ca-reach",
+      "phrase": "I need to discuss a contract change",
+      "glossZh": "我需要讨论合同变更",
+      "example": "I need to discuss a contract change with you."
+    },
+    {
+      "id": "ca-amendment",
+      "phrase": "amendment / supplemental agreement",
+      "glossZh": "变更 / 补充协议",
+      "example": "We'll capture this in a supplemental agreement."
+    },
+    {
+      "id": "ca-background",
+      "phrase": "Here's the background...",
+      "glossZh": "背景是这样……",
+      "example": "Here's the background for the change."
+    },
+    {
+      "id": "ca-reason",
+      "phrase": "The reason we need to amend is...",
+      "glossZh": "需要变更的原因是……",
+      "example": "The reason we need to amend is expanded scope."
+    },
+    {
+      "id": "ca-clause",
+      "phrase": "clause by clause",
+      "glossZh": "逐条条款",
+      "example": "Let me walk through the changes clause by clause."
+    },
+    {
+      "id": "ca-term",
+      "phrase": "updated term",
+      "glossZh": "更新后的条款",
+      "example": "The updated term extends delivery by two weeks."
+    },
+    {
+      "id": "ca-scope-change",
+      "phrase": "scope change",
+      "glossZh": "范围变更",
+      "example": "This is a scope change, not a price-only tweak."
+    },
+    {
+      "id": "ca-impact",
+      "phrase": "impact of the change",
+      "glossZh": "变更带来的影响",
+      "example": "I want to confirm you understand the impact of the change."
+    },
+    {
+      "id": "ca-cost",
+      "phrase": "fee adjustment",
+      "glossZh": "费用调整",
+      "example": "There is a fee adjustment tied to the extra work."
+    },
+    {
+      "id": "ca-confirm",
+      "phrase": "Does this match your understanding?",
+      "glossZh": "这和你的理解一致吗？",
+      "example": "Does this match your understanding of the impact?"
+    },
+    {
+      "id": "ca-align",
+      "phrase": "Once we're aligned...",
+      "glossZh": "双方一致后……",
+      "example": "Once we're aligned, I'll draft the amendment."
+    },
+    {
+      "id": "ca-draft",
+      "phrase": "draft the supplemental agreement",
+      "glossZh": "起草补充协议",
+      "example": "I'll draft the supplemental agreement today."
+    },
+    {
+      "id": "ca-review",
+      "phrase": "please review the draft",
+      "glossZh": "请审核草稿",
+      "example": "Please review the draft with your legal team."
+    },
+    {
+      "id": "ca-sign",
+      "phrase": "sign the amendment",
+      "glossZh": "签署补充协议",
+      "example": "We can both sign the amendment electronically."
+    },
+    {
+      "id": "ca-redline",
+      "phrase": "redlines / markups",
+      "glossZh": "红线修订 / 批注",
+      "example": "Send any redlines by Thursday."
+    },
+    {
+      "id": "ca-effective",
+      "phrase": "effective upon signature",
+      "glossZh": "签署后生效",
+      "example": "The amendment is effective upon signature."
+    },
+    {
+      "id": "ca-original",
+      "phrase": "original agreement remains...",
+      "glossZh": "原协议其余部分仍然……",
+      "example": "The original agreement remains in force except as amended."
+    },
+    {
+      "id": "ca-mutual",
+      "phrase": "mutual agreement",
+      "glossZh": "双方协商一致",
+      "example": "We'll proceed only with mutual agreement."
+    },
+    {
+      "id": "legal-review-send",
+      "phrase": "send the contract to Legal",
+      "glossZh": "把合同发给法务",
+      "example": "I'll send the contract to Legal today."
+    },
+    {
+      "id": "legal-review-schedule",
+      "phrase": "schedule a legal review",
+      "glossZh": "约法务评审时间",
+      "example": "Can we schedule a legal review this week?"
+    },
+    {
+      "id": "legal-review-background",
+      "phrase": "deal background",
+      "glossZh": "合作背景",
+      "example": "Here's the deal background in two minutes."
+    },
+    {
+      "id": "legal-review-bottom-line",
+      "phrase": "our bottom line / red lines",
+      "glossZh": "我方底线",
+      "example": "Our bottom line is no unlimited liability."
+    },
+    {
+      "id": "legal-review-flag",
+      "phrase": "flag risky clauses",
+      "glossZh": "指出风险条款",
+      "example": "Please flag any risky clauses."
+    },
+    {
+      "id": "legal-review-liability",
+      "phrase": "liability cap",
+      "glossZh": "责任上限",
+      "example": "The liability cap is too high for us."
+    },
+    {
+      "id": "legal-review-indemnity",
+      "phrase": "indemnification",
+      "glossZh": "赔偿条款",
+      "example": "The indemnification section needs a rewrite."
+    },
+    {
+      "id": "legal-review-wording",
+      "phrase": "revise the wording",
+      "glossZh": "修改措辞",
+      "example": "Let's revise the wording together."
+    },
+    {
+      "id": "legal-review-propose",
+      "phrase": "proposed language",
+      "glossZh": "建议措辞",
+      "example": "Here's our proposed language for clause 8."
+    },
+    {
+      "id": "legal-review-compliant",
+      "phrase": "confirm the revised draft is compliant",
+      "glossZh": "确认修改后版本合规",
+      "example": "Please confirm the revised draft is compliant."
+    },
+    {
+      "id": "legal-review-sign-off",
+      "phrase": "legal sign-off",
+      "glossZh": "法务签核",
+      "example": "We need legal sign-off before we send it back."
+    },
+    {
+      "id": "legal-review-termination",
+      "phrase": "termination clause",
+      "glossZh": "终止条款",
+      "example": "The termination clause favors the vendor."
+    },
+    {
+      "id": "legal-review-negotiate",
+      "phrase": "negotiate the terms",
+      "glossZh": "协商条款",
+      "example": "We can negotiate the terms with this markup."
+    },
+    {
+      "id": "legal-review-markup",
+      "phrase": "redline / markup",
+      "glossZh": "红线修订稿",
+      "example": "I'll share Legal's redline markup."
+    },
+    {
+      "id": "legal-review-risk",
+      "phrase": "contract risk",
+      "glossZh": "合同风险",
+      "example": "We need to understand the contract risk clearly."
+    },
+    {
+      "id": "legal-review-accept",
+      "phrase": "acceptable as revised",
+      "glossZh": "按修改后可接受",
+      "example": "Legal says it's acceptable as revised."
+    }
+  ],
+  "steps": [
+    {
+      "id": "contract-signing-s01",
+      "titleZh": "双方线上或者线下碰面",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Shall we meet in person or online to sign today?",
+          "glossZh": "今天签约我们线下见还是线上？"
+        },
+        {
+          "speaker": "Client",
+          "text": "We're downstairs in Conference 2 — come join us.",
+          "glossZh": "我们在楼下 2 号会议室——过来吧。"
+        },
+        {
+          "speaker": "You",
+          "text": "On my way. See you in two minutes.",
+          "glossZh": "我马上到。两分钟见。"
+        }
+      ],
+      "chapterZh": "商务合同签约"
+    },
+    {
+      "id": "contract-signing-s02",
+      "titleZh": "再次快速核对合同关键条款",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's quickly recheck the key terms — payment terms and scope of work.",
+          "glossZh": "我们再快速核对关键条款——付款条款和工作范围。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Payment is net 30, and scope covers Phase 1 and Phase 2. Correct.",
+          "glossZh": "付款是 net 30，范围覆盖一期和二期。没错。"
+        },
+        {
+          "speaker": "You",
+          "text": "Liability cap and termination clause look aligned too.",
+          "glossZh": "责任上限和终止条款也一致。"
+        }
+      ],
+      "chapterZh": "商务合同签约"
+    },
+    {
+      "id": "contract-signing-s03",
+      "titleZh": "确认双方没有新疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Any remaining questions on either side?",
+          "glossZh": "双方还有剩余疑问吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "We're clear on our side.",
+          "glossZh": "我们这边没有疑问了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Same here. Ready to sign.",
+          "glossZh": "我们也是。可以签了。"
+        }
+      ],
+      "chapterZh": "商务合同签约"
+    },
+    {
+      "id": "contract-signing-s04",
+      "titleZh": "依次签署纸质版合同",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll sign the hard-copy contract first. Please initial each page.",
+          "glossZh": "我们先签纸质版。请每页签姓名缩写。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Done on our copies. Please sign here on the signature page.",
+          "glossZh": "我们这边签完了。请在签字页这里签。"
+        },
+        {
+          "speaker": "You",
+          "text": "Signed. Your turn on the second set.",
+          "glossZh": "签好了。第二套该你们签。"
+        }
+      ],
+      "chapterZh": "商务合同签约"
+    },
+    {
+      "id": "contract-signing-s05",
+      "titleZh": "互相交换盖章版本",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll apply the company seal on the last page, then exchange.",
+          "glossZh": "我们在末页盖公司章，然后交换。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Stamped. Let's exchange the stamped copies now.",
+          "glossZh": "盖好了。现在交换盖章版本吧。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's your set. Please keep ours as received.",
+          "glossZh": "这是你们那套。请确认收到我们的。"
+        }
+      ],
+      "chapterZh": "商务合同签约"
+    },
+    {
+      "id": "contract-signing-s06",
+      "titleZh": "确认合同分发、存档方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How should we distribute the signed copies?",
+          "glossZh": "签好的合同怎么分发？"
+        },
+        {
+          "speaker": "Client",
+          "text": "One hard copy each, plus a scanned PDF to both legal teams.",
+          "glossZh": "各留一份纸质，再给双方法务发扫描 PDF。"
+        },
+        {
+          "speaker": "You",
+          "text": "Agreed. We'll archive our copy in the contract vault, and I'll send the scan today.",
+          "glossZh": "同意。我们会把版本存进合同库，今天发扫描件。"
+        }
+      ],
+      "chapterZh": "商务合同签约"
+    },
+    {
+      "id": "contract-signing-s07",
+      "titleZh": "道别，约定后续落地事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's align on next steps for rollout — kickoff after signing next Tuesday.",
+          "glossZh": "我们约一下落地事项——签约后下周二启动会。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Tuesday works. Pleasure working with you on this deal.",
+          "glossZh": "周二可以。这笔合作很愉快。"
+        },
+        {
+          "speaker": "You",
+          "text": "Likewise. Looking forward to the rollout.",
+          "glossZh": "彼此彼此。期待后续落地。"
+        }
+      ],
+      "chapterZh": "商务合同签约"
+    },
+    {
+      "id": "cc-s01",
+      "titleZh": "联系对方对接人，说明要核对合同细节",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Alex — I'm reaching out about a few contract details before we sign. Do you have ten minutes?",
+          "glossZh": "嗨 Alex——签约前我想核对几处合同细节。你有十分钟吗？"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Sure. Happy to clarify — what's on your mind?",
+          "glossZh": "可以。乐意澄清——你想问什么？"
+        }
+      ],
+      "chapterZh": "合同条款有疑问，和对方商务对接人沟通确认"
+    },
+    {
+      "id": "cc-s02",
+      "titleZh": "指出合同里不清楚的条款位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to clarify section 4.2 — the payment clause. This wording is a bit unclear on our side.",
+          "glossZh": "我想澄清 4.2 节——付款条款。我们这边觉得这段表述有点不清楚。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Okay, I've got 4.2 open. Go ahead.",
+          "glossZh": "好，我打开了 4.2。请说。"
+        }
+      ],
+      "chapterZh": "合同条款有疑问，和对方商务对接人沟通确认"
+    },
+    {
+      "id": "cc-s03",
+      "titleZh": "说出自己理解的版本",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "My reading is that payment is due within 30 days of invoice — net 30. As I understand it, that starts when we receive the invoice, not when it's issued.",
+          "glossZh": "我的理解是发票后 30 天内付款——净 30 天。据我理解，是从我们收到发票起算，不是从开票日起算。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Hmm. That's not quite how we drafted it.",
+          "glossZh": "嗯。我们起草时不完全是这个意思。"
+        }
+      ],
+      "chapterZh": "合同条款有疑问，和对方商务对接人沟通确认"
+    },
+    {
+      "id": "cc-s04",
+      "titleZh": "询问对方条款真实含义",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Got it — what was the intended meaning of this clause on your side?",
+          "glossZh": "明白——你们这边这条原本想表达的含义是什么？"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "We meant net 30 from the invoice date, regardless of when it's opened. Same for renewals — they auto-renew unless notice is given 30 days prior.",
+          "glossZh": "我们指的是从开票日起净 30 天，不论何时打开邮件。续约也一样——除非提前 30 天通知，否则自动续约。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — that helps. There's a slight mismatch with how we read it.",
+          "glossZh": "谢谢——清楚多了。和我们的理解有一点不一致。"
+        }
+      ],
+      "chapterZh": "合同条款有疑问，和对方商务对接人沟通确认"
+    },
+    {
+      "id": "cc-s05",
+      "titleZh": "确认双方理解一致",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just want to make sure we're on the same page: net 30 from invoice date, and auto-renewal with 30 days' notice. Are we aligned on this?",
+          "glossZh": "确认我们理解一致：从开票日起净 30 天，自动续约需提前 30 天通知。我们对齐了吗？"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "On intent, yes. On the receive-vs-issue point, we still need clearer language.",
+          "glossZh": "意图上是的。但收到 vs 开票这一点，措辞还要写得更清楚。"
+        }
+      ],
+      "chapterZh": "合同条款有疑问，和对方商务对接人沟通确认"
+    },
+    {
+      "id": "cc-s06",
+      "titleZh": "如果有分歧，协商调整表述",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could we adjust the wording to 'net 30 from invoice date'? Happy to revise the language together so both sides are protected.",
+          "glossZh": "我们能否改成「自开票日起净 30 天」？很乐意一起改措辞，好保护双方。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Agreed. Let's also add a line that invoices are emailed to finance@… on the issue date.",
+          "glossZh": "同意。再加一句：发票在开票日发到 finance@…。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. That closes the gap.",
+          "glossZh": "很好。这样就补上缺口了。"
+        }
+      ],
+      "chapterZh": "合同条款有疑问，和对方商务对接人沟通确认"
+    },
+    {
+      "id": "cc-s07",
+      "titleZh": "确认修改之后更新合同",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Once we agree, we'll update the contract. I'll send an updated draft this afternoon with track changes.",
+          "glossZh": "双方同意后我们会更新合同。我今天下午发带修订标记的更新草稿。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Great. I'll review and we can sign tomorrow if everything looks good.",
+          "glossZh": "好。我审完，若没问题明天可以签。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. Thanks for being our commercial counterpart on this.",
+          "glossZh": "听起来不错。谢谢你作为商务对接人配合。"
+        }
+      ],
+      "chapterZh": "合同条款有疑问，和对方商务对接人沟通确认"
+    },
+    {
+      "id": "ca-s01",
+      "titleZh": "联系客户，说明需要变更合同内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Jordan — I need to discuss a contract change. Can we walk through an amendment?",
+          "glossZh": "你好 Jordan——我需要讨论合同变更。能一起过一下补充协议吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Sure. What's changing?",
+          "glossZh": "可以。要改什么？"
+        }
+      ],
+      "chapterZh": "和客户沟通合同变更补充协议"
+    },
+    {
+      "id": "ca-s02",
+      "titleZh": "讲清楚变更的背景、原因",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the background: your team asked for two extra reporting modules after kickoff.",
+          "glossZh": "背景是这样：开工后你们团队又要求增加两个报表模块。"
+        },
+        {
+          "speaker": "You",
+          "text": "The reason we need to amend is expanded scope — this is a scope change, not a price-only tweak.",
+          "glossZh": "需要变更是因为范围扩大——这是范围变更，不只是调价。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Understood. Let's see the details.",
+          "glossZh": "理解。我们看细节吧。"
+        }
+      ],
+      "chapterZh": "和客户沟通合同变更补充协议"
+    },
+    {
+      "id": "ca-s03",
+      "titleZh": "逐条说明变更条款",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me walk through the changes clause by clause. First: Scope Schedule A adds modules R3 and R4.",
+          "glossZh": "我逐条说明。第一：范围附表 A 增加模块 R3 和 R4。"
+        },
+        {
+          "speaker": "You",
+          "text": "Second: the updated term extends delivery by two weeks. Third: there is a fee adjustment of eight percent for the extra work.",
+          "glossZh": "第二：更新后的条款将交付延长两周。第三：额外工作对应百分之八的费用调整。"
+        },
+        {
+          "speaker": "You",
+          "text": "The original agreement remains in force except as amended.",
+          "glossZh": "除变更部分外，原协议其余仍然有效。"
+        }
+      ],
+      "chapterZh": "和客户沟通合同变更补充协议"
+    },
+    {
+      "id": "ca-s04",
+      "titleZh": "确认客户理解变更带来的影响",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I want to confirm you understand the impact of the change — timeline, fees, and added deliverables.",
+          "glossZh": "想确认你理解变更影响——时间线、费用和新增交付物。"
+        },
+        {
+          "speaker": "You",
+          "text": "Does this match your understanding?",
+          "glossZh": "这和你的理解一致吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Yes — two modules, two weeks, eight percent. We're aligned.",
+          "glossZh": "是——两个模块、两周、百分之八。我们一致。"
+        }
+      ],
+      "chapterZh": "和客户沟通合同变更补充协议"
+    },
+    {
+      "id": "ca-s05",
+      "titleZh": "协商一致后，起草补充协议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Great — once we're aligned with mutual agreement, I'll draft the supplemental agreement today.",
+          "glossZh": "很好——双方协商一致后，我今天就起草补充协议。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Please send it over when ready.",
+          "glossZh": "准备好了请发过来。"
+        },
+        {
+          "speaker": "You",
+          "text": "Will do. Please review the draft with your legal team and send any redlines by Thursday.",
+          "glossZh": "好的。请和法律一起审核草稿，周四前发回红线修订。"
+        }
+      ],
+      "chapterZh": "和客户沟通合同变更补充协议"
+    },
+    {
+      "id": "ca-s06",
+      "titleZh": "双方审核、签署补充协议",
+      "turns": [
+        {
+          "speaker": "Client",
+          "text": "We've reviewed — no further markups. Ready to sign.",
+          "glossZh": "我们审完了——没有更多批注。可以签了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. We can both sign the amendment electronically. It's effective upon signature.",
+          "glossZh": "完美。双方可电子签署补充协议。签署后生效。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Signed on our side. Thanks for keeping this clear.",
+          "glossZh": "我们这边已签。感谢说明清楚。"
+        }
+      ],
+      "chapterZh": "和客户沟通合同变更补充协议"
+    },
+    {
+      "id": "legal-review-s01",
+      "titleZh": "把合同发给法务同事",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've sent the contract to Legal — please check your inbox for the draft.",
+          "glossZh": "我已把合同发给法务——请查收草稿邮件。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "Got it. I'll review and flag contract risk.",
+          "glossZh": "收到。我会审阅并标出合同风险。"
+        }
+      ],
+      "chapterZh": "和法务沟通合同条款风险"
+    },
+    {
+      "id": "legal-review-s02",
+      "titleZh": "约法务沟通时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can we schedule a legal review this week — 30 minutes?",
+          "glossZh": "这周能约一次法务沟通吗——三十分钟？"
+        },
+        {
+          "speaker": "Legal",
+          "text": "Thursday 2 p.m. works.",
+          "glossZh": "周四下午 2 点可以。"
+        }
+      ],
+      "chapterZh": "和法务沟通合同条款风险"
+    },
+    {
+      "id": "legal-review-s03",
+      "titleZh": "说明本次合作背景、我方底线",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the deal background — annual SaaS renewal with a new module.",
+          "glossZh": "合作背景——年度 SaaS 续约，新增一个模块。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our bottom line: no unlimited liability, and we keep a fair termination clause.",
+          "glossZh": "我方底线：无限责任免谈，终止条款要公平。"
+        }
+      ],
+      "chapterZh": "和法务沟通合同条款风险"
+    },
+    {
+      "id": "legal-review-s04",
+      "titleZh": "听法务指出风险条款",
+      "turns": [
+        {
+          "speaker": "Legal",
+          "text": "I'll flag risky clauses: liability cap is too high, indemnification is one-sided.",
+          "glossZh": "风险条款：责任上限过高，赔偿条款一边倒。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "The termination clause also favors the vendor.",
+          "glossZh": "终止条款也偏向供应商。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood — thanks for the clear flags.",
+          "glossZh": "明白——谢谢标得清楚。"
+        }
+      ],
+      "chapterZh": "和法务沟通合同条款风险"
+    },
+    {
+      "id": "legal-review-s05",
+      "titleZh": "一起讨论修改措辞方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's revise the wording together. Here's proposed language for clause 8.",
+          "glossZh": "我们一起改措辞。这是第 8 条的建议表述。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "I'll share a redline markup — we can negotiate the terms with this.",
+          "glossZh": "我发红线修订稿——可以凭此协商条款。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good. Let's keep liability capped at 12 months of fees.",
+          "glossZh": "好。责任上限就定为 12 个月费用。"
+        }
+      ],
+      "chapterZh": "和法务沟通合同条款风险"
+    },
+    {
+      "id": "legal-review-s06",
+      "titleZh": "确认修改后的版本合规",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please confirm the revised draft is compliant and give legal sign-off.",
+          "glossZh": "请确认修改后版本合规，并给法务签核。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "It's acceptable as revised. You can send it back to the vendor.",
+          "glossZh": "按修改后可接受。可以发回给供应商。"
+        }
+      ],
+      "chapterZh": "和法务沟通合同条款风险"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cs-lc1",
+      "promptZh": "付款条款是什么？",
+      "options": [
+        "货到付款",
+        "net 30",
+        "预付全款"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cs-lc2",
+      "promptZh": "签字前双方状态是？",
+      "options": [
+        "还有多处争议",
+        "双方都没有疑问了",
+        "只签电子版"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cs-lc3",
+      "promptZh": "纸质合同每页需要做什么？",
+      "options": [
+        "签姓名缩写",
+        "贴邮票",
+        "手绘 Logo"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "cs-lc4",
+      "promptZh": "分发方式包括？",
+      "options": [
+        "只发微信截图",
+        "各留纸质 + 扫描 PDF 给法务",
+        "只口头确认"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cs-lc5",
+      "promptZh": "启动会定在哪天？",
+      "options": [
+        "今天马上开",
+        "下周二",
+        "下个月"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cc-lc1",
+      "promptZh": "不清楚的条款在哪一节？",
+      "options": [
+        "1.1 节",
+        "4.2 节付款条款",
+        "附录全部"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cc-lc2",
+      "promptZh": "对方原本的付款起算点是？",
+      "options": [
+        "从开票日起净 30 天",
+        "从收货日起算",
+        "可以不付款"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "cc-lc3",
+      "promptZh": "续约规则是什么？",
+      "options": [
+        "永不续约",
+        "提前 30 天通知否则自动续约",
+        "每天续约"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

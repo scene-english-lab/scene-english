@@ -1,0 +1,296 @@
+{
+  "id": "contract-signing",
+  "titleZh": "商务合同签约",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "contract-signing-meet",
+      "phrase": "Shall we meet in person or online?",
+      "glossZh": "我们线下见还是线上？",
+      "example": "Shall we meet in person or online to sign?"
+    },
+    {
+      "id": "contract-signing-key-terms",
+      "phrase": "Let's quickly recheck the key terms",
+      "glossZh": "我们再快速核对关键条款",
+      "example": "Let's quickly recheck the key terms before signing."
+    },
+    {
+      "id": "contract-signing-payment-terms",
+      "phrase": "payment terms",
+      "glossZh": "付款条款",
+      "example": "The payment terms are net 30."
+    },
+    {
+      "id": "contract-signing-scope",
+      "phrase": "scope of work",
+      "glossZh": "工作范围",
+      "example": "The scope of work covers Phase 1 and Phase 2."
+    },
+    {
+      "id": "contract-signing-no-questions",
+      "phrase": "Any remaining questions?",
+      "glossZh": "还有剩余疑问吗？",
+      "example": "Any remaining questions on either side?"
+    },
+    {
+      "id": "contract-signing-clear",
+      "phrase": "We're clear on our side",
+      "glossZh": "我们这边没有疑问了",
+      "example": "We're clear on our side."
+    },
+    {
+      "id": "contract-signing-sign",
+      "phrase": "Please sign here",
+      "glossZh": "请在这里签字",
+      "example": "Please sign here on each copy."
+    },
+    {
+      "id": "contract-signing-hard-copy",
+      "phrase": "hard-copy contract",
+      "glossZh": "纸质版合同",
+      "example": "We'll sign the hard-copy contract first."
+    },
+    {
+      "id": "contract-signing-initial",
+      "phrase": "Please initial each page",
+      "glossZh": "请每页签姓名缩写",
+      "example": "Please initial each page at the bottom."
+    },
+    {
+      "id": "contract-signing-exchange",
+      "phrase": "Let's exchange the stamped copies",
+      "glossZh": "我们交换盖章版本",
+      "example": "Let's exchange the stamped copies now."
+    },
+    {
+      "id": "contract-signing-company-seal",
+      "phrase": "company seal / stamp",
+      "glossZh": "公司印章",
+      "example": "We'll apply the company seal on the last page."
+    },
+    {
+      "id": "contract-signing-distribute",
+      "phrase": "How should we distribute the copies?",
+      "glossZh": "合同怎么分发？",
+      "example": "How should we distribute the signed copies?"
+    },
+    {
+      "id": "contract-signing-archive",
+      "phrase": "We'll archive our copy",
+      "glossZh": "我们会存档我们的版本",
+      "example": "We'll archive our copy in the contract vault."
+    },
+    {
+      "id": "contract-signing-scan",
+      "phrase": "I'll send a scanned PDF",
+      "glossZh": "我会发扫描版 PDF",
+      "example": "I'll send a scanned PDF to both teams today."
+    },
+    {
+      "id": "contract-signing-next-steps",
+      "phrase": "Next steps for rollout",
+      "glossZh": "后续落地事项",
+      "example": "Let's align on next steps for rollout."
+    },
+    {
+      "id": "contract-signing-kickoff",
+      "phrase": "kickoff after signing",
+      "glossZh": "签约后启动",
+      "example": "We'll schedule the kickoff after signing."
+    },
+    {
+      "id": "contract-signing-pleasure",
+      "phrase": "Pleasure working with you",
+      "glossZh": "合作愉快",
+      "example": "Pleasure working with you on this deal."
+    },
+    {
+      "id": "contract-signing-goodbye",
+      "phrase": "Looking forward to the rollout",
+      "glossZh": "期待后续落地",
+      "example": "Looking forward to the rollout next week."
+    }
+  ],
+  "steps": [
+    {
+      "id": "contract-signing-s01",
+      "titleZh": "双方线上或者线下碰面",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Shall we meet in person or online to sign today?",
+          "glossZh": "今天签约我们线下见还是线上？"
+        },
+        {
+          "speaker": "Client",
+          "text": "We're downstairs in Conference 2 — come join us.",
+          "glossZh": "我们在楼下 2 号会议室——过来吧。"
+        },
+        {
+          "speaker": "You",
+          "text": "On my way. See you in two minutes.",
+          "glossZh": "我马上到。两分钟见。"
+        }
+      ]
+    },
+    {
+      "id": "contract-signing-s02",
+      "titleZh": "再次快速核对合同关键条款",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's quickly recheck the key terms — payment terms and scope of work.",
+          "glossZh": "我们再快速核对关键条款——付款条款和工作范围。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Payment is net 30, and scope covers Phase 1 and Phase 2. Correct.",
+          "glossZh": "付款是 net 30，范围覆盖一期和二期。没错。"
+        },
+        {
+          "speaker": "You",
+          "text": "Liability cap and termination clause look aligned too.",
+          "glossZh": "责任上限和终止条款也一致。"
+        }
+      ]
+    },
+    {
+      "id": "contract-signing-s03",
+      "titleZh": "确认双方没有新疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Any remaining questions on either side?",
+          "glossZh": "双方还有剩余疑问吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "We're clear on our side.",
+          "glossZh": "我们这边没有疑问了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Same here. Ready to sign.",
+          "glossZh": "我们也是。可以签了。"
+        }
+      ]
+    },
+    {
+      "id": "contract-signing-s04",
+      "titleZh": "依次签署纸质版合同",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll sign the hard-copy contract first. Please initial each page.",
+          "glossZh": "我们先签纸质版。请每页签姓名缩写。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Done on our copies. Please sign here on the signature page.",
+          "glossZh": "我们这边签完了。请在签字页这里签。"
+        },
+        {
+          "speaker": "You",
+          "text": "Signed. Your turn on the second set.",
+          "glossZh": "签好了。第二套该你们签。"
+        }
+      ]
+    },
+    {
+      "id": "contract-signing-s05",
+      "titleZh": "互相交换盖章版本",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll apply the company seal on the last page, then exchange.",
+          "glossZh": "我们在末页盖公司章，然后交换。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Stamped. Let's exchange the stamped copies now.",
+          "glossZh": "盖好了。现在交换盖章版本吧。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's your set. Please keep ours as received.",
+          "glossZh": "这是你们那套。请确认收到我们的。"
+        }
+      ]
+    },
+    {
+      "id": "contract-signing-s06",
+      "titleZh": "确认合同分发、存档方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How should we distribute the signed copies?",
+          "glossZh": "签好的合同怎么分发？"
+        },
+        {
+          "speaker": "Client",
+          "text": "One hard copy each, plus a scanned PDF to both legal teams.",
+          "glossZh": "各留一份纸质，再给双方法务发扫描 PDF。"
+        },
+        {
+          "speaker": "You",
+          "text": "Agreed. We'll archive our copy in the contract vault, and I'll send the scan today.",
+          "glossZh": "同意。我们会把版本存进合同库，今天发扫描件。"
+        }
+      ]
+    },
+    {
+      "id": "contract-signing-s07",
+      "titleZh": "道别，约定后续落地事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's align on next steps for rollout — kickoff after signing next Tuesday.",
+          "glossZh": "我们约一下落地事项——签约后下周二启动会。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Tuesday works. Pleasure working with you on this deal.",
+          "glossZh": "周二可以。这笔合作很愉快。"
+        },
+        {
+          "speaker": "You",
+          "text": "Likewise. Looking forward to the rollout.",
+          "glossZh": "彼此彼此。期待后续落地。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cs-lc1",
+      "promptZh": "付款条款是什么？",
+      "options": ["货到付款", "net 30", "预付全款"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cs-lc2",
+      "promptZh": "签字前双方状态是？",
+      "options": ["还有多处争议", "双方都没有疑问了", "只签电子版"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cs-lc3",
+      "promptZh": "纸质合同每页需要做什么？",
+      "options": ["签姓名缩写", "贴邮票", "手绘 Logo"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cs-lc4",
+      "promptZh": "分发方式包括？",
+      "options": ["只发微信截图", "各留纸质 + 扫描 PDF 给法务", "只口头确认"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cs-lc5",
+      "promptZh": "启动会定在哪天？",
+      "options": ["今天马上开", "下周二", "下个月"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": "station-snack",
+  "titleZh": "在车站便利店买水和零食赶车",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "station-snack-station",
+      "phrase": "station / after entering the station",
+      "glossZh": "进站后",
+      "example": "After entering the station, I'll find a convenience store."
+    },
+    {
+      "id": "station-snack-store",
+      "phrase": "convenience store",
+      "glossZh": "便利店",
+      "example": "There's a convenience store near the platforms."
+    },
+    {
+      "id": "station-snack-quick",
+      "phrase": "quickly / in a hurry",
+      "glossZh": "快速 / 赶时间",
+      "example": "I need to shop quickly — I'm in a hurry."
+    },
+    {
+      "id": "station-snack-pick",
+      "phrase": "pick / grab",
+      "glossZh": "挑选",
+      "example": "I'll grab water and a snack."
+    },
+    {
+      "id": "station-snack-water",
+      "phrase": "bottle of water",
+      "glossZh": "瓶装水",
+      "example": "I'll take a bottle of water."
+    },
+    {
+      "id": "station-snack-snack",
+      "phrase": "snack / chips / sandwich",
+      "glossZh": "零食 / 薯片 / 三明治",
+      "example": "I'll also get a snack for the train."
+    },
+    {
+      "id": "station-snack-cashier",
+      "phrase": "cashier / checkout",
+      "glossZh": "收银台",
+      "example": "I'll pay at the cashier."
+    },
+    {
+      "id": "station-snack-scan",
+      "phrase": "scan to pay / tap to pay",
+      "glossZh": "扫码付款",
+      "example": "I'll scan to pay."
+    },
+    {
+      "id": "station-snack-bag",
+      "phrase": "take the bag / grab my items",
+      "glossZh": "拿好商品",
+      "example": "I'll grab my items and go."
+    },
+    {
+      "id": "station-snack-waiting",
+      "phrase": "waiting area / departure gate",
+      "glossZh": "候车区域",
+      "example": "I need to get back to the waiting area."
+    },
+    {
+      "id": "station-snack-train",
+      "phrase": "catch my train / make the train",
+      "glossZh": "赶车",
+      "example": "I need to catch my train."
+    },
+    {
+      "id": "station-snack-total",
+      "phrase": "total / how much",
+      "glossZh": "合计",
+      "example": "What's the total?"
+    },
+    {
+      "id": "station-snack-receipt",
+      "phrase": "receipt / no receipt",
+      "glossZh": "小票",
+      "example": "No receipt, thanks — I'm in a hurry."
+    },
+    {
+      "id": "station-snack-platform",
+      "phrase": "platform / gate",
+      "glossZh": "站台 / 检票口",
+      "example": "My platform is this way."
+    },
+    {
+      "id": "station-snack-time",
+      "phrase": "boarding soon / leaves in…",
+      "glossZh": "即将发车 / ……后发车",
+      "example": "My train leaves in eight minutes."
+    }
+  ],
+  "steps": [
+    {
+      "id": "station-snack-s01",
+      "titleZh": "进站后进入便利店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm in the station. There's a convenience store — I'll duck in quickly.",
+          "glossZh": "进站了。有家便利店——我快速进去一下。"
+        },
+        {
+          "speaker": "You",
+          "text": "My train leaves in eight minutes. Gotta be fast.",
+          "glossZh": "火车八分钟后发车。得快点。"
+        }
+      ]
+    },
+    {
+      "id": "station-snack-s02",
+      "titleZh": "快速挑选商品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Water… and a sandwich and chips. That's enough.",
+          "glossZh": "水……再加三明治和薯片。够了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Straight to the cashier.",
+          "glossZh": "直接去收银台。"
+        }
+      ]
+    },
+    {
+      "id": "station-snack-s03",
+      "titleZh": "收银台扫码付款",
+      "turns": [
+        {
+          "speaker": "Cashier",
+          "text": "That's six dollars fifty. Card or scan?",
+          "glossZh": "一共六美元五十。刷卡还是扫码？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll scan to pay. No receipt — I'm catching a train.",
+          "glossZh": "扫码付。不要小票——我赶车。"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Payment received. Have a good trip!",
+          "glossZh": "已收款。旅途愉快！"
+        }
+      ]
+    },
+    {
+      "id": "station-snack-s04",
+      "titleZh": "拿好商品，赶回候车区域",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Got my bag. Back to the waiting area — platform 5.",
+          "glossZh": "东西拿好了。赶回候车区——5 号站台。"
+        },
+        {
+          "speaker": "Announcement",
+          "text": "Train to Riverside now boarding at Platform 5.",
+          "glossZh": "开往 Riverside 的列车正在 5 号站台检票。"
+        },
+        {
+          "speaker": "You",
+          "text": "Made it. Time to board.",
+          "glossZh": "赶上了。该上车了。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "station-snack-lc1",
+      "promptZh": "火车还有多久发车？",
+      "options": [
+        "八分钟",
+        "两分钟",
+        "半小时"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "station-snack-lc2",
+      "promptZh": "顾客买了什么？",
+      "options": [
+        "只有咖啡",
+        "水、三明治和薯片",
+        "热汤面"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "station-snack-lc3",
+      "promptZh": "付款金额和方式是？",
+      "options": [
+        "三美元，现金",
+        "十美元，刷卡",
+        "六美元五十，扫码"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "station-snack-lc4",
+      "promptZh": "候车在几号站台？",
+      "options": [
+        "5 号站台",
+        "2 号站台",
+        "8 号站台"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

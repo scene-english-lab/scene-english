@@ -1,0 +1,296 @@
+{
+  "id": "brainstorm",
+  "titleZh": "团队内部头脑风暴会",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "bs-topic",
+      "phrase": "Today's topic is...",
+      "glossZh": "今天的主题是……",
+      "example": "Today's topic is improving onboarding completion."
+    },
+    {
+      "id": "bs-ground-rules",
+      "phrase": "No bad ideas in this round",
+      "glossZh": "这一轮没有坏主意",
+      "example": "Ground rule: no bad ideas in this round."
+    },
+    {
+      "id": "bs-diverge",
+      "phrase": "Let's diverge freely",
+      "glossZh": "大家自由发散",
+      "example": "Let's diverge freely for ten minutes."
+    },
+    {
+      "id": "bs-idea",
+      "phrase": "What if we...?",
+      "glossZh": "如果我们……会怎样？",
+      "example": "What if we added a progress checklist?"
+    },
+    {
+      "id": "bs-build",
+      "phrase": "Building on that...",
+      "glossZh": "在此基础上……",
+      "example": "Building on that, we could add email nudges."
+    },
+    {
+      "id": "bs-pitch",
+      "phrase": "Here's my idea",
+      "glossZh": "我的想法是",
+      "example": "Here's my idea: a guided first-week tour."
+    },
+    {
+      "id": "bs-listen",
+      "phrase": "I like that direction",
+      "glossZh": "我喜欢这个方向",
+      "example": "I like that direction — especially the checklist."
+    },
+    {
+      "id": "bs-add",
+      "phrase": "One addition...",
+      "glossZh": "补充一点……",
+      "example": "One addition: make it mobile-friendly."
+    },
+    {
+      "id": "bs-filter",
+      "phrase": "Let's filter for feasibility",
+      "glossZh": "按可行性筛选",
+      "example": "Let's filter for feasibility and impact."
+    },
+    {
+      "id": "bs-shortlist",
+      "phrase": "shortlist of options",
+      "glossZh": "候选方案清单",
+      "example": "We'll keep a shortlist of three options."
+    },
+    {
+      "id": "bs-effort",
+      "phrase": "effort vs. impact",
+      "glossZh": "投入与影响",
+      "example": "Let's score each idea on effort vs. impact."
+    },
+    {
+      "id": "bs-difficulty",
+      "phrase": "how hard to ship",
+      "glossZh": "落地难度",
+      "example": "Be honest about how hard to ship each one."
+    },
+    {
+      "id": "bs-validate",
+      "phrase": "validation plan",
+      "glossZh": "验证计划",
+      "example": "Next we need a light validation plan."
+    },
+    {
+      "id": "bs-experiment",
+      "phrase": "run a small experiment",
+      "glossZh": "做小实验",
+      "example": "We can run a small experiment next week."
+    },
+    {
+      "id": "bs-owner",
+      "phrase": "Who will own the next step?",
+      "glossZh": "下一步谁负责？",
+      "example": "Who will own the next step on the checklist idea?"
+    },
+    {
+      "id": "bs-capture",
+      "phrase": "I'll capture the notes",
+      "glossZh": "我来记录",
+      "example": "I'll capture the notes on the board."
+    },
+    {
+      "id": "bs-timebox",
+      "phrase": "timeboxed brainstorm",
+      "glossZh": "限时头脑风暴",
+      "example": "This is a timeboxed brainstorm — fifteen minutes."
+    },
+    {
+      "id": "bs-decide",
+      "phrase": "We'll decide after validation",
+      "glossZh": "验证后再决定",
+      "example": "We'll decide after validation, not today."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bs-s01",
+      "titleZh": "进入会议，主持人说明讨论主题",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Today's topic is improving onboarding completion. This is a timeboxed brainstorm — fifteen minutes.",
+          "glossZh": "今天的主题是提升新手引导完成率。限时头脑风暴——十五分钟。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Ground rule: no bad ideas in this round.",
+          "glossZh": "规则：这一轮没有坏主意。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Ready.",
+          "glossZh": "明白。准备好了。"
+        }
+      ]
+    },
+    {
+      "id": "bs-s02",
+      "titleZh": "大家自由发散提出想法",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Let's diverge freely for ten minutes. Shout ideas out.",
+          "glossZh": "先自由发散十分钟。有想法就说。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "What if we added a progress checklist?",
+          "glossZh": "如果我们加一个进度清单会怎样？"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Or shorter videos instead of a long guide.",
+          "glossZh": "或者用短视频代替长指南。"
+        }
+      ]
+    },
+    {
+      "id": "bs-s03",
+      "titleZh": "你提出自己的创意",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's my idea: a guided first-week tour with optional deep links.",
+          "glossZh": "我的想法是：可选深链的第一周引导导览。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Nice — parking that on the board.",
+          "glossZh": "不错——先记到板上。"
+        }
+      ]
+    },
+    {
+      "id": "bs-s04",
+      "titleZh": "倾听别人想法，互相补充",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I like that direction — especially the checklist. Building on that, we could add email nudges.",
+          "glossZh": "我喜欢这个方向——尤其是清单。在此基础上，可以加邮件提醒。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "One addition: make it mobile-friendly.",
+          "glossZh": "补充一点：要适配手机。"
+        },
+        {
+          "speaker": "You",
+          "text": "Agreed — mobile matters for our users.",
+          "glossZh": "同意——对我们的用户来说手机很重要。"
+        }
+      ]
+    },
+    {
+      "id": "bs-s05",
+      "titleZh": "一起筛选可行方案",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Okay — let's filter for feasibility and impact. We'll keep a shortlist of three options.",
+          "glossZh": "好——按可行性和影响筛选。保留三个候选方案。"
+        },
+        {
+          "speaker": "You",
+          "text": "Checklist plus nudges feels high impact. Long video rewrite feels heavier.",
+          "glossZh": "清单加提醒影响大。长视频重写更重。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "First-week tour stays on the shortlist too.",
+          "glossZh": "第一周导览也留在候选里。"
+        }
+      ]
+    },
+    {
+      "id": "bs-s06",
+      "titleZh": "整理候选方案，评估落地难度",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll capture the notes. Let's score each idea on effort vs. impact — be honest about how hard to ship each one.",
+          "glossZh": "我来记录。按投入与影响打分——诚实评估落地难度。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Checklist is low effort. Tour is medium. Full video rewrite is high.",
+          "glossZh": "清单投入低。导览中等。完整视频重写投入高。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Shortlist locked: checklist+nudges, first-week tour, short video clips.",
+          "glossZh": "候选锁定：清单+提醒、第一周导览、短视频片段。"
+        }
+      ]
+    },
+    {
+      "id": "bs-s07",
+      "titleZh": "确定后续验证计划",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Next we need a light validation plan. We'll decide after validation, not today.",
+          "glossZh": "接下来要有轻量验证计划。今天不定案，验证后再决定。"
+        },
+        {
+          "speaker": "You",
+          "text": "We can run a small experiment next week on the checklist. Who will own the next step?",
+          "glossZh": "下周可以对清单做小实验。下一步谁负责？"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "I can own the checklist prototype. You take the tour sketch?",
+          "glossZh": "我可以负责清单原型。你做导览草图？"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. Let's sync Friday with results.",
+          "glossZh": "可以。周五带着结果同步。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bs-lc1",
+      "promptZh": "头脑风暴的主题是？",
+      "options": ["提升新手引导完成率", "年会选址", "裁员方案"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bs-lc2",
+      "promptZh": "你提出的创意是？",
+      "options": ["关掉产品", "第一周引导导览", "取消所有文档"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bs-lc3",
+      "promptZh": "候选方案大约保留几个？",
+      "options": ["三个", "三十个", "零个"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bs-lc4",
+      "promptZh": "清单方案的投入评估是？",
+      "options": ["投入低", "投入极高", "无法评估"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bs-lc5",
+      "promptZh": "何时最终定案？",
+      "options": ["今天立刻", "验证之后", "永不决定"],
+      "answerIndex": 1
+    }
+  ]
+}

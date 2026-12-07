@@ -1,0 +1,226 @@
+{
+  "id": "library-return",
+  "titleZh": "公共图书馆还书",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "library-return-bring",
+      "phrase": "books to return / bring back",
+      "glossZh": "要还的书 / 带回来还",
+      "example": "I brought the books to return."
+    },
+    {
+      "id": "library-return-machine",
+      "phrase": "self-return machine / book drop",
+      "glossZh": "自助还书机 / 还书箱",
+      "example": "I'll use the self-return machine."
+    },
+    {
+      "id": "library-return-scan",
+      "phrase": "scan to return / scan the barcode",
+      "glossZh": "扫码还书 / 扫条码",
+      "example": "Scan the barcode to return the item."
+    },
+    {
+      "id": "library-return-success",
+      "phrase": "returned successfully / return complete",
+      "glossZh": "归还成功 / 还书完成",
+      "example": "Item returned successfully."
+    },
+    {
+      "id": "library-return-confirm",
+      "phrase": "confirm / check the screen",
+      "glossZh": "确认 / 看一下屏幕",
+      "example": "Let me confirm on the screen."
+    },
+    {
+      "id": "library-return-overdue",
+      "phrase": "overdue / past due",
+      "glossZh": "逾期 / 过期未还",
+      "example": "One item is overdue."
+    },
+    {
+      "id": "library-return-fine",
+      "phrase": "late fee / fine",
+      "glossZh": "逾期费 / 罚款",
+      "example": "There's a small late fee."
+    },
+    {
+      "id": "library-return-pay-fine",
+      "phrase": "pay the fine / settle the fee",
+      "glossZh": "缴纳逾期费 / 结算费用",
+      "example": "I'll pay the fine now."
+    },
+    {
+      "id": "library-return-slot",
+      "phrase": "place the book in the slot",
+      "glossZh": "把书放进还书口",
+      "example": "Place the book in the slot after scanning."
+    },
+    {
+      "id": "library-return-receipt",
+      "phrase": "return receipt",
+      "glossZh": "还书凭证",
+      "example": "Would you like a return receipt?"
+    },
+    {
+      "id": "library-return-desk",
+      "phrase": "ask at the desk",
+      "glossZh": "去柜台询问",
+      "example": "If there's a problem, ask at the desk."
+    },
+    {
+      "id": "library-return-account",
+      "phrase": "account cleared / no items due",
+      "glossZh": "账户已结清 / 无待还图书",
+      "example": "Your account is cleared — no items due."
+    },
+    {
+      "id": "library-return-days-late",
+      "phrase": "two days late / how many days overdue",
+      "glossZh": "晚了两天 / 逾期几天",
+      "example": "It's two days late."
+    },
+    {
+      "id": "library-return-card",
+      "phrase": "scan your library card",
+      "glossZh": "扫描借书证",
+      "example": "Scan your library card first."
+    },
+    {
+      "id": "library-return-leave",
+      "phrase": "All done / I'm leaving",
+      "glossZh": "都办完了 / 我走了",
+      "example": "All done. I'm leaving now."
+    }
+  ],
+  "steps": [
+    {
+      "id": "library-return-s01",
+      "titleZh": "携带要归还的图书抵达图书馆",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I brought the books to return. Self-return should be near the entrance.",
+          "glossZh": "我带了要还的书。自助还书应该在入口附近。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Self-return machines → left of the lobby. Book drop for after hours.",
+          "glossZh": "自助还书机 → 大厅左侧。闭馆后请用还书箱。"
+        }
+      ]
+    },
+    {
+      "id": "library-return-s02",
+      "titleZh": "自助还书机扫码还书",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Scan your library card first. Then scan the barcode to return the item.",
+          "glossZh": "请先扫描借书证。然后扫条码还书。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card… book one… place it in the slot. Book two… into the slot.",
+          "glossZh": "证……第一本……放进还书口。第二本……放进去。"
+        }
+      ]
+    },
+    {
+      "id": "library-return-s03",
+      "titleZh": "确认归还成功",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Two items returned successfully. Checking account status…",
+          "glossZh": "两本归还成功。正在检查账户状态……"
+        },
+        {
+          "speaker": "You",
+          "text": "Let me confirm on the screen — both show return complete. Good.",
+          "glossZh": "我看一下屏幕——两本都显示还书完成。很好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Would you like a return receipt? Yes, please print one.",
+          "glossZh": "需要还书凭证吗？要，请打印一张。"
+        }
+      ]
+    },
+    {
+      "id": "library-return-s04",
+      "titleZh": "如果逾期，处理逾期费用",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Notice: one item was two days late. Late fee: three yuan. Pay now or at the desk.",
+          "glossZh": "提示：有一本逾期两天。逾期费：三元。可现在支付或去柜台。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll pay the fine now. Card — done.",
+          "glossZh": "我现在缴逾期费。刷卡——好了。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Fee settled. Your account is cleared — no items due.",
+          "glossZh": "费用已结清。账户已结清——无待还图书。"
+        },
+        {
+          "speaker": "You",
+          "text": "If there's ever a problem, I'll ask at the desk.",
+          "glossZh": "以后要是有问题，我就去柜台问。"
+        }
+      ]
+    },
+    {
+      "id": "library-return-s05",
+      "titleZh": "离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "All done. I'm leaving now — receipt in my bag.",
+          "glossZh": "都办完了。我走了——凭证放包里了。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Thanks for returning on… almost on time. See you again.",
+          "glossZh": "谢谢来还书……差不多准时。再见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "lr-lc1",
+      "promptZh": "自助还书机在哪里？",
+      "options": ["大厅左侧", "三楼书库", "停车场"],
+      "answerIndex": 0
+    },
+    {
+      "id": "lr-lc2",
+      "promptZh": "还书时机器提示先扫什么？",
+      "options": ["先扫书再扫证", "先扫描借书证", "先付款"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lr-lc3",
+      "promptZh": "成功归还了几本？",
+      "options": ["一本", "两本", "三本"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lr-lc4",
+      "promptZh": "逾期情况和费用是？",
+      "options": ["逾期两天，三元", "逾期一周，三十元", "没有逾期"],
+      "answerIndex": 0
+    },
+    {
+      "id": "lr-lc5",
+      "promptZh": "缴费后账户状态如何？",
+      "options": ["仍有待还图书", "账户已结清，无待还图书", "借书证被冻结"],
+      "answerIndex": 1
+    }
+  ]
+}

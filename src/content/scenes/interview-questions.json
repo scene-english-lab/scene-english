@@ -1,0 +1,274 @@
+{
+  "id": "interview-questions",
+  "titleZh": "参加英文面试，反问面试官问题",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "iq-any-questions",
+      "phrase": "Do you have any questions for me?",
+      "glossZh": "你有什么想问我的吗？",
+      "example": "Do you have any questions for me?"
+    },
+    {
+      "id": "iq-yes-please",
+      "phrase": "Yes — a few, if that's okay",
+      "glossZh": "有的——如果可以的话想问几个",
+      "example": "Yes — a few, if that's okay."
+    },
+    {
+      "id": "iq-focus",
+      "phrase": "What's the team's current focus?",
+      "glossZh": "团队目前的业务重心是什么？",
+      "example": "What's the team's current focus this quarter?"
+    },
+    {
+      "id": "iq-priorities",
+      "phrase": "business priorities",
+      "glossZh": "业务优先级",
+      "example": "I'd love to hear about the business priorities."
+    },
+    {
+      "id": "iq-goals",
+      "phrase": "What would success look like in the first 90 days?",
+      "glossZh": "入职前九十天怎样算成功？",
+      "example": "What would success look like in the first 90 days?"
+    },
+    {
+      "id": "iq-short-term",
+      "phrase": "short-term goals for this role",
+      "glossZh": "这个岗位的短期目标",
+      "example": "What are the short-term goals for this role?"
+    },
+    {
+      "id": "iq-challenges",
+      "phrase": "What challenges is the team facing?",
+      "glossZh": "团队目前面临哪些挑战？",
+      "example": "What challenges is the team facing right now?"
+    },
+    {
+      "id": "iq-obstacles",
+      "phrase": "biggest obstacles",
+      "glossZh": "最大的障碍",
+      "example": "What are the biggest obstacles ahead?"
+    },
+    {
+      "id": "iq-performance",
+      "phrase": "How is performance evaluated?",
+      "glossZh": "绩效如何考核？",
+      "example": "How is performance evaluated in this role?"
+    },
+    {
+      "id": "iq-metrics",
+      "phrase": "success metrics / KPIs",
+      "glossZh": "成功指标 / KPI",
+      "example": "What success metrics or KPIs matter most?"
+    },
+    {
+      "id": "iq-onboarding",
+      "phrase": "What does onboarding look like?",
+      "glossZh": "入职培训是怎样安排的？",
+      "example": "What does onboarding look like for new hires?"
+    },
+    {
+      "id": "iq-training",
+      "phrase": "training and mentorship",
+      "glossZh": "培训和导师辅导",
+      "example": "Is there structured training and mentorship?"
+    },
+    {
+      "id": "iq-thank",
+      "phrase": "Thank you — that was really helpful",
+      "glossZh": "谢谢——这些信息很有帮助",
+      "example": "Thank you — that was really helpful."
+    },
+    {
+      "id": "iq-appreciate",
+      "phrase": "I appreciate you walking me through that",
+      "glossZh": "感谢你为我详细说明",
+      "example": "I appreciate you walking me through that."
+    },
+    {
+      "id": "iq-curious",
+      "phrase": "I'm curious about...",
+      "glossZh": "我很想了解……",
+      "example": "I'm curious about how the team collaborates."
+    },
+    {
+      "id": "iq-day-to-day",
+      "phrase": "day-to-day responsibilities",
+      "glossZh": "日常职责",
+      "example": "Could you describe the day-to-day responsibilities?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "iq-s01",
+      "titleZh": "面试官问你有没有问题想问他",
+      "turns": [
+        {
+          "speaker": "Interviewer",
+          "text": "That covers my questions. Do you have any questions for me?",
+          "glossZh": "我的问题问完了。你有什么想问我的吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — a few, if that's okay. I'm curious about the team and the role.",
+          "glossZh": "有的——如果可以想问几个。我想了解团队和岗位。"
+        }
+      ]
+    },
+    {
+      "id": "iq-s02",
+      "titleZh": "礼貌提问团队目前业务重心",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the team's current focus this quarter? I'd love to hear about the business priorities.",
+          "glossZh": "团队这季度的业务重心是什么？很想听听业务优先级。"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "We're doubling down on the self-serve portal and cutting support ticket volume by 30%.",
+          "glossZh": "我们在加码自助门户，目标是把支持工单量降 30%。"
+        },
+        {
+          "speaker": "You",
+          "text": "That sounds exciting — thanks.",
+          "glossZh": "听起来很有意思——谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "iq-s03",
+      "titleZh": "询问这个岗位短期核心目标",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What are the short-term goals for this role? What would success look like in the first 90 days?",
+          "glossZh": "这个岗位的短期目标是什么？入职前九十天怎样算成功？"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Own one portal module end-to-end, ship two improvements, and get comfortable with our release process.",
+          "glossZh": "端到端负责一个门户模块，交付两次改进，并熟悉我们的发布流程。"
+        }
+      ]
+    },
+    {
+      "id": "iq-s04",
+      "titleZh": "了解团队目前面临的挑战",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What challenges is the team facing right now? What are the biggest obstacles ahead?",
+          "glossZh": "团队目前面临哪些挑战？前面最大的障碍是什么？"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Legacy code and limited QA bandwidth. We're hiring partly to unblock that.",
+          "glossZh": "遗留代码，加上 QA 人手有限。招人部分就是为了解开这个阻塞。"
+        },
+        {
+          "speaker": "You",
+          "text": "Helpful context — thank you.",
+          "glossZh": "很有用的背景——谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "iq-s05",
+      "titleZh": "询问岗位的考核方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How is performance evaluated in this role? What success metrics or KPIs matter most?",
+          "glossZh": "这个岗位绩效如何考核？哪些成功指标或 KPI 最重要？"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "We look at delivery reliability, code quality, and collaboration scores from peers — reviewed quarterly.",
+          "glossZh": "我们看交付可靠性、代码质量，以及同事协作评分——按季度评估。"
+        }
+      ]
+    },
+    {
+      "id": "iq-s06",
+      "titleZh": "问清楚新人入职之后的培训安排",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What does onboarding look like for new hires? Is there structured training and mentorship?",
+          "glossZh": "新人入职培训怎么安排？有没有结构化培训和导师辅导？"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Two-week onboarding plan, a buddy for the first month, and weekly 1:1s with your manager.",
+          "glossZh": "两周入职计划，第一个月有 buddy，每周和主管一对一。"
+        },
+        {
+          "speaker": "You",
+          "text": "That sounds supportive. Could you briefly describe the day-to-day responsibilities too?",
+          "glossZh": "听起来支持很到位。能再简单说说日常职责吗？"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Mostly feature work, code review, and a rotating on-call week each quarter.",
+          "glossZh": "主要是功能开发、代码评审，以及每季度一轮值班。"
+        }
+      ]
+    },
+    {
+      "id": "iq-s07",
+      "titleZh": "听完回答，表示感谢",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thank you — that was really helpful. I appreciate you walking me through that.",
+          "glossZh": "谢谢——这些信息很有帮助。感谢你为我详细说明。"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Of course. We'll be in touch next week with next steps.",
+          "glossZh": "当然。下周我们会联系你说明下一步。"
+        },
+        {
+          "speaker": "You",
+          "text": "Looking forward to it. Thanks again for your time.",
+          "glossZh": "很期待。再次感谢你的时间。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "iq-lc1",
+      "promptZh": "团队本季度业务重心是什么？",
+      "options": ["自助门户并降低工单", "全部外包", "只做市场活动"],
+      "answerIndex": 0
+    },
+    {
+      "id": "iq-lc2",
+      "promptZh": "前九十天成功标准包括？",
+      "options": ["立刻当主管", "负责一个模块并交付两次改进", "不写代码"],
+      "answerIndex": 1
+    },
+    {
+      "id": "iq-lc3",
+      "promptZh": "团队面临的主要挑战是？",
+      "options": ["遗留代码和 QA 人手不足", "没有电脑", "客户太多无法沟通"],
+      "answerIndex": 0
+    },
+    {
+      "id": "iq-lc4",
+      "promptZh": "绩效多久评估一次？",
+      "options": ["每天", "按季度", "从不评估"],
+      "answerIndex": 1
+    },
+    {
+      "id": "iq-lc5",
+      "promptZh": "新人入职安排包括？",
+      "options": ["两周计划和一个月 buddy", "自己摸索", "先出差一个月"],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "holiday-greeting",
+  "titleZh": "给合作方发送节日商务问候",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "holiday-greeting-timing",
+      "phrase": "choose an appropriate time",
+      "glossZh": "挑选合适的时间",
+      "example": "I'll choose an appropriate time to send the greeting."
+    },
+    {
+      "id": "holiday-greeting-wish",
+      "phrase": "warm holiday wishes",
+      "glossZh": "节日祝福",
+      "example": "Sending warm holiday wishes to you and your team."
+    },
+    {
+      "id": "holiday-greeting-polite",
+      "phrase": "Hope this finds you well",
+      "glossZh": "希望您一切安好",
+      "example": "Hope this finds you well ahead of the holiday."
+    },
+    {
+      "id": "holiday-greeting-thanks",
+      "phrase": "thanks for your continued partnership",
+      "glossZh": "感谢一直以来的配合",
+      "example": "Thanks for your continued partnership this year."
+    },
+    {
+      "id": "holiday-greeting-no-pitch",
+      "phrase": "no sales pitch",
+      "glossZh": "不强行推销",
+      "example": "This note is a greeting only — no sales pitch."
+    },
+    {
+      "id": "holiday-greeting-season",
+      "phrase": "enjoy the holiday season",
+      "glossZh": "祝节日愉快",
+      "example": "Please enjoy the holiday season with your family."
+    },
+    {
+      "id": "holiday-greeting-reply",
+      "phrase": "looking forward to your reply",
+      "glossZh": "期待您的回复",
+      "example": "No rush — looking forward to your reply when convenient."
+    },
+    {
+      "id": "holiday-greeting-close",
+      "phrase": "warm regards",
+      "glossZh": "此致敬礼 / 温馨收尾",
+      "example": "Warm regards, Lin"
+    },
+    {
+      "id": "holiday-greeting-partner",
+      "phrase": "valued partner",
+      "glossZh": "重要合作伙伴",
+      "example": "You're a valued partner to our team."
+    },
+    {
+      "id": "holiday-greeting-brief",
+      "phrase": "keep it brief",
+      "glossZh": "保持简短",
+      "example": "I'll keep it brief and sincere."
+    },
+    {
+      "id": "holiday-greeting-new-year",
+      "phrase": "Happy New Year / Happy holidays",
+      "glossZh": "新年快乐 / 节日快乐",
+      "example": "Happy holidays — and a Happy New Year in advance."
+    },
+    {
+      "id": "holiday-greeting-cooperation",
+      "phrase": "smooth cooperation",
+      "glossZh": "顺利配合",
+      "example": "We've appreciated the smooth cooperation all year."
+    },
+    {
+      "id": "holiday-greeting-await",
+      "phrase": "await a reply politely",
+      "glossZh": "礼貌等待回复",
+      "example": "I'll await a reply politely without chasing."
+    },
+    {
+      "id": "holiday-greeting-sign-off",
+      "phrase": "polite sign-off",
+      "glossZh": "礼貌收尾",
+      "example": "End with a polite sign-off and your name."
+    }
+  ],
+  "steps": [
+    {
+      "id": "holiday-greeting-s01",
+      "titleZh": "挑选合适的时间发送消息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll choose an appropriate time — mid-morning their local time, keep it brief.",
+          "glossZh": "我挑合适时间发——对方当地上午，并保持简短。"
+        }
+      ]
+    },
+    {
+      "id": "holiday-greeting-s02",
+      "titleZh": "礼貌问候，简单祝福",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Jordan — hope this finds you well ahead of the holiday.",
+          "glossZh": "你好 Jordan——节日前希望你一切安好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sending warm holiday wishes to you and your team. Happy holidays!",
+          "glossZh": "向你和团队送上节日祝福。节日快乐！"
+        }
+      ]
+    },
+    {
+      "id": "holiday-greeting-s03",
+      "titleZh": "感谢对方一直以来的配合",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for your continued partnership this year — you're a valued partner.",
+          "glossZh": "感谢今年一直以来的配合——你们是重要合作伙伴。"
+        },
+        {
+          "speaker": "You",
+          "text": "We've appreciated the smooth cooperation all year.",
+          "glossZh": "一整年顺利配合我们都很感谢。"
+        }
+      ]
+    },
+    {
+      "id": "holiday-greeting-s04",
+      "titleZh": "不强行推销业务",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This note is a greeting only — no sales pitch.",
+          "glossZh": "这条消息只是问候——不强行推销。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please enjoy the holiday season with your family.",
+          "glossZh": "请和家人好好过节。"
+        }
+      ]
+    },
+    {
+      "id": "holiday-greeting-s05",
+      "titleZh": "等待对方回复，礼貌收尾",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "No rush — looking forward to your reply when convenient. Warm regards, Lin.",
+          "glossZh": "不急——方便时再回。此致，Lin。"
+        },
+        {
+          "speaker": "Partner",
+          "text": "Thanks, Lin — happy holidays to your team as well!",
+          "glossZh": "谢谢 Lin——也祝你们团队节日快乐！"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you — polite sign-off complete. Enjoy the break.",
+          "glossZh": "谢谢——礼貌收尾。好好休息。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "holiday-greeting-lc1",
+      "promptZh": "发送前应注意什么？",
+      "options": ["挑选合适时间", "半夜连发十条", "抄送全体竞品"],
+      "answerIndex": 0
+    },
+    {
+      "id": "holiday-greeting-lc2",
+      "promptZh": "问候内容应包含？",
+      "options": ["礼貌问候和简单祝福", "冗长合同条款", "投诉清单"],
+      "answerIndex": 0
+    },
+    {
+      "id": "holiday-greeting-lc3",
+      "promptZh": "除祝福外还应表达什么？",
+      "options": ["感谢一直以来的配合", "威胁涨价", "要求立刻签约"],
+      "answerIndex": 0
+    },
+    {
+      "id": "holiday-greeting-lc4",
+      "promptZh": "节日问候应避免什么？",
+      "options": ["礼貌收尾", "强行推销业务", "简短祝福"],
+      "answerIndex": 1
+    },
+    {
+      "id": "holiday-greeting-lc5",
+      "promptZh": "发出后如何收尾？",
+      "options": ["不停催回复谈单", "等待回复并礼貌收尾", "删除对方联系方式"],
+      "answerIndex": 1
+    }
+  ]
+}

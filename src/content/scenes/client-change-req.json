@@ -1,0 +1,280 @@
+{
+  "id": "client-change-req",
+  "titleZh": "客户临时变更需求",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "ccr-received",
+      "phrase": "Got it — thanks for the update",
+      "glossZh": "收到——谢谢同步",
+      "example": "Got it — thanks for the update."
+    },
+    {
+      "id": "ccr-acknowledge",
+      "phrase": "We've received your change request",
+      "glossZh": "我们已收到你的变更需求",
+      "example": "We've received your change request."
+    },
+    {
+      "id": "ccr-clarify",
+      "phrase": "Just to make sure I understand...",
+      "glossZh": "确认一下我理解得对不对……",
+      "example": "Just to make sure I understand the new scope."
+    },
+    {
+      "id": "ccr-intent",
+      "phrase": "What's the main goal behind this change?",
+      "glossZh": "这次变更背后的主要目标是什么？",
+      "example": "What's the main goal behind this change?"
+    },
+    {
+      "id": "ccr-impact",
+      "phrase": "impact on timeline and cost",
+      "glossZh": "对工期和成本的影响",
+      "example": "This will have an impact on timeline and cost."
+    },
+    {
+      "id": "ccr-effort",
+      "phrase": "extra effort / additional work",
+      "glossZh": "额外工作量",
+      "example": "It adds about two weeks of additional work."
+    },
+    {
+      "id": "ccr-assess",
+      "phrase": "Let me assess the impact",
+      "glossZh": "我来评估一下影响",
+      "example": "Let me assess the impact and get back to you."
+    },
+    {
+      "id": "ccr-share",
+      "phrase": "Here's what we found",
+      "glossZh": "评估结果如下",
+      "example": "Here's what we found after reviewing the change."
+    },
+    {
+      "id": "ccr-tradeoff",
+      "phrase": "trade-off",
+      "glossZh": "取舍 / 权衡",
+      "example": "There's a trade-off between scope and go-live date."
+    },
+    {
+      "id": "ccr-accept",
+      "phrase": "Are you okay with these adjustments?",
+      "glossZh": "这些调整你能接受吗？",
+      "example": "Are you okay with these adjustments?"
+    },
+    {
+      "id": "ccr-confirm",
+      "phrase": "Please confirm if you'd like to proceed",
+      "glossZh": "请确认是否继续推进",
+      "example": "Please confirm if you'd like to proceed."
+    },
+    {
+      "id": "ccr-update-plan",
+      "phrase": "We'll update the project plan",
+      "glossZh": "我们会更新项目计划",
+      "example": "We'll update the project plan once you confirm."
+    },
+    {
+      "id": "ccr-baseline",
+      "phrase": "new baseline",
+      "glossZh": "新的基准计划",
+      "example": "This becomes our new baseline."
+    },
+    {
+      "id": "ccr-scope",
+      "phrase": "scope change",
+      "glossZh": "范围变更",
+      "example": "This is a formal scope change."
+    },
+    {
+      "id": "ccr-estimate",
+      "phrase": "rough estimate",
+      "glossZh": "粗略估算",
+      "example": "Here's a rough estimate of the extra cost."
+    },
+    {
+      "id": "ccr-aligned",
+      "phrase": "We're aligned",
+      "glossZh": "我们达成一致了",
+      "example": "Great — we're aligned. I'll update the plan today."
+    },
+    {
+      "id": "ccr-priority",
+      "phrase": "Is this a must-have for launch?",
+      "glossZh": "这对上线是必须的吗？",
+      "example": "Is this a must-have for launch?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "ccr-s01",
+      "titleZh": "收到客户变更需求的消息",
+      "turns": [
+        {
+          "speaker": "Client",
+          "text": "Hi — we need to add multi-language support to the portal before launch. Can you take a look?",
+          "glossZh": "嗨——上线前门户需要加多语言支持。能看一下吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for flagging this. Let me read through carefully.",
+          "glossZh": "谢谢提醒。我仔细看一下。"
+        }
+      ]
+    },
+    {
+      "id": "ccr-s02",
+      "titleZh": "先回复客户，表示收到需求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Got it — thanks for the update. We've received your change request and will review it today.",
+          "glossZh": "收到——谢谢同步。我们已收到变更需求，今天会评估。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Appreciate the quick reply.",
+          "glossZh": "感谢这么快回复。"
+        }
+      ]
+    },
+    {
+      "id": "ccr-s03",
+      "titleZh": "梳理新需求内容，确认客户真实想法",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to make sure I understand — you want English plus Simplified Chinese at launch, correct?",
+          "glossZh": "确认一下我理解得对不对——上线时要英语和简体中文，对吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "What's the main goal behind this change? Is this a must-have for launch?",
+          "glossZh": "这次变更背后的主要目标是什么？对上线是必须的吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Yes — must-have. Our China users can't wait for a later phase.",
+          "glossZh": "对——必须有。中国区用户等不到下一阶段。"
+        }
+      ]
+    },
+    {
+      "id": "ccr-s04",
+      "titleZh": "评估需求变更对工作量、工期、成本的影响",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me assess the impact on timeline and cost. Rough estimate: about two weeks of additional work and a mid-single-digit percent cost bump.",
+          "glossZh": "我来评估对工期和成本的影响。粗略估算：大约多两周工作量，成本增加几个百分点。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's a trade-off — we either push go-live by two weeks or drop two lower-priority reports.",
+          "glossZh": "有个取舍——要么上线推迟两周，要么砍掉两个低优先级报表。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "QA also needs three extra days for language regression. Factor that in.",
+          "glossZh": "QA 语言回归还要多三天。算进去。"
+        }
+      ]
+    },
+    {
+      "id": "ccr-s05",
+      "titleZh": "同步评估结果给客户",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's what we found: multi-language is doable, but it's a formal scope change — roughly two weeks plus QA, and a small cost increase.",
+          "glossZh": "评估结果如下：多语言可以做，但是正式范围变更——大约两周加 QA，成本略增。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Understood. What are our options?",
+          "glossZh": "明白。有哪些选项？"
+        },
+        {
+          "speaker": "You",
+          "text": "Option A: delay go-live two weeks. Option B: keep the date and drop two secondary reports.",
+          "glossZh": "方案 A：上线推迟两周。方案 B：保日期，砍掉两个次要报表。"
+        }
+      ]
+    },
+    {
+      "id": "ccr-s06",
+      "titleZh": "和客户确认是否接受对应的调整",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Are you okay with these adjustments? Please confirm if you'd like to proceed with Option A or B.",
+          "glossZh": "这些调整你能接受吗？请确认走方案 A 还是 B。"
+        },
+        {
+          "speaker": "Client",
+          "text": "We'll take Option A — delay is fine. Languages matter more than the original date.",
+          "glossZh": "我们选 A——可以延期。语言比原定日期更重要。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great — we're aligned.",
+          "glossZh": "很好——我们达成一致了。"
+        }
+      ]
+    },
+    {
+      "id": "ccr-s07",
+      "titleZh": "达成一致之后更新项目计划",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll update the project plan today. This becomes our new baseline — new go-live in two weeks, languages in scope.",
+          "glossZh": "我们今天更新项目计划。这将成为新的基准——上线延两周，语言纳入范围。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Please send the revised timeline when it's ready.",
+          "glossZh": "计划好了请把修订时间表发来。"
+        },
+        {
+          "speaker": "You",
+          "text": "Will do — you'll have it by end of day.",
+          "glossZh": "好的——今天下班前发你。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ccr-lc1",
+      "promptZh": "客户新增的需求是什么？",
+      "options": ["多语言支持", "换 Logo 颜色", "取消项目"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ccr-lc2",
+      "promptZh": "粗略评估多用多久？",
+      "options": ["两天", "大约两周加 QA", "一年"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ccr-lc3",
+      "promptZh": "客户最终选择哪个方案？",
+      "options": ["保日期砍报表", "延期两周保留语言", "不做变更"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ccr-lc4",
+      "promptZh": "达成一致后团队做什么？",
+      "options": ["更新项目计划为新基准", "忽略变更", "立刻终止合同"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ccr-lc5",
+      "promptZh": "修订时间表何时发给客户？",
+      "options": ["下个月", "今天下班前", "不发"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "id": "mini-presentation",
+  "titleZh": "简短项目汇报（小 Presentation）",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "mp-turn",
+      "phrase": "You're up next",
+      "glossZh": "下一个轮到你了",
+      "example": "Alex, you're up next."
+    },
+    {
+      "id": "mp-agenda-item",
+      "phrase": "Next on the agenda",
+      "glossZh": "议程下一项",
+      "example": "Next on the agenda is the project update."
+    },
+    {
+      "id": "mp-today-cover",
+      "phrase": "Today I'll cover...",
+      "glossZh": "今天我会讲……",
+      "example": "Today I'll cover progress, risks, and next steps."
+    },
+    {
+      "id": "mp-background",
+      "phrase": "By way of background",
+      "glossZh": "先交代一下背景",
+      "example": "By way of background, this started last quarter."
+    },
+    {
+      "id": "mp-goal",
+      "phrase": "Our goal is to...",
+      "glossZh": "我们的目标是……",
+      "example": "Our goal is to cut onboarding time in half."
+    },
+    {
+      "id": "mp-chart",
+      "phrase": "As you can see on the chart...",
+      "glossZh": "如图表所示……",
+      "example": "As you can see on the chart, conversion is up."
+    },
+    {
+      "id": "mp-highlight",
+      "phrase": "The key takeaway is...",
+      "glossZh": "关键结论是……",
+      "example": "The key takeaway is retention improved."
+    },
+    {
+      "id": "mp-win",
+      "phrase": "We've already achieved...",
+      "glossZh": "我们已经取得……",
+      "example": "We've already achieved a 20% lift."
+    },
+    {
+      "id": "mp-challenge",
+      "phrase": "The main challenge is...",
+      "glossZh": "主要挑战是……",
+      "example": "The main challenge is data quality."
+    },
+    {
+      "id": "mp-next-plan",
+      "phrase": "Looking ahead...",
+      "glossZh": "接下来……",
+      "example": "Looking ahead, we'll run a pilot in May."
+    },
+    {
+      "id": "mp-open-floor",
+      "phrase": "I'll open the floor for questions",
+      "glossZh": "现在开放提问",
+      "example": "I'll open the floor for questions."
+    },
+    {
+      "id": "mp-good-question",
+      "phrase": "That's a great question",
+      "glossZh": "这是个好问题",
+      "example": "That's a great question — here's my take."
+    },
+    {
+      "id": "mp-come-back",
+      "phrase": "Let me get back to you on that",
+      "glossZh": "这个问题我回头答复你",
+      "example": "Let me get back to you on that with exact numbers."
+    },
+    {
+      "id": "mp-share-screen",
+      "phrase": "Can everyone see my screen?",
+      "glossZh": "大家能看到我的屏幕吗？",
+      "example": "Can everyone see my screen?"
+    },
+    {
+      "id": "mp-slide",
+      "phrase": "On this slide...",
+      "glossZh": "这一页……",
+      "example": "On this slide, we break down the funnel."
+    },
+    {
+      "id": "mp-in-short",
+      "phrase": "In short...",
+      "glossZh": "简而言之……",
+      "example": "In short, we're ahead on adoption."
+    },
+    {
+      "id": "mp-metric",
+      "phrase": "According to the numbers...",
+      "glossZh": "根据数据……",
+      "example": "According to the numbers, NPS rose to 42."
+    },
+    {
+      "id": "mp-risk",
+      "phrase": "One risk to watch is...",
+      "glossZh": "需要关注的一个风险是……",
+      "example": "One risk to watch is vendor lead time."
+    },
+    {
+      "id": "mp-thanks-time",
+      "phrase": "Thanks for your time",
+      "glossZh": "谢谢大家的时间",
+      "example": "Thanks for your time — happy to take questions."
+    },
+    {
+      "id": "mp-handoff",
+      "phrase": "I'll hand it back to you",
+      "glossZh": "我把话筒交还给你",
+      "example": "I'll hand it back to you, Sam."
+    }
+  ],
+  "steps": [
+    {
+      "id": "mp-s01",
+      "titleZh": "会议轮到你做汇报",
+      "turns": [
+        {
+          "speaker": "Lead",
+          "text": "Next on the agenda is the onboarding project. Alex, you're up next.",
+          "glossZh": "议程下一项是入职引导项目。Alex，下一个轮到你了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks, Sam. Can everyone see my screen?",
+          "glossZh": "谢谢 Sam。大家能看到我的屏幕吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yes — looks good. Go ahead.",
+          "glossZh": "可以——很清楚。请讲。"
+        }
+      ]
+    },
+    {
+      "id": "mp-s02",
+      "titleZh": "开场，简单介绍汇报主题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Today I'll cover three things: progress so far, current challenges, and next steps.",
+          "glossZh": "今天我会讲三件事：目前进展、现存挑战，以及下一步计划。"
+        },
+        {
+          "speaker": "You",
+          "text": "This should take about eight minutes, then I'll open the floor for questions.",
+          "glossZh": "大概八分钟，然后开放提问。"
+        }
+      ]
+    },
+    {
+      "id": "mp-s03",
+      "titleZh": "介绍项目背景和目标",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "By way of background, this project started last quarter to simplify new-hire onboarding.",
+          "glossZh": "先交代背景：这个项目上季度启动，目的是简化新员工入职流程。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our goal is to cut onboarding time in half — from ten days to five — without hurting quality.",
+          "glossZh": "目标是把入职时间减半——从十天到五天——同时不降低质量。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Got it. Please walk us through the results.",
+          "glossZh": "明白。请带我们看一下结果。"
+        }
+      ]
+    },
+    {
+      "id": "mp-s04",
+      "titleZh": "展示数据图表，讲解结果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "On this slide — as you can see on the chart — average onboarding dropped from ten days to six-point-two.",
+          "glossZh": "这一页——如图表所示——平均入职天数从十天降到了 6.2 天。"
+        },
+        {
+          "speaker": "You",
+          "text": "According to the numbers, completion rate is up twelve percent, and the key takeaway is the self-serve checklist is working.",
+          "glossZh": "根据数据，完成率上升了 12%，关键结论是自助清单在起作用。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Nice lift. Is that across all teams?",
+          "glossZh": "涨幅不错。是所有团队吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Mostly engineering and sales. Support is still catching up — I'll come back to that.",
+          "glossZh": "主要是工程和销售。客服还在追赶——后面会讲到。"
+        }
+      ]
+    },
+    {
+      "id": "mp-s05",
+      "titleZh": "说明已经取得的成果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We've already achieved three wins: a live checklist, automated IT accounts, and a mentor pairing flow.",
+          "glossZh": "我们已经拿下三项成果：上线清单、自动开通 IT 账号，以及导师配对流程。"
+        },
+        {
+          "speaker": "You",
+          "text": "In short, new hires can start meaningful work by day three in most teams.",
+          "glossZh": "简而言之，多数团队的新员工第三天就能开始有实质工作。"
+        }
+      ]
+    },
+    {
+      "id": "mp-s06",
+      "titleZh": "说明现存挑战",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The main challenge is content ownership — some teams haven't updated their guides.",
+          "glossZh": "主要挑战是内容归属——有些团队还没更新自己的指南。"
+        },
+        {
+          "speaker": "You",
+          "text": "One risk to watch is vendor lead time for laptop shipping in peak hiring months.",
+          "glossZh": "需要关注的一个风险是招聘高峰期笔记本物流的供应商交期。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Understood. How are you handling that?",
+          "glossZh": "明白。你们打算怎么处理？"
+        }
+      ]
+    },
+    {
+      "id": "mp-s07",
+      "titleZh": "讲下一步计划",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Looking ahead, we'll run a support-team pilot in May and lock content owners by end of April.",
+          "glossZh": "接下来，五月会做客服团队试点，四月底锁定内容负责人。"
+        },
+        {
+          "speaker": "You",
+          "text": "We'll also pre-order a laptop buffer for Q3 hiring.",
+          "glossZh": "我们还会为三季度招聘预留笔记本缓冲库存。"
+        },
+        {
+          "speaker": "You",
+          "text": "Target: hit the five-day goal company-wide by end of Q2.",
+          "glossZh": "目标：二季度末全公司达到五天入职。"
+        }
+      ]
+    },
+    {
+      "id": "mp-s08",
+      "titleZh": "开放提问，回答大家的问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That's the update — I'll open the floor for questions. Thanks for your time.",
+          "glossZh": "汇报到此——现在开放提问。谢谢大家的时间。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "What's the budget impact of the laptop buffer?",
+          "glossZh": "笔记本缓冲库存对预算有什么影响？"
+        },
+        {
+          "speaker": "You",
+          "text": "That's a great question. Roughly eight percent of Q3 hardware spend — let me get back to you with the exact number after finance reviews it.",
+          "glossZh": "好问题。大约占三季度硬件支出的 8%——财务复核后我再给你精确数字。"
+        },
+        {
+          "speaker": "You",
+          "text": "Any other questions? … Okay — I'll hand it back to you, Sam.",
+          "glossZh": "还有别的问题吗？……好——我把话筒交还给你，Sam。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "mp-lc1",
+      "promptZh": "项目目标是把入职时间减到几天？",
+      "options": ["三天", "五天", "十天"],
+      "answerIndex": 1
+    },
+    {
+      "id": "mp-lc2",
+      "promptZh": "当前平均入职天数降到了多少？",
+      "options": ["6.2 天", "8 天", "仍是 10 天"],
+      "answerIndex": 0
+    },
+    {
+      "id": "mp-lc3",
+      "promptZh": "主要挑战是什么？",
+      "options": ["预算不足", "内容归属未理清", "招聘冻结"],
+      "answerIndex": 1
+    },
+    {
+      "id": "mp-lc4",
+      "promptZh": "客服试点计划在哪个月？",
+      "options": ["三月", "五月", "十二月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "mp-lc5",
+      "promptZh": "关于笔记本缓冲库存预算，汇报者怎么回应？",
+      "options": ["说不知道", "大约 8%，精确数字稍后回复", "拒绝回答"],
+      "answerIndex": 1
+    }
+  ]
+}

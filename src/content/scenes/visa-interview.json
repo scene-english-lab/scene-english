@@ -1,0 +1,263 @@
+{
+  "id": "visa-interview",
+  "titleZh": "签证面签",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "vi-consulate",
+      "phrase": "consulate / visa center",
+      "glossZh": "领馆 / 签证中心",
+      "example": "The consulate is on the east side of the city."
+    },
+    {
+      "id": "vi-appointment",
+      "phrase": "appointment confirmation",
+      "glossZh": "预约确认单",
+      "example": "Please bring your appointment confirmation."
+    },
+    {
+      "id": "vi-security",
+      "phrase": "security check",
+      "glossZh": "安检",
+      "example": "Everyone goes through security check first."
+    },
+    {
+      "id": "vi-electronics",
+      "phrase": "electronic devices",
+      "glossZh": "电子设备",
+      "example": "You can't take electronic devices inside."
+    },
+    {
+      "id": "vi-window",
+      "phrase": "interview window",
+      "glossZh": "面签窗口",
+      "example": "Please go to interview window three."
+    },
+    {
+      "id": "vi-officer",
+      "phrase": "visa officer",
+      "glossZh": "签证官",
+      "example": "The visa officer will ask about your trip."
+    },
+    {
+      "id": "vi-purpose",
+      "phrase": "purpose of your visit",
+      "glossZh": "访问目的",
+      "example": "What's the purpose of your visit?"
+    },
+    {
+      "id": "vi-business-trip",
+      "phrase": "on a business trip",
+      "glossZh": "商务出行",
+      "example": "I'm traveling on a business trip."
+    },
+    {
+      "id": "vi-stay",
+      "phrase": "how long will you stay",
+      "glossZh": "停留多久",
+      "example": "How long will you stay in the country?"
+    },
+    {
+      "id": "vi-hotel",
+      "phrase": "hotel booking",
+      "glossZh": "酒店预订",
+      "example": "I have a hotel booking for five nights."
+    },
+    {
+      "id": "vi-return-ticket",
+      "phrase": "return ticket",
+      "glossZh": "返程机票",
+      "example": "Here's my return ticket."
+    },
+    {
+      "id": "vi-supplement",
+      "phrase": "additional documents",
+      "glossZh": "补充材料",
+      "example": "Do you need any additional documents?"
+    },
+    {
+      "id": "vi-passport",
+      "phrase": "passport",
+      "glossZh": "护照",
+      "example": "Please hand over your passport."
+    },
+    {
+      "id": "vi-result",
+      "phrase": "wait for the result",
+      "glossZh": "等待结果",
+      "example": "You'll wait for the result by email."
+    },
+    {
+      "id": "vi-thank",
+      "phrase": "Thank you for your time",
+      "glossZh": "谢谢您的时间",
+      "example": "Thank you for your time, officer."
+    }
+  ],
+  "steps": [
+    {
+      "id": "vi-s01",
+      "titleZh": "提前抵达领馆 / 签证中心",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm at the consulate forty minutes early. My appointment is at ten.",
+          "glossZh": "我提前四十分钟到领馆。预约是十点。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Please have your passport and appointment confirmation ready.",
+          "glossZh": "请准备好护照和预约确认单。"
+        }
+      ]
+    },
+    {
+      "id": "vi-s02",
+      "titleZh": "排队安检，上交随身电子物品",
+      "turns": [
+        {
+          "speaker": "Security",
+          "text": "Please put your phone and electronic devices in this tray.",
+          "glossZh": "请把手机和电子设备放进这个托盘。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's my phone. I'll keep my documents with me.",
+          "glossZh": "这是我的手机。材料我随身带着。"
+        },
+        {
+          "speaker": "Security",
+          "text": "Go through the scanner and collect your items after the interview.",
+          "glossZh": "请过安检，面签后再来取物品。"
+        }
+      ]
+    },
+    {
+      "id": "vi-s03",
+      "titleZh": "按指引到面签窗口",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Your number is B12. Please go to window three when it's called.",
+          "glossZh": "您的号码是 B12。叫号后请到 3 号窗口。"
+        },
+        {
+          "speaker": "You",
+          "text": "B12, window three. I'll wait here.",
+          "glossZh": "B12，3 号窗口。我在这里等。"
+        }
+      ]
+    },
+    {
+      "id": "vi-s04",
+      "titleZh": "和签证官问好",
+      "turns": [
+        {
+          "speaker": "Officer",
+          "text": "Good morning. Passport, please.",
+          "glossZh": "早上好。请出示护照。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good morning. Here's my passport. Thank you for your time.",
+          "glossZh": "早上好。这是我的护照。谢谢您。"
+        }
+      ]
+    },
+    {
+      "id": "vi-s05",
+      "titleZh": "按要求回答签证官提出的问题",
+      "turns": [
+        {
+          "speaker": "Officer",
+          "text": "What's the purpose of your visit?",
+          "glossZh": "您此行的目的是什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm traveling on a business trip for a supplier meeting in Berlin.",
+          "glossZh": "我是商务出行，去柏林参加供应商会议。"
+        },
+        {
+          "speaker": "Officer",
+          "text": "How long will you stay?",
+          "glossZh": "您会停留多久？"
+        },
+        {
+          "speaker": "You",
+          "text": "Five days. I have a hotel booking and a return ticket.",
+          "glossZh": "五天。我有酒店预订和返程机票。"
+        }
+      ]
+    },
+    {
+      "id": "vi-s06",
+      "titleZh": "递交补充材料（如有）",
+      "turns": [
+        {
+          "speaker": "Officer",
+          "text": "Do you have an invitation letter from the company?",
+          "glossZh": "您有公司邀请函吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, here's the invitation letter and my employment certificate.",
+          "glossZh": "有，这是邀请函和在职证明。"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Thank you. That's all I need.",
+          "glossZh": "谢谢。这些就够了。"
+        }
+      ]
+    },
+    {
+      "id": "vi-s07",
+      "titleZh": "等待面签结果通知，离场",
+      "turns": [
+        {
+          "speaker": "Officer",
+          "text": "Your application is under review. You'll get the result by email.",
+          "glossZh": "您的申请在审核中。结果会邮件通知。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. I'll collect my phone and wait for the email.",
+          "glossZh": "谢谢。我去取回手机，等邮件。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "vi-lc1",
+      "promptZh": "进入领馆前要上交什么？",
+      "options": ["护照", "手机等电子设备", "钱包"],
+      "answerIndex": 1
+    },
+    {
+      "id": "vi-lc2",
+      "promptZh": "客户要去哪个窗口？",
+      "options": ["1 号", "3 号", "12 号"],
+      "answerIndex": 1
+    },
+    {
+      "id": "vi-lc3",
+      "promptZh": "客户此行的目的是什么？",
+      "options": ["旅游", "商务会议", "探亲"],
+      "answerIndex": 1
+    },
+    {
+      "id": "vi-lc4",
+      "promptZh": "客户会停留多久？",
+      "options": ["三天", "五天", "两周"],
+      "answerIndex": 1
+    },
+    {
+      "id": "vi-lc5",
+      "promptZh": "面签结果如何通知？",
+      "options": ["当场口头告知", "邮件通知", "电话通知"],
+      "answerIndex": 1
+    }
+  ]
+}

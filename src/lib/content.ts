@@ -1,59 +1,39 @@
-import breakfast from "@/content/scenes/breakfast.json";
-import commute from "@/content/scenes/commute.json";
-import directions from "@/content/scenes/directions.json";
-import eveningHome from "@/content/scenes/evening-home.json";
-import hotel from "@/content/scenes/hotel.json";
-import lunchChat from "@/content/scenes/lunch-chat.json";
-import meetingNotes from "@/content/scenes/meeting-notes.json";
-import meetingRun from "@/content/scenes/meeting-run.json";
-import meetingSchedule from "@/content/scenes/meeting-schedule.json";
-import morningRoutine from "@/content/scenes/morning-routine.json";
-import restaurant from "@/content/scenes/restaurant.json";
-import shopping from "@/content/scenes/shopping.json";
-import subway from "@/content/scenes/subway.json";
-import type { Progress, SceneGroupId, SceneMeta, ScenePack } from "@/lib/types";
+import type {
+  DialogueTurn,
+  Progress,
+  SceneGroupId,
+  SceneMeta,
+  ScenePack,
+} from "@/lib/types";
 import { getSceneProgress } from "@/lib/progress";
+import { flattenSteps } from "@/lib/journey";
+import {
+  JOURNEY_INVENTORY_IDS,
+  JOURNEY_STEP_TITLES,
+  LIFE_SCENE_IDS,
+  SCENE_TITLE_ZH,
+  WORK_SCENE_IDS,
+} from "@/lib/journey-outlines";
+import { SCENE_PACKS } from "@/lib/scene-packs";
 
 const GROUP_TITLE: Record<SceneGroupId, string> = {
-  morning: "早晨",
-  survival: "通勤与生存",
-  work: "工作",
-  evening: "傍晚",
+  life: "生活 & 出差",
+  work: "外企商务",
 };
 
-const GROUP_ORDER: SceneGroupId[] = ["morning", "survival", "work", "evening"];
+const GROUP_ORDER: SceneGroupId[] = ["life", "work"];
 
-export const DAY_ARC_INVENTORY = [
-  "morning-routine",
-  "breakfast",
-  "commute",
-  "restaurant",
-  "subway",
-  "shopping",
-  "directions",
-  "hotel",
-  "meeting-schedule",
-  "meeting-run",
-  "meeting-notes",
-  "lunch-chat",
-  "evening-home",
-] as const;
+export const JOURNEY_INVENTORY = JOURNEY_INVENTORY_IDS;
 
-const packs: Record<string, ScenePack> = {
-  "morning-routine": morningRoutine as ScenePack,
-  breakfast: breakfast as ScenePack,
-  commute: commute as ScenePack,
-  restaurant: restaurant as ScenePack,
-  subway: subway as ScenePack,
-  shopping: shopping as ScenePack,
-  directions: directions as ScenePack,
-  hotel: hotel as ScenePack,
-  "meeting-schedule": meetingSchedule as ScenePack,
-  "meeting-run": meetingRun as ScenePack,
-  "meeting-notes": meetingNotes as ScenePack,
-  "lunch-chat": lunchChat as ScenePack,
-  "evening-home": eveningHome as ScenePack,
-};
+/** @deprecated Use JOURNEY_INVENTORY */
+export const DAY_ARC_INVENTORY = JOURNEY_INVENTORY;
+
+export { JOURNEY_STEP_TITLES };
+
+/** @deprecated Use JOURNEY_STEP_TITLES.subway */
+export const SUBWAY_STEP_TITLES_ZH = JOURNEY_STEP_TITLES.subway;
+
+const packs = SCENE_PACKS;
 
 function meta(
   id: string,
@@ -72,19 +52,8 @@ function meta(
 }
 
 const curriculum: SceneMeta[] = [
-  meta("morning-routine", "起床穿衣", "A", "morning"),
-  meta("breakfast", "吃早饭", "A", "morning"),
-  meta("commute", "通勤上班", "A", "survival"),
-  meta("restaurant", "餐厅点餐", "A", "survival"),
-  meta("subway", "地铁通勤", "A", "survival"),
-  meta("shopping", "商场购物", "A", "survival"),
-  meta("directions", "问路求助", "A", "survival"),
-  meta("hotel", "酒店入住", "A", "survival"),
-  meta("meeting-schedule", "订会议与邀请", "B", "work"),
-  meta("meeting-run", "开会发言", "B", "work"),
-  meta("meeting-notes", "会议纪要跟进", "B", "work"),
-  meta("lunch-chat", "午饭闲聊", "B", "work"),
-  meta("evening-home", "下班回家", "B", "evening"),
+  ...LIFE_SCENE_IDS.map((id) => meta(id, SCENE_TITLE_ZH[id], "A", "life")),
+  ...WORK_SCENE_IDS.map((id) => meta(id, SCENE_TITLE_ZH[id], "B", "work")),
 ];
 
 export function loadScene(id: string): ScenePack {
@@ -116,13 +85,17 @@ export function recommendSceneId(progress: Progress): string {
   const scenes = listScenes();
   for (const scene of scenes) {
     const sp = getSceneProgress(progress, scene.id);
-    if (!sp.listeningPassL1 || !sp.roleplayDone) {
+    if (!sp.listeningPassL1) {
       return scene.id;
     }
   }
-  return scenes[0]?.id ?? "morning-routine";
+  return scenes[0]?.id ?? "airport";
 }
 
 export function tryLoadScene(id: string): ScenePack | null {
   return packs[id] ?? null;
+}
+
+export function sceneDialogue(scene: ScenePack): DialogueTurn[] {
+  return flattenSteps(scene.steps);
 }

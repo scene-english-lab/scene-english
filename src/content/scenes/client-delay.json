@@ -1,0 +1,360 @@
+{
+  "id": "client-delay",
+  "titleZh": "向客户同步项目延期",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "cd-schedule-call",
+      "phrase": "Could we schedule a quick call?",
+      "glossZh": "我们能约个短会吗？",
+      "example": "Could we schedule a quick call this week?"
+    },
+    {
+      "id": "cd-availability",
+      "phrase": "What's your availability?",
+      "glossZh": "你什么时候有空？",
+      "example": "What's your availability on Thursday?"
+    },
+    {
+      "id": "cd-appreciate-time",
+      "phrase": "Thanks for making time",
+      "glossZh": "谢谢你抽出时间",
+      "example": "Thanks for making time today."
+    },
+    {
+      "id": "cd-be-transparent",
+      "phrase": "I want to be transparent",
+      "glossZh": "我想坦诚地说",
+      "example": "I want to be transparent about the timeline."
+    },
+    {
+      "id": "cd-delay",
+      "phrase": "We're going to need more time",
+      "glossZh": "我们需要更多时间",
+      "example": "We're going to need more time on delivery."
+    },
+    {
+      "id": "cd-revised-date",
+      "phrase": "revised delivery date",
+      "glossZh": "更新后的交付日期",
+      "example": "The revised delivery date is March 15."
+    },
+    {
+      "id": "cd-root-cause",
+      "phrase": "The main reason is...",
+      "glossZh": "主要原因是……",
+      "example": "The main reason is a dependency delay."
+    },
+    {
+      "id": "cd-no-blame",
+      "phrase": "This isn't about blaming anyone",
+      "glossZh": "这不是要怪任何人",
+      "example": "This isn't about blaming anyone — here's what happened."
+    },
+    {
+      "id": "cd-mitigation",
+      "phrase": "Here's how we'll make up for it",
+      "glossZh": "我们会这样补救",
+      "example": "Here's how we'll make up for the delay."
+    },
+    {
+      "id": "cd-safeguard",
+      "phrase": "extra safeguard",
+      "glossZh": "额外保障措施",
+      "example": "We'll add an extra safeguard on QA."
+    },
+    {
+      "id": "cd-buffer",
+      "phrase": "build in a buffer",
+      "glossZh": "预留缓冲时间",
+      "example": "We'll build in a buffer for testing."
+    },
+    {
+      "id": "cd-concerns",
+      "phrase": "What concerns do you have?",
+      "glossZh": "你有哪些担心？",
+      "example": "What concerns do you have about the new plan?"
+    },
+    {
+      "id": "cd-priorities",
+      "phrase": "What matters most to you?",
+      "glossZh": "对你来说最重要的是什么？",
+      "example": "What matters most to you right now?"
+    },
+    {
+      "id": "cd-accept-plan",
+      "phrase": "Does this plan work for you?",
+      "glossZh": "这个计划你能接受吗？",
+      "example": "Does this revised plan work for you?"
+    },
+    {
+      "id": "cd-check-in",
+      "phrase": "Let's set a check-in",
+      "glossZh": "我们定一个同步节点",
+      "example": "Let's set a weekly check-in."
+    },
+    {
+      "id": "cd-status-update",
+      "phrase": "I'll send a status update",
+      "glossZh": "我会发进度同步",
+      "example": "I'll send a status update every Friday."
+    },
+    {
+      "id": "cd-appreciate-patience",
+      "phrase": "We appreciate your patience",
+      "glossZh": "感谢你的耐心",
+      "example": "We appreciate your patience on this."
+    },
+    {
+      "id": "cd-own-it",
+      "phrase": "We own this",
+      "glossZh": "我们对此负责",
+      "example": "We own this and we'll fix the process."
+    },
+    {
+      "id": "cd-impact",
+      "phrase": "impact on your side",
+      "glossZh": "对你们这边的影响",
+      "example": "I know this has an impact on your side."
+    },
+    {
+      "id": "cd-commit",
+      "phrase": "We're committed to...",
+      "glossZh": "我们承诺……",
+      "example": "We're committed to hitting the new date."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cd-s01",
+      "titleZh": "提前发消息约客户沟通时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Jordan — could we schedule a quick call this week about the project timeline?",
+          "glossZh": "你好 Jordan——这周能约个短会，聊聊项目时间表吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Sure. What's your availability on Thursday afternoon?",
+          "glossZh": "可以。周四下午你什么时候有空？"
+        },
+        {
+          "speaker": "You",
+          "text": "Three o'clock works for me. I'll send a calendar invite.",
+          "glossZh": "三点可以。我发个日历邀请。"
+        }
+      ]
+    },
+    {
+      "id": "cd-s02",
+      "titleZh": "开场礼貌问候",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Jordan — thanks for making time today.",
+          "glossZh": "你好 Jordan——谢谢你今天抽出时间。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Of course. Good to see you. What's on the agenda?",
+          "glossZh": "当然。很高兴见你。今天谈什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "I want to walk you through an update on delivery.",
+          "glossZh": "我想跟你同步一下交付方面的进展。"
+        }
+      ]
+    },
+    {
+      "id": "cd-s03",
+      "titleZh": "坦诚告知项目进度会延期",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I want to be transparent — we're going to need more time on delivery.",
+          "glossZh": "我想坦诚地说——交付我们需要更多时间。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Okay… how much of a delay are we talking about?",
+          "glossZh": "好……大概延期多久？"
+        },
+        {
+          "speaker": "You",
+          "text": "The revised delivery date is two weeks later than planned. I know this has an impact on your side.",
+          "glossZh": "更新后的交付日期比原计划晚两周。我知道这对你们有影响。"
+        }
+      ]
+    },
+    {
+      "id": "cd-s04",
+      "titleZh": "客观说明延期原因，不甩锅",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The main reason is a late dependency from an upstream vendor — plus we underestimated integration testing.",
+          "glossZh": "主要原因是上游供应商依赖延期——再加上我们低估了集成测试。"
+        },
+        {
+          "speaker": "You",
+          "text": "This isn't about blaming anyone. We own this, and we should have flagged the risk earlier.",
+          "glossZh": "这不是要怪任何人。我们对此负责，而且应该更早预警风险。"
+        },
+        {
+          "speaker": "Client",
+          "text": "I appreciate the honesty. What happens next?",
+          "glossZh": "感谢你坦诚。接下来怎么办？"
+        }
+      ]
+    },
+    {
+      "id": "cd-s05",
+      "titleZh": "给出更新后的时间表和补救措施",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "New target: March 15 for UAT, March 22 for go-live.",
+          "glossZh": "新目标：3 月 15 日做用户验收，3 月 22 日上线。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's how we'll make up for it — we'll freeze non-critical scope and put two engineers on the critical path full-time.",
+          "glossZh": "补救措施是——冻结非关键范围，并让两名工程师全职盯关键路径。"
+        },
+        {
+          "speaker": "Client",
+          "text": "That helps. Can you still deliver the reporting module first?",
+          "glossZh": "这有帮助。报表模块还能先交付吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — reporting stays on the original date. We're committed to that.",
+          "glossZh": "可以——报表仍按原日期。我们承诺做到。"
+        }
+      ]
+    },
+    {
+      "id": "cd-s06",
+      "titleZh": "说明我们会增加的保障动作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll add an extra safeguard: daily stand-ups with a shared status board, and we'll build in a buffer for final QA.",
+          "glossZh": "我们会增加保障：每日站会加共享进度板，并在最终 QA 预留缓冲。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll also send a status update every Friday so nothing surprises you.",
+          "glossZh": "我也会每周五发进度同步，避免再有突发。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Good. Visibility is what we need.",
+          "glossZh": "好。我们需要的就是透明度。"
+        }
+      ]
+    },
+    {
+      "id": "cd-s07",
+      "titleZh": "询问客户的担心和诉求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What concerns do you have about the new plan?",
+          "glossZh": "对新计划你有哪些担心？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Mostly training. Our team needs materials before go-live.",
+          "glossZh": "主要是培训。上线前团队需要材料。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. What matters most to you — training docs or a dry-run workshop?",
+          "glossZh": "明白。对你最重要的是培训文档，还是一次演练工作坊？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Both, if possible — docs first, then a short workshop.",
+          "glossZh": "如果可以都要——先文档，再来个短工作坊。"
+        }
+      ]
+    },
+    {
+      "id": "cd-s08",
+      "titleZh": "确认客户是否接受新计划",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "So: March 15 UAT, March 22 go-live, reporting on original date, Friday updates, plus training docs and a workshop. Does this plan work for you?",
+          "glossZh": "总结：3/15 验收、3/22 上线、报表按原日期、周五同步，外加培训文档和工作坊。这个计划你能接受吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Yes — we can work with that. We appreciate your patience in walking us through it.",
+          "glossZh": "可以——我们能接受。也感谢你耐心说明。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. We appreciate your patience too.",
+          "glossZh": "谢谢。我们也感谢你的耐心。"
+        }
+      ]
+    },
+    {
+      "id": "cd-s09",
+      "titleZh": "约定后续同步节点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's set a check-in — Friday at ten for a fifteen-minute sync?",
+          "glossZh": "我们定个同步节点——周五上午十点，十五分钟短会？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Works for me. Please include the status board link in the invite.",
+          "glossZh": "可以。请把进度板链接放进邀请里。"
+        },
+        {
+          "speaker": "You",
+          "text": "Will do. Talk Friday — and thanks again.",
+          "glossZh": "好的。周五聊——再次感谢。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cd-lc1",
+      "promptZh": "整体交付大概延期多久？",
+      "options": ["两天", "两周", "两个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cd-lc2",
+      "promptZh": "新的上线目标日是？",
+      "options": ["3 月 15 日", "3 月 22 日", "原定日期不变"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cd-lc3",
+      "promptZh": "哪个模块仍按原日期交付？",
+      "options": ["报表模块", "支付模块", "全部模块"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cd-lc4",
+      "promptZh": "客户最担心的是什么？",
+      "options": ["预算超支", "培训材料与演练", "换供应商"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cd-lc5",
+      "promptZh": "双方约定的同步节点是？",
+      "options": ["每天早晚会", "周五上午十五分钟短会", "月底再聊"],
+      "answerIndex": 1
+    }
+  ]
+}

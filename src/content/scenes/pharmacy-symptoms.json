@@ -1,0 +1,243 @@
+{
+  "id": "pharmacy-symptoms",
+  "titleZh": "去药店买常用药品，描述不适",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "psym-counter",
+      "phrase": "pharmacy counter",
+      "glossZh": "药店柜台",
+      "example": "I'll go to the pharmacy counter."
+    },
+    {
+      "id": "psym-hello",
+      "phrase": "Hello — could I ask the pharmacist?",
+      "glossZh": "你好——可以请教一下药师吗？",
+      "example": "Hello — could I ask the pharmacist for advice?"
+    },
+    {
+      "id": "psym-symptoms",
+      "phrase": "I've had… for…",
+      "glossZh": "我……已经……了",
+      "example": "I've had a sore throat and mild fever for two days."
+    },
+    {
+      "id": "psym-ache",
+      "phrase": "headache / sore throat / runny nose",
+      "glossZh": "头疼 / 嗓子疼 / 流鼻涕",
+      "example": "I have a headache, a sore throat, and a runny nose."
+    },
+    {
+      "id": "psym-fever",
+      "phrase": "mild fever",
+      "glossZh": "低烧",
+      "example": "I also have a mild fever around 37.8°C."
+    },
+    {
+      "id": "psym-allergy",
+      "phrase": "I'm allergic to…",
+      "glossZh": "我对……过敏",
+      "example": "I'm allergic to penicillin."
+    },
+    {
+      "id": "psym-conditions",
+      "phrase": "I don't have any chronic conditions",
+      "glossZh": "我没有慢性基础疾病",
+      "example": "I don't have any chronic conditions."
+    },
+    {
+      "id": "psym-meds",
+      "phrase": "I'm not on other medications",
+      "glossZh": "我没在吃其他药",
+      "example": "I'm not on other medications right now."
+    },
+    {
+      "id": "psym-recommend",
+      "phrase": "What would you recommend?",
+      "glossZh": "您会推荐什么？",
+      "example": "What would you recommend for these symptoms?"
+    },
+    {
+      "id": "psym-otc",
+      "phrase": "over-the-counter medicine",
+      "glossZh": "非处方药 / 常用药",
+      "example": "Is there a suitable over-the-counter medicine?"
+    },
+    {
+      "id": "psym-dose",
+      "phrase": "How should I take it?",
+      "glossZh": "怎么服用？",
+      "example": "How should I take it — how many times a day?"
+    },
+    {
+      "id": "psym-warning",
+      "phrase": "Any side effects or warnings?",
+      "glossZh": "有副作用或注意事项吗？",
+      "example": "Any side effects or warnings I should know?"
+    },
+    {
+      "id": "psym-avoid",
+      "phrase": "What should I avoid?",
+      "glossZh": "有什么要忌口/避免的？",
+      "example": "What should I avoid while taking this?"
+    },
+    {
+      "id": "psym-pay",
+      "phrase": "I'd like to pay for these",
+      "glossZh": "这些我要付款",
+      "example": "I'd like to pay for these, please."
+    },
+    {
+      "id": "psym-receipt",
+      "phrase": "Could I have a receipt?",
+      "glossZh": "可以要一张收据吗？",
+      "example": "Could I have a receipt?"
+    },
+    {
+      "id": "psym-doctor",
+      "phrase": "If it gets worse, see a doctor",
+      "glossZh": "如果加重请就医",
+      "example": "If it gets worse or lasts over three days, see a doctor."
+    }
+  ],
+  "steps": [
+    {
+      "id": "psym-s01",
+      "titleZh": "走到药店柜台，和药师打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hello — could I ask the pharmacist for advice? I'll go to the pharmacy counter.",
+          "glossZh": "你好——可以请教一下药师吗？我到柜台这边。"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Of course. How can I help?",
+          "glossZh": "当然。有什么可以帮您？"
+        }
+      ]
+    },
+    {
+      "id": "psym-s02",
+      "titleZh": "描述自己身体不舒服的症状",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've had a sore throat and mild fever for two days. I also have a headache and a runny nose.",
+          "glossZh": "嗓子疼和低烧已经两天了。还有头疼和流鼻涕。"
+        },
+        {
+          "speaker": "You",
+          "text": "The mild fever is around 37.8°C.",
+          "glossZh": "低烧大概 37.8℃。"
+        }
+      ]
+    },
+    {
+      "id": "psym-s03",
+      "titleZh": "说明有没有过敏史、基础疾病",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Any allergies or chronic conditions? Are you on other medications?",
+          "glossZh": "有过敏或慢性病吗？在吃其他药吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm allergic to penicillin. I don't have any chronic conditions, and I'm not on other medications right now.",
+          "glossZh": "我对青霉素过敏。没有慢性基础疾病，目前也没在吃其他药。"
+        }
+      ]
+    },
+    {
+      "id": "psym-s04",
+      "titleZh": "询问药师推荐合适的药品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What would you recommend for these symptoms? Is there a suitable over-the-counter medicine?",
+          "glossZh": "针对这些症状您会推荐什么？有合适的非处方药吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "A cold-and-flu combo for adults, plus throat lozenges. Avoid anything with penicillin-related ingredients — this set is fine.",
+          "glossZh": "成人感帽复方药，再加润喉糖。避开与青霉素相关成分——这一套没问题。"
+        }
+      ]
+    },
+    {
+      "id": "psym-s05",
+      "titleZh": "确认服用方法、禁忌和注意事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How should I take it — how many times a day? Any side effects or warnings I should know?",
+          "glossZh": "怎么服用——一天几次？有副作用或注意事项吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "What should I avoid while taking this?",
+          "glossZh": "服药期间有什么要避免的？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "One tablet every six hours, max four a day. Don't mix with alcohol. If it gets worse or lasts over three days, see a doctor.",
+          "glossZh": "每六小时一片，一天最多四片。不要和酒精同服。若加重或超过三天，请就医。"
+        }
+      ]
+    },
+    {
+      "id": "psym-s06",
+      "titleZh": "付款拿药",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to pay for these, please. Could I have a receipt?",
+          "glossZh": "这些我要付款。可以要一张收据吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Sure. Card or cash?",
+          "glossZh": "好的。刷卡还是现金？"
+        },
+        {
+          "speaker": "You",
+          "text": "Card, please. Thanks for your help.",
+          "glossZh": "刷卡。谢谢帮忙。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "psym-lc1",
+      "promptZh": "主要症状持续多久了？",
+      "options": ["两天", "两周", "两个月"],
+      "answerIndex": 0
+    },
+    {
+      "id": "psym-lc2",
+      "promptZh": "对什么过敏？",
+      "options": ["花粉", "青霉素", "海鲜"],
+      "answerIndex": 1
+    },
+    {
+      "id": "psym-lc3",
+      "promptZh": "药师推荐了什么？",
+      "options": ["仅处方抗生素", "成人感帽复方药加润喉糖", "手术"],
+      "answerIndex": 1
+    },
+    {
+      "id": "psym-lc4",
+      "promptZh": "服用方法是？",
+      "options": ["每六小时一片，一天最多四片", "一次吃整盒", "想起来再吃"],
+      "answerIndex": 0
+    },
+    {
+      "id": "psym-lc5",
+      "promptZh": "服药期间要避免什么？",
+      "options": ["喝水", "和酒精同服", "睡觉"],
+      "answerIndex": 1
+    }
+  ]
+}

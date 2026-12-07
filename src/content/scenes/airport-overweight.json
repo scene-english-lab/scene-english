@@ -1,0 +1,220 @@
+{
+  "id": "airport-overweight",
+  "titleZh": "机场行李超重沟通",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "airport-overweight-check-in",
+      "phrase": "check-in counter",
+      "glossZh": "值机柜台",
+      "example": "Please go to the check-in counter."
+    },
+    {
+      "id": "airport-overweight-weigh",
+      "phrase": "weigh the luggage",
+      "glossZh": "称重",
+      "example": "Please put your bag on the scale to weigh it."
+    },
+    {
+      "id": "airport-overweight-overweight",
+      "phrase": "overweight / over the limit",
+      "glossZh": "超重",
+      "example": "Your bag is overweight by three kilos."
+    },
+    {
+      "id": "airport-overweight-allowance",
+      "phrase": "baggage allowance",
+      "glossZh": "行李额度",
+      "example": "The free baggage allowance is twenty-three kilos."
+    },
+    {
+      "id": "airport-overweight-fee",
+      "phrase": "overweight fee / excess baggage fee",
+      "glossZh": "超重收费",
+      "example": "What's the overweight fee per kilo?"
+    },
+    {
+      "id": "airport-overweight-rate",
+      "phrase": "rate / charge standard",
+      "glossZh": "收费标准",
+      "example": "Could you tell me the charge standard?"
+    },
+    {
+      "id": "airport-overweight-carry-on",
+      "phrase": "carry-on / hand luggage",
+      "glossZh": "手提行李",
+      "example": "Can I move some items to my carry-on?"
+    },
+    {
+      "id": "airport-overweight-repack",
+      "phrase": "repack / take items out",
+      "glossZh": "拿出部分物品 / 重新整理",
+      "example": "I'll take some items out and repack."
+    },
+    {
+      "id": "airport-overweight-pay",
+      "phrase": "pay the excess fee",
+      "glossZh": "支付超重费",
+      "example": "I'll pay the excess fee."
+    },
+    {
+      "id": "airport-overweight-scale",
+      "phrase": "scale",
+      "glossZh": "秤",
+      "example": "Please put it back on the scale."
+    },
+    {
+      "id": "airport-overweight-within-limit",
+      "phrase": "within the limit",
+      "glossZh": "在限额内",
+      "example": "Now it's within the limit."
+    },
+    {
+      "id": "airport-overweight-boarding-pass",
+      "phrase": "boarding pass",
+      "glossZh": "登机牌",
+      "example": "Here's your boarding pass."
+    },
+    {
+      "id": "airport-overweight-continue",
+      "phrase": "continue check-in",
+      "glossZh": "继续办理值机",
+      "example": "We can continue check-in now."
+    },
+    {
+      "id": "airport-overweight-tag",
+      "phrase": "baggage tag",
+      "glossZh": "行李牌",
+      "example": "I'll attach the baggage tag."
+    },
+    {
+      "id": "airport-overweight-kilo",
+      "phrase": "kilo / kilogram",
+      "glossZh": "公斤",
+      "example": "You're three kilos over."
+    }
+  ],
+  "steps": [
+    {
+      "id": "airport-overweight-s01",
+      "titleZh": "值机柜台称重发现行李超重",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "Please put your bag on the scale.",
+          "glossZh": "请把行李放上秤。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "I'm sorry — you're three kilos over the twenty-three-kilo allowance.",
+          "glossZh": "抱歉——超过二十三公斤额度三公斤。"
+        },
+        {
+          "speaker": "You",
+          "text": "Oh no. So my bag is overweight?",
+          "glossZh": "糟糕。所以行李超重了？"
+        }
+      ]
+    },
+    {
+      "id": "airport-overweight-s02",
+      "titleZh": "询问工作人员超重收费标准",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the overweight fee? Could you tell me the charge standard?",
+          "glossZh": "超重费怎么收？收费标准是什么？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "It's fifteen dollars per kilo. So three kilos would be forty-five dollars.",
+          "glossZh": "每公斤十五美元。三公斤一共四十五美元。"
+        }
+      ]
+    },
+    {
+      "id": "airport-overweight-s03",
+      "titleZh": "询问是否可以手提一部分物品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I move some items into my carry-on instead?",
+          "glossZh": "我能不能把一部分物品放到手提行李里？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, as long as your carry-on still fits the size limit.",
+          "glossZh": "可以，只要手提行李仍符合尺寸限制。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'll take out a jacket and a pair of shoes.",
+          "glossZh": "好——我拿出一件外套和一双鞋。"
+        }
+      ]
+    },
+    {
+      "id": "airport-overweight-s04",
+      "titleZh": "选择付费或者拿出部分物品",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "Would you rather pay the excess fee, or repack and weigh again?",
+          "glossZh": "您是付超重费，还是整理后再称一次？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll take some items out first. If it's still over, I'll pay.",
+          "glossZh": "我先拿出一些物品。如果还超，再付钱。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Please put it back on the scale… Perfect — now within the limit.",
+          "glossZh": "请再放上秤……很好——现在在限额内了。"
+        }
+      ]
+    },
+    {
+      "id": "airport-overweight-s05",
+      "titleZh": "处理完成，继续办理值机",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "All set. Here's your boarding pass and baggage tag.",
+          "glossZh": "办好了。这是您的登机牌和行李牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. I'll continue to security now.",
+          "glossZh": "谢谢。我现在去安检。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "airport-overweight-lc1",
+      "promptZh": "免费行李额度和超重多少？",
+      "options": ["二十公斤，超两公斤", "二十三公斤，超三公斤", "三十公斤，超五公斤"],
+      "answerIndex": 1
+    },
+    {
+      "id": "airport-overweight-lc2",
+      "promptZh": "超重收费标准是？",
+      "options": ["每公斤十五美元", "统一五十美元", "免费"],
+      "answerIndex": 0
+    },
+    {
+      "id": "airport-overweight-lc3",
+      "promptZh": "顾客想把物品放到哪里？",
+      "options": ["寄回家里", "手提行李", "另外托运一件"],
+      "answerIndex": 1
+    },
+    {
+      "id": "airport-overweight-lc4",
+      "promptZh": "顾客最终怎么处理的？",
+      "options": ["直接付四十五美元", "先拿出物品再称，已在限额内", "放弃登机"],
+      "answerIndex": 1
+    }
+  ]
+}

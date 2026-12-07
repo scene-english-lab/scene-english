@@ -1,0 +1,239 @@
+{
+  "id": "temp-leave-msg",
+  "titleZh": "写消息通知团队自己要临时请假",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "tlm-chat",
+      "phrase": "team chat / messaging app",
+      "glossZh": "团队聊天软件",
+      "example": "I'll post this in the team chat."
+    },
+    {
+      "id": "tlm-draft",
+      "phrase": "draft a message",
+      "glossZh": "编辑消息",
+      "example": "Let me draft a short message first."
+    },
+    {
+      "id": "tlm-inform",
+      "phrase": "I need to let you know",
+      "glossZh": "我想跟大家说一声",
+      "example": "I need to let you know I'll be out this afternoon."
+    },
+    {
+      "id": "tlm-manager",
+      "phrase": "manager / lead",
+      "glossZh": "主管",
+      "example": "I'll loop in my manager and the team."
+    },
+    {
+      "id": "tlm-unexpected",
+      "phrase": "something unexpected came up",
+      "glossZh": "突然有事",
+      "example": "Something unexpected came up at home."
+    },
+    {
+      "id": "tlm-out",
+      "phrase": "I'll be out from… to…",
+      "glossZh": "我将从……到……请假",
+      "example": "I'll be out from 2 p.m. to 5 p.m. today."
+    },
+    {
+      "id": "tlm-back",
+      "phrase": "I'll be back online by…",
+      "glossZh": "我会在……之前回来上线",
+      "example": "I'll be back online by 5 p.m."
+    },
+    {
+      "id": "tlm-handoff",
+      "phrase": "I've handed off… to…",
+      "glossZh": "我已把……交接给……",
+      "example": "I've handed off the urgent tickets to Sam."
+    },
+    {
+      "id": "tlm-coverage",
+      "phrase": "Sam has coverage",
+      "glossZh": "由 Sam 顶班",
+      "example": "Sam has coverage on the client replies."
+    },
+    {
+      "id": "tlm-reachable",
+      "phrase": "reachable for emergencies",
+      "glossZh": "紧急情况可联系",
+      "example": "I'm reachable for emergencies on my cell."
+    },
+    {
+      "id": "tlm-cell",
+      "phrase": "call / text my cell",
+      "glossZh": "打我手机 / 发短信",
+      "example": "Please call or text my cell if it's urgent."
+    },
+    {
+      "id": "tlm-sorry",
+      "phrase": "Sorry for the short notice",
+      "glossZh": "抱歉临时通知",
+      "example": "Sorry for the short notice."
+    },
+    {
+      "id": "tlm-follow",
+      "phrase": "I'll follow up on important messages",
+      "glossZh": "我会跟进重要消息",
+      "example": "I'll follow up on important messages when I'm back."
+    },
+    {
+      "id": "tlm-send",
+      "phrase": "Send / post the message",
+      "glossZh": "发送消息",
+      "example": "Looks good — time to send the message."
+    },
+    {
+      "id": "tlm-thanks",
+      "phrase": "Thanks for understanding",
+      "glossZh": "谢谢理解",
+      "example": "Thanks for understanding."
+    },
+    {
+      "id": "tlm-ping",
+      "phrase": "Feel free to ping Sam",
+      "glossZh": "有事可以找 Sam",
+      "example": "Feel free to ping Sam while I'm out."
+    }
+  ],
+  "steps": [
+    {
+      "id": "tlm-s01",
+      "titleZh": "打开团队聊天软件，编辑消息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll open the team chat and draft a short leave message.",
+          "glossZh": "我打开团队聊天，先写一条简短请假消息。"
+        },
+        {
+          "speaker": "You",
+          "text": "Keep it clear: who, when, coverage, and how to reach me.",
+          "glossZh": "写清楚：谁、什么时候、谁顶班、怎么联系我。"
+        }
+      ]
+    },
+    {
+      "id": "tlm-s02",
+      "titleZh": "向主管和团队说明情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi team — looping in my manager. Something unexpected came up, so I need a few hours off.",
+          "glossZh": "大家好——也同步一下主管。突然有事，我需要请假几小时。"
+        },
+        {
+          "speaker": "You",
+          "text": "I need to let you know as early as I can.",
+          "glossZh": "我想尽早跟大家说一声。"
+        }
+      ]
+    },
+    {
+      "id": "tlm-s03",
+      "titleZh": "告知请假时间段",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll be out from 2 p.m. to 5 p.m. today, and back online by 5.",
+          "glossZh": "我今天下午 2 点到 5 点不在，5 点前会回来上线。"
+        }
+      ]
+    },
+    {
+      "id": "tlm-s04",
+      "titleZh": "同步手上紧急工作已经交接给谁",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've handed off the urgent tickets to Sam. Sam has coverage on the client replies.",
+          "glossZh": "紧急工单我已交接给 Sam。客户回复由 Sam 顶班。"
+        },
+        {
+          "speaker": "You",
+          "text": "Feel free to ping Sam while I'm out.",
+          "glossZh": "我不在时有事可以找 Sam。"
+        }
+      ]
+    },
+    {
+      "id": "tlm-s05",
+      "titleZh": "留下紧急情况下可以联系自己的方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm reachable for emergencies — please call or text my cell.",
+          "glossZh": "紧急情况可以联系我——请打我手机或发短信。"
+        }
+      ]
+    },
+    {
+      "id": "tlm-s06",
+      "titleZh": "表达歉意，说明会跟进重要消息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Sorry for the short notice. Thanks for understanding.",
+          "glossZh": "抱歉临时通知。谢谢理解。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll follow up on important messages when I'm back.",
+          "glossZh": "回来后我会跟进重要消息。"
+        }
+      ]
+    },
+    {
+      "id": "tlm-s07",
+      "titleZh": "发送消息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Looks good — time to send the message.",
+          "glossZh": "看起来没问题——发送消息。"
+        },
+        {
+          "speaker": "App",
+          "text": "Message sent to #team-general.",
+          "glossZh": "消息已发送到 #team-general。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "tlm-lc1",
+      "promptZh": "请假时间段是？",
+      "options": ["上午 9–12 点", "下午 2–5 点", "全天"],
+      "answerIndex": 1
+    },
+    {
+      "id": "tlm-lc2",
+      "promptZh": "紧急工单交接给了谁？",
+      "options": ["Sam", "主管", "客户"],
+      "answerIndex": 0
+    },
+    {
+      "id": "tlm-lc3",
+      "promptZh": "紧急情况怎么联系当事人？",
+      "options": ["只发邮件", "打手机或发短信", "不用联系"],
+      "answerIndex": 1
+    },
+    {
+      "id": "tlm-lc4",
+      "promptZh": "消息里表达了什么歉意？",
+      "options": ["抱歉迟到开会", "抱歉临时通知", "抱歉发错频道"],
+      "answerIndex": 1
+    },
+    {
+      "id": "tlm-lc5",
+      "promptZh": "回来后会做什么？",
+      "options": ["跟进重要消息", "立刻休假一周", "更换主管"],
+      "answerIndex": 0
+    }
+  ]
+}

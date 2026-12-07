@@ -1,0 +1,232 @@
+{
+  "id": "refuse-discount",
+  "titleZh": "客户提出降价，但是公司无法给到折扣",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "refuse-discount-request",
+      "phrase": "request a price reduction",
+      "glossZh": "提出降价诉求",
+      "example": "I understand you're requesting a price reduction."
+    },
+    {
+      "id": "refuse-discount-appreciate",
+      "phrase": "We appreciate your long-term partnership",
+      "glossZh": "感谢长期合作",
+      "example": "We appreciate your long-term partnership."
+    },
+    {
+      "id": "refuse-discount-pricing",
+      "phrase": "pricing policy",
+      "glossZh": "定价规则",
+      "example": "Our pricing policy is consistent across similar clients."
+    },
+    {
+      "id": "refuse-discount-cost",
+      "phrase": "cost structure",
+      "glossZh": "成本构成",
+      "example": "Given our cost structure, we can't lower the fee."
+    },
+    {
+      "id": "refuse-discount-unable",
+      "phrase": "we're unable to discount",
+      "glossZh": "无法给到折扣",
+      "example": "We're unable to discount further on this plan."
+    },
+    {
+      "id": "refuse-discount-value-add",
+      "phrase": "value-add alternative",
+      "glossZh": "增值替代方案",
+      "example": "I can offer a value-add alternative instead."
+    },
+    {
+      "id": "refuse-discount-extend",
+      "phrase": "extend the service period",
+      "glossZh": "延长服务期限",
+      "example": "We can extend the service period by one month."
+    },
+    {
+      "id": "refuse-discount-bundle",
+      "phrase": "include an add-on at no extra cost",
+      "glossZh": "免费增加配套",
+      "example": "We can include an add-on at no extra cost."
+    },
+    {
+      "id": "refuse-discount-accept",
+      "phrase": "Would this alternative work for you?",
+      "glossZh": "这个替代方案可以吗？",
+      "example": "Would this alternative work for you?"
+    },
+    {
+      "id": "refuse-discount-intent",
+      "phrase": "confirm your preference",
+      "glossZh": "确认您的意向",
+      "example": "Please confirm your preference so we can proceed."
+    },
+    {
+      "id": "refuse-discount-transparent",
+      "phrase": "to be transparent…",
+      "glossZh": "坦诚地说……",
+      "example": "To be transparent, discounts aren't available on this tier."
+    },
+    {
+      "id": "refuse-discount-maintain",
+      "phrase": "maintain the quoted price",
+      "glossZh": "维持报价",
+      "example": "We'll need to maintain the quoted price."
+    },
+    {
+      "id": "refuse-discount-thanks",
+      "phrase": "thanks for understanding",
+      "glossZh": "感谢理解",
+      "example": "Thanks for understanding our constraints."
+    },
+    {
+      "id": "refuse-discount-still",
+      "phrase": "still committed to supporting you",
+      "glossZh": "仍致力于支持你们",
+      "example": "We're still committed to supporting your success."
+    },
+    {
+      "id": "refuse-discount-decide",
+      "phrase": "let me know how you'd like to proceed",
+      "glossZh": "请告诉我您希望如何推进",
+      "example": "Let me know how you'd like to proceed."
+    }
+  ],
+  "steps": [
+    {
+      "id": "refuse-discount-s01",
+      "titleZh": "收到客户降价诉求",
+      "turns": [
+        {
+          "speaker": "Customer",
+          "text": "Can you reduce the annual fee by 15%? Budget is tight this year.",
+          "glossZh": "年费能降 15% 吗？今年预算紧。"
+        },
+        {
+          "speaker": "You",
+          "text": "I understand you're requesting a price reduction — thanks for raising it directly.",
+          "glossZh": "理解您提出降价诉求——感谢直接提出。"
+        }
+      ]
+    },
+    {
+      "id": "refuse-discount-s02",
+      "titleZh": "礼貌感谢客户长期合作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We appreciate your long-term partnership — you've been a great client.",
+          "glossZh": "感谢长期合作——你们一直是很好的客户。"
+        },
+        {
+          "speaker": "You",
+          "text": "We're still committed to supporting your success.",
+          "glossZh": "我们仍致力于支持你们成功。"
+        }
+      ]
+    },
+    {
+      "id": "refuse-discount-s03",
+      "titleZh": "说明定价规则、成本构成，无法降价",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To be transparent — our pricing policy is consistent across similar clients.",
+          "glossZh": "坦诚说——同类客户适用同一套定价规则。"
+        },
+        {
+          "speaker": "You",
+          "text": "Given our cost structure, we're unable to discount further. We'll maintain the quoted price.",
+          "glossZh": "基于成本构成，无法再降。我们需维持报价。"
+        }
+      ]
+    },
+    {
+      "id": "refuse-discount-s04",
+      "titleZh": "提供其他增值方案（延长服务、增加配套）",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I can offer a value-add alternative instead.",
+          "glossZh": "我可以提供增值替代方案。"
+        },
+        {
+          "speaker": "You",
+          "text": "We can extend the service period by one month and include an onboarding add-on at no extra cost.",
+          "glossZh": "可延长服务一个月，并免费增加开通配套。"
+        }
+      ]
+    },
+    {
+      "id": "refuse-discount-s05",
+      "titleZh": "询问客户是否可以接受替代方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Would this alternative work for you?",
+          "glossZh": "这个替代方案可以吗？"
+        },
+        {
+          "speaker": "Customer",
+          "text": "It's not a discount, but the extra month and onboarding help. Let me think…",
+          "glossZh": "不是降价，但多一个月加开通支持……我考虑一下。"
+        }
+      ]
+    },
+    {
+      "id": "refuse-discount-s06",
+      "titleZh": "确认客户意向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please confirm your preference so we can proceed. Let me know how you'd like to proceed.",
+          "glossZh": "请确认意向以便我们推进。告诉我您希望怎么走。"
+        },
+        {
+          "speaker": "Customer",
+          "text": "We'll accept the value-add package. Thanks for understanding our budget pressure.",
+          "glossZh": "我们接受增值方案。也谢谢理解预算压力。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for understanding our constraints. I'll send the updated terms today.",
+          "glossZh": "也感谢理解我们的约束。今天发更新条款。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "refuse-discount-lc1",
+      "promptZh": "客户提出了什么诉求？",
+      "options": ["年费降 15%", "换供应商", "立刻解约"],
+      "answerIndex": 0
+    },
+    {
+      "id": "refuse-discount-lc2",
+      "promptZh": "拒绝降价前应先做什么？",
+      "options": ["指责客户", "礼貌感谢长期合作", "挂断电话"],
+      "answerIndex": 1
+    },
+    {
+      "id": "refuse-discount-lc3",
+      "promptZh": "无法降价的原因涉及？",
+      "options": ["定价规则和成本构成", "不喜欢客户", "系统故障"],
+      "answerIndex": 0
+    },
+    {
+      "id": "refuse-discount-lc4",
+      "promptZh": "提供的替代方案包括？",
+      "options": ["延长服务并增加配套", "现金退款 50%", "免费无限席位"],
+      "answerIndex": 0
+    },
+    {
+      "id": "refuse-discount-lc5",
+      "promptZh": "客户最终意向是？",
+      "options": ["坚持只要降价", "接受增值方案", "立即投诉媒体"],
+      "answerIndex": 1
+    }
+  ]
+}

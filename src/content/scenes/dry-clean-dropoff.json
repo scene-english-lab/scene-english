@@ -1,0 +1,265 @@
+{
+  "id": "dry-clean-dropoff",
+  "titleZh": "去干洗店送洗衣服",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "dcd-shop",
+      "phrase": "dry cleaner's",
+      "glossZh": "干洗店",
+      "example": "Is there a dry cleaner's nearby?"
+    },
+    {
+      "id": "dcd-drop-off",
+      "phrase": "drop off clothes",
+      "glossZh": "送洗衣服",
+      "example": "I'd like to drop off these clothes."
+    },
+    {
+      "id": "dcd-garment",
+      "phrase": "garment / item",
+      "glossZh": "衣物",
+      "example": "I have three garments to clean."
+    },
+    {
+      "id": "dcd-suit",
+      "phrase": "suit",
+      "glossZh": "西装",
+      "example": "This suit needs dry cleaning."
+    },
+    {
+      "id": "dcd-stain",
+      "phrase": "stain",
+      "glossZh": "污渍",
+      "example": "There's a stain on the sleeve."
+    },
+    {
+      "id": "dcd-spot",
+      "phrase": "spot / mark",
+      "glossZh": "污点 / 痕迹",
+      "example": "Please treat this spot carefully."
+    },
+    {
+      "id": "dcd-dry-clean",
+      "phrase": "dry clean",
+      "glossZh": "干洗",
+      "example": "Can you dry-clean this coat?"
+    },
+    {
+      "id": "dcd-wash",
+      "phrase": "wash / laundry",
+      "glossZh": "水洗 / 洗衣",
+      "example": "Is washing okay, or dry clean only?"
+    },
+    {
+      "id": "dcd-method",
+      "phrase": "cleaning method",
+      "glossZh": "清洗方式",
+      "example": "What's the best cleaning method for this?"
+    },
+    {
+      "id": "dcd-ready",
+      "phrase": "ready for pickup",
+      "glossZh": "可以取件",
+      "example": "It will be ready for pickup on Friday."
+    },
+    {
+      "id": "dcd-pickup-time",
+      "phrase": "pickup time",
+      "glossZh": "取件时间",
+      "example": "What's the earliest pickup time?"
+    },
+    {
+      "id": "dcd-price",
+      "phrase": "price / cost",
+      "glossZh": "价格",
+      "example": "How much will this cost?"
+    },
+    {
+      "id": "dcd-ticket",
+      "phrase": "claim ticket / receipt",
+      "glossZh": "取件小票",
+      "example": "Keep your claim ticket for pickup."
+    },
+    {
+      "id": "dcd-come-back",
+      "phrase": "come back later",
+      "glossZh": "稍后再来",
+      "example": "I'll come back on Friday to pick them up."
+    },
+    {
+      "id": "dcd-delicate",
+      "phrase": "delicate fabric",
+      "glossZh": "娇贵面料",
+      "example": "This is delicate fabric — please be careful."
+    },
+    {
+      "id": "dcd-express",
+      "phrase": "express service",
+      "glossZh": "加急服务",
+      "example": "Do you offer express service?"
+    },
+    {
+      "id": "dcd-how-long",
+      "phrase": "How long will it take?",
+      "glossZh": "大概要多久？",
+      "example": "How long will it take to clean these?"
+    },
+    {
+      "id": "dcd-special-care",
+      "phrase": "Please handle with care",
+      "glossZh": "请小心处理",
+      "example": "Please handle this jacket with care."
+    }
+  ],
+  "steps": [
+    {
+      "id": "dcd-s01",
+      "titleZh": "走进干洗店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to drop off some clothes.",
+          "glossZh": "你好——我想送几件衣服来洗。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure. Please come to the counter.",
+          "glossZh": "好的。请到柜台这边。"
+        }
+      ]
+    },
+    {
+      "id": "dcd-s02",
+      "titleZh": "拿出要清洗的衣物",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here are my clothes — a suit and a coat.",
+          "glossZh": "这是我的衣服——一套西装和一件大衣。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Got it. Two items.",
+          "glossZh": "收到。一共两件。"
+        }
+      ]
+    },
+    {
+      "id": "dcd-s03",
+      "titleZh": "告诉店员衣物类型、污渍位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This is a wool suit. There's a stain on the right sleeve.",
+          "glossZh": "这是羊毛西装。右袖有一块污渍。"
+        },
+        {
+          "speaker": "You",
+          "text": "The coat has a mark near the collar. Please handle with care.",
+          "glossZh": "大衣领口附近有痕迹。请小心处理。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Noted — stain on the sleeve, mark near the collar.",
+          "glossZh": "记下了——袖子污渍，领口痕迹。"
+        }
+      ]
+    },
+    {
+      "id": "dcd-s04",
+      "titleZh": "确认清洗方式、取件时间、价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the best cleaning method? And how long will it take?",
+          "glossZh": "最好用什么清洗方式？大概要多久？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Dry clean for both. Ready for pickup on Friday. About 80 yuan total.",
+          "glossZh": "两件都干洗。周五可以取。一共大约 80 元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Do you offer express service?",
+          "glossZh": "有加急服务吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes, but regular service is fine for Friday.",
+          "glossZh": "有，但周五用普通服务就够了。"
+        }
+      ]
+    },
+    {
+      "id": "dcd-s05",
+      "titleZh": "拿到取件小票",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "Here's your claim ticket. Keep it for pickup.",
+          "glossZh": "这是取件小票。取衣服时请带着。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll keep it safe.",
+          "glossZh": "谢谢。我会收好。"
+        }
+      ]
+    },
+    {
+      "id": "dcd-s06",
+      "titleZh": "约定时间再来取衣服",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "So I'll come back on Friday afternoon?",
+          "glossZh": "那我周五下午再来取？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes. After 2 p.m. is best.",
+          "glossZh": "对。下午两点以后最好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. See you Friday.",
+          "glossZh": "好。周五见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "dcd-lc1",
+      "promptZh": "污渍在哪里？",
+      "options": ["左裤脚", "右袖", "后背"],
+      "answerIndex": 1
+    },
+    {
+      "id": "dcd-lc2",
+      "promptZh": "店员建议用什么清洗方式？",
+      "options": ["都干洗", "只水洗", "自己手洗"],
+      "answerIndex": 0
+    },
+    {
+      "id": "dcd-lc3",
+      "promptZh": "大概多少钱？",
+      "options": ["40 元", "120 元", "80 元"],
+      "answerIndex": 2
+    },
+    {
+      "id": "dcd-lc4",
+      "promptZh": "什么时候可以取件？",
+      "options": ["周五", "明天早上", "下周一"],
+      "answerIndex": 0
+    },
+    {
+      "id": "dcd-lc5",
+      "promptZh": "取件时需要带什么？",
+      "options": ["护照", "取件小票", "购物小票"],
+      "answerIndex": 1
+    }
+  ]
+}

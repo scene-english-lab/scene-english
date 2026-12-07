@@ -1,0 +1,241 @@
+{
+  "id": "network-glitch",
+  "titleZh": "线上会议，自己这边网络卡顿",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "ng-unstable",
+      "phrase": "My connection is unstable",
+      "glossZh": "我的网络不稳定",
+      "example": "Sorry — my connection is unstable."
+    },
+    {
+      "id": "ng-freezing",
+      "phrase": "You're freezing on my end",
+      "glossZh": "我这边看你画面卡住了",
+      "example": "You're freezing on my end."
+    },
+    {
+      "id": "ng-cutting-out",
+      "phrase": "I'm cutting out",
+      "glossZh": "我声音在断断续续",
+      "example": "I think I'm cutting out."
+    },
+    {
+      "id": "ng-sorry",
+      "phrase": "Sorry about that",
+      "glossZh": "抱歉",
+      "example": "Sorry about that — network blip."
+    },
+    {
+      "id": "ng-switch",
+      "phrase": "Let me switch networks",
+      "glossZh": "我换一下网络",
+      "example": "Let me switch networks real quick."
+    },
+    {
+      "id": "ng-wifi",
+      "phrase": "I'll jump to mobile hotspot",
+      "glossZh": "我切到手机热点",
+      "example": "I'll jump to mobile hotspot."
+    },
+    {
+      "id": "ng-rejoin",
+      "phrase": "I'll drop and rejoin",
+      "glossZh": "我退出再重新进会",
+      "example": "I'll drop and rejoin in a minute."
+    },
+    {
+      "id": "ng-phone",
+      "phrase": "Can I dial in by phone?",
+      "glossZh": "我能改电话接入吗？",
+      "example": "Can I dial in by phone instead?"
+    },
+    {
+      "id": "ng-async",
+      "phrase": "I can catch up over chat",
+      "glossZh": "我可以用文字稍后同步",
+      "example": "If needed, I can catch up over chat."
+    },
+    {
+      "id": "ng-missed",
+      "phrase": "I missed the last part",
+      "glossZh": "刚才那段我没听到",
+      "example": "Sorry — I missed the last part."
+    },
+    {
+      "id": "ng-recap",
+      "phrase": "Could you quickly recap...?",
+      "glossZh": "能快速复述一下……吗？",
+      "example": "Could you quickly recap the decision?"
+    },
+    {
+      "id": "ng-back",
+      "phrase": "I'm back — can you hear me?",
+      "glossZh": "我回来了——能听到吗？",
+      "example": "I'm back — can you hear me okay?"
+    },
+    {
+      "id": "ng-mute",
+      "phrase": "I'll stay muted when unstable",
+      "glossZh": "不稳定时我会保持静音",
+      "example": "I'll stay muted when the connection is unstable."
+    },
+    {
+      "id": "ng-camera",
+      "phrase": "I'll turn off my camera",
+      "glossZh": "我先关掉摄像头",
+      "example": "I'll turn off my camera to save bandwidth."
+    },
+    {
+      "id": "ng-continue",
+      "phrase": "Please continue without me for a moment",
+      "glossZh": "请先继续，不用等我",
+      "example": "Please continue without me for a moment."
+    },
+    {
+      "id": "ng-confirm",
+      "phrase": "So the decision was...?",
+      "glossZh": "所以刚才的决定是……？",
+      "example": "So the decision was to ship Friday?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "ng-s01",
+      "titleZh": "开会时突然声音、画面卡顿",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "…so if we move the launch to— wait, you're freezing on my end.",
+          "glossZh": "……所以如果上线改到——等等，我这边看你画面卡住了。"
+        },
+        {
+          "speaker": "You",
+          "text": "I think I'm cutting out. The video just stalled.",
+          "glossZh": "我声音好像在断。画面刚卡住了。"
+        }
+      ]
+    },
+    {
+      "id": "ng-s02",
+      "titleZh": "立刻向参会人说明自己网络不稳定",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Sorry about that — my connection is unstable. Please continue without me for a moment if needed.",
+          "glossZh": "抱歉——我网络不稳定。需要的话请先继续，不用等我。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "No problem. We'll pause on decisions until you're back.",
+          "glossZh": "没事。等你回来我们再做决定。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll turn off my camera to save bandwidth and stay muted when it's unstable.",
+          "glossZh": "我先关摄像头省带宽，不稳定时保持静音。"
+        }
+      ]
+    },
+    {
+      "id": "ng-s03",
+      "titleZh": "尝试切换网络",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me switch networks — I'll jump to mobile hotspot and rejoin.",
+          "glossZh": "我换一下网络——切到手机热点再进会。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll drop and rejoin in a minute.",
+          "glossZh": "我退出，一分钟内重新进。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Okay. We'll hold.",
+          "glossZh": "好。我们等你。"
+        }
+      ]
+    },
+    {
+      "id": "ng-s04",
+      "titleZh": "如果还是不行，提议改成电话接入或者稍后文字同步",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hotspot's still patchy. Can I dial in by phone instead?",
+          "glossZh": "热点还是不稳。我能改电话接入吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yes — use the dial-in number in the invite.",
+          "glossZh": "可以——用邀请里的电话接入号。"
+        },
+        {
+          "speaker": "You",
+          "text": "If the call fails too, I can catch up over chat right after.",
+          "glossZh": "如果电话也不行，会后我用文字同步。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Either works. Prefer phone if you can.",
+          "glossZh": "都行。能电话最好。"
+        }
+      ]
+    },
+    {
+      "id": "ng-s05",
+      "titleZh": "恢复之后确认刚刚错过的讨论内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm back — can you hear me okay? Sorry — I missed the last part.",
+          "glossZh": "我回来了——能听到吗？抱歉——刚才那段没听到。"
+        },
+        {
+          "speaker": "You",
+          "text": "Could you quickly recap the decision? So the decision was...?",
+          "glossZh": "能快速复述一下决定吗？所以刚才的决定是……？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "We agreed to ship Friday, and Priya owns the release checklist.",
+          "glossZh": "我们同意周五发布，Priya 负责发布清单。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it — Friday ship, Priya on the checklist. Thanks for the recap.",
+          "glossZh": "明白——周五发布，Priya 盯清单。谢谢复述。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ng-lc1",
+      "promptZh": "开会时出现了什么问题？",
+      "options": ["网络卡顿、声音画面不稳", "会议室着火", "议题取消"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ng-lc2",
+      "promptZh": "学习者先尝试了什么？",
+      "options": ["直接挂断回家", "关摄像头并切换到手机热点", "换一台电脑买新的"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ng-lc3",
+      "promptZh": "热点仍不行时提出的备选是？",
+      "options": ["电话接入或会后文字同步", "取消项目", "改线下聚餐"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ng-lc4",
+      "promptZh": "恢复后确认的决定是？",
+      "options": ["延期一个月", "周五发布，Priya 负责清单", "没有决定"],
+      "answerIndex": 1
+    }
+  ]
+}

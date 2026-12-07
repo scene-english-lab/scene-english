@@ -1,0 +1,295 @@
+{
+  "id": "bar",
+  "titleZh": "在酒吧和朋友小坐",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "bar-entrance",
+      "phrase": "bar",
+      "glossZh": "酒吧",
+      "example": "Let's go into the bar."
+    },
+    {
+      "id": "bar-seat",
+      "phrase": "find a seat / empty table",
+      "glossZh": "找座位 / 空桌",
+      "example": "There's an empty table by the window."
+    },
+    {
+      "id": "bar-booth",
+      "phrase": "booth / high table",
+      "glossZh": "卡座 / 高脚桌",
+      "example": "Want a booth or a high table?"
+    },
+    {
+      "id": "bar-server",
+      "phrase": "server / bartender",
+      "glossZh": "服务员 / 调酒师",
+      "example": "The server is coming over."
+    },
+    {
+      "id": "bar-menu",
+      "phrase": "drink menu / cocktail list",
+      "glossZh": "酒水单 / 鸡尾酒单",
+      "example": "Could we see the drink menu?"
+    },
+    {
+      "id": "bar-recommend",
+      "phrase": "What do you recommend?",
+      "glossZh": "你推荐什么？",
+      "example": "What do you recommend tonight?"
+    },
+    {
+      "id": "bar-beer",
+      "phrase": "beer / draft beer",
+      "glossZh": "啤酒 / 生啤",
+      "example": "I'll have a draft beer."
+    },
+    {
+      "id": "bar-cocktail",
+      "phrase": "cocktail",
+      "glossZh": "鸡尾酒",
+      "example": "I'd like a cocktail, please."
+    },
+    {
+      "id": "bar-nonalcoholic",
+      "phrase": "non-alcoholic / mocktail",
+      "glossZh": "无酒精 / 无酒精特调",
+      "example": "Do you have any non-alcoholic drinks?"
+    },
+    {
+      "id": "bar-ill-have",
+      "phrase": "I'll have…",
+      "glossZh": "我要……",
+      "example": "I'll have a gin and tonic."
+    },
+    {
+      "id": "bar-cheers",
+      "phrase": "Cheers!",
+      "glossZh": "干杯！",
+      "example": "Cheers! Good to see you."
+    },
+    {
+      "id": "bar-catch-up",
+      "phrase": "catch up",
+      "glossZh": "聊聊近况",
+      "example": "It's nice to catch up."
+    },
+    {
+      "id": "bar-another",
+      "phrase": "another round?",
+      "glossZh": "再来一轮？",
+      "example": "Want another round?"
+    },
+    {
+      "id": "bar-check",
+      "phrase": "Can we get the check?",
+      "glossZh": "可以结账吗？",
+      "example": "Excuse me — can we get the check?"
+    },
+    {
+      "id": "bar-wave",
+      "phrase": "wave someone over",
+      "glossZh": "招手叫人过来",
+      "example": "I'll wave the server over."
+    },
+    {
+      "id": "bar-split",
+      "phrase": "split the bill / separate checks",
+      "glossZh": "AA / 分开付",
+      "example": "Can we split the bill?"
+    },
+    {
+      "id": "bar-tip",
+      "phrase": "tip",
+      "glossZh": "小费",
+      "example": "I'll add a tip on the card."
+    },
+    {
+      "id": "bar-closing",
+      "phrase": "last call",
+      "glossZh": "最后一轮点单",
+      "example": "Last call is in ten minutes."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bar-s01",
+      "titleZh": "走进酒吧",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This place looks good. Let's go in.",
+          "glossZh": "这家看起来不错。咱们进去。"
+        },
+        {
+          "speaker": "Friend",
+          "text": "Yeah — not too crowded tonight.",
+          "glossZh": "嗯——今晚人不多。"
+        }
+      ]
+    },
+    {
+      "id": "bar-s02",
+      "titleZh": "找空位坐下",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's an empty table by the window. Want that one?",
+          "glossZh": "窗边有张空桌。坐那儿？"
+        },
+        {
+          "speaker": "Friend",
+          "text": "Perfect. Let's grab it.",
+          "glossZh": "完美。占上。"
+        }
+      ]
+    },
+    {
+      "id": "bar-s03",
+      "titleZh": "服务员过来，看酒水单",
+      "turns": [
+        {
+          "speaker": "Server",
+          "text": "Hi — here's the drink menu. Can I get you started with something?",
+          "glossZh": "你好——这是酒水单。先来点什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Give us a minute to look.",
+          "glossZh": "谢谢。我们看一下。"
+        },
+        {
+          "speaker": "Friend",
+          "text": "What do you recommend tonight?",
+          "glossZh": "今晚你推荐什么？"
+        },
+        {
+          "speaker": "Server",
+          "text": "The draft IPA is popular, and our house cocktail is a gin and tonic.",
+          "glossZh": "生啤 IPA 很受欢迎，店里特调是金汤力。"
+        }
+      ]
+    },
+    {
+      "id": "bar-s04",
+      "titleZh": "点饮品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll have a draft beer, please.",
+          "glossZh": "我要一杯生啤。"
+        },
+        {
+          "speaker": "Friend",
+          "text": "And I'll have the gin and tonic. Do you have a non-alcoholic option too, for later?",
+          "glossZh": "我要金汤力。晚一点有无酒精的吗？"
+        },
+        {
+          "speaker": "Server",
+          "text": "Yes — we have mocktails. I'll bring your drinks first.",
+          "glossZh": "有——有无酒精特调。我先把你们的酒送上来。"
+        }
+      ]
+    },
+    {
+      "id": "bar-s05",
+      "titleZh": "和朋友聊天",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Cheers! Good to see you. How's work going?",
+          "glossZh": "干杯！好久没见。工作怎么样？"
+        },
+        {
+          "speaker": "Friend",
+          "text": "Busy, but okay. It's nice to catch up like this.",
+          "glossZh": "挺忙的，还行。这样聊聊挺好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Same here. Want another round later?",
+          "glossZh": "我也是。一会儿再来一轮？"
+        },
+        {
+          "speaker": "Friend",
+          "text": "Maybe just one more — then I should head out.",
+          "glossZh": "可能再来一杯——然后我就得走了。"
+        }
+      ]
+    },
+    {
+      "id": "bar-s06",
+      "titleZh": "喝完之后招手结账",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay — I'll wave the server over. Excuse me — can we get the check?",
+          "glossZh": "好——我招手叫服务员。不好意思——可以结账吗？"
+        },
+        {
+          "speaker": "Server",
+          "text": "Sure. That's thirty-two total. One check or split?",
+          "glossZh": "好的。一共三十二。合在一起还是分开？"
+        },
+        {
+          "speaker": "Friend",
+          "text": "We can split the bill. I'll pay by card.",
+          "glossZh": "我们 AA。我刷卡。"
+        },
+        {
+          "speaker": "You",
+          "text": "Same here — and please add a tip.",
+          "glossZh": "我也刷卡——麻烦加上小费。"
+        }
+      ]
+    },
+    {
+      "id": "bar-s07",
+      "titleZh": "离开酒吧",
+      "turns": [
+        {
+          "speaker": "Server",
+          "text": "All set. Thanks for coming in. Have a good night!",
+          "glossZh": "好了。谢谢光临。晚安！"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Night!",
+          "glossZh": "谢谢。晚安！"
+        },
+        {
+          "speaker": "Friend",
+          "text": "That was fun. Text me when you're free again.",
+          "glossZh": "挺开心的。有空再约。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bar-lc1",
+      "promptZh": "他们坐在哪里？",
+      "options": ["吧台前", "窗边空桌", "外面露台"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bar-lc2",
+      "promptZh": "服务员推荐了什么？",
+      "options": ["红酒和威士忌", "生啤 IPA 和金汤力", "只有无酒精饮料"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bar-lc3",
+      "promptZh": "两人分别点了什么？",
+      "options": ["都点了红酒", "生啤和金汤力", "只有矿泉水"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bar-lc4",
+      "promptZh": "账单一共多少？怎么付？",
+      "options": ["三十二，AA 刷卡", "五十，一人全付", "免费"],
+      "answerIndex": 0
+    }
+  ]
+}

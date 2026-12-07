@@ -1,0 +1,209 @@
+{
+  "id": "elevator-boss",
+  "titleZh": "在电梯里碰到公司高层领导",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "eb-hold",
+      "phrase": "I'll hold the door",
+      "glossZh": "我帮你按着门",
+      "example": "I'll hold the door."
+    },
+    {
+      "id": "eb-after-you",
+      "phrase": "After you",
+      "glossZh": "您先请",
+      "example": "After you."
+    },
+    {
+      "id": "eb-morning",
+      "phrase": "Good morning",
+      "glossZh": "早上好",
+      "example": "Good morning, Ms. Chen."
+    },
+    {
+      "id": "eb-nod",
+      "phrase": "a quick nod",
+      "glossZh": "简单点头",
+      "example": "I give a quick nod and smile."
+    },
+    {
+      "id": "eb-which-floor",
+      "phrase": "Which floor?",
+      "glossZh": "去几楼？",
+      "example": "Which floor?"
+    },
+    {
+      "id": "eb-same",
+      "phrase": "Same floor, thanks",
+      "glossZh": "同一层，谢谢",
+      "example": "Same floor, thanks."
+    },
+    {
+      "id": "eb-how-going",
+      "phrase": "How's everything going?",
+      "glossZh": "最近怎么样？",
+      "example": "How's everything going on the portal?"
+    },
+    {
+      "id": "eb-going-well",
+      "phrase": "Going well, thank you",
+      "glossZh": "挺顺利的，谢谢",
+      "example": "Going well, thank you — on track for Friday."
+    },
+    {
+      "id": "eb-brief",
+      "phrase": "Keep it brief and natural",
+      "glossZh": "简短自然地回应",
+      "example": "Keep it brief and natural in the elevator."
+    },
+    {
+      "id": "eb-busy",
+      "phrase": "Busy week, but manageable",
+      "glossZh": "这周挺忙，但还能应对",
+      "example": "Busy week, but manageable."
+    },
+    {
+      "id": "eb-my-floor",
+      "phrase": "This is my floor",
+      "glossZh": "到我这层了",
+      "example": "This is my floor."
+    },
+    {
+      "id": "eb-nice-see",
+      "phrase": "Nice to see you",
+      "glossZh": "很高兴见到您",
+      "example": "Nice to see you."
+    },
+    {
+      "id": "eb-have-good-day",
+      "phrase": "Have a good day",
+      "glossZh": "祝您今天愉快",
+      "example": "Have a good day."
+    },
+    {
+      "id": "eb-excuse",
+      "phrase": "Excuse me",
+      "glossZh": "借过 / 不好意思",
+      "example": "Excuse me — I'll hop off here."
+    },
+    {
+      "id": "eb-project",
+      "phrase": "the launch is on track",
+      "glossZh": "上线进度正常",
+      "example": "The launch is on track for Friday."
+    }
+  ],
+  "steps": [
+    {
+      "id": "eb-s01",
+      "titleZh": "电梯开门，和领导一同进入电梯",
+      "turns": [
+        {
+          "speaker": "Narrator",
+          "text": "The elevator doors open. Your VP, Ms. Chen, steps in just as you do.",
+          "glossZh": "电梯门打开。副总裁陈女士和你差不多同时走进电梯。"
+        },
+        {
+          "speaker": "You",
+          "text": "After you.",
+          "glossZh": "您先请。"
+        },
+        {
+          "speaker": "Boss",
+          "text": "Thanks. Which floor?",
+          "glossZh": "谢谢。去几楼？"
+        },
+        {
+          "speaker": "You",
+          "text": "Same floor, thanks — 18.",
+          "glossZh": "同一层，谢谢——18 楼。"
+        }
+      ]
+    },
+    {
+      "id": "eb-s02",
+      "titleZh": "简单点头问好",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Good morning, Ms. Chen.",
+          "glossZh": "早上好，陈女士。"
+        },
+        {
+          "speaker": "Boss",
+          "text": "Morning.",
+          "glossZh": "早。"
+        }
+      ]
+    },
+    {
+      "id": "eb-s03",
+      "titleZh": "领导主动搭话，简单自然回应",
+      "turns": [
+        {
+          "speaker": "Boss",
+          "text": "How's everything going on the portal?",
+          "glossZh": "门户项目最近怎么样？"
+        },
+        {
+          "speaker": "You",
+          "text": "Going well, thank you — the launch is on track for Friday. Busy week, but manageable.",
+          "glossZh": "挺顺利的，谢谢——周五上线进度正常。这周挺忙，但还能应对。"
+        },
+        {
+          "speaker": "Boss",
+          "text": "Good to hear. Keep it up.",
+          "glossZh": "很好。继续保持。"
+        }
+      ]
+    },
+    {
+      "id": "eb-s04",
+      "titleZh": "到达楼层，道别走出电梯",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This is my floor. Nice to see you — have a good day.",
+          "glossZh": "到我这层了。很高兴见到您——祝您今天愉快。"
+        },
+        {
+          "speaker": "Boss",
+          "text": "You too.",
+          "glossZh": "你也是。"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — I'll hop off here.",
+          "glossZh": "借过——我在这下。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "eb-lc1",
+      "promptZh": "双方去哪一层？",
+      "options": ["地下车库", "18 楼", "顶楼餐厅"],
+      "answerIndex": 1
+    },
+    {
+      "id": "eb-lc2",
+      "promptZh": "领导问起哪个项目？",
+      "options": ["门户项目", "年会彩排", "食堂菜单"],
+      "answerIndex": 0
+    },
+    {
+      "id": "eb-lc3",
+      "promptZh": "学习者如何描述进度？",
+      "options": ["已经取消", "周五上线进度正常", "完全不清楚"],
+      "answerIndex": 1
+    },
+    {
+      "id": "eb-lc4",
+      "promptZh": "到层后学习者怎么收尾？",
+      "options": ["继续长谈", "道别并祝对方愉快后走出电梯", "请领导吃饭"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "id": "house-cleaning",
+  "titleZh": "上门家政预约，保洁上门",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "house-cleaning-cleaner",
+      "phrase": "cleaner / housekeeper",
+      "glossZh": "保洁人员",
+      "example": "The cleaner is arriving at ten."
+    },
+    {
+      "id": "house-cleaning-appointment",
+      "phrase": "scheduled time / appointment",
+      "glossZh": "约定时间 / 预约",
+      "example": "We booked a cleaning appointment for this morning."
+    },
+    {
+      "id": "house-cleaning-doorbell",
+      "phrase": "doorbell / knock",
+      "glossZh": "门铃 / 敲门",
+      "example": "There's the doorbell."
+    },
+    {
+      "id": "house-cleaning-come-in",
+      "phrase": "Please come in",
+      "glossZh": "请进",
+      "example": "Hi — please come in."
+    },
+    {
+      "id": "house-cleaning-tour",
+      "phrase": "show you around",
+      "glossZh": "带你参观 / 带你看一下",
+      "example": "Let me show you around the apartment."
+    },
+    {
+      "id": "house-cleaning-areas",
+      "phrase": "areas to clean",
+      "glossZh": "需要打扫的区域",
+      "example": "These are the areas I'd like cleaned."
+    },
+    {
+      "id": "house-cleaning-kitchen",
+      "phrase": "kitchen / bathroom / living room",
+      "glossZh": "厨房 / 卫生间 / 客厅",
+      "example": "Please focus on the kitchen and bathrooms."
+    },
+    {
+      "id": "house-cleaning-focus",
+      "phrase": "focus on… / priority",
+      "glossZh": "重点打扫……",
+      "example": "Please focus on the greasy stove."
+    },
+    {
+      "id": "house-cleaning-avoid",
+      "phrase": "please avoid / don't touch",
+      "glossZh": "请避开 / 请别碰",
+      "example": "Please don't touch the papers on the desk."
+    },
+    {
+      "id": "house-cleaning-fragile",
+      "phrase": "fragile / breakable",
+      "glossZh": "易碎物品",
+      "example": "Those glasses are fragile."
+    },
+    {
+      "id": "house-cleaning-supplies",
+      "phrase": "cleaning supplies",
+      "glossZh": "清洁用品",
+      "example": "I brought my own cleaning supplies."
+    },
+    {
+      "id": "house-cleaning-go-ahead",
+      "phrase": "I'll get started",
+      "glossZh": "我开始打扫了",
+      "example": "Okay — I'll get started."
+    },
+    {
+      "id": "house-cleaning-make-yourself",
+      "phrase": "make yourself at home",
+      "glossZh": "你自便 / 正常活动就行",
+      "example": "Feel free to work as usual — I'll clean around you."
+    },
+    {
+      "id": "house-cleaning-done",
+      "phrase": "All done / finished",
+      "glossZh": "打扫完了",
+      "example": "I'm all done. Want to take a look?"
+    },
+    {
+      "id": "house-cleaning-check",
+      "phrase": "walk through / check",
+      "glossZh": "检查一遍",
+      "example": "Let's walk through and check everything."
+    },
+    {
+      "id": "house-cleaning-satisfied",
+      "phrase": "Looks great / I'm satisfied",
+      "glossZh": "看起来很好 / 我满意",
+      "example": "Looks great. I'm satisfied."
+    },
+    {
+      "id": "house-cleaning-pay",
+      "phrase": "settle the bill / pay",
+      "glossZh": "结算费用",
+      "example": "How much do I owe you?"
+    },
+    {
+      "id": "house-cleaning-goodbye",
+      "phrase": "Thanks for coming",
+      "glossZh": "谢谢你过来",
+      "example": "Thanks for coming. See you next time."
+    }
+  ],
+  "steps": [
+    {
+      "id": "house-cleaning-s01",
+      "titleZh": "保洁人员按约定时间上门",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The cleaner should be here at ten. There's the doorbell.",
+          "glossZh": "保洁约定十点上门。门铃响了。"
+        },
+        {
+          "speaker": "Cleaner",
+          "text": "Hi — I'm here for the scheduled cleaning.",
+          "glossZh": "你好——我是来按预约做保洁的。"
+        }
+      ]
+    },
+    {
+      "id": "house-cleaning-s02",
+      "titleZh": "开门，和保洁打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — please come in. Thanks for coming on time.",
+          "glossZh": "你好——请进。谢谢你准时到。"
+        },
+        {
+          "speaker": "Cleaner",
+          "text": "No problem. I brought my own cleaning supplies.",
+          "glossZh": "没事。清洁用品我自己带了。"
+        }
+      ]
+    },
+    {
+      "id": "house-cleaning-s03",
+      "titleZh": "带对方参观家里，说明需要打扫区域",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me show you around. Please focus on the kitchen, bathrooms, and living room.",
+          "glossZh": "我带你看一下。重点打扫厨房、卫生间和客厅。"
+        },
+        {
+          "speaker": "Cleaner",
+          "text": "Got it. Bedroom floors too, or just those areas?",
+          "glossZh": "明白。卧室地板也擦吗，还是只做这几块？"
+        },
+        {
+          "speaker": "You",
+          "text": "Just a quick sweep in the bedroom is fine.",
+          "glossZh": "卧室简单扫一下就行。"
+        }
+      ]
+    },
+    {
+      "id": "house-cleaning-s04",
+      "titleZh": "指出重点脏的位置、需要避开的物品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please focus on the greasy stove. And please don't touch the papers on the desk — those glasses are fragile too.",
+          "glossZh": "灶台油比较多，重点擦一下。桌上的文件请别碰——那些杯子也易碎。"
+        },
+        {
+          "speaker": "Cleaner",
+          "text": "Understood. I'll avoid the desk and be careful with the glassware.",
+          "glossZh": "明白。我会避开书桌，玻璃器皿也会小心。"
+        }
+      ]
+    },
+    {
+      "id": "house-cleaning-s05",
+      "titleZh": "保洁开始打扫，你可以正常活动",
+      "turns": [
+        {
+          "speaker": "Cleaner",
+          "text": "Okay — I'll get started. Feel free to work as usual; I'll clean around you.",
+          "glossZh": "好——我开始了。你正常活动就行，我会绕开你打扫。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. I'll be in the living room if you need anything.",
+          "glossZh": "太好了。有事找我，我就在客厅。"
+        }
+      ]
+    },
+    {
+      "id": "house-cleaning-s06",
+      "titleZh": "打扫完成，整体检查一遍",
+      "turns": [
+        {
+          "speaker": "Cleaner",
+          "text": "I'm all done. Want to walk through and check?",
+          "glossZh": "打扫完了。要不要一起走一圈检查？"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. Kitchen looks much better… bathrooms are good too.",
+          "glossZh": "好。厨房干净多了……卫生间也不错。"
+        },
+        {
+          "speaker": "Cleaner",
+          "text": "I wiped the stove twice. Anything else you'd like touched up?",
+          "glossZh": "灶台我擦了两遍。还有要补擦的地方吗？"
+        }
+      ]
+    },
+    {
+      "id": "house-cleaning-s07",
+      "titleZh": "确认满意，结算费用",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Looks great. I'm satisfied. How much do I owe you?",
+          "glossZh": "看起来很好。我满意。一共多少钱？"
+        },
+        {
+          "speaker": "Cleaner",
+          "text": "One hundred twenty for two hours, as booked.",
+          "glossZh": "按预约两小时，一共一百二十。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll pay by transfer now.",
+          "glossZh": "我现在转账给你。"
+        }
+      ]
+    },
+    {
+      "id": "house-cleaning-s08",
+      "titleZh": "道别，送走保洁",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for coming. See you next time.",
+          "glossZh": "谢谢你过来。下次见。"
+        },
+        {
+          "speaker": "Cleaner",
+          "text": "Thank you. Have a nice day!",
+          "glossZh": "谢谢。祝你今天愉快！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "hc-lc1",
+      "promptZh": "保洁约定几点上门？",
+      "options": ["九点", "十点", "十一点"],
+      "answerIndex": 1
+    },
+    {
+      "id": "hc-lc2",
+      "promptZh": "重点打扫哪些区域？",
+      "options": ["只打扫卧室", "厨房、卫生间和客厅", "只擦窗户"],
+      "answerIndex": 1
+    },
+    {
+      "id": "hc-lc3",
+      "promptZh": "哪些东西需要避开？",
+      "options": ["书桌上的文件和易碎杯子", "厨房灶台", "客厅地板"],
+      "answerIndex": 0
+    },
+    {
+      "id": "hc-lc4",
+      "promptZh": "两小时费用是多少？",
+      "options": ["八十", "一百", "一百二十"],
+      "answerIndex": 2
+    },
+    {
+      "id": "hc-lc5",
+      "promptZh": "顾客对打扫结果满意吗？",
+      "options": ["不满意要重做", "满意", "没检查就付款"],
+      "answerIndex": 1
+    }
+  ]
+}

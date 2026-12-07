@@ -1,0 +1,234 @@
+{
+  "id": "reply-email",
+  "titleZh": "收到邮件，需要回复确认",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "remail-open",
+      "phrase": "open the email / read through",
+      "glossZh": "打开邮件 / 通读",
+      "example": "I'll open the email and read through carefully."
+    },
+    {
+      "id": "remail-request",
+      "phrase": "They're asking us to…",
+      "glossZh": "对方请我们……",
+      "example": "They're asking us to confirm the delivery window."
+    },
+    {
+      "id": "remail-deadline",
+      "phrase": "by Friday EOD",
+      "glossZh": "周五下班前",
+      "example": "They need a reply by Friday EOD."
+    },
+    {
+      "id": "remail-ack",
+      "phrase": "Thanks for your email",
+      "glossZh": "谢谢您的邮件",
+      "example": "Thanks for your email — we've received it."
+    },
+    {
+      "id": "remail-received",
+      "phrase": "This confirms we've received…",
+      "glossZh": "特此确认我们已收到……",
+      "example": "This confirms we've received your request."
+    },
+    {
+      "id": "remail-item",
+      "phrase": "Regarding point 1…",
+      "glossZh": "关于第 1 点……",
+      "example": "Regarding point 1, we confirm the May 12 delivery."
+    },
+    {
+      "id": "remail-confirm",
+      "phrase": "We can confirm that…",
+      "glossZh": "我们可以确认……",
+      "example": "We can confirm that the kickoff is on Tuesday."
+    },
+    {
+      "id": "remail-next",
+      "phrase": "Our next step is…",
+      "glossZh": "我方下一步是……",
+      "example": "Our next step is to send the revised schedule today."
+    },
+    {
+      "id": "remail-action",
+      "phrase": "We'll take care of…",
+      "glossZh": "我们会处理……",
+      "example": "We'll take care of updating the shared folder."
+    },
+    {
+      "id": "remail-clarify",
+      "phrase": "Could you clarify…?",
+      "glossZh": "能否澄清一下……？",
+      "example": "Could you clarify whether remote attendees are included?"
+    },
+    {
+      "id": "remail-polite",
+      "phrase": "Just to make sure I understand…",
+      "glossZh": "为确认我理解正确……",
+      "example": "Just to make sure I understand — is the budget capped at $5k?"
+    },
+    {
+      "id": "remail-signoff",
+      "phrase": "Best regards",
+      "glossZh": "此致敬礼",
+      "example": "Best regards, Alex Chen"
+    },
+    {
+      "id": "remail-send",
+      "phrase": "Send the reply",
+      "glossZh": "发送回复",
+      "example": "Proofread once more, then send the reply."
+    },
+    {
+      "id": "remail-cc",
+      "phrase": "I've looped in…",
+      "glossZh": "我已抄送……",
+      "example": "I've looped in our project lead for visibility."
+    },
+    {
+      "id": "remail-subject",
+      "phrase": "Re: …",
+      "glossZh": "回复：……",
+      "example": "Subject stays as Re: Kickoff logistics."
+    },
+    {
+      "id": "remail-attach",
+      "phrase": "Please find attached…",
+      "glossZh": "附件请见……",
+      "example": "Please find attached the updated timeline."
+    }
+  ],
+  "steps": [
+    {
+      "id": "remail-s01",
+      "titleZh": "打开收到的商务邮件，通读内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll open the email and read through carefully. Subject: Re: Kickoff logistics.",
+          "glossZh": "我打开邮件仔细通读。主题：回复：启动会后勤安排。"
+        }
+      ]
+    },
+    {
+      "id": "remail-s02",
+      "titleZh": "确认邮件里提出的请求、时间、事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "They're asking us to confirm the delivery window and the Tuesday kickoff. They need a reply by Friday EOD.",
+          "glossZh": "对方请我们确认交付窗口和周二启动会。需周五下班前回复。"
+        },
+        {
+          "speaker": "You",
+          "text": "Three items: May 12 delivery, Tuesday 10 a.m. kickoff, and shared-folder access.",
+          "glossZh": "三件事：5 月 12 日交付、周二上午 10 点启动会、共享文件夹权限。"
+        }
+      ]
+    },
+    {
+      "id": "remail-s03",
+      "titleZh": "构思回复，先表示已收到邮件",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Draft opening: Thanks for your email — we've received it. This confirms we've received your request.",
+          "glossZh": "开头草稿：谢谢您的邮件——我们已收到。特此确认已收到您的请求。"
+        }
+      ]
+    },
+    {
+      "id": "remail-s04",
+      "titleZh": "逐条确认对方提到的信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Regarding point 1, we confirm the May 12 delivery. We can confirm that the kickoff is on Tuesday at 10 a.m.",
+          "glossZh": "关于第 1 点，我们确认 5 月 12 日交付。也可以确认启动会在周二上午 10 点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Regarding shared-folder access — we'll grant it today.",
+          "glossZh": "关于共享文件夹权限——我们今天会开通。"
+        }
+      ]
+    },
+    {
+      "id": "remail-s05",
+      "titleZh": "说明我方下一步行动",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Our next step is to send the revised schedule today. We'll take care of updating the shared folder.",
+          "glossZh": "我方下一步是今天发送修订后的日程。我们会更新共享文件夹。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please find attached the updated timeline. I've looped in our project lead for visibility.",
+          "glossZh": "附件请见更新后的时间线。已抄送项目负责人以便知情。"
+        }
+      ]
+    },
+    {
+      "id": "remail-s06",
+      "titleZh": "有不清楚的地方礼貌提出疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you clarify whether remote attendees are included? Just to make sure I understand — is the budget capped at $5k?",
+          "glossZh": "能否澄清是否包含远程与会者？为确认理解正确——预算上限是 5000 美元吗？"
+        }
+      ]
+    },
+    {
+      "id": "remail-s07",
+      "titleZh": "落款发送邮件",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Best regards, Alex Chen. Proofread once more, then send the reply.",
+          "glossZh": "此致敬礼，Alex Chen。再校对一遍，然后发送回复。"
+        },
+        {
+          "speaker": "App",
+          "text": "Reply sent.",
+          "glossZh": "回复已发送。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "remail-lc1",
+      "promptZh": "对方要求何时回复？",
+      "options": ["周一早上", "周五下班前", "下个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "remail-lc2",
+      "promptZh": "确认的交付日期是？",
+      "options": ["5 月 12 日", "5 月 1 日", "6 月 12 日"],
+      "answerIndex": 0
+    },
+    {
+      "id": "remail-lc3",
+      "promptZh": "启动会定在什么时候？",
+      "options": ["周五下午", "周二上午 10 点", "周四晚上"],
+      "answerIndex": 1
+    },
+    {
+      "id": "remail-lc4",
+      "promptZh": "回复开头应先做什么？",
+      "options": ["直接提要求", "表示已收到邮件", "只发表情"],
+      "answerIndex": 1
+    },
+    {
+      "id": "remail-lc5",
+      "promptZh": "不清楚时用了哪类表达？",
+      "options": ["Could you clarify…?", "You're wrong.", "Ignore it."],
+      "answerIndex": 0
+    }
+  ]
+}

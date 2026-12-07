@@ -1,0 +1,260 @@
+{
+  "id": "performance-talk",
+  "titleZh": "绩效谈话，主动提出自己想要承担更多任务",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "pt-turn",
+      "phrase": "When it's my turn to share...",
+      "glossZh": "轮到我分享时……",
+      "example": "When it's my turn to share growth goals, I'd like to speak up."
+    },
+    {
+      "id": "pt-growth",
+      "phrase": "development goals",
+      "glossZh": "发展诉求 / 成长目标",
+      "example": "I'd like to talk about my development goals."
+    },
+    {
+      "id": "pt-summarize",
+      "phrase": "To summarize what I've delivered...",
+      "glossZh": "总结我已交付的……",
+      "example": "To summarize what I've delivered this cycle..."
+    },
+    {
+      "id": "pt-owned",
+      "phrase": "I owned...",
+      "glossZh": "我负责了……",
+      "example": "I owned the onboarding redesign end to end."
+    },
+    {
+      "id": "pt-impact",
+      "phrase": "measurable impact",
+      "glossZh": "可衡量的影响",
+      "example": "That work had measurable impact on activation."
+    },
+    {
+      "id": "pt-interest",
+      "phrase": "I'm especially interested in...",
+      "glossZh": "我特别感兴趣的是……",
+      "example": "I'm especially interested in cross-team product work."
+    },
+    {
+      "id": "pt-direction",
+      "phrase": "direction I'd like to grow toward",
+      "glossZh": "我想发展的方向",
+      "example": "That's the direction I'd like to grow toward."
+    },
+    {
+      "id": "pt-stretch",
+      "phrase": "stretch assignments",
+      "glossZh": "有挑战性的任务",
+      "example": "I'd welcome stretch assignments next quarter."
+    },
+    {
+      "id": "pt-take-on",
+      "phrase": "I'd like to take on more...",
+      "glossZh": "我想承担更多……",
+      "example": "I'd like to take on more challenging work."
+    },
+    {
+      "id": "pt-ready",
+      "phrase": "I feel ready for...",
+      "glossZh": "我感觉已准备好……",
+      "example": "I feel ready for broader ownership."
+    },
+    {
+      "id": "pt-ask",
+      "phrase": "Are there opportunities where I could help?",
+      "glossZh": "有没有我能帮忙的机会？",
+      "example": "Are there opportunities where I could help next quarter?"
+    },
+    {
+      "id": "pt-fit",
+      "phrase": "Is there a good fit for me?",
+      "glossZh": "有没有适合我的机会？",
+      "example": "Is there a good fit for me on the platform initiative?"
+    },
+    {
+      "id": "pt-advice",
+      "phrase": "What would you recommend?",
+      "glossZh": "你会建议什么？",
+      "example": "What would you recommend as a next step?"
+    },
+    {
+      "id": "pt-listen",
+      "phrase": "I appreciate the guidance",
+      "glossZh": "感谢指导",
+      "example": "I appreciate the guidance."
+    },
+    {
+      "id": "pt-plan",
+      "phrase": "I'll follow that plan",
+      "glossZh": "我会按这个安排执行",
+      "example": "I'll follow that plan and check in monthly."
+    },
+    {
+      "id": "pt-mentor",
+      "phrase": "shadow a senior owner",
+      "glossZh": "跟着资深负责人学习",
+      "example": "I can shadow a senior owner on the next launch."
+    },
+    {
+      "id": "pt-capacity",
+      "phrase": "I have capacity for...",
+      "glossZh": "我还有余力承担……",
+      "example": "I have capacity for one additional workstream."
+    },
+    {
+      "id": "pt-scope",
+      "phrase": "broader scope",
+      "glossZh": "更大范围",
+      "example": "I'm hoping for broader scope over time."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pt-s01",
+      "titleZh": "在绩效沟通中，轮到自己表达发展诉求",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "We've covered my feedback. When you're ready, share your development goals.",
+          "glossZh": "我的反馈说完了。准备好了就谈谈你的发展诉求。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — when it's my turn to share, I'd like to talk about growth and ownership.",
+          "glossZh": "谢谢——轮到我分享时，想谈谈成长和更多责任。"
+        }
+      ]
+    },
+    {
+      "id": "pt-s02",
+      "titleZh": "先总结自己目前已完成的工作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To summarize what I've delivered this cycle: I owned the onboarding redesign end to end.",
+          "glossZh": "总结本周期已交付：我端到端负责了新手引导改版。"
+        },
+        {
+          "speaker": "You",
+          "text": "That work had measurable impact on activation, and I also supported two launch war rooms.",
+          "glossZh": "对激活有可衡量影响，我还支援了两次上线作战室。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Agreed — that track record is solid.",
+          "glossZh": "同意——这成绩很扎实。"
+        }
+      ]
+    },
+    {
+      "id": "pt-s03",
+      "titleZh": "说明自己感兴趣的方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm especially interested in cross-team product work — that's the direction I'd like to grow toward.",
+          "glossZh": "我特别感兴趣跨团队产品工作——这是我想发展的方向。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Makes sense given what you've been doing.",
+          "glossZh": "结合你现在的工作，说得通。"
+        }
+      ]
+    },
+    {
+      "id": "pt-s04",
+      "titleZh": "表达希望承接更多挑战性工作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to take on more challenging work. I feel ready for broader ownership and stretch assignments.",
+          "glossZh": "我想承担更多挑战性工作。感觉已准备好更大范围的负责权和有挑战的任务。"
+        },
+        {
+          "speaker": "You",
+          "text": "I have capacity for one additional workstream next quarter.",
+          "glossZh": "下季度我还有余力承担一条额外工作线。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Good to hear you're hungry for it.",
+          "glossZh": "很高兴你有这个意愿。"
+        }
+      ]
+    },
+    {
+      "id": "pt-s05",
+      "titleZh": "询问领导是否有合适机会",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Are there opportunities where I could help next quarter? Is there a good fit for me on the platform initiative?",
+          "glossZh": "下季度有没有我能帮忙的机会？平台专项上有没有适合我的位置？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Possibly — let me share how I'd stage that.",
+          "glossZh": "有可能——我说说我会怎么安排。"
+        }
+      ]
+    },
+    {
+      "id": "pt-s06",
+      "titleZh": "听取领导给到的建议和安排",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Start by shadowing a senior owner on the next launch, then lead a smaller slice in Q3. What would you recommend if we pace it that way?",
+          "glossZh": "先从跟着资深负责人跟上下一次上线开始，再在三季度带一小块。按这个节奏你觉得怎样？"
+        },
+        {
+          "speaker": "You",
+          "text": "That works. I appreciate the guidance — I'll follow that plan and check in monthly.",
+          "glossZh": "可以。感谢指导——我会按这个安排执行，并每月同步。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Great. We'll revisit after the next launch.",
+          "glossZh": "很好。下次上线后再复盘。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pt-lc1",
+      "promptZh": "你本周期端到端负责了什么？",
+      "options": ["食堂菜单", "新手引导改版", "办公室搬家"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pt-lc2",
+      "promptZh": "你感兴趣的方向是？",
+      "options": ["跨团队产品工作", "只做行政", "立刻离职"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pt-lc3",
+      "promptZh": "你表示下季度还能承担多少？",
+      "options": ["一条额外工作线", "十个全职项目", "完全没有余力"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pt-lc4",
+      "promptZh": "领导建议的第一步是？",
+      "options": ["直接升 VP", "跟着资深负责人跟上下一次上线", "先休假三个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pt-lc5",
+      "promptZh": "你如何跟进安排？",
+      "options": ["每月同步", "从不联系", "只发表情包"],
+      "answerIndex": 0
+    }
+  ]
+}

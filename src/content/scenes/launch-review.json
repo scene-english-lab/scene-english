@@ -1,0 +1,502 @@
+{
+  "id": "launch-review",
+  "titleZh": "项目上线评审与上线后反馈",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "launch-review-invite",
+      "phrase": "invite Product, Eng, QA, and Ops",
+      "glossZh": "召集产品、开发、测试、运营",
+      "example": "Please invite Product, Eng, QA, and Ops to the launch review."
+    },
+    {
+      "id": "launch-review-scope",
+      "phrase": "launch scope",
+      "glossZh": "上线范围",
+      "example": "I'll clarify the launch scope for this release."
+    },
+    {
+      "id": "launch-review-facilitate",
+      "phrase": "facilitate / chair the meeting",
+      "glossZh": "主持会议",
+      "example": "I'll facilitate the meeting and keep us on time."
+    },
+    {
+      "id": "launch-review-qa-report",
+      "phrase": "QA test results",
+      "glossZh": "测试结果",
+      "example": "QA will present the test results."
+    },
+    {
+      "id": "launch-review-bugs",
+      "phrase": "known / leftover bugs",
+      "glossZh": "遗留 bug",
+      "example": "Please list any leftover bugs and severity."
+    },
+    {
+      "id": "launch-review-risk",
+      "phrase": "assess the risk",
+      "glossZh": "评估风险",
+      "example": "Let's assess the risk before we go live."
+    },
+    {
+      "id": "launch-review-rollback",
+      "phrase": "rollback plan",
+      "glossZh": "回滚方案",
+      "example": "Do we have a clear rollback plan?"
+    },
+    {
+      "id": "launch-review-go-live",
+      "phrase": "go-live time",
+      "glossZh": "上线时间",
+      "example": "Confirm the go-live time for Thursday night."
+    },
+    {
+      "id": "launch-review-owner",
+      "phrase": "release owner",
+      "glossZh": "上线责任人",
+      "example": "Who is the release owner?"
+    },
+    {
+      "id": "launch-review-oncall",
+      "phrase": "on-call after launch",
+      "glossZh": "上线后值班",
+      "example": "Who is on-call after launch?"
+    },
+    {
+      "id": "launch-review-sync",
+      "phrase": "sync the launch plan",
+      "glossZh": "同步上线计划",
+      "example": "I'll sync the launch plan to the channel."
+    },
+    {
+      "id": "launch-review-go-nogo",
+      "phrase": "go / no-go",
+      "glossZh": "是否放行上线",
+      "example": "We need a clear go / no-go decision."
+    },
+    {
+      "id": "launch-review-criteria",
+      "phrase": "exit criteria",
+      "glossZh": "放行标准",
+      "example": "Exit criteria: zero Sev-1 bugs open."
+    },
+    {
+      "id": "launch-review-window",
+      "phrase": "release window",
+      "glossZh": "发布窗口",
+      "example": "The release window is 10–11 p.m."
+    },
+    {
+      "id": "launch-review-wrap",
+      "phrase": "wrap up the meeting",
+      "glossZh": "结束会议",
+      "example": "Let's wrap up the meeting with action owners."
+    },
+    {
+      "id": "post-launch-feedback-live",
+      "phrase": "we're live",
+      "glossZh": "已经上线",
+      "example": "We're live — please watch for user feedback."
+    },
+    {
+      "id": "post-launch-feedback-monitor",
+      "phrase": "monitor incoming feedback",
+      "glossZh": "留意反馈",
+      "example": "Support and Ops should monitor incoming feedback."
+    },
+    {
+      "id": "post-launch-feedback-collect",
+      "phrase": "collect user reports",
+      "glossZh": "收集用户报错",
+      "example": "I'll collect user reports from the help desk."
+    },
+    {
+      "id": "post-launch-feedback-questions",
+      "phrase": "user questions / confusion",
+      "glossZh": "用户疑问",
+      "example": "We're also seeing user questions about the new flow."
+    },
+    {
+      "id": "post-launch-feedback-frequent",
+      "phrase": "high-frequency issues list",
+      "glossZh": "高频问题清单",
+      "example": "Here's the high-frequency issues list from day one."
+    },
+    {
+      "id": "post-launch-feedback-sync",
+      "phrase": "sync with Product and Eng",
+      "glossZh": "同步给产品和开发",
+      "example": "Please sync with Product and Eng for triage."
+    },
+    {
+      "id": "post-launch-feedback-triage",
+      "phrase": "triage / assess",
+      "glossZh": "评估分流",
+      "example": "Let's triage: fix now vs. explain only."
+    },
+    {
+      "id": "post-launch-feedback-fix",
+      "phrase": "hotfix / fix plan",
+      "glossZh": "修复方案",
+      "example": "Eng will ship a hotfix for the login loop."
+    },
+    {
+      "id": "post-launch-feedback-script",
+      "phrase": "talking points / response script",
+      "glossZh": "解释口径",
+      "example": "Here's the response script for Support."
+    },
+    {
+      "id": "post-launch-feedback-broadcast",
+      "phrase": "share outward to Support",
+      "glossZh": "对外同步给客服",
+      "example": "I'll share the script outward to the Support team."
+    },
+    {
+      "id": "post-launch-feedback-ticket",
+      "phrase": "ticket volume",
+      "glossZh": "工单量",
+      "example": "Ticket volume spiked on password reset."
+    },
+    {
+      "id": "post-launch-feedback-known",
+      "phrase": "known issue",
+      "glossZh": "已知问题",
+      "example": "Mark this as a known issue with ETA."
+    },
+    {
+      "id": "post-launch-feedback-eta",
+      "phrase": "ETA for the fix",
+      "glossZh": "修复预计时间",
+      "example": "ETA for the fix is this evening."
+    },
+    {
+      "id": "post-launch-feedback-align",
+      "phrase": "align on messaging",
+      "glossZh": "统一口径",
+      "example": "We need to align on messaging before Support replies."
+    },
+    {
+      "id": "post-launch-feedback-channel",
+      "phrase": "feedback channel",
+      "glossZh": "反馈渠道",
+      "example": "Use the #launch-feedback channel for raw reports."
+    }
+  ],
+  "steps": [
+    {
+      "id": "launch-review-s01",
+      "titleZh": "召集产品、开发、测试、运营参会",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please invite Product, Eng, QA, and Ops to the launch review at 3 p.m.",
+          "glossZh": "请召集产品、开发、测试、运营下午 3 点参加上线评审。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Invites sent. All four teams accepted.",
+          "glossZh": "邀请已发。四个团队都接受了。"
+        }
+      ],
+      "chapterZh": "项目上线前，组织上线评审会"
+    },
+    {
+      "id": "launch-review-s02",
+      "titleZh": "主持人说明本次上线范围",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll facilitate. Launch scope: checkout v2 and the new promo banner only.",
+          "glossZh": "我来主持。上线范围：结账 v2 和新促销横幅。"
+        },
+        {
+          "speaker": "You",
+          "text": "Exit criteria: zero Sev-1 bugs open.",
+          "glossZh": "放行标准：无未关闭的一级严重 bug。"
+        }
+      ],
+      "chapterZh": "项目上线前，组织上线评审会"
+    },
+    {
+      "id": "launch-review-s03",
+      "titleZh": "测试团队汇报测试结果、遗留 bug",
+      "turns": [
+        {
+          "speaker": "QA",
+          "text": "Test results: 98% cases passed. Two leftover Sev-2 bugs, documented.",
+          "glossZh": "测试结果：用例通过率 98%。两个遗留二级 bug，已记录。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — severity and workarounds are noted.",
+          "glossZh": "谢谢——严重级别和绕过方案已记下。"
+        }
+      ],
+      "chapterZh": "项目上线前，组织上线评审会"
+    },
+    {
+      "id": "launch-review-s04",
+      "titleZh": "评估风险、回滚方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's assess the risk. Biggest concern is payment timeout under load.",
+          "glossZh": "我们评估风险。最大担心是高负载下支付超时。"
+        },
+        {
+          "speaker": "Eng",
+          "text": "Rollback plan is ready — one-click feature flag off within five minutes.",
+          "glossZh": "回滚方案已就绪——五分钟内一键关特性开关。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good. We need a clear go / no-go.",
+          "glossZh": "好。我们需要明确是否放行。"
+        }
+      ],
+      "chapterZh": "项目上线前，组织上线评审会"
+    },
+    {
+      "id": "launch-review-s05",
+      "titleZh": "确认上线时间、责任人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Confirm go-live: Thursday, release window 10–11 p.m. Who is the release owner?",
+          "glossZh": "确认上线：周四，发布窗口晚 10–11 点。谁是上线责任人？"
+        },
+        {
+          "speaker": "Eng",
+          "text": "I'm the release owner.",
+          "glossZh": "我是上线责任人。"
+        }
+      ],
+      "chapterZh": "项目上线前，组织上线评审会"
+    },
+    {
+      "id": "launch-review-s06",
+      "titleZh": "确定上线后值班人员",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Who is on-call after launch — Eng and Ops?",
+          "glossZh": "上线后谁值班——开发和运营？"
+        },
+        {
+          "speaker": "Ops",
+          "text": "Sam on Eng, Riley on Ops, until 2 a.m.",
+          "glossZh": "开发 Sam，运营 Riley，值到凌晨 2 点。"
+        }
+      ],
+      "chapterZh": "项目上线前，组织上线评审会"
+    },
+    {
+      "id": "launch-review-s07",
+      "titleZh": "会议结束，同步上线计划",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Decision is go. Let's wrap up — I'll sync the launch plan to the channel.",
+          "glossZh": "结论是放行。会议结束——我会把上线计划同步到群里。"
+        },
+        {
+          "speaker": "You",
+          "text": "Owners, window, rollback, and on-call are all documented.",
+          "glossZh": "责任人、窗口、回滚和值班都已记录。"
+        }
+      ],
+      "chapterZh": "项目上线前，组织上线评审会"
+    },
+    {
+      "id": "post-launch-feedback-s01",
+      "titleZh": "上线完成，通知客服、运营留意反馈",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're live. Support and Ops — please monitor incoming feedback in #launch-feedback.",
+          "glossZh": "已经上线。客服、运营——请在 #launch-feedback 留意反馈。"
+        },
+        {
+          "speaker": "Support",
+          "text": "Watching the channel. We'll flag anything urgent.",
+          "glossZh": "盯着频道。紧急的会标出来。"
+        }
+      ],
+      "chapterZh": "项目上线之后，做线上用户问题收集"
+    },
+    {
+      "id": "post-launch-feedback-s02",
+      "titleZh": "收集用户报错、疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll collect user reports from the help desk — errors and questions.",
+          "glossZh": "我从客服台收集用户报错和疑问。"
+        },
+        {
+          "speaker": "Support",
+          "text": "Ticket volume spiked on password reset. Also confusion on the new checkout step.",
+          "glossZh": "密码重置工单量骤增。新结账步骤也有人困惑。"
+        }
+      ],
+      "chapterZh": "项目上线之后，做线上用户问题收集"
+    },
+    {
+      "id": "post-launch-feedback-s03",
+      "titleZh": "整理高频问题清单",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the high-frequency issues list from day one.",
+          "glossZh": "这是上线首日高频问题清单。"
+        },
+        {
+          "speaker": "You",
+          "text": "Top three: login loop, reset email delay, unclear checkout copy.",
+          "glossZh": "前三：登录死循环、重置邮件延迟、结账文案不清。"
+        }
+      ],
+      "chapterZh": "项目上线之后，做线上用户问题收集"
+    },
+    {
+      "id": "post-launch-feedback-s04",
+      "titleZh": "同步给产品和开发评估",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Syncing with Product and Eng for triage — fix now vs. explain only.",
+          "glossZh": "同步产品和开发做评估——立刻修还是先解释。"
+        },
+        {
+          "speaker": "Product",
+          "text": "Login loop is a known issue — Eng owns it. Copy we can explain.",
+          "glossZh": "登录死循环是已知问题——开发负责。文案可以先解释。"
+        },
+        {
+          "speaker": "Eng",
+          "text": "ETA for the fix is this evening.",
+          "glossZh": "修复预计今晚。"
+        }
+      ],
+      "chapterZh": "项目上线之后，做线上用户问题收集"
+    },
+    {
+      "id": "post-launch-feedback-s05",
+      "titleZh": "制定修复或者解释口径",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Plan: Eng hotfix for the login loop; response script for reset delay and checkout copy.",
+          "glossZh": "方案：开发热修登录死循环；重置延迟和结账文案用解释口径。"
+        },
+        {
+          "speaker": "You",
+          "text": "We need to align on messaging before Support replies at scale.",
+          "glossZh": "客服大规模回复前要统一口径。"
+        }
+      ],
+      "chapterZh": "项目上线之后，做线上用户问题收集"
+    },
+    {
+      "id": "post-launch-feedback-s06",
+      "titleZh": "对外同步给客服团队",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Sharing the script outward to the Support team now — known issues and ETAs included.",
+          "glossZh": "现在把口径同步给客服团队——含已知问题和预计修复时间。"
+        },
+        {
+          "speaker": "Support",
+          "text": "Received. We'll use this for all matching tickets.",
+          "glossZh": "收到。匹配工单都按这个回。"
+        }
+      ],
+      "chapterZh": "项目上线之后，做线上用户问题收集"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "launch-review-lc1",
+      "promptZh": "需要召集哪些角色参会？",
+      "options": [
+        "仅市场部",
+        "产品、开发、测试、运营",
+        "仅行政"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "launch-review-lc2",
+      "promptZh": "测试遗留情况如何？",
+      "options": [
+        "两个遗留二级 bug",
+        "大量一级 bug 未关",
+        "未做测试"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "launch-review-lc3",
+      "promptZh": "回滚方案要点是？",
+      "options": [
+        "无法回滚",
+        "五分钟内关特性开关",
+        "重装服务器三天"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "launch-review-lc4",
+      "promptZh": "上线发布窗口是？",
+      "options": [
+        "早上 9 点",
+        "周四晚 10–11 点",
+        "下个月不定时"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "launch-review-lc5",
+      "promptZh": "会后要同步什么？",
+      "options": [
+        "私人八卦",
+        "上线计划",
+        "取消项目"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "post-launch-feedback-lc1",
+      "promptZh": "上线后先通知谁留意反馈？",
+      "options": [
+        "客服和运营",
+        "仅财务",
+        "仅行政"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "post-launch-feedback-lc2",
+      "promptZh": "需要收集什么？",
+      "options": [
+        "用户报错和疑问",
+        "员工午餐偏好",
+        "竞品股价"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "post-launch-feedback-lc3",
+      "promptZh": "整理成什么再同步？",
+      "options": [
+        "高频问题清单",
+        "随机截图一堆",
+        "不做整理"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

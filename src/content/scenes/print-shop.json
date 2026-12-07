@@ -1,0 +1,235 @@
+{
+  "id": "print-shop",
+  "titleZh": "去打印店打印复印资料",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "print-shop-enter",
+      "phrase": "print shop / copy shop",
+      "glossZh": "打印店",
+      "example": "Is there a print shop nearby?"
+    },
+    {
+      "id": "print-shop-send-file",
+      "phrase": "send the file / share the file",
+      "glossZh": "发送文件",
+      "example": "I'll send the file to your email."
+    },
+    {
+      "id": "print-shop-show",
+      "phrase": "show the document",
+      "glossZh": "出示文件",
+      "example": "I can show the document on my phone."
+    },
+    {
+      "id": "print-shop-specs",
+      "phrase": "print specs / print settings",
+      "glossZh": "打印规格",
+      "example": "What print specs do you need?"
+    },
+    {
+      "id": "print-shop-bw",
+      "phrase": "black and white",
+      "glossZh": "黑白",
+      "example": "Please print it in black and white."
+    },
+    {
+      "id": "print-shop-color",
+      "phrase": "color print",
+      "glossZh": "彩色打印",
+      "example": "I need a color print of the cover."
+    },
+    {
+      "id": "print-shop-size",
+      "phrase": "paper size",
+      "glossZh": "纸张大小",
+      "example": "A4 paper size is fine."
+    },
+    {
+      "id": "print-shop-copies",
+      "phrase": "number of copies",
+      "glossZh": "份数",
+      "example": "I need three copies."
+    },
+    {
+      "id": "print-shop-bind",
+      "phrase": "binding / staple / bind",
+      "glossZh": "装订",
+      "example": "Could you bind them with a staple?"
+    },
+    {
+      "id": "print-shop-check",
+      "phrase": "check the print quality",
+      "glossZh": "核对打印效果",
+      "example": "Let me check the print quality first."
+    },
+    {
+      "id": "print-shop-pay",
+      "phrase": "pay / checkout",
+      "glossZh": "付款",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "print-shop-collect",
+      "phrase": "collect / take the documents",
+      "glossZh": "收好资料",
+      "example": "I'll collect the documents now."
+    },
+    {
+      "id": "print-shop-double-sided",
+      "phrase": "double-sided / duplex",
+      "glossZh": "双面打印",
+      "example": "Please print double-sided to save paper."
+    },
+    {
+      "id": "print-shop-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Could I get a receipt?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "print-shop-s01",
+      "titleZh": "走进打印店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to print some documents.",
+          "glossZh": "你好——我想打印一些资料。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. Come on in — how can I help?",
+          "glossZh": "好的。请进——需要什么？"
+        }
+      ]
+    },
+    {
+      "id": "print-shop-s02",
+      "titleZh": "把文件发给店员或者出示文件",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I can send the file to your email, or show it on my phone.",
+          "glossZh": "我可以把文件发到你们邮箱，或者用手机出示。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Email is easiest. Our address is print@shop.com.",
+          "glossZh": "发邮件最方便。我们的邮箱是 print@shop.com。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sent. The subject is \"Meeting handout.\"",
+          "glossZh": "发了。主题是“会议讲义”。"
+        }
+      ]
+    },
+    {
+      "id": "print-shop-s03",
+      "titleZh": "说明打印规格：黑白 / 彩色、纸张大小、份数",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Black and white, A4, three copies. Double-sided, please.",
+          "glossZh": "黑白、A4、三份。请双面打印。"
+        },
+        {
+          "speaker": "You",
+          "text": "But print the cover page in color.",
+          "glossZh": "不过封面页请彩色打印。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Got it — color cover, black-and-white inside, A4, three copies, duplex.",
+          "glossZh": "明白——彩色封面、内页黑白、A4、三份、双面。"
+        }
+      ]
+    },
+    {
+      "id": "print-shop-s04",
+      "titleZh": "确认是否装订",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Do you need binding? Staple, spiral, or none?",
+          "glossZh": "需要装订吗？钉装、螺旋装，还是不用？"
+        },
+        {
+          "speaker": "You",
+          "text": "Please staple each copy in the top-left corner.",
+          "glossZh": "请在每份左上角钉一下。"
+        }
+      ]
+    },
+    {
+      "id": "print-shop-s05",
+      "titleZh": "核对打印效果",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Here's a sample page. Please check the print quality.",
+          "glossZh": "这是样张。请核对一下打印效果。"
+        },
+        {
+          "speaker": "You",
+          "text": "Looks clear. The color cover is fine too. Please finish all three.",
+          "glossZh": "很清晰。彩色封面也可以。请把三份都打完。"
+        }
+      ]
+    },
+    {
+      "id": "print-shop-s06",
+      "titleZh": "付款，收好资料",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "That'll be twelve dollars.",
+          "glossZh": "一共十二美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's my card. Could I get a receipt?",
+          "glossZh": "刷卡。能给我一张收据吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. Here are your documents and the receipt.",
+          "glossZh": "好的。这是您的资料和收据。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — I'll collect them now.",
+          "glossZh": "谢谢——我收好了。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "print-shop-lc1",
+      "promptZh": "内页用什么方式打印？",
+      "options": ["全彩单面", "黑白双面 A4", "只打印封面"],
+      "answerIndex": 1
+    },
+    {
+      "id": "print-shop-lc2",
+      "promptZh": "要打印几份？",
+      "options": ["一份", "两份", "三份"],
+      "answerIndex": 2
+    },
+    {
+      "id": "print-shop-lc3",
+      "promptZh": "封面怎么处理？",
+      "options": ["彩色打印", "黑白打印", "不打印封面"],
+      "answerIndex": 0
+    },
+    {
+      "id": "print-shop-lc4",
+      "promptZh": "装订方式是？",
+      "options": ["螺旋装", "左上角钉装", "不装订"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "id": "mall-clerk",
+  "titleZh": "在商场问导购商品",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "mc-counter",
+      "phrase": "brand counter / store",
+      "glossZh": "品牌专柜",
+      "example": "I'm looking for the Nike counter."
+    },
+    {
+      "id": "mc-clerk",
+      "phrase": "sales clerk / associate",
+      "glossZh": "导购",
+      "example": "The sales clerk can help you."
+    },
+    {
+      "id": "mc-hello",
+      "phrase": "Hello / Hi there",
+      "glossZh": "你好",
+      "example": "Hi there — could you help me?"
+    },
+    {
+      "id": "mc-looking-for",
+      "phrase": "I'm looking for…",
+      "glossZh": "我想找……",
+      "example": "I'm looking for a winter jacket."
+    },
+    {
+      "id": "mc-size",
+      "phrase": "size",
+      "glossZh": "尺码",
+      "example": "Do you have this in medium?"
+    },
+    {
+      "id": "mc-material",
+      "phrase": "material / fabric",
+      "glossZh": "材质",
+      "example": "What's the material of this sweater?"
+    },
+    {
+      "id": "mc-price",
+      "phrase": "price / How much is it?",
+      "glossZh": "价格 / 多少钱？",
+      "example": "How much is this jacket?"
+    },
+    {
+      "id": "mc-show",
+      "phrase": "Could you show me…?",
+      "glossZh": "能拿给我看看吗？",
+      "example": "Could you show me that one in blue?"
+    },
+    {
+      "id": "mc-try-on",
+      "phrase": "try on",
+      "glossZh": "试穿",
+      "example": "Can I try this on?"
+    },
+    {
+      "id": "mc-try-out",
+      "phrase": "try / test",
+      "glossZh": "试用",
+      "example": "Can I try this sample?"
+    },
+    {
+      "id": "mc-fitting-room",
+      "phrase": "fitting room",
+      "glossZh": "试衣间",
+      "example": "The fitting room is over there."
+    },
+    {
+      "id": "mc-return-policy",
+      "phrase": "return policy",
+      "glossZh": "退换政策",
+      "example": "What's your return policy?"
+    },
+    {
+      "id": "mc-exchange",
+      "phrase": "exchange",
+      "glossZh": "换货",
+      "example": "Can I exchange it within seven days?"
+    },
+    {
+      "id": "mc-refund",
+      "phrase": "refund / return",
+      "glossZh": "退货退款",
+      "example": "Can I get a refund with the receipt?"
+    },
+    {
+      "id": "mc-color",
+      "phrase": "color / Do you have other colors?",
+      "glossZh": "颜色 / 有别的颜色吗？",
+      "example": "Do you have this in black?"
+    },
+    {
+      "id": "mc-fit",
+      "phrase": "How does it fit?",
+      "glossZh": "合不合身？",
+      "example": "How does it fit? Too tight?"
+    },
+    {
+      "id": "mc-recommend",
+      "phrase": "What do you recommend?",
+      "glossZh": "你推荐什么？",
+      "example": "What do you recommend for cold weather?"
+    },
+    {
+      "id": "mc-receipt",
+      "phrase": "keep the receipt",
+      "glossZh": "保留小票",
+      "example": "Please keep the receipt for returns."
+    },
+    {
+      "id": "mc-help",
+      "phrase": "Could you help me?",
+      "glossZh": "能帮我一下吗？",
+      "example": "Hi — could you help me find a jacket?"
+    },
+    {
+      "id": "mc-thanks",
+      "phrase": "Thanks for your help",
+      "glossZh": "谢谢帮忙",
+      "example": "Thanks for your help."
+    }
+  ],
+  "steps": [
+    {
+      "id": "mc-s01",
+      "titleZh": "走到对应品牌专柜",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the North Face counter?",
+          "glossZh": "打扰一下——北面专柜在哪里？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Second floor, near the escalator.",
+          "glossZh": "二楼，扶梯附近。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll head upstairs.",
+          "glossZh": "谢谢。我上楼。"
+        }
+      ]
+    },
+    {
+      "id": "mc-s02",
+      "titleZh": "和导购打招呼",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "Hi there! Welcome. How can I help you?",
+          "glossZh": "你好！欢迎光临。有什么可以帮您？"
+        },
+        {
+          "speaker": "You",
+          "text": "Hi — could you help me?",
+          "glossZh": "你好——能帮我一下吗？"
+        }
+      ]
+    },
+    {
+      "id": "mc-s03",
+      "titleZh": "说明自己想要找的商品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm looking for a winter jacket — something warm for travel.",
+          "glossZh": "我想找一件冬装外套——出行保暖用的。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure. We have a few waterproof styles. What color do you like?",
+          "glossZh": "好的。我们有几款防水的。您喜欢什么颜色？"
+        },
+        {
+          "speaker": "You",
+          "text": "Black, if you have it.",
+          "glossZh": "黑色，如果有的话。"
+        }
+      ]
+    },
+    {
+      "id": "mc-s04",
+      "titleZh": "询问尺码、材质、价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do you have this in medium? What's the material?",
+          "glossZh": "有中码吗？材质是什么？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes, medium. It's nylon with a fleece lining. 899 yuan.",
+          "glossZh": "有中码。尼龙面料，抓绒内里。899 元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Thanks.",
+          "glossZh": "明白了。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "mc-s05",
+      "titleZh": "请导购拿商品给自己看一看",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you show me that black one in medium?",
+          "glossZh": "能拿那件黑色中码给我看看吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Of course. Here it is.",
+          "glossZh": "当然。给您。"
+        }
+      ]
+    },
+    {
+      "id": "mc-s06",
+      "titleZh": "试穿或者试用",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I try this on?",
+          "glossZh": "我能试穿一下吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure. The fitting room is over there.",
+          "glossZh": "可以。试衣间在那边。"
+        },
+        {
+          "speaker": "You",
+          "text": "How does it fit? Feels good.",
+          "glossZh": "合身吗？感觉不错。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "It looks great on you.",
+          "glossZh": "您穿很好看。"
+        }
+      ]
+    },
+    {
+      "id": "mc-s07",
+      "titleZh": "询问退换政策",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's your return policy? Can I exchange it?",
+          "glossZh": "退换政策是什么？可以换货吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Seven days for exchange or return with the receipt and tags.",
+          "glossZh": "七天内可退换，需保留小票和吊牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. Thanks for your help.",
+          "glossZh": "很好。谢谢帮忙。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "mc-lc1",
+      "promptZh": "北面专柜在哪里？",
+      "options": ["一楼门口", "二楼扶梯附近", "地下超市"],
+      "answerIndex": 1
+    },
+    {
+      "id": "mc-lc2",
+      "promptZh": "外套材质和价格是什么？",
+      "options": ["纯棉，599 元", "羊毛，1299 元", "尼龙抓绒内里，899 元"],
+      "answerIndex": 2
+    },
+    {
+      "id": "mc-lc3",
+      "promptZh": "试穿应去哪里？",
+      "options": ["试衣间", "收银台", "仓库"],
+      "answerIndex": 0
+    },
+    {
+      "id": "mc-lc4",
+      "promptZh": "退换期限是多久？",
+      "options": ["七天", "当天", "一个月"],
+      "answerIndex": 0
+    },
+    {
+      "id": "mc-lc5",
+      "promptZh": "退换需要保留什么？",
+      "options": ["包装盒即可", "小票和吊牌", "只要吊牌"],
+      "answerIndex": 1
+    }
+  ]
+}

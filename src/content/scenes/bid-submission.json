@@ -1,0 +1,567 @@
+{
+  "id": "bid-submission",
+  "titleZh": "招标投标与中标跟进",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "bid-tender",
+      "phrase": "tender / bid",
+      "glossZh": "招标 / 投标",
+      "example": "We're preparing a bid for the new project."
+    },
+    {
+      "id": "bid-documents",
+      "phrase": "tender documents",
+      "glossZh": "招标文件",
+      "example": "Read the tender documents carefully."
+    },
+    {
+      "id": "bid-package",
+      "phrase": "bid package",
+      "glossZh": "投标文件",
+      "example": "The bid package is due on Friday."
+    },
+    {
+      "id": "bid-qualification",
+      "phrase": "qualification certificate",
+      "glossZh": "资质证明",
+      "example": "Include your qualification certificate."
+    },
+    {
+      "id": "bid-price",
+      "phrase": "quoted price",
+      "glossZh": "报价",
+      "example": "Check the quoted price and payment terms."
+    },
+    {
+      "id": "bid-schedule",
+      "phrase": "delivery schedule",
+      "glossZh": "工期",
+      "example": "The delivery schedule is six months."
+    },
+    {
+      "id": "bid-seal",
+      "phrase": "seal / stamp",
+      "glossZh": "盖章",
+      "example": "Seal every page that needs a stamp."
+    },
+    {
+      "id": "bid-envelope",
+      "phrase": "sealed envelope",
+      "glossZh": "密封包装",
+      "example": "Put the documents in a sealed envelope."
+    },
+    {
+      "id": "bid-deadline",
+      "phrase": "submission deadline",
+      "glossZh": "提交截止时间",
+      "example": "The submission deadline is 2 p.m."
+    },
+    {
+      "id": "bid-venue",
+      "phrase": "bid opening venue",
+      "glossZh": "开标地点",
+      "example": "The bid opening venue is on the fifth floor."
+    },
+    {
+      "id": "bid-register",
+      "phrase": "sign in / register",
+      "glossZh": "签到登记",
+      "example": "Please sign in at the reception desk."
+    },
+    {
+      "id": "bid-opening",
+      "phrase": "bid opening",
+      "glossZh": "开标",
+      "example": "The bid opening starts at two thirty."
+    },
+    {
+      "id": "bid-announce",
+      "phrase": "announce the price",
+      "glossZh": "公示报价",
+      "example": "They will announce each bidder's price."
+    },
+    {
+      "id": "bid-result",
+      "phrase": "wait for the result",
+      "glossZh": "等待结果",
+      "example": "We'll wait for the result notice."
+    },
+    {
+      "id": "bid-competitor",
+      "phrase": "competitor",
+      "glossZh": "竞争对手",
+      "example": "Three competitors submitted bids."
+    },
+    {
+      "id": "bid-confidential",
+      "phrase": "confidential",
+      "glossZh": "保密的",
+      "example": "Keep the bid price confidential."
+    },
+    {
+      "id": "ba-award",
+      "phrase": "award notice / winning bid",
+      "glossZh": "中标通知",
+      "example": "We received the award notice this morning."
+    },
+    {
+      "id": "ba-announcement",
+      "phrase": "announcement",
+      "glossZh": "公告",
+      "example": "The announcement is on the tender website."
+    },
+    {
+      "id": "ba-verify",
+      "phrase": "verify the details",
+      "glossZh": "核对细节",
+      "example": "Please verify the project name and price."
+    },
+    {
+      "id": "ba-project",
+      "phrase": "winning project",
+      "glossZh": "中标项目",
+      "example": "The winning project is the office fit-out."
+    },
+    {
+      "id": "ba-contract-price",
+      "phrase": "contract price",
+      "glossZh": "中标价格",
+      "example": "The contract price matches our bid."
+    },
+    {
+      "id": "ba-team",
+      "phrase": "project team",
+      "glossZh": "项目团队",
+      "example": "Let's inform the project team."
+    },
+    {
+      "id": "ba-contact",
+      "phrase": "procurement contact",
+      "glossZh": "招标方对接人",
+      "example": "I'll contact the procurement contact."
+    },
+    {
+      "id": "ba-sign-date",
+      "phrase": "contract signing date",
+      "glossZh": "合同签订时间",
+      "example": "What's the contract signing date?"
+    },
+    {
+      "id": "ba-required-docs",
+      "phrase": "required documents",
+      "glossZh": "所需资料",
+      "example": "Please confirm the required documents."
+    },
+    {
+      "id": "ba-performance-bond",
+      "phrase": "performance bond",
+      "glossZh": "履约保证金",
+      "example": "We need to prepare the performance bond."
+    },
+    {
+      "id": "ba-contract-draft",
+      "phrase": "contract draft",
+      "glossZh": "合同草案",
+      "example": "Legal is reviewing the contract draft."
+    },
+    {
+      "id": "ba-onboarding",
+      "phrase": "site kickoff",
+      "glossZh": "进场安排",
+      "example": "The site kickoff is scheduled for next Monday."
+    },
+    {
+      "id": "ba-congrats",
+      "phrase": "Congratulations, everyone",
+      "glossZh": "恭喜大家",
+      "example": "Congratulations, everyone — great work."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bid-s01",
+      "titleZh": "根据招标文件准备全套投标资料",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "The tender documents list everything we need: company profile, qualifications, and pricing.",
+          "glossZh": "招标文件列了所有要求：公司简介、资质和报价。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll prepare the company profile and the technical proposal. Can you handle the pricing sheet?",
+          "glossZh": "我来准备公司简介和技术方案。你负责报价表可以吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Sure. Let's have the full package ready by Thursday.",
+          "glossZh": "可以。我们周四前备齐全套资料。"
+        }
+      ]
+    },
+    {
+      "id": "bid-s02",
+      "titleZh": "核对资质、报价、工期等关键内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's check the qualification certificates, the quoted price, and the delivery schedule.",
+          "glossZh": "我们核对资质证书、报价和工期。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "The quoted price matches our approved number, and the schedule is six months.",
+          "glossZh": "报价和批准的数字一致，工期六个月。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good. Make sure the tax rate and payment terms match the tender.",
+          "glossZh": "好。确认税率和付款条款和招标文件一致。"
+        }
+      ]
+    },
+    {
+      "id": "bid-s03",
+      "titleZh": "按要求封装、盖章",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "We need to seal the envelope and stamp every page that requires it.",
+          "glossZh": "我们需要密封信封，并在需要的地方盖章。"
+        },
+        {
+          "speaker": "You",
+          "text": "I've stamped the bid letter and the price sheet. Should we use the company seal?",
+          "glossZh": "投标函和报价表都盖章了。要用公章吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yes, the company seal on the envelope flap too.",
+          "glossZh": "要，信封封口也盖公章。"
+        }
+      ]
+    },
+    {
+      "id": "bid-s04",
+      "titleZh": "在截止时间前抵达开标地点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It's 1:30. The deadline is 2:00, so we're early.",
+          "glossZh": "现在一点半。截止两点，我们到得早。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Bid opening · Fifth floor · Submit documents at reception",
+          "glossZh": "开标 · 五楼 · 请在前台递交文件"
+        }
+      ]
+    },
+    {
+      "id": "bid-s05",
+      "titleZh": "递交投标文件，签到登记",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hello, I'm here to submit our bid for the office fit-out project.",
+          "glossZh": "你好，我来递交办公室装修项目的投标文件。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Please sign in and hand over the sealed package.",
+          "glossZh": "请签到并交上密封文件。"
+        },
+        {
+          "speaker": "You",
+          "text": "Signed. The package is sealed and stamped.",
+          "glossZh": "签好了。文件已密封盖章。"
+        }
+      ]
+    },
+    {
+      "id": "bid-s06",
+      "titleZh": "等待开标",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "The bid opening will start at 2:30. Please wait in the meeting room.",
+          "glossZh": "开标两点半开始。请在会议室等候。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Three competitors submitted bids. Let's wait and listen.",
+          "glossZh": "三家竞争对手交了标书。我们等着听吧。"
+        }
+      ]
+    },
+    {
+      "id": "bid-s07",
+      "titleZh": "开标环节，聆听报价公示",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Bid opening begins. I'll announce each bidder's price in order.",
+          "glossZh": "开标开始。我按顺序公示每家的报价。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Their price is lower than ours. We're stronger on delivery time, though.",
+          "glossZh": "他们的报价比我们低。不过我们工期更有优势。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's note all the numbers and review them after the meeting.",
+          "glossZh": "把数字都记下来，会后分析。"
+        }
+      ]
+    },
+    {
+      "id": "bid-s08",
+      "titleZh": "离场，等待后续结果通知",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "That's all for today. The result will be announced within five working days.",
+          "glossZh": "今天到此结束。结果将在五个工作日内公布。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. We'll wait for the result notice.",
+          "glossZh": "谢谢。我们等结果通知。"
+        }
+      ]
+    },
+    {
+      "id": "ba-s01",
+      "titleZh": "收到中标公告 / 通知函",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "Good news — we received the award notice for the office fit-out project.",
+          "glossZh": "好消息——我们收到了办公室装修项目的中标通知。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's great. Let me open the notice and check the details.",
+          "glossZh": "太好了。我打开通知核对细节。"
+        }
+      ],
+      "chapterZh": "收到招标中标通知"
+    },
+    {
+      "id": "ba-s02",
+      "titleZh": "核对中标项目、中标价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The project name is correct, and the contract price matches our bid.",
+          "glossZh": "项目名称正确，中标价格和我们的报价一致。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Good. Let's also check the scope and the delivery date.",
+          "glossZh": "好。再核对范围和交付日期。"
+        },
+        {
+          "speaker": "You",
+          "text": "Scope and date are the same as the tender documents. We're aligned.",
+          "glossZh": "范围和日期都和招标文件一致。没问题。"
+        }
+      ],
+      "chapterZh": "收到招标中标通知"
+    },
+    {
+      "id": "ba-s03",
+      "titleZh": "通知内部项目团队",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll share the news with the project team and confirm who's available.",
+          "glossZh": "我把消息同步给项目团队，确认谁有空。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Congratulations, everyone. Let's schedule a kickoff meeting this week.",
+          "glossZh": "恭喜大家。这周安排一次启动会。"
+        }
+      ],
+      "chapterZh": "收到招标中标通知"
+    },
+    {
+      "id": "ba-s04",
+      "titleZh": "联系招标方对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hello, this is Alex from Bright Systems. We've received the award notice.",
+          "glossZh": "您好，我是 Bright Systems 的 Alex。我们收到了中标通知。"
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Congratulations. Let's discuss the next steps.",
+          "glossZh": "恭喜。我们谈谈后续步骤。"
+        }
+      ],
+      "chapterZh": "收到招标中标通知"
+    },
+    {
+      "id": "ba-s05",
+      "titleZh": "确认合同签订时间、资料要求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the contract signing date, and which documents do you need from us?",
+          "glossZh": "合同什么时候签？需要我们提供哪些资料？"
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Signing is next Wednesday. Please bring the company seal, business license, and the performance bond.",
+          "glossZh": "下周三签约。请带公章、营业执照和履约保证金。"
+        }
+      ],
+      "chapterZh": "收到招标中标通知"
+    },
+    {
+      "id": "ba-s06",
+      "titleZh": "准备履约保证金、合同资料",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll ask finance to prepare the performance bond and legal to review the contract.",
+          "glossZh": "我让财务准备履约保证金，法务审核合同。"
+        },
+        {
+          "speaker": "Finance",
+          "text": "The bond will be ready by Monday. Please send me the contract draft.",
+          "glossZh": "保证金周一前准备好。请把合同草案发我。"
+        }
+      ],
+      "chapterZh": "收到招标中标通知"
+    },
+    {
+      "id": "ba-s07",
+      "titleZh": "跟进后续签约、进场安排",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Everything is ready for Wednesday. I'll follow up on the site kickoff date.",
+          "glossZh": "周三的准备工作都就绪了。我跟进一下进场日期。"
+        },
+        {
+          "speaker": "Buyer",
+          "text": "We're planning the site kickoff for next Monday. I'll confirm by email.",
+          "glossZh": "我们计划下周一进场。我会邮件确认。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. I'll keep the team updated.",
+          "glossZh": "很好。我会保持团队同步。"
+        }
+      ],
+      "chapterZh": "收到招标中标通知"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bid-lc1",
+      "promptZh": "投标截止时间是几点？",
+      "options": [
+        "下午一点半",
+        "下午两点",
+        "下午两点半"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bid-lc2",
+      "promptZh": "开标地点在哪里？",
+      "options": [
+        "三楼前台",
+        "五楼",
+        "地下一层"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bid-lc3",
+      "promptZh": "我们的工期是多久？",
+      "options": [
+        "三个月",
+        "六个月",
+        "一年"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bid-lc4",
+      "promptZh": "有几家竞争对手投标？",
+      "options": [
+        "两家",
+        "三家",
+        "五家"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bid-lc5",
+      "promptZh": "结果多久公布？",
+      "options": [
+        "当天",
+        "五个工作日内",
+        "一个月内"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ba-lc1",
+      "promptZh": "中标的项目是什么？",
+      "options": [
+        "办公室装修",
+        "仓库租赁",
+        "软件开发"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "ba-lc2",
+      "promptZh": "中标价格和我们的报价一致吗？",
+      "options": [
+        "一致",
+        "低 10%",
+        "高 5%"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "ba-lc3",
+      "promptZh": "签约需要带什么？",
+      "options": [
+        "身份证",
+        "公章、营业执照和履约保证金",
+        "项目方案"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ba-lc4",
+      "promptZh": "合同什么时候签？",
+      "options": [
+        "本周五",
+        "下周三",
+        "下周一"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ba-lc5",
+      "promptZh": "进场安排在什么时候？",
+      "options": [
+        "下周一",
+        "下周三",
+        "下个月"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

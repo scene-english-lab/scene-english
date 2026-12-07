@@ -1,0 +1,217 @@
+{
+  "id": "weekly-report",
+  "titleZh": "团队周报收集汇总",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "weekly-report-deadline",
+      "phrase": "weekly report deadline",
+      "glossZh": "周报截止时间",
+      "example": "Please note the weekly report deadline is Thursday 5 p.m."
+    },
+    {
+      "id": "weekly-report-announce",
+      "phrase": "reminder in the team chat",
+      "glossZh": "在团队群提醒",
+      "example": "I'll post a reminder in the team chat."
+    },
+    {
+      "id": "weekly-report-nudge",
+      "phrase": "friendly nudge",
+      "glossZh": "友好提醒",
+      "example": "Sending a friendly nudge to those who haven't submitted."
+    },
+    {
+      "id": "weekly-report-submit",
+      "phrase": "submit your weekly update",
+      "glossZh": "提交周报",
+      "example": "Please submit your weekly update by EOD."
+    },
+    {
+      "id": "weekly-report-collect",
+      "phrase": "collect everyone's reports",
+      "glossZh": "收集所有人周报",
+      "example": "I'll collect everyone's reports this afternoon."
+    },
+    {
+      "id": "weekly-report-rollup",
+      "phrase": "roll up into one team report",
+      "glossZh": "汇总成一份团队周报",
+      "example": "I'll roll these up into one team report."
+    },
+    {
+      "id": "weekly-report-progress",
+      "phrase": "key progress",
+      "glossZh": "重点进展",
+      "example": "Key progress this week: beta launch complete."
+    },
+    {
+      "id": "weekly-report-risks",
+      "phrase": "risks / blockers",
+      "glossZh": "风险 / 阻塞",
+      "example": "Please flag any risks or blockers."
+    },
+    {
+      "id": "weekly-report-next-week",
+      "phrase": "next week's plan",
+      "glossZh": "下周计划",
+      "example": "Next week's plan focuses on bug bash."
+    },
+    {
+      "id": "weekly-report-send-up",
+      "phrase": "send to leadership",
+      "glossZh": "发给上级",
+      "example": "I'll send the rollup to leadership."
+    },
+    {
+      "id": "weekly-report-highlights",
+      "phrase": "highlights",
+      "glossZh": "亮点摘要",
+      "example": "Here are the highlights for the exec summary."
+    },
+    {
+      "id": "weekly-report-pending",
+      "phrase": "still pending",
+      "glossZh": "仍未提交",
+      "example": "Two updates are still pending."
+    },
+    {
+      "id": "weekly-report-template",
+      "phrase": "use the shared template",
+      "glossZh": "使用共享模板",
+      "example": "Please use the shared template in the drive."
+    },
+    {
+      "id": "weekly-report-consolidate",
+      "phrase": "consolidate",
+      "glossZh": "汇总整理",
+      "example": "I'll consolidate progress, risks, and plans."
+    },
+    {
+      "id": "weekly-report-cc",
+      "phrase": "cc my manager",
+      "glossZh": "抄送上级",
+      "example": "I'll cc my manager on the final email."
+    }
+  ],
+  "steps": [
+    {
+      "id": "weekly-report-s01",
+      "titleZh": "在团队群通知提交周报截止时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Team — weekly report deadline is Thursday 5 p.m. Please use the shared template.",
+          "glossZh": "各位——周报截止周四下午 5 点。请用共享模板。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-report-s02",
+      "titleZh": "提醒还未提交的同事",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Friendly nudge — two updates are still pending. Please submit your weekly update by EOD.",
+          "glossZh": "友好提醒——还有两份未交。请今天结束前提交周报。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Sorry — sending mine in 10 minutes.",
+          "glossZh": "抱歉——十分钟内发。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-report-s03",
+      "titleZh": "收集所有人周报",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "All in — I'll collect everyone's reports now.",
+          "glossZh": "都齐了——我现在收集所有人的周报。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-report-s04",
+      "titleZh": "汇总成一份团队周报",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll roll these up into one team report for leadership.",
+          "glossZh": "我会汇总成一份团队周报给上级。"
+        },
+        {
+          "speaker": "You",
+          "text": "Using the same structure so it's easy to scan.",
+          "glossZh": "用同一结构，方便扫读。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-report-s05",
+      "titleZh": "整理重点进展、风险、下周计划",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Key progress: beta launch complete. Risks: vendor API delay.",
+          "glossZh": "重点进展：内测已上线。风险：供应商 API 延迟。"
+        },
+        {
+          "speaker": "You",
+          "text": "Next week's plan focuses on bug bash. I'll consolidate highlights too.",
+          "glossZh": "下周计划聚焦集中修 bug。亮点也会一并整理。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-report-s06",
+      "titleZh": "发给上级",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Sending the rollup to leadership now — I'll cc my manager.",
+          "glossZh": "现在把汇总发给上级——会抄送我的经理。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Received. Clear and concise — thanks.",
+          "glossZh": "收到了。清晰简洁——谢谢。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "weekly-report-lc1",
+      "promptZh": "周报截止时间是？",
+      "options": ["周一早上", "周四下午 5 点", "下个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "weekly-report-lc2",
+      "promptZh": "对未提交同事应怎么做？",
+      "options": ["友好提醒催交", "公开批评", "直接开除"],
+      "answerIndex": 0
+    },
+    {
+      "id": "weekly-report-lc3",
+      "promptZh": "汇总后要整理哪些内容？",
+      "options": ["仅私人聊天", "重点进展、风险、下周计划", "仅表情包"],
+      "answerIndex": 1
+    },
+    {
+      "id": "weekly-report-lc4",
+      "promptZh": "本周提到的风险是？",
+      "options": ["供应商 API 延迟", "办公室装修", "没有风险"],
+      "answerIndex": 0
+    },
+    {
+      "id": "weekly-report-lc5",
+      "promptZh": "最终周报发给谁？",
+      "options": ["仅发给自己", "发给上级", "发给客户全体"],
+      "answerIndex": 1
+    }
+  ]
+}

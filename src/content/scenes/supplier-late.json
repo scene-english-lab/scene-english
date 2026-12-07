@@ -1,0 +1,242 @@
+{
+  "id": "supplier-late",
+  "titleZh": "供应商逾期交付，追责并且约定补偿",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "supplier-late-contact",
+      "phrase": "reach the supplier contact",
+      "glossZh": "联系供应商对接人",
+      "example": "I need to reach the supplier contact today."
+    },
+    {
+      "id": "supplier-late-delay",
+      "phrase": "delivery delay / overdue",
+      "glossZh": "交付延期 / 逾期",
+      "example": "We're calling about the delivery delay."
+    },
+    {
+      "id": "supplier-late-fact",
+      "phrase": "The shipment is overdue by…",
+      "glossZh": "货物已逾期……",
+      "example": "The shipment is overdue by eight business days."
+    },
+    {
+      "id": "supplier-late-impact",
+      "phrase": "business loss / impact",
+      "glossZh": "业务损失 / 影响",
+      "example": "This delay caused measurable business loss."
+    },
+    {
+      "id": "supplier-late-contract",
+      "phrase": "per the contract",
+      "glossZh": "对照合同",
+      "example": "Per the contract, late delivery triggers penalties."
+    },
+    {
+      "id": "supplier-late-penalty",
+      "phrase": "penalty / compensation",
+      "glossZh": "违约金 / 补偿",
+      "example": "We need to discuss compensation for the delay."
+    },
+    {
+      "id": "supplier-late-remedy",
+      "phrase": "remedy delivery date",
+      "glossZh": "补救交付时间",
+      "example": "What's the remedy delivery date you can commit to?"
+    },
+    {
+      "id": "supplier-late-commit",
+      "phrase": "firm commitment",
+      "glossZh": "明确承诺",
+      "example": "We need a firm commitment in writing."
+    },
+    {
+      "id": "supplier-late-record",
+      "phrase": "record the agreement in writing",
+      "glossZh": "书面记录协商结果",
+      "example": "I'll record the agreement in writing after this call."
+    },
+    {
+      "id": "supplier-late-sla",
+      "phrase": "missed SLA",
+      "glossZh": "未达成服务水平协议",
+      "example": "This is a missed SLA under section 6."
+    },
+    {
+      "id": "supplier-late-credit",
+      "phrase": "service credit",
+      "glossZh": "服务抵扣 / 补偿额度",
+      "example": "We're requesting a 10% service credit."
+    },
+    {
+      "id": "supplier-late-escalate-vendor",
+      "phrase": "escalate within your organization",
+      "glossZh": "在贵方内部升级",
+      "example": "Please escalate within your organization if needed."
+    },
+    {
+      "id": "supplier-late-acknowledge",
+      "phrase": "acknowledge the delay",
+      "glossZh": "承认延期事实",
+      "example": "Please acknowledge the delay on record."
+    },
+    {
+      "id": "supplier-late-follow-up",
+      "phrase": "written follow-up",
+      "glossZh": "书面跟进",
+      "example": "You'll receive a written follow-up within an hour."
+    },
+    {
+      "id": "supplier-late-accept",
+      "phrase": "accept the compensation terms",
+      "glossZh": "接受补偿条款",
+      "example": "Do you accept the compensation terms as discussed?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "supplier-late-s01",
+      "titleZh": "联系供应商对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Pat — this is Lin from Apex. I need to reach you about PO-4412.",
+          "glossZh": "你好 Pat——我是 Apex 的 Lin。想就 PO-4412 联系你。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Hi Lin. I'm the supplier contact for that order. What's up?",
+          "glossZh": "你好 Lin。我是那单的对接人。什么事？"
+        }
+      ]
+    },
+    {
+      "id": "supplier-late-s02",
+      "titleZh": "指出交付延期事实",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The shipment is overdue by eight business days. Please acknowledge the delay on record.",
+          "glossZh": "货物已逾期八个工作日。请正式承认延期事实。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Yes — we missed the SLA under section 6. I'm sorry.",
+          "glossZh": "是的——我们未达成第 6 条 SLA。抱歉。"
+        }
+      ]
+    },
+    {
+      "id": "supplier-late-s03",
+      "titleZh": "说明延期带来的业务损失",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This delay caused measurable business loss — we had to pause a client rollout.",
+          "glossZh": "这次延期造成了可衡量的业务损失——我们被迫暂停客户上线。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our team burned extra overtime waiting on your parts.",
+          "glossZh": "团队还因等你们的物料加班。"
+        }
+      ]
+    },
+    {
+      "id": "supplier-late-s04",
+      "titleZh": "对照合同沟通违约补偿方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Per the contract, late delivery triggers penalties. We're requesting a 10% service credit.",
+          "glossZh": "对照合同，延期触发违约条款。我们要求 10% 服务抵扣。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "I need to escalate within our organization, but 10% should be workable.",
+          "glossZh": "我需要在内部升级，但 10% 应该可行。"
+        },
+        {
+          "speaker": "You",
+          "text": "Do you accept the compensation terms as discussed?",
+          "glossZh": "你们接受刚才讨论的补偿条款吗？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Yes — pending manager sign-off today.",
+          "glossZh": "接受——今天等经理签核。"
+        }
+      ]
+    },
+    {
+      "id": "supplier-late-s05",
+      "titleZh": "确认补救交付时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the remedy delivery date you can commit to?",
+          "glossZh": "你们能承诺的补救交付时间是哪天？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Firm commitment: full delivery this Wednesday by 5 p.m.",
+          "glossZh": "明确承诺：本周三下午 5 点前全部交齐。"
+        }
+      ]
+    },
+    {
+      "id": "supplier-late-s06",
+      "titleZh": "书面记录本次协商结果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll record the agreement in writing — credit, date, and owners.",
+          "glossZh": "我会书面记录协商结果——补偿、日期和责任人。"
+        },
+        {
+          "speaker": "You",
+          "text": "You'll receive a written follow-up within an hour. Please reply to confirm.",
+          "glossZh": "一小时内你会收到书面跟进。请回复确认。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Understood. We'll confirm by email.",
+          "glossZh": "明白。我们会邮件确认。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "supplier-late-lc1",
+      "promptZh": "货物逾期多久？",
+      "options": ["八个工作日", "一小时", "尚未逾期"],
+      "answerIndex": 0
+    },
+    {
+      "id": "supplier-late-lc2",
+      "promptZh": "延期造成了什么影响？",
+      "options": ["没有影响", "客户上线暂停等业务损失", "只影响供应商自己"],
+      "answerIndex": 1
+    },
+    {
+      "id": "supplier-late-lc3",
+      "promptZh": "要求的补偿是？",
+      "options": ["10% 服务抵扣", "免费旅游", "取消合同不谈补偿"],
+      "answerIndex": 0
+    },
+    {
+      "id": "supplier-late-lc4",
+      "promptZh": "补救交付承诺是？",
+      "options": ["下个月再说", "本周三下午 5 点前交齐", "无法交付"],
+      "answerIndex": 1
+    },
+    {
+      "id": "supplier-late-lc5",
+      "promptZh": "协商结束后要做什么？",
+      "options": ["仅口头记住", "书面记录协商结果", "删除往来邮件"],
+      "answerIndex": 1
+    }
+  ]
+}

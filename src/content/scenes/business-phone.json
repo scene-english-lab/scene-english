@@ -1,0 +1,285 @@
+{
+  "id": "business-phone",
+  "titleZh": "商务电话沟通",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "bp-intro-call",
+      "phrase": "This is… from…",
+      "glossZh": "我是……，来自……",
+      "example": "Hi, this is Alex Chen from BrightTech."
+    },
+    {
+      "id": "bp-right-person",
+      "phrase": "Am I speaking with…?",
+      "glossZh": "请问是……吗？",
+      "example": "Am I speaking with Jordan Lee?"
+    },
+    {
+      "id": "bp-calling-about",
+      "phrase": "I'm calling about…",
+      "glossZh": "我致电是关于……",
+      "example": "I'm calling about the proposal we sent last week."
+    },
+    {
+      "id": "bp-purpose",
+      "phrase": "The reason for my call is…",
+      "glossZh": "致电来意是……",
+      "example": "The reason for my call is to confirm next steps."
+    },
+    {
+      "id": "bp-repeat",
+      "phrase": "Sorry — let me say that again more slowly",
+      "glossZh": "抱歉——我放慢再说一遍",
+      "example": "Sorry — let me say that again more slowly."
+    },
+    {
+      "id": "bp-didnt-catch",
+      "phrase": "Sorry, I didn't catch that",
+      "glossZh": "抱歉，没听清",
+      "example": "Sorry, I didn't catch that — could you repeat?"
+    },
+    {
+      "id": "bp-key-point",
+      "phrase": "The key point is…",
+      "glossZh": "关键点是……",
+      "example": "The key point is the delivery date."
+    },
+    {
+      "id": "bp-confirm-info",
+      "phrase": "Just to confirm…",
+      "glossZh": "确认一下……",
+      "example": "Just to confirm — the quote is $12,000."
+    },
+    {
+      "id": "bp-numbers",
+      "phrase": "Let me repeat the numbers",
+      "glossZh": "我重复一下数字",
+      "example": "Let me repeat the numbers: one-two thousand."
+    },
+    {
+      "id": "bp-summarize",
+      "phrase": "To summarize what we agreed…",
+      "glossZh": "总结一下我们达成的共识……",
+      "example": "To summarize what we agreed: kickoff next Monday."
+    },
+    {
+      "id": "bp-follow-up",
+      "phrase": "How should we follow up?",
+      "glossZh": "后续怎么跟进？",
+      "example": "How should we follow up — email or another call?"
+    },
+    {
+      "id": "bp-email",
+      "phrase": "I'll send a recap by email",
+      "glossZh": "我会发邮件复盘",
+      "example": "I'll send a recap by email today."
+    },
+    {
+      "id": "bp-next-call",
+      "phrase": "Shall we schedule another call?",
+      "glossZh": "要不要再约一通电话？",
+      "example": "Shall we schedule another call on Friday?"
+    },
+    {
+      "id": "bp-thanks",
+      "phrase": "Thanks for your time",
+      "glossZh": "感谢您的时间",
+      "example": "Thanks for your time today."
+    },
+    {
+      "id": "bp-goodbye",
+      "phrase": "Talk soon / Goodbye",
+      "glossZh": "稍后聊 / 再见",
+      "example": "Talk soon. Goodbye."
+    },
+    {
+      "id": "bp-hang-up",
+      "phrase": "I'll let you go",
+      "glossZh": "那就不打扰了",
+      "example": "I'll let you go — take care."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bp-s01",
+      "titleZh": "拨通对方电话，自报姓名和公司",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi, this is Alex Chen from BrightTech.",
+          "glossZh": "您好，我是 BrightTech 的 Alex Chen。"
+        },
+        {
+          "speaker": "Reception",
+          "text": "Hello Alex — one moment, please.",
+          "glossZh": "您好 Alex——请稍等。"
+        }
+      ]
+    },
+    {
+      "id": "bp-s02",
+      "titleZh": "确认接听人是否是目标对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Am I speaking with Jordan Lee?",
+          "glossZh": "请问是 Jordan Lee 吗？"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Yes, this is Jordan. How can I help?",
+          "glossZh": "是的，我是 Jordan。有什么事？"
+        }
+      ]
+    },
+    {
+      "id": "bp-s03",
+      "titleZh": "说明致电来意",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm calling about the proposal we sent last week.",
+          "glossZh": "我致电是关于上周发的方案。"
+        },
+        {
+          "speaker": "You",
+          "text": "The reason for my call is to confirm next steps and the quote.",
+          "glossZh": "来意是确认下一步和报价。"
+        }
+      ]
+    },
+    {
+      "id": "bp-s04",
+      "titleZh": "对方没听清，放慢语速重复信息",
+      "turns": [
+        {
+          "speaker": "Jordan",
+          "text": "Sorry, I didn't catch that — the line is a bit noisy.",
+          "glossZh": "抱歉，没听清——线路有点吵。"
+        },
+        {
+          "speaker": "You",
+          "text": "No problem. Sorry — let me say that again more slowly.",
+          "glossZh": "没关系。抱歉——我放慢再说一遍。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm calling about last week's proposal — to confirm next steps.",
+          "glossZh": "我致电是关于上周的方案——确认下一步。"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Got it. Thanks.",
+          "glossZh": "明白了。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "bp-s05",
+      "titleZh": "沟通核心事项，确认关键信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The key point is the delivery date — we can start next Monday.",
+          "glossZh": "关键点是交付日期——我们下周一可以开工。"
+        },
+        {
+          "speaker": "You",
+          "text": "Just to confirm — the quote is twelve thousand dollars. Let me repeat the numbers: one-two thousand.",
+          "glossZh": "确认一下——报价是一万二千美元。数字再说一遍：一万二。"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Yes — $12,000 and kickoff Monday works for us.",
+          "glossZh": "对——一万二、周一开始，可以。"
+        }
+      ]
+    },
+    {
+      "id": "bp-s06",
+      "titleZh": "总结本次通话达成的共识",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To summarize what we agreed: kickoff next Monday, quote $12,000, scope unchanged.",
+          "glossZh": "总结共识：下周一开工、报价一万二、范围不变。"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "That's correct. Thanks for summarizing.",
+          "glossZh": "没错。谢谢总结。"
+        }
+      ]
+    },
+    {
+      "id": "bp-s07",
+      "titleZh": "确认后续跟进方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How should we follow up — email or another call?",
+          "glossZh": "后续怎么跟进——邮件还是再打电话？"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Email is fine. We can call Friday if needed.",
+          "glossZh": "邮件就行。需要的话周五再打。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. I'll send a recap by email today.",
+          "glossZh": "好。我今天发邮件复盘。"
+        }
+      ]
+    },
+    {
+      "id": "bp-s08",
+      "titleZh": "礼貌道别，挂断电话",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for your time today. I'll let you go — talk soon.",
+          "glossZh": "感谢您今天的时间。那就不打扰了——稍后聊。"
+        },
+        {
+          "speaker": "Jordan",
+          "text": "Thanks, Alex. Goodbye.",
+          "glossZh": "谢谢，Alex。再见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bp-lc1",
+      "promptZh": "接通后首先要做什么？",
+      "options": ["直接谈价格", "自报姓名和公司", "先沉默等待"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bp-lc2",
+      "promptZh": "对方没听清时应怎么做？",
+      "options": ["立刻挂断", "放慢语速重复", "改发短信不说了"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bp-lc3",
+      "promptZh": "确认的报价是多少？",
+      "options": ["$1,200", "$120,000", "$12,000"],
+      "answerIndex": 2
+    },
+    {
+      "id": "bp-lc4",
+      "promptZh": "双方达成的开工时间是？",
+      "options": ["下周一", "下周五", "下个月"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bp-lc5",
+      "promptZh": "后续主要跟进方式是？",
+      "options": ["只发短信", "发邮件复盘", "当面拜访"],
+      "answerIndex": 1
+    }
+  ]
+}

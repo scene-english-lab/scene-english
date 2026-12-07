@@ -1,0 +1,242 @@
+{
+  "id": "gas-station",
+  "titleZh": "自助加油机加油",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "gas-station",
+      "phrase": "gas station",
+      "glossZh": "加油站",
+      "example": "Pull into the gas station."
+    },
+    {
+      "id": "gas-pump",
+      "phrase": "pump / fuel pump",
+      "glossZh": "加油机 / 油枪位",
+      "example": "Stop at pump number four."
+    },
+    {
+      "id": "gas-engine-off",
+      "phrase": "turn off the engine",
+      "glossZh": "熄火",
+      "example": "Turn off the engine before fueling."
+    },
+    {
+      "id": "gas-cap",
+      "phrase": "open the fuel cap",
+      "glossZh": "打开油箱盖",
+      "example": "Open the fuel cap on the left side."
+    },
+    {
+      "id": "gas-prepay",
+      "phrase": "prepay at the counter",
+      "glossZh": "到柜台预存",
+      "example": "You can prepay at the counter."
+    },
+    {
+      "id": "gas-scan",
+      "phrase": "scan the QR code",
+      "glossZh": "扫码",
+      "example": "Scan the QR code on the pump."
+    },
+    {
+      "id": "gas-octane",
+      "phrase": "92 / 95 octane",
+      "glossZh": "92 / 95 号油",
+      "example": "Fill it with 95 octane, please."
+    },
+    {
+      "id": "gas-nozzle",
+      "phrase": "fuel nozzle",
+      "glossZh": "油枪",
+      "example": "Pick up the fuel nozzle."
+    },
+    {
+      "id": "gas-fill",
+      "phrase": "fill it up",
+      "glossZh": "加满",
+      "example": "Fill it up, please."
+    },
+    {
+      "id": "gas-watch",
+      "phrase": "watch the meter",
+      "glossZh": "留意加油量",
+      "example": "Watch the meter while it fills."
+    },
+    {
+      "id": "gas-stop",
+      "phrase": "It stops automatically",
+      "glossZh": "它会自动跳枪",
+      "example": "It stops automatically when the tank is full."
+    },
+    {
+      "id": "gas-return",
+      "phrase": "put the nozzle back",
+      "glossZh": "放回油枪",
+      "example": "Put the nozzle back on the pump."
+    },
+    {
+      "id": "gas-total",
+      "phrase": "total amount",
+      "glossZh": "总金额",
+      "example": "The total is 320."
+    },
+    {
+      "id": "gas-receipt",
+      "phrase": "receipt / invoice",
+      "glossZh": "票据 / 发票",
+      "example": "Can I get a receipt?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "gas-s01",
+      "titleZh": "开车驶入加油站，停到油枪位置",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Gas station ahead · Pay at the pump or inside",
+          "glossZh": "前方加油站 · 油枪旁或店内付款"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll pull up to pump four. It's free.",
+          "glossZh": "我开到 4 号油枪。那里空着。"
+        }
+      ]
+    },
+    {
+      "id": "gas-s02",
+      "titleZh": "熄火，打开油箱盖",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Engine off. Now I'll open the fuel cap on the left side.",
+          "glossZh": "熄火了。现在打开左侧油箱盖。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "No smoking · Turn off your engine",
+          "glossZh": "禁止吸烟 · 请熄火"
+        }
+      ]
+    },
+    {
+      "id": "gas-s03",
+      "titleZh": "扫码或者到柜台预存金额",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Scan the QR code to start, or prepay inside.",
+          "glossZh": "扫码开始，或到店内预付款。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll scan and prepay three hundred.",
+          "glossZh": "我扫码预付三百。"
+        }
+      ]
+    },
+    {
+      "id": "gas-s04",
+      "titleZh": "拿起油枪，选择油品",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Select your fuel type: 92 or 95.",
+          "glossZh": "请选择油品：92 或 95。"
+        },
+        {
+          "speaker": "You",
+          "text": "95 for this car. I'll pick up the nozzle.",
+          "glossZh": "这车加 95。我拿起油枪。"
+        }
+      ]
+    },
+    {
+      "id": "gas-s05",
+      "titleZh": "握住油枪加油，留意油量",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll squeeze the handle and watch the meter.",
+          "glossZh": "我握住把手，盯着加油量。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Fueling in progress. It stops automatically when the tank is full.",
+          "glossZh": "正在加油。加满会自动跳枪。"
+        }
+      ]
+    },
+    {
+      "id": "gas-s06",
+      "titleZh": "加满，放回油枪",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It clicked. The tank is full. Let me put the nozzle back.",
+          "glossZh": "跳枪了，加满了。我把油枪放回去。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Thank you. Please close the fuel cap.",
+          "glossZh": "谢谢。请盖好油箱盖。"
+        }
+      ]
+    },
+    {
+      "id": "gas-s07",
+      "titleZh": "核对金额，拿好票据离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The total is 287. I prepaid 300, so I have 13 left.",
+          "glossZh": "总额 287。我预付了 300，还剩 13。"
+        },
+        {
+          "speaker": "Attendant",
+          "text": "The refund goes back to your app. Do you need a receipt?",
+          "glossZh": "余额退回 App。需要票据吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, please. I'll take the receipt and go.",
+          "glossZh": "要，谢谢。我拿好票据就走。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "gas-lc1",
+      "promptZh": "车停在哪里？",
+      "options": ["4 号油枪", "2 号油枪", "店内门口"],
+      "answerIndex": 0
+    },
+    {
+      "id": "gas-lc2",
+      "promptZh": "这辆车加什么油？",
+      "options": ["92", "95", "柴油"],
+      "answerIndex": 1
+    },
+    {
+      "id": "gas-lc3",
+      "promptZh": "预付了多少钱？",
+      "options": ["200", "287", "300"],
+      "answerIndex": 2
+    },
+    {
+      "id": "gas-lc4",
+      "promptZh": "油箱加满时会发生什么？",
+      "options": ["油枪自动跳枪", "机器报警", "需要人工停止"],
+      "answerIndex": 0
+    },
+    {
+      "id": "gas-lc5",
+      "promptZh": "剩下的钱怎么处理？",
+      "options": ["退回 App", "必须店内领取现金", "不能退"],
+      "answerIndex": 0
+    }
+  ]
+}

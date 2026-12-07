@@ -1,0 +1,247 @@
+{
+  "id": "restaurant-replace",
+  "titleZh": "在餐厅要求更换菜品",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "restaurant-replace-served",
+      "phrase": "the dish has been served",
+      "glossZh": "上菜了",
+      "example": "The dish has just been served."
+    },
+    {
+      "id": "restaurant-replace-problem",
+      "phrase": "there's a problem with the dish",
+      "glossZh": "菜品有问题",
+      "example": "There's a problem with this dish."
+    },
+    {
+      "id": "restaurant-replace-wave",
+      "phrase": "wave / get the server's attention",
+      "glossZh": "招手叫服务员",
+      "example": "Excuse me — could I get your attention?"
+    },
+    {
+      "id": "restaurant-replace-server",
+      "phrase": "server / waiter / waitress",
+      "glossZh": "服务员",
+      "example": "Could I speak to the server?"
+    },
+    {
+      "id": "restaurant-replace-explain",
+      "phrase": "explain the issue",
+      "glossZh": "说明问题",
+      "example": "I'd like to explain the issue with this dish."
+    },
+    {
+      "id": "restaurant-replace-cold",
+      "phrase": "cold / undercooked / wrong order",
+      "glossZh": "凉了 / 没熟 / 上错菜",
+      "example": "This steak is cold and undercooked."
+    },
+    {
+      "id": "restaurant-replace-replace",
+      "phrase": "Could you replace this?",
+      "glossZh": "能更换吗？",
+      "example": "Could you replace this dish, please?"
+    },
+    {
+      "id": "restaurant-replace-refund",
+      "phrase": "refund / take it off the bill",
+      "glossZh": "退款 / 从账单去掉",
+      "example": "Or could you refund it / take it off the bill?"
+    },
+    {
+      "id": "restaurant-replace-kitchen",
+      "phrase": "kitchen / back to the kitchen",
+      "glossZh": "后厨",
+      "example": "I'll take it back to the kitchen."
+    },
+    {
+      "id": "restaurant-replace-wait",
+      "phrase": "wait for a new dish",
+      "glossZh": "等待新菜",
+      "example": "I'll wait for a new dish."
+    },
+    {
+      "id": "restaurant-replace-confirm",
+      "phrase": "confirm the refund",
+      "glossZh": "确认退款",
+      "example": "Could you confirm the refund?"
+    },
+    {
+      "id": "restaurant-replace-sorry",
+      "phrase": "I'm sorry about that",
+      "glossZh": "很抱歉",
+      "example": "I'm sorry about that — we'll fix it right away."
+    },
+    {
+      "id": "restaurant-replace-allergy",
+      "phrase": "I ordered without… / allergy",
+      "glossZh": "我点的是不含…… / 过敏",
+      "example": "I ordered without peanuts — I have an allergy."
+    },
+    {
+      "id": "restaurant-replace-new",
+      "phrase": "here's a fresh one",
+      "glossZh": "这是新做的",
+      "example": "Here's a fresh one from the kitchen."
+    },
+    {
+      "id": "restaurant-replace-thanks",
+      "phrase": "Thank you for fixing this",
+      "glossZh": "谢谢处理",
+      "example": "Thank you for fixing this."
+    }
+  ],
+  "steps": [
+    {
+      "id": "restaurant-replace-s01",
+      "titleZh": "上菜之后发现菜品问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The steak just arrived… but it's cold, and I asked for medium — this looks rare.",
+          "glossZh": "牛排刚上……但是是凉的，我点的五分熟——这看起来偏生。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's definitely a problem with this dish.",
+          "glossZh": "这道菜确实有问题。"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-replace-s02",
+      "titleZh": "招手叫来服务员",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — could I get your attention?",
+          "glossZh": "打扰一下——能过来一下吗？"
+        },
+        {
+          "speaker": "Server",
+          "text": "Of course. How can I help?",
+          "glossZh": "当然。有什么可以帮忙？"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-replace-s03",
+      "titleZh": "说明菜品问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This steak is cold, and it's undercooked — I ordered medium.",
+          "glossZh": "这牛排是凉的，而且偏生——我点的是五分熟。"
+        },
+        {
+          "speaker": "Server",
+          "text": "I'm sorry about that. Let me take a look.",
+          "glossZh": "非常抱歉。我看一下。"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-replace-s04",
+      "titleZh": "提出更换或者退款诉求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you replace this with a fresh medium steak? Or take it off the bill.",
+          "glossZh": "能换成一份新的五分熟牛排吗？或者从账单去掉。"
+        },
+        {
+          "speaker": "Server",
+          "text": "We'll remake it right away — no charge if you'd rather not wait.",
+          "glossZh": "我们马上重做——如果您不想等也可以免单去掉。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please remake it. I'll wait.",
+          "glossZh": "请重做。我可以等。"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-replace-s05",
+      "titleZh": "服务员确认，带回后厨处理",
+      "turns": [
+        {
+          "speaker": "Server",
+          "text": "Understood — medium, hot and fresh. I'll take it back to the kitchen now.",
+          "glossZh": "明白——五分熟，热的新鲜的。我现在带回后厨。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you.",
+          "glossZh": "谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "restaurant-replace-s06",
+      "titleZh": "等待新菜或者确认退款",
+      "turns": [
+        {
+          "speaker": "Server",
+          "text": "Here's a fresh medium steak. Sorry again for the wait.",
+          "glossZh": "这是新做的五分熟牛排。再次抱歉让您久等。"
+        },
+        {
+          "speaker": "You",
+          "text": "This looks good. Thank you for fixing this.",
+          "glossZh": "看起来不错。谢谢帮忙处理。"
+        },
+        {
+          "speaker": "Server",
+          "text": "Enjoy your meal — and this dish is on us if anything's still wrong.",
+          "glossZh": "请慢用——若还有问题这道菜算我们的。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "restaurant-replace-lc1",
+      "promptZh": "牛排有什么问题？",
+      "options": [
+        "凉了而且偏生",
+        "太咸了",
+        "上错成鸡"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "restaurant-replace-lc2",
+      "promptZh": "顾客原本点的是几分熟？",
+      "options": [
+        "全熟",
+        "五分熟",
+        "一分熟"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "restaurant-replace-lc3",
+      "promptZh": "顾客最终选择了什么？",
+      "options": [
+        "直接退款",
+        "换别的餐厅",
+        "重做一份"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "restaurant-replace-lc4",
+      "promptZh": "服务员把菜带回哪里？",
+      "options": [
+        "后厨",
+        "收银台",
+        "隔壁桌"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

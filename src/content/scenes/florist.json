@@ -1,0 +1,258 @@
+{
+  "id": "florist",
+  "titleZh": "花店买花",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "florist-shop",
+      "phrase": "florist / flower shop",
+      "glossZh": "花店",
+      "example": "Is there a florist nearby?"
+    },
+    {
+      "id": "florist-staff",
+      "phrase": "florist / shop assistant",
+      "glossZh": "花店店员",
+      "example": "The florist can help you choose."
+    },
+    {
+      "id": "florist-occasion",
+      "phrase": "What's the occasion?",
+      "glossZh": "什么用途 / 什么场合？",
+      "example": "What's the occasion — birthday or visit?"
+    },
+    {
+      "id": "florist-birthday",
+      "phrase": "birthday",
+      "glossZh": "生日",
+      "example": "They're for a birthday."
+    },
+    {
+      "id": "florist-visit",
+      "phrase": "visit / get-well visit",
+      "glossZh": "探望",
+      "example": "I'm visiting a friend in the hospital."
+    },
+    {
+      "id": "florist-bouquet",
+      "phrase": "bouquet",
+      "glossZh": "花束",
+      "example": "I'd like a mixed bouquet."
+    },
+    {
+      "id": "florist-flowers",
+      "phrase": "roses / lilies / baby's breath",
+      "glossZh": "玫瑰 / 百合 / 满天星",
+      "example": "Do you have roses and baby's breath?"
+    },
+    {
+      "id": "florist-choose",
+      "phrase": "pick / choose the flowers",
+      "glossZh": "挑选花材",
+      "example": "You can pick the flowers you like."
+    },
+    {
+      "id": "florist-wrap",
+      "phrase": "wrapping / packaging style",
+      "glossZh": "包装样式",
+      "example": "Which wrapping style do you prefer?"
+    },
+    {
+      "id": "florist-paper",
+      "phrase": "kraft paper / ribbon",
+      "glossZh": "牛皮纸 / 丝带",
+      "example": "Kraft paper with a simple ribbon, please."
+    },
+    {
+      "id": "florist-card",
+      "phrase": "write a card / message card",
+      "glossZh": "写卡片",
+      "example": "Can I write a card to go with it?"
+    },
+    {
+      "id": "florist-message",
+      "phrase": "Happy birthday / Get well soon",
+      "glossZh": "生日快乐 / 早日康复",
+      "example": "Please write: Happy birthday!"
+    },
+    {
+      "id": "florist-pay",
+      "phrase": "pay / how much",
+      "glossZh": "付款 / 多少钱",
+      "example": "How much is the bouquet?"
+    },
+    {
+      "id": "florist-take",
+      "phrase": "take them with me",
+      "glossZh": "带走花束",
+      "example": "I'll take them with me."
+    },
+    {
+      "id": "florist-budget",
+      "phrase": "around… / budget",
+      "glossZh": "预算大约……",
+      "example": "My budget is around 150."
+    },
+    {
+      "id": "florist-fresh",
+      "phrase": "fresh flowers",
+      "glossZh": "新鲜花材",
+      "example": "These are today's fresh flowers."
+    }
+  ],
+  "steps": [
+    {
+      "id": "florist-s01",
+      "titleZh": "走进花店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — is this the florist?",
+          "glossZh": "你好——这是花店吗？"
+        },
+        {
+          "speaker": "Florist",
+          "text": "Yes, welcome. Come in.",
+          "glossZh": "是的，欢迎光临。请进。"
+        }
+      ]
+    },
+    {
+      "id": "florist-s02",
+      "titleZh": "和店员说用途（生日 / 探望）",
+      "turns": [
+        {
+          "speaker": "Florist",
+          "text": "What's the occasion — birthday or a visit?",
+          "glossZh": "什么用途——生日还是探望？"
+        },
+        {
+          "speaker": "You",
+          "text": "They're for a birthday. My budget is around 150.",
+          "glossZh": "是生日用的。预算大概 150。"
+        },
+        {
+          "speaker": "Florist",
+          "text": "Perfect. We can make a cheerful bouquet.",
+          "glossZh": "好。我们可以做一束活泼一点的花。"
+        }
+      ]
+    },
+    {
+      "id": "florist-s03",
+      "titleZh": "挑选花材",
+      "turns": [
+        {
+          "speaker": "Florist",
+          "text": "You can pick the flowers. We have roses, lilies, and baby's breath.",
+          "glossZh": "您可以选花材。有玫瑰、百合和满天星。"
+        },
+        {
+          "speaker": "You",
+          "text": "Roses and baby's breath, please. These look fresh.",
+          "glossZh": "要玫瑰和满天星。这些看起来很新鲜。"
+        },
+        {
+          "speaker": "Florist",
+          "text": "Yes — today's fresh flowers.",
+          "glossZh": "是的——今天的新鲜花材。"
+        }
+      ]
+    },
+    {
+      "id": "florist-s04",
+      "titleZh": "确认包装样式",
+      "turns": [
+        {
+          "speaker": "Florist",
+          "text": "Which wrapping style do you prefer — kraft paper or colored wrap?",
+          "glossZh": "包装喜欢哪种——牛皮纸还是彩纸？"
+        },
+        {
+          "speaker": "You",
+          "text": "Kraft paper with a simple ribbon, please.",
+          "glossZh": "牛皮纸加一条简单丝带。"
+        }
+      ]
+    },
+    {
+      "id": "florist-s05",
+      "titleZh": "询问是否可以写卡片",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I write a card to go with it?",
+          "glossZh": "可以附一张卡片吗？"
+        },
+        {
+          "speaker": "Florist",
+          "text": "Of course. What should it say?",
+          "glossZh": "当然。写什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "Please write: Happy birthday!",
+          "glossZh": "请写：生日快乐！"
+        }
+      ]
+    },
+    {
+      "id": "florist-s06",
+      "titleZh": "付款，带走花束",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is the bouquet?",
+          "glossZh": "这束花多少钱？"
+        },
+        {
+          "speaker": "Florist",
+          "text": "148, including the card and wrapping.",
+          "glossZh": "148，含卡片和包装。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll pay by phone. Thanks — I'll take them with me.",
+          "glossZh": "手机支付。谢谢——我带走。"
+        },
+        {
+          "speaker": "Florist",
+          "text": "Here's your bouquet. Have a lovely day.",
+          "glossZh": "花束给您。祝您愉快。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "fl-lc1",
+      "promptZh": "买花用途是什么？",
+      "options": ["生日", "探望病人", "婚礼现场布置"],
+      "answerIndex": 0
+    },
+    {
+      "id": "fl-lc2",
+      "promptZh": "顾客预算大约多少？",
+      "options": ["50", "300", "150"],
+      "answerIndex": 2
+    },
+    {
+      "id": "fl-lc3",
+      "promptZh": "选了哪些花材？",
+      "options": ["百合和康乃馨", "玫瑰和满天星", "只有向日葵"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fl-lc4",
+      "promptZh": "包装样式选的是？",
+      "options": ["彩纸大红花", "塑料袋", "牛皮纸加简单丝带"],
+      "answerIndex": 2
+    },
+    {
+      "id": "fl-lc5",
+      "promptZh": "卡片上写什么？",
+      "options": ["Happy birthday!", "Get well soon", "Congratulations"],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "id": "negotiate-supplier",
+  "titleZh": "和供应商谈价格，争取优惠",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "negotiate-supplier-reach-out",
+      "phrase": "I'd like to speak with your account manager",
+      "glossZh": "我想找你们的客户经理",
+      "example": "I'd like to speak with your account manager about pricing."
+    },
+    {
+      "id": "negotiate-supplier-volume",
+      "phrase": "estimated purchase volume",
+      "glossZh": "预估采购量",
+      "example": "Our estimated purchase volume is 5,000 units this quarter."
+    },
+    {
+      "id": "negotiate-supplier-forecast",
+      "phrase": "We're forecasting…",
+      "glossZh": "我们预估……",
+      "example": "We're forecasting higher volume next half."
+    },
+    {
+      "id": "negotiate-supplier-tiered",
+      "phrase": "tiered pricing / volume tiers",
+      "glossZh": "阶梯报价",
+      "example": "Could you share your tiered pricing?"
+    },
+    {
+      "id": "negotiate-supplier-quote-tiers",
+      "phrase": "What's the price at each tier?",
+      "glossZh": "各档价格是多少？",
+      "example": "What's the price at each volume tier?"
+    },
+    {
+      "id": "negotiate-supplier-discount",
+      "phrase": "We're hoping for a discount",
+      "glossZh": "我们希望能给到折扣",
+      "example": "We're hoping for a discount given the volume."
+    },
+    {
+      "id": "negotiate-supplier-better-rate",
+      "phrase": "Can you do better on the rate?",
+      "glossZh": "价格还能再优惠吗？",
+      "example": "Can you do better on the rate for 5,000 units?"
+    },
+    {
+      "id": "negotiate-supplier-offer",
+      "phrase": "We can offer…",
+      "glossZh": "我们可以给到……",
+      "example": "We can offer 8% off above 4,000 units."
+    },
+    {
+      "id": "negotiate-supplier-condition",
+      "phrase": "The discount is conditional on…",
+      "glossZh": "优惠条件是……",
+      "example": "The discount is conditional on a yearly commitment."
+    },
+    {
+      "id": "negotiate-supplier-weigh",
+      "phrase": "Let me weigh the terms",
+      "glossZh": "我权衡一下条件",
+      "example": "Let me weigh the terms with our team."
+    },
+    {
+      "id": "negotiate-supplier-accept",
+      "phrase": "We can accept that",
+      "glossZh": "我们可以接受",
+      "example": "We can accept that if MOQ stays flexible."
+    },
+    {
+      "id": "negotiate-supplier-counter",
+      "phrase": "Would you consider…?",
+      "glossZh": "你们能否考虑……？",
+      "example": "Would you consider 10% if we prepay 30%?"
+    },
+    {
+      "id": "negotiate-supplier-final-price",
+      "phrase": "Let's lock the final price",
+      "glossZh": "我们敲定最终价格",
+      "example": "Let's lock the final price at $18.50 per unit."
+    },
+    {
+      "id": "negotiate-supplier-confirm-in-writing",
+      "phrase": "Please confirm in writing",
+      "glossZh": "请书面确认",
+      "example": "Please confirm the final price in writing."
+    },
+    {
+      "id": "negotiate-supplier-sync-internal",
+      "phrase": "I'll sync this with our team",
+      "glossZh": "我会同步给内部",
+      "example": "I'll sync this with our team today."
+    },
+    {
+      "id": "negotiate-supplier-procurement",
+      "phrase": "procurement will update the PO",
+      "glossZh": "采购会更新采购单",
+      "example": "Procurement will update the PO with the new rate."
+    },
+    {
+      "id": "negotiate-supplier-deal",
+      "phrase": "We've got a deal",
+      "glossZh": "成交了",
+      "example": "Great — we've got a deal."
+    },
+    {
+      "id": "negotiate-supplier-thanks",
+      "phrase": "Thanks for working with us on this",
+      "glossZh": "感谢配合谈价",
+      "example": "Thanks for working with us on this pricing."
+    }
+  ],
+  "steps": [
+    {
+      "id": "negotiate-supplier-s01",
+      "titleZh": "联系供应商对接人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to speak with your account manager about pricing.",
+          "glossZh": "嗨——我想找客户经理谈一下价格。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "This is Lena, your account manager. Happy to help.",
+          "glossZh": "我是客户经理 Lena。乐意帮忙。"
+        }
+      ]
+    },
+    {
+      "id": "negotiate-supplier-s02",
+      "titleZh": "告知预估采购量",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Our estimated purchase volume is 5,000 units this quarter.",
+          "glossZh": "我们本季度预估采购量是 5,000 件。"
+        },
+        {
+          "speaker": "You",
+          "text": "We're forecasting higher volume next half if the rate works.",
+          "glossZh": "如果价格合适，下半年预估还会更高。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "That's helpful context. Thanks for sharing the forecast.",
+          "glossZh": "这个背景很有用。谢谢分享预估。"
+        }
+      ]
+    },
+    {
+      "id": "negotiate-supplier-s03",
+      "titleZh": "询问阶梯报价",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you share your tiered pricing? What's the price at each volume tier?",
+          "glossZh": "能给一下阶梯报价吗？各档价格是多少？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "At 1–2k it's $21; 2–4k is $19.50; above 4k is $19.",
+          "glossZh": "1–2 千件 21 美元；2–4 千 19.5；4 千以上 19。"
+        }
+      ]
+    },
+    {
+      "id": "negotiate-supplier-s04",
+      "titleZh": "提出希望给到折扣",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're hoping for a discount given the 5,000-unit volume.",
+          "glossZh": "考虑到 5,000 件的量，我们希望能给到折扣。"
+        },
+        {
+          "speaker": "You",
+          "text": "Can you do better on the rate? Would you consider 10% if we prepay 30%?",
+          "glossZh": "价格还能再优惠吗？如果我们预付 30%，能否考虑 9 折？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Let me check with pricing and get back in a minute.",
+          "glossZh": "我跟定价确认一下，马上回复。"
+        }
+      ]
+    },
+    {
+      "id": "negotiate-supplier-s05",
+      "titleZh": "对方给出优惠条件",
+      "turns": [
+        {
+          "speaker": "Supplier",
+          "text": "We can offer 8% off above 4,000 units — that lands at $18.50.",
+          "glossZh": "4 千件以上我们可以给 8% 优惠——落到 18.5 美元。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "The discount is conditional on a yearly commitment and the 30% prepay.",
+          "glossZh": "优惠条件是年度承诺，以及 30% 预付。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. Let me weigh the terms.",
+          "glossZh": "明白。我权衡一下条件。"
+        }
+      ]
+    },
+    {
+      "id": "negotiate-supplier-s06",
+      "titleZh": "权衡条件，确认是否接受",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We can accept that if MOQ stays flexible month to month.",
+          "glossZh": "如果月度起订量保持灵活，我们可以接受。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Agreed — no rigid monthly MOQ, just the yearly volume target.",
+          "glossZh": "可以——不设死月度起订，只要年度总量目标。"
+        },
+        {
+          "speaker": "You",
+          "text": "Then we're aligned on the conditions.",
+          "glossZh": "那条件上我们一致了。"
+        }
+      ]
+    },
+    {
+      "id": "negotiate-supplier-s07",
+      "titleZh": "敲定最终价格，同步给内部",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's lock the final price at $18.50 per unit. Please confirm in writing.",
+          "glossZh": "最终价格敲定每件 18.5 美元。请书面确认。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "I'll email the confirmation today. We've got a deal.",
+          "glossZh": "我今天发邮件确认。成交了。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll sync this with our team — procurement will update the PO. Thanks for working with us.",
+          "glossZh": "我会同步内部——采购会更新采购单。感谢配合。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ns-lc1",
+      "promptZh": "本季度预估采购量是？",
+      "options": ["500 件", "5,000 件", "50,000 件"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ns-lc2",
+      "promptZh": "4 千件以上原阶梯价是？",
+      "options": ["$21", "$19.50", "$19"],
+      "answerIndex": 2
+    },
+    {
+      "id": "ns-lc3",
+      "promptZh": "最终优惠后单价是？",
+      "options": ["$18.50", "$17.00", "$21.00"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ns-lc4",
+      "promptZh": "优惠附加条件包括？",
+      "options": ["必须当天下单", "年度承诺 + 30% 预付", "只能现金付款"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ns-lc5",
+      "promptZh": "敲定后内部谁更新采购单？",
+      "options": ["法务", "采购", "前台"],
+      "answerIndex": 1
+    }
+  ]
+}

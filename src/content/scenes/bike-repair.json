@@ -1,0 +1,252 @@
+{
+  "id": "bike-repair",
+  "titleZh": "自行车维修店修车",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "bike-repair-shop",
+      "phrase": "bike repair shop",
+      "glossZh": "自行车维修店",
+      "example": "Is there a bike repair shop nearby?"
+    },
+    {
+      "id": "bike-repair-push",
+      "phrase": "push the bike / walk the bike",
+      "glossZh": "推着自行车",
+      "example": "I'll push the bike to the shop."
+    },
+    {
+      "id": "bike-repair-mechanic",
+      "phrase": "mechanic / bike tech",
+      "glossZh": "修车师傅",
+      "example": "Could I talk to the mechanic?"
+    },
+    {
+      "id": "bike-repair-problem",
+      "phrase": "problem / what's wrong",
+      "glossZh": "故障 / 问题",
+      "example": "There's a problem with the brakes."
+    },
+    {
+      "id": "bike-repair-symptom",
+      "phrase": "symptom / how it feels",
+      "glossZh": "故障现象",
+      "example": "The symptom is a grinding noise when I brake."
+    },
+    {
+      "id": "bike-repair-inspect",
+      "phrase": "inspect / check the bike",
+      "glossZh": "检查车辆",
+      "example": "Let me inspect the bike."
+    },
+    {
+      "id": "bike-repair-brake",
+      "phrase": "brakes",
+      "glossZh": "刹车",
+      "example": "The brake pads are worn out."
+    },
+    {
+      "id": "bike-repair-chain",
+      "phrase": "chain",
+      "glossZh": "链条",
+      "example": "The chain needs oiling."
+    },
+    {
+      "id": "bike-repair-cost",
+      "phrase": "repair cost / labor fee",
+      "glossZh": "维修费",
+      "example": "What's the repair cost?"
+    },
+    {
+      "id": "bike-repair-agree",
+      "phrase": "agree to the repair",
+      "glossZh": "同意维修",
+      "example": "I agree — please go ahead with the repair."
+    },
+    {
+      "id": "bike-repair-wait",
+      "phrase": "wait / wait nearby",
+      "glossZh": "在一旁等候",
+      "example": "I'll wait nearby while you fix it."
+    },
+    {
+      "id": "bike-repair-test-ride",
+      "phrase": "test ride",
+      "glossZh": "试骑",
+      "example": "Can I take a quick test ride?"
+    },
+    {
+      "id": "bike-repair-fixed",
+      "phrase": "fixed / repaired",
+      "glossZh": "修好了",
+      "example": "Your bike is fixed."
+    },
+    {
+      "id": "bike-repair-pay",
+      "phrase": "pay / settle the bill",
+      "glossZh": "付款",
+      "example": "I'll pay now."
+    },
+    {
+      "id": "bike-repair-tire",
+      "phrase": "flat tire / puncture",
+      "glossZh": "爆胎 / 扎胎",
+      "example": "I think I have a flat tire."
+    },
+    {
+      "id": "bike-repair-gear",
+      "phrase": "gear shifting",
+      "glossZh": "变速 / 换挡",
+      "example": "The gear shifting feels rough."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bike-repair-s01",
+      "titleZh": "推着自行车到维修店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — is this the bike repair shop? I had to push the bike here.",
+          "glossZh": "打扰一下——这是自行车维修店吗？我是推过来的。"
+        },
+        {
+          "speaker": "Mechanic",
+          "text": "Yes. Come on in — what seems to be the problem?",
+          "glossZh": "是的。请进——哪里出问题了？"
+        }
+      ]
+    },
+    {
+      "id": "bike-repair-s02",
+      "titleZh": "和师傅描述车辆故障现象",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The brakes make a grinding noise, and gear shifting feels rough.",
+          "glossZh": "刹车有刺耳声，换挡也不顺畅。"
+        },
+        {
+          "speaker": "You",
+          "text": "It started yesterday after a long ride.",
+          "glossZh": "昨天骑了挺久之后开始的。"
+        },
+        {
+          "speaker": "Mechanic",
+          "text": "Okay. Let me take a look.",
+          "glossZh": "好。我看一下。"
+        }
+      ]
+    },
+    {
+      "id": "bike-repair-s03",
+      "titleZh": "师傅检查车辆，告知问题和维修费",
+      "turns": [
+        {
+          "speaker": "Mechanic",
+          "text": "The brake pads are worn out, and the chain needs cleaning and oil.",
+          "glossZh": "刹车片磨薄了，链条需要清洁上油。"
+        },
+        {
+          "speaker": "Mechanic",
+          "text": "Repair cost is about thirty-five dollars, including parts. Ready in forty minutes.",
+          "glossZh": "维修费大约三十五美元，含配件。四十分钟能好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thirty-five and forty minutes — that works for me.",
+          "glossZh": "三十五美元、四十分钟——可以。"
+        }
+      ]
+    },
+    {
+      "id": "bike-repair-s04",
+      "titleZh": "确认同意维修",
+      "turns": [
+        {
+          "speaker": "Mechanic",
+          "text": "Shall I go ahead with the repair?",
+          "glossZh": "可以开始修吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — I agree. Please go ahead.",
+          "glossZh": "是的——我同意。请修吧。"
+        }
+      ]
+    },
+    {
+      "id": "bike-repair-s05",
+      "titleZh": "在一旁等候维修完成",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll wait nearby. Is there a place to sit?",
+          "glossZh": "我在旁边等。有地方坐吗？"
+        },
+        {
+          "speaker": "Mechanic",
+          "text": "Sure — seats by the window. I'll call you when it's done.",
+          "glossZh": "有——窗边有座位。修好了叫您。"
+        },
+        {
+          "speaker": "Mechanic",
+          "text": "All done. Your bike is fixed.",
+          "glossZh": "好了。车修好了。"
+        }
+      ]
+    },
+    {
+      "id": "bike-repair-s06",
+      "titleZh": "试骑确认修好，付款离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I take a quick test ride?",
+          "glossZh": "能试骑一下吗？"
+        },
+        {
+          "speaker": "Mechanic",
+          "text": "Of course. Try the brakes and shift through the gears.",
+          "glossZh": "当然。试试刹车和换挡。"
+        },
+        {
+          "speaker": "You",
+          "text": "Feels great. Here's thirty-five dollars. Thanks!",
+          "glossZh": "感觉很好。这是三十五美元。谢谢！"
+        },
+        {
+          "speaker": "Mechanic",
+          "text": "You're welcome. Ride safe!",
+          "glossZh": "不客气。骑车注意安全！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bike-repair-lc1",
+      "promptZh": "顾客描述的故障现象是？",
+      "options": ["刹车刺耳、换挡不顺", "爆胎漏气", "车铃坏了"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bike-repair-lc2",
+      "promptZh": "师傅检查后发现什么问题？",
+      "options": ["车架变形", "刹车片磨薄、链条需清洁上油", "车轮歪了"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bike-repair-lc3",
+      "promptZh": "维修费和所需时间大约是？",
+      "options": ["二十美元，十分钟", "七十美元，两小时", "三十五美元，四十分钟"],
+      "answerIndex": 2
+    },
+    {
+      "id": "bike-repair-lc4",
+      "promptZh": "顾客付款前做了什么？",
+      "options": ["直接开走", "试骑确认刹车和换挡", "要求退货"],
+      "answerIndex": 1
+    }
+  ]
+}

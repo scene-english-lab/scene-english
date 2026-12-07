@@ -1,0 +1,263 @@
+{
+  "id": "camping-gear",
+  "titleZh": "露营装备店采购",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "camping-gear-store",
+      "phrase": "outdoor gear store",
+      "glossZh": "户外装备店",
+      "example": "Is there an outdoor gear store nearby?"
+    },
+    {
+      "id": "camping-gear-camping",
+      "phrase": "camping trip / go camping",
+      "glossZh": "露营",
+      "example": "I'm going camping this weekend."
+    },
+    {
+      "id": "camping-gear-tent",
+      "phrase": "tent",
+      "glossZh": "帐篷",
+      "example": "I need a two-person tent."
+    },
+    {
+      "id": "camping-gear-sleeping-bag",
+      "phrase": "sleeping bag",
+      "glossZh": "睡袋",
+      "example": "Which sleeping bag is good for cold nights?"
+    },
+    {
+      "id": "camping-gear-specs",
+      "phrase": "specs / specifications",
+      "glossZh": "参数 / 规格",
+      "example": "What are the specs of this tent?"
+    },
+    {
+      "id": "camping-gear-waterproof",
+      "phrase": "waterproof / water resistance",
+      "glossZh": "防水",
+      "example": "Is this tent waterproof?"
+    },
+    {
+      "id": "camping-gear-capacity",
+      "phrase": "capacity / sleeps how many",
+      "glossZh": "容纳人数",
+      "example": "What's the capacity — two or three people?"
+    },
+    {
+      "id": "camping-gear-try",
+      "phrase": "look at the real product / check in person",
+      "glossZh": "查看实物",
+      "example": "Can I look at the real product on the floor?"
+    },
+    {
+      "id": "camping-gear-tips",
+      "phrase": "usage tips / precautions",
+      "glossZh": "使用注意事项",
+      "example": "Any usage tips I should know?"
+    },
+    {
+      "id": "camping-gear-price",
+      "phrase": "price",
+      "glossZh": "价格",
+      "example": "How much is this tent?"
+    },
+    {
+      "id": "camping-gear-warranty",
+      "phrase": "warranty / after-sales",
+      "glossZh": "售后 / 保修",
+      "example": "What's the warranty on this sleeping bag?"
+    },
+    {
+      "id": "camping-gear-checkout",
+      "phrase": "check out / pay",
+      "glossZh": "结账",
+      "example": "I'll check out now."
+    },
+    {
+      "id": "camping-gear-take",
+      "phrase": "take it with me / take home",
+      "glossZh": "带走",
+      "example": "I'll take it with me today."
+    },
+    {
+      "id": "camping-gear-stove",
+      "phrase": "camping stove",
+      "glossZh": "露营炉具",
+      "example": "Do you sell camping stoves too?"
+    },
+    {
+      "id": "camping-gear-recommend",
+      "phrase": "recommend",
+      "glossZh": "推荐",
+      "example": "What would you recommend for a beginner?"
+    },
+    {
+      "id": "camping-gear-season",
+      "phrase": "three-season / four-season",
+      "glossZh": "三季 / 四季帐",
+      "example": "A three-season tent should be enough."
+    }
+  ],
+  "steps": [
+    {
+      "id": "camping-gear-s01",
+      "titleZh": "走进户外装备店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm looking for camping gear.",
+          "glossZh": "你好——我想买露营装备。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Welcome. Tents and sleeping bags are along that wall.",
+          "glossZh": "欢迎。帐篷和睡袋在那边墙边。"
+        }
+      ]
+    },
+    {
+      "id": "camping-gear-s02",
+      "titleZh": "和店员说明露营需求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm going camping this weekend — two people, mountain weather, maybe rain.",
+          "glossZh": "这周末去露营——两个人，山区天气，可能下雨。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Got it. I'd recommend a waterproof three-season tent and warmer sleeping bags.",
+          "glossZh": "明白。建议防水三季帐和保暖好一点的睡袋。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. Can you show me some options?",
+          "glossZh": "听起来不错。能给我看几款吗？"
+        }
+      ]
+    },
+    {
+      "id": "camping-gear-s03",
+      "titleZh": "询问帐篷、睡袋等装备参数",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What are the specs of this tent? Capacity and water resistance?",
+          "glossZh": "这顶帐篷参数怎么样？容纳人数和防水如何？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "It sleeps two, with a 3000 mm waterproof rating. Packs down small.",
+          "glossZh": "两人帐，防水指数三千毫米。收纳体积小。"
+        },
+        {
+          "speaker": "You",
+          "text": "And this sleeping bag — what's the comfort temperature?",
+          "glossZh": "这个睡袋呢——舒适温度是多少？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Comfort rating is about five degrees Celsius. Good for cool mountain nights.",
+          "glossZh": "舒适温度大约五摄氏度。适合山区凉夜。"
+        }
+      ]
+    },
+    {
+      "id": "camping-gear-s04",
+      "titleZh": "查看实物，询问使用注意事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I look at the real product? Any usage tips?",
+          "glossZh": "能看看实物吗？有什么使用注意事项？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. Stake all corners, keep the rainfly tight, and air out the sleeping bag after use.",
+          "glossZh": "可以。地钉要钉牢，外帐拉紧，睡袋用后要晾干。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it — stakes, tight rainfly, air it out after.",
+          "glossZh": "明白了——钉牢、拉紧外帐、用后晾干。"
+        }
+      ]
+    },
+    {
+      "id": "camping-gear-s05",
+      "titleZh": "确认价格、售后",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much for the tent and two sleeping bags? And what's the warranty?",
+          "glossZh": "帐篷加两个睡袋多少钱？保修怎么算？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Two hundred eighty dollars total. Two-year warranty on manufacturing defects.",
+          "glossZh": "一共二百八十美元。制造缺陷保修两年。"
+        },
+        {
+          "speaker": "You",
+          "text": "That works. I'll take them.",
+          "glossZh": "可以。我买了。"
+        }
+      ]
+    },
+    {
+      "id": "camping-gear-s06",
+      "titleZh": "挑选完毕，结账带走装备",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "You can check out at the front register.",
+          "glossZh": "请到前面收银台结账。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll pay by card and take everything with me today.",
+          "glossZh": "我刷卡，今天全部带走。"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "All set. Enjoy your camping trip!",
+          "glossZh": "好了。露营愉快！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "camping-gear-lc1",
+      "promptZh": "顾客的露营需求是？",
+      "options": ["一人海边露营", "两人山区，可能下雨", "家庭冬季滑雪"],
+      "answerIndex": 1
+    },
+    {
+      "id": "camping-gear-lc2",
+      "promptZh": "推荐帐篷的关键参数是？",
+      "options": ["两人帐，防水三千毫米", "四人帐，不防水", "单人帐，四季帐"],
+      "answerIndex": 0
+    },
+    {
+      "id": "camping-gear-lc3",
+      "promptZh": "睡袋舒适温度大约是？",
+      "options": ["零下十度", "五摄氏度", "二十摄氏度"],
+      "answerIndex": 1
+    },
+    {
+      "id": "camping-gear-lc4",
+      "promptZh": "总价和保修是？",
+      "options": ["二百八十美元，保修两年", "一百五十美元，无保修", "四百美元，保修一个月"],
+      "answerIndex": 0
+    },
+    {
+      "id": "camping-gear-lc5",
+      "promptZh": "睡袋使用后要注意什么？",
+      "options": ["马上卷紧存放", "晾干后再收", "用水机洗"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "teams-invite",
+  "titleZh": "线上 Teams 发起会议邀约",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "teams-invite-calendar",
+      "phrase": "Open the calendar",
+      "glossZh": "打开日历",
+      "example": "Open the calendar and create a new meeting."
+    },
+    {
+      "id": "teams-invite-new",
+      "phrase": "New meeting",
+      "glossZh": "新建会议",
+      "example": "Click New meeting in Outlook."
+    },
+    {
+      "id": "teams-invite-add",
+      "phrase": "Add attendees",
+      "glossZh": "添加参会人",
+      "example": "Add attendees from product and design."
+    },
+    {
+      "id": "teams-invite-timezone",
+      "phrase": "time zone",
+      "glossZh": "时区",
+      "example": "Check their time zone before you pick a slot."
+    },
+    {
+      "id": "teams-invite-overseas",
+      "phrase": "overseas colleagues",
+      "glossZh": "海外同事",
+      "example": "Please include our overseas colleagues."
+    },
+    {
+      "id": "teams-invite-slot",
+      "phrase": "Find a time that works",
+      "glossZh": "找一个合适时间",
+      "example": "Find a time that works for both regions."
+    },
+    {
+      "id": "teams-invite-send",
+      "phrase": "Send the invite",
+      "glossZh": "发送邀约",
+      "example": "I'll send the invite now."
+    },
+    {
+      "id": "teams-invite-conflict",
+      "phrase": "I have a conflict",
+      "glossZh": "我有时间冲突",
+      "example": "I have a conflict at 3 p.m."
+    },
+    {
+      "id": "teams-invite-decline",
+      "phrase": "I'll have to decline",
+      "glossZh": "我恐怕得拒绝",
+      "example": "I'll have to decline that slot."
+    },
+    {
+      "id": "teams-invite-reschedule",
+      "phrase": "Can we reschedule?",
+      "glossZh": "能否改期？",
+      "example": "Can we reschedule to Thursday?"
+    },
+    {
+      "id": "teams-invite-alternative",
+      "phrase": "Would Thursday at 10 work?",
+      "glossZh": "周四上午十点可以吗？",
+      "example": "Would Thursday at 10 a.m. Beijing time work?"
+    },
+    {
+      "id": "teams-invite-check",
+      "phrase": "Could you check your calendar?",
+      "glossZh": "能看一下你的日历吗？",
+      "example": "Could you check your calendar for Friday?"
+    },
+    {
+      "id": "teams-invite-update",
+      "phrase": "I'll update the invite",
+      "glossZh": "我会更新邀请",
+      "example": "I'll update the invite with the new time."
+    },
+    {
+      "id": "teams-invite-agenda",
+      "phrase": "Here's the agenda",
+      "glossZh": "这是会议议程",
+      "example": "Here's the agenda in the meeting body."
+    },
+    {
+      "id": "teams-invite-attach",
+      "phrase": "I've attached…",
+      "glossZh": "我附上了……",
+      "example": "I've attached the brief and the agenda."
+    },
+    {
+      "id": "teams-invite-reminder",
+      "phrase": "Just a reminder",
+      "glossZh": "提醒一下",
+      "example": "Just a reminder — we meet tomorrow at 10."
+    },
+    {
+      "id": "teams-invite-teams-link",
+      "phrase": "Teams link",
+      "glossZh": "Teams 会议链接",
+      "example": "The Teams link is in the invite."
+    },
+    {
+      "id": "teams-invite-accept",
+      "phrase": "I've accepted",
+      "glossZh": "我已接受",
+      "example": "I've accepted the updated invite."
+    },
+    {
+      "id": "teams-invite-please-join",
+      "phrase": "Please join a few minutes early",
+      "glossZh": "请提前几分钟进入",
+      "example": "Please join a few minutes early."
+    },
+    {
+      "id": "teams-invite-see-you",
+      "phrase": "See you on the call",
+      "glossZh": "会上见",
+      "example": "See you on the call tomorrow."
+    }
+  ],
+  "steps": [
+    {
+      "id": "teams-invite-s01",
+      "titleZh": "打开日历，新建会议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Open the calendar… click New meeting.",
+          "glossZh": "打开日历……点新建会议。"
+        },
+        {
+          "speaker": "You",
+          "text": "Title: Loyalty MVP alignment. Add a Teams link.",
+          "glossZh": "标题：会员 MVP 对齐。加上 Teams 链接。"
+        }
+      ]
+    },
+    {
+      "id": "teams-invite-s02",
+      "titleZh": "添加参会同事、跨时区海外同事",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Add attendees from product and design — Priya and Alex.",
+          "glossZh": "添加产品和设计的参会人——Priya 和 Alex。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please include our overseas colleagues in London. Check their time zone.",
+          "glossZh": "请加上伦敦的海外同事。核对他们的时区。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — Sam in GMT is on the invite too.",
+          "glossZh": "好——伦敦 GMT 的 Sam 也加进来了。"
+        }
+      ]
+    },
+    {
+      "id": "teams-invite-s03",
+      "titleZh": "挑选合适时间段，发送邀约",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Find a time that works for both regions — Wednesday 4 p.m. Beijing, 9 a.m. London.",
+          "glossZh": "找一个两边都行的时间——北京时间周三下午四点，伦敦上午九点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Looks free. I'll send the invite now.",
+          "glossZh": "看起来都有空。我现在发送邀约。"
+        },
+        {
+          "speaker": "Teams",
+          "text": "Invite sent. Waiting for responses.",
+          "glossZh": "邀约已发送。等待回复。"
+        }
+      ]
+    },
+    {
+      "id": "teams-invite-s04",
+      "titleZh": "有人回复时间冲突",
+      "turns": [
+        {
+          "speaker": "Priya",
+          "text": "Thanks for the invite — I have a conflict at 4 p.m. Wednesday.",
+          "glossZh": "谢谢邀约——周三下午四点我有冲突。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'll have to decline that slot. Can we reschedule?",
+          "glossZh": "那个时段我恐怕得拒绝。能否改期？"
+        },
+        {
+          "speaker": "You",
+          "text": "No problem. I'll find another slot.",
+          "glossZh": "没问题。我另找时间。"
+        }
+      ]
+    },
+    {
+      "id": "teams-invite-s05",
+      "titleZh": "重新协调备选时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Would Thursday at 10 a.m. Beijing time work? That's 3 a.m. for Sam — too early.",
+          "glossZh": "北京时间周四上午十点可以吗？对 Sam 是凌晨三点——太早了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Could you check your calendar for Thursday 5 p.m. Beijing / 10 a.m. London?",
+          "glossZh": "能看一下周四北京下午五点 / 伦敦上午十点的日历吗？"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Thursday 5 works for me.",
+          "glossZh": "周四五点我可以。"
+        },
+        {
+          "speaker": "Sam",
+          "text": "10 a.m. London works. Thanks for checking the time zone.",
+          "glossZh": "伦敦上午十点可以。谢谢核对时区。"
+        }
+      ]
+    },
+    {
+      "id": "teams-invite-s06",
+      "titleZh": "更新会议邀请，附上会议议程",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll update the invite with the new time — Thursday 5 p.m. Beijing.",
+          "glossZh": "我会用新时间更新邀请——北京时间周四下午五点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's the agenda in the meeting body: goals, open questions, owners.",
+          "glossZh": "会议正文附上议程：目标、待讨论问题、负责人。"
+        },
+        {
+          "speaker": "You",
+          "text": "I've attached the brief and the agenda. The Teams link is unchanged.",
+          "glossZh": "我附上了简报和议程。Teams 链接不变。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "I've accepted the updated invite.",
+          "glossZh": "我已接受更新后的邀请。"
+        }
+      ]
+    },
+    {
+      "id": "teams-invite-s07",
+      "titleZh": "发送提醒消息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just a reminder — we meet tomorrow at 5 p.m. Beijing / 10 a.m. London.",
+          "glossZh": "提醒一下——明天北京下午五点 / 伦敦上午十点开会。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please join a few minutes early. The Teams link is in the invite.",
+          "glossZh": "请提前几分钟进入。Teams 链接在邀请里。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Got it. See you on the call.",
+          "glossZh": "收到。会上见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ti-lc1",
+      "promptZh": "首次邀约选的时间是？",
+      "options": ["北京周三下午四点 / 伦敦上午九点", "北京周一早上八点", "周五深夜"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ti-lc2",
+      "promptZh": "谁回复有时间冲突？",
+      "options": ["Sam", "Priya", "法务"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ti-lc3",
+      "promptZh": "最终改到什么时间？",
+      "options": ["周四北京下午五点 / 伦敦上午十点", "取消会议", "下个月"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ti-lc4",
+      "promptZh": "更新邀请时附上了什么？",
+      "options": ["差旅发票", "简报和议程", "合同原件"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ti-lc5",
+      "promptZh": "提醒消息里请大家做什么？",
+      "options": ["提前几分钟进入", "关闭摄像头", "改用电话"],
+      "answerIndex": 0
+    }
+  ]
+}

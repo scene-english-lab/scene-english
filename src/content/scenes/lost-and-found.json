@@ -1,0 +1,254 @@
+{
+  "id": "lost-and-found",
+  "titleZh": "丢失物品，在商场服务台求助",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "lost-and-found-service-desk",
+      "phrase": "customer service desk / information desk",
+      "glossZh": "服务台 / 问讯处",
+      "example": "I'll go to the customer service desk."
+    },
+    {
+      "id": "lost-and-found-lost",
+      "phrase": "I lost… / I've lost…",
+      "glossZh": "我丢了……",
+      "example": "I lost my wallet."
+    },
+    {
+      "id": "lost-and-found-help",
+      "phrase": "Can you help me?",
+      "glossZh": "能帮我一下吗？",
+      "example": "Can you help me? I lost something."
+    },
+    {
+      "id": "lost-and-found-item",
+      "phrase": "wallet / phone / bag / keys",
+      "glossZh": "钱包 / 手机 / 包 / 钥匙",
+      "example": "It's a black wallet."
+    },
+    {
+      "id": "lost-and-found-describe",
+      "phrase": "It looks like… / It's…",
+      "glossZh": "它看起来…… / 它是……",
+      "example": "It's black leather with a silver zipper."
+    },
+    {
+      "id": "lost-and-found-where",
+      "phrase": "I last saw it…",
+      "glossZh": "我最后看见它在……",
+      "example": "I last saw it near the food court."
+    },
+    {
+      "id": "lost-and-found-when",
+      "phrase": "about an hour ago / this afternoon",
+      "glossZh": "大约一小时前 / 今天下午",
+      "example": "I noticed it was missing about an hour ago."
+    },
+    {
+      "id": "lost-and-found-report",
+      "phrase": "file a lost-item report",
+      "glossZh": "登记丢失物品",
+      "example": "We can file a lost-item report for you."
+    },
+    {
+      "id": "lost-and-found-contact",
+      "phrase": "contact information / phone number",
+      "glossZh": "联系方式 / 电话号码",
+      "example": "Please leave your contact information."
+    },
+    {
+      "id": "lost-and-found-name",
+      "phrase": "name and phone number",
+      "glossZh": "姓名和电话",
+      "example": "My name is Alex Chen. Here's my phone number."
+    },
+    {
+      "id": "lost-and-found-notify",
+      "phrase": "We'll contact you / notify you",
+      "glossZh": "我们会通知你",
+      "example": "We'll call you if it turns up."
+    },
+    {
+      "id": "lost-and-found-if-found",
+      "phrase": "If someone finds it…",
+      "glossZh": "如果有人捡到……",
+      "example": "If someone finds it, how will you notify me?"
+    },
+    {
+      "id": "lost-and-found-pickup",
+      "phrase": "pick it up / claim it",
+      "glossZh": "来领取",
+      "example": "You can pick it up here with ID."
+    },
+    {
+      "id": "lost-and-found-id",
+      "phrase": "bring your ID",
+      "glossZh": "带上身份证件",
+      "example": "Please bring your ID when you claim it."
+    },
+    {
+      "id": "lost-and-found-reference",
+      "phrase": "reference number",
+      "glossZh": "登记编号",
+      "example": "Here's your reference number."
+    },
+    {
+      "id": "lost-and-found-thanks",
+      "phrase": "Thank you for your help",
+      "glossZh": "谢谢你的帮助",
+      "example": "Thank you so much for your help."
+    },
+    {
+      "id": "lost-and-found-hope",
+      "phrase": "I hope it turns up",
+      "glossZh": "希望能找到",
+      "example": "I hope it turns up soon."
+    }
+  ],
+  "steps": [
+    {
+      "id": "lost-and-found-s01",
+      "titleZh": "走到商场服务台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I can't find my wallet. I'll go to the customer service desk.",
+          "glossZh": "钱包找不到了。我去商场服务台。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Customer Service · Lost and Found",
+          "glossZh": "顾客服务 · 失物招领"
+        }
+      ]
+    },
+    {
+      "id": "lost-and-found-s02",
+      "titleZh": "和工作人员说明自己丢了东西",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — can you help me? I've lost my wallet.",
+          "glossZh": "你好——能帮我一下吗？我钱包丢了。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "I'm sorry to hear that. We can file a lost-item report. Can you tell me more?",
+          "glossZh": "真抱歉。我们可以帮你登记。能多说一点吗？"
+        }
+      ]
+    },
+    {
+      "id": "lost-and-found-s03",
+      "titleZh": "描述丢失物品样子、丢失大概位置和时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It's a black leather wallet with a silver zipper. I last saw it near the food court about an hour ago.",
+          "glossZh": "黑色皮钱包，银色拉链。大约一小时前，我最后在美食广场附近看见过。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Got it — black leather, silver zipper, food court area, around an hour ago. Anything inside we should note?",
+          "glossZh": "明白了——黑色皮的、银拉链、美食广场一带、大约一小时前。里面有要特别备注的吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "My ID cards and a couple of bank cards. No cash worth mentioning.",
+          "glossZh": "有证件卡和几张银行卡。现金不多。"
+        }
+      ]
+    },
+    {
+      "id": "lost-and-found-s04",
+      "titleZh": "留下联系方式",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Please leave your name and phone number so we can reach you.",
+          "glossZh": "请留下姓名和电话，方便联系你。"
+        },
+        {
+          "speaker": "You",
+          "text": "Alex Chen — and my number is 555-0142.",
+          "glossZh": "Alex Chen——电话是 555-0142。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Thanks. Here's your reference number: LF-3821.",
+          "glossZh": "谢谢。你的登记编号是 LF-3821。"
+        }
+      ]
+    },
+    {
+      "id": "lost-and-found-s05",
+      "titleZh": "询问如果捡到怎么通知自己",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "If someone finds it, how will you notify me?",
+          "glossZh": "如果有人捡到，你们怎么通知我？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "We'll call the number you left. Then you can pick it up here with your ID.",
+          "glossZh": "我们会打你留的电话。然后带身份证来这里领取。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — call me, then claim it here with ID. Got it.",
+          "glossZh": "好——打电话通知，再带证件来领。明白了。"
+        }
+      ]
+    },
+    {
+      "id": "lost-and-found-s06",
+      "titleZh": "感谢工作人员",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thank you so much for your help. I hope it turns up.",
+          "glossZh": "非常感谢你的帮助。希望能找到。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're welcome. We'll do our best. Have a good day.",
+          "glossZh": "不客气。我们会尽力。祝你今天顺利。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "lf-lc1",
+      "promptZh": "丢失的是什么？长什么样？",
+      "options": ["红色双肩包", "黑色皮钱包，银色拉链", "蓝色手机壳"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lf-lc2",
+      "promptZh": "大概在哪里、什么时候丢的？",
+      "options": ["停车场，昨天", "美食广场附近，大约一小时前", "电影院，今天早上"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lf-lc3",
+      "promptZh": "登记编号是多少？",
+      "options": ["LF-2813", "LF-3821", "CS-0142"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lf-lc4",
+      "promptZh": "捡到后怎么通知？领取要带什么？",
+      "options": ["发邮件，不用证件", "打电话，带身份证来领取", "在广播里喊名字"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lf-lc5",
+      "promptZh": "顾客留下的联系电话是？",
+      "options": ["555-0142", "555-3821", "555-1000"],
+      "answerIndex": 0
+    }
+  ]
+}

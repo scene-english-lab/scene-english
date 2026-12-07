@@ -1,0 +1,77 @@
+{
+  "id": "parcel-pickup",
+  "titleZh": "快递驿站取件",
+  "wave": "A",
+  "vocab": [
+    { "id": "parcel-pickup-station", "phrase": "parcel station / pickup point", "glossZh": "快递驿站", "example": "Where is the parcel station?" },
+    { "id": "parcel-pickup-code", "phrase": "pickup code", "glossZh": "取件码", "example": "My pickup code is 5821." },
+    { "id": "parcel-pickup-phone", "phrase": "phone number", "glossZh": "手机号", "example": "I can also give my phone number." },
+    { "id": "parcel-pickup-staff", "phrase": "staff / clerk", "glossZh": "工作人员", "example": "The clerk will find your package." },
+    { "id": "parcel-pickup-package", "phrase": "package / parcel", "glossZh": "包裹", "example": "I'm here to pick up a package." },
+    { "id": "parcel-pickup-find", "phrase": "find my parcel", "glossZh": "找出包裹", "example": "Could you find my parcel, please?" },
+    { "id": "parcel-pickup-shelf", "phrase": "shelf", "glossZh": "货架", "example": "It's on the middle shelf." },
+    { "id": "parcel-pickup-check", "phrase": "check the packaging", "glossZh": "检查外包装", "example": "Let me check the packaging." },
+    { "id": "parcel-pickup-damaged", "phrase": "damaged / torn", "glossZh": "破损 / 撕破", "example": "Is the box damaged?" },
+    { "id": "parcel-pickup-intact", "phrase": "intact / in good condition", "glossZh": "完好", "example": "The packaging looks intact." },
+    { "id": "parcel-pickup-confirm", "phrase": "confirm / looks fine", "glossZh": "确认无误", "example": "Everything looks fine. I'll take it." },
+    { "id": "parcel-pickup-sign", "phrase": "sign for it", "glossZh": "签收", "example": "Please sign for it here." },
+    { "id": "parcel-pickup-name", "phrase": "name on the label", "glossZh": "面单姓名", "example": "Is the name on the label correct?" },
+    { "id": "parcel-pickup-weight", "phrase": "heavy / light", "glossZh": "重 / 轻", "example": "It's a bit heavy. I'll use both hands." },
+    { "id": "parcel-pickup-take", "phrase": "take the parcel", "glossZh": "拿走包裹", "example": "I'll take the parcel now." },
+    { "id": "parcel-pickup-thanks", "phrase": "Thank you", "glossZh": "谢谢", "example": "Thank you for your help." },
+    { "id": "parcel-pickup-notification", "phrase": "pickup notice", "glossZh": "取件通知", "example": "I got a pickup notice on my phone." },
+    { "id": "parcel-pickup-wrong", "phrase": "wrong package", "glossZh": "拿错件", "example": "This might be the wrong package." }
+  ],
+  "steps": [
+    {
+      "id": "parcel-pickup-s01",
+      "titleZh": "走到快递驿站",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — where is the parcel pickup point?", "glossZh": "打扰一下——快递驿站在哪里？" },
+        { "speaker": "Passerby", "text": "Next to the convenience store. Look for the blue sign.", "glossZh": "在便利店旁边。找蓝色招牌。" },
+        { "speaker": "You", "text": "Thanks. I got a pickup notice on my phone.", "glossZh": "谢谢。我手机收到取件通知了。" }
+      ]
+    },
+    {
+      "id": "parcel-pickup-s02",
+      "titleZh": "出示取件码或者手机号",
+      "turns": [
+        { "speaker": "Staff", "text": "Hi. Pickup code or phone number, please.", "glossZh": "你好。请出示取件码或手机号。" },
+        { "speaker": "You", "text": "My pickup code is 5821. Or my number ending in 7761.", "glossZh": "取件码是 5821。或者尾号 7761 的手机号。" }
+      ]
+    },
+    {
+      "id": "parcel-pickup-s03",
+      "titleZh": "工作人员帮你找出包裹",
+      "turns": [
+        { "speaker": "Staff", "text": "One moment… found it. Middle shelf, brown box for Li.", "glossZh": "稍等……找到了。中间货架，李先生的棕色箱子。" },
+        { "speaker": "You", "text": "Yes, that's mine. Thank you.", "glossZh": "对，是我的。谢谢。" }
+      ]
+    },
+    {
+      "id": "parcel-pickup-s04",
+      "titleZh": "当场检查包裹外包装是否完好",
+      "turns": [
+        { "speaker": "You", "text": "Let me check the packaging. Is anything damaged or torn?", "glossZh": "我检查一下外包装。有没有破损或撕破？" },
+        { "speaker": "Staff", "text": "Looks intact from here. Check the corners and the tape.", "glossZh": "看起来完好。您再看边角和胶带。" },
+        { "speaker": "You", "text": "Corners are fine. Name on the label is correct.", "glossZh": "边角没问题。面单姓名也对。" }
+      ]
+    },
+    {
+      "id": "parcel-pickup-s05",
+      "titleZh": "确认无误，拿走包裹",
+      "turns": [
+        { "speaker": "You", "text": "Everything looks fine. I'll take it.", "glossZh": "都没问题。我拿走了。" },
+        { "speaker": "Staff", "text": "Please sign for it here. Have a good day.", "glossZh": "请在这里签收。祝你今天愉快。" },
+        { "speaker": "You", "text": "Signed. Thanks for your help.", "glossZh": "签好了。谢谢帮忙。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "pp-lc1", "promptZh": "取件码是多少？", "options": ["5821", "7761", "4218"], "answerIndex": 0 },
+    { "id": "pp-lc2", "promptZh": "包裹在货架的哪一层？", "options": ["顶层", "地板上", "中间货架"], "answerIndex": 2 },
+    { "id": "pp-lc3", "promptZh": "检查外包装时应留意什么？", "options": ["气味", "边角和胶带", "快递公司 logo"], "answerIndex": 1 },
+    { "id": "pp-lc4", "promptZh": "确认无误后工作人员让你做什么？", "options": ["再付一次钱", "拆开验货", "签收"], "answerIndex": 2 },
+    { "id": "pp-lc5", "promptZh": "驿站在什么旁边？", "options": ["便利店旁边", "地铁站里", "公园门口"], "answerIndex": 0 }
+  ]
+}

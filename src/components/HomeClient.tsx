@@ -18,7 +18,7 @@ export function HomeClient() {
   const streak = progress?.streakDays ?? 0;
   const recommendedId = progress
     ? recommendSceneId(progress)
-    : (scenes[0]?.id ?? "morning-routine");
+    : (scenes[0]?.id ?? "subway");
   const recommended = scenes.find((s) => s.id === recommendedId) ?? scenes[0];
 
   return (
@@ -31,7 +31,7 @@ export function HomeClient() {
           按场景练口语
         </h1>
         <p className="mt-3 max-w-md text-[var(--muted)]">
-          每天约 1 小时：学词 → 听 → 跟读 → 情景对话。从起床到下班，按一天场景推进。
+          每天约 1 小时：学词 → 按旅程听 → 跟读。跟着真实流程一步步练开口。
         </p>
         <Link
           href="/vocab"
@@ -70,14 +70,7 @@ export function HomeClient() {
                 const sp = progress
                   ? getSceneProgress(progress, scene.id)
                   : null;
-                const ticks = sp
-                  ? [
-                      sp.listeningPassL1 ? "听" : null,
-                      sp.roleplayDone ? "说" : null,
-                    ]
-                      .filter(Boolean)
-                      .join(" · ")
-                  : "";
+                const ticks = sp?.listeningPassL1 ? "听过关" : "";
 
                 return (
                   <li

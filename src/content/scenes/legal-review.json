@@ -1,0 +1,243 @@
+{
+  "id": "legal-review",
+  "titleZh": "和法务沟通合同条款风险",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "legal-review-send",
+      "phrase": "send the contract to Legal",
+      "glossZh": "把合同发给法务",
+      "example": "I'll send the contract to Legal today."
+    },
+    {
+      "id": "legal-review-schedule",
+      "phrase": "schedule a legal review",
+      "glossZh": "约法务评审时间",
+      "example": "Can we schedule a legal review this week?"
+    },
+    {
+      "id": "legal-review-background",
+      "phrase": "deal background",
+      "glossZh": "合作背景",
+      "example": "Here's the deal background in two minutes."
+    },
+    {
+      "id": "legal-review-bottom-line",
+      "phrase": "our bottom line / red lines",
+      "glossZh": "我方底线",
+      "example": "Our bottom line is no unlimited liability."
+    },
+    {
+      "id": "legal-review-flag",
+      "phrase": "flag risky clauses",
+      "glossZh": "指出风险条款",
+      "example": "Please flag any risky clauses."
+    },
+    {
+      "id": "legal-review-liability",
+      "phrase": "liability cap",
+      "glossZh": "责任上限",
+      "example": "The liability cap is too high for us."
+    },
+    {
+      "id": "legal-review-indemnity",
+      "phrase": "indemnification",
+      "glossZh": "赔偿条款",
+      "example": "The indemnification section needs a rewrite."
+    },
+    {
+      "id": "legal-review-wording",
+      "phrase": "revise the wording",
+      "glossZh": "修改措辞",
+      "example": "Let's revise the wording together."
+    },
+    {
+      "id": "legal-review-propose",
+      "phrase": "proposed language",
+      "glossZh": "建议措辞",
+      "example": "Here's our proposed language for clause 8."
+    },
+    {
+      "id": "legal-review-compliant",
+      "phrase": "confirm the revised draft is compliant",
+      "glossZh": "确认修改后版本合规",
+      "example": "Please confirm the revised draft is compliant."
+    },
+    {
+      "id": "legal-review-sign-off",
+      "phrase": "legal sign-off",
+      "glossZh": "法务签核",
+      "example": "We need legal sign-off before we send it back."
+    },
+    {
+      "id": "legal-review-termination",
+      "phrase": "termination clause",
+      "glossZh": "终止条款",
+      "example": "The termination clause favors the vendor."
+    },
+    {
+      "id": "legal-review-negotiate",
+      "phrase": "negotiate the terms",
+      "glossZh": "协商条款",
+      "example": "We can negotiate the terms with this markup."
+    },
+    {
+      "id": "legal-review-markup",
+      "phrase": "redline / markup",
+      "glossZh": "红线修订稿",
+      "example": "I'll share Legal's redline markup."
+    },
+    {
+      "id": "legal-review-risk",
+      "phrase": "contract risk",
+      "glossZh": "合同风险",
+      "example": "We need to understand the contract risk clearly."
+    },
+    {
+      "id": "legal-review-accept",
+      "phrase": "acceptable as revised",
+      "glossZh": "按修改后可接受",
+      "example": "Legal says it's acceptable as revised."
+    }
+  ],
+  "steps": [
+    {
+      "id": "legal-review-s01",
+      "titleZh": "把合同发给法务同事",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've sent the contract to Legal — please check your inbox for the draft.",
+          "glossZh": "我已把合同发给法务——请查收草稿邮件。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "Got it. I'll review and flag contract risk.",
+          "glossZh": "收到。我会审阅并标出合同风险。"
+        }
+      ]
+    },
+    {
+      "id": "legal-review-s02",
+      "titleZh": "约法务沟通时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can we schedule a legal review this week — 30 minutes?",
+          "glossZh": "这周能约一次法务沟通吗——三十分钟？"
+        },
+        {
+          "speaker": "Legal",
+          "text": "Thursday 2 p.m. works.",
+          "glossZh": "周四下午 2 点可以。"
+        }
+      ]
+    },
+    {
+      "id": "legal-review-s03",
+      "titleZh": "说明本次合作背景、我方底线",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the deal background — annual SaaS renewal with a new module.",
+          "glossZh": "合作背景——年度 SaaS 续约，新增一个模块。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our bottom line: no unlimited liability, and we keep a fair termination clause.",
+          "glossZh": "我方底线：无限责任免谈，终止条款要公平。"
+        }
+      ]
+    },
+    {
+      "id": "legal-review-s04",
+      "titleZh": "听法务指出风险条款",
+      "turns": [
+        {
+          "speaker": "Legal",
+          "text": "I'll flag risky clauses: liability cap is too high, indemnification is one-sided.",
+          "glossZh": "风险条款：责任上限过高，赔偿条款一边倒。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "The termination clause also favors the vendor.",
+          "glossZh": "终止条款也偏向供应商。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood — thanks for the clear flags.",
+          "glossZh": "明白——谢谢标得清楚。"
+        }
+      ]
+    },
+    {
+      "id": "legal-review-s05",
+      "titleZh": "一起讨论修改措辞方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's revise the wording together. Here's proposed language for clause 8.",
+          "glossZh": "我们一起改措辞。这是第 8 条的建议表述。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "I'll share a redline markup — we can negotiate the terms with this.",
+          "glossZh": "我发红线修订稿——可以凭此协商条款。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good. Let's keep liability capped at 12 months of fees.",
+          "glossZh": "好。责任上限就定为 12 个月费用。"
+        }
+      ]
+    },
+    {
+      "id": "legal-review-s06",
+      "titleZh": "确认修改后的版本合规",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please confirm the revised draft is compliant and give legal sign-off.",
+          "glossZh": "请确认修改后版本合规，并给法务签核。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "It's acceptable as revised. You can send it back to the vendor.",
+          "glossZh": "按修改后可接受。可以发回给供应商。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "legal-review-lc1",
+      "promptZh": "沟通前先做什么？",
+      "options": ["把合同发给法务", "直接签字", "忽略条款"],
+      "answerIndex": 0
+    },
+    {
+      "id": "legal-review-lc2",
+      "promptZh": "我方底线包括什么？",
+      "options": ["无限责任可接受", "不要责任上限", "不要无限责任，终止条款要公平"],
+      "answerIndex": 2
+    },
+    {
+      "id": "legal-review-lc3",
+      "promptZh": "法务指出的风险包括？",
+      "options": ["责任上限过高、赔偿一边倒", "字体不好看", "没有风险"],
+      "answerIndex": 0
+    },
+    {
+      "id": "legal-review-lc4",
+      "promptZh": "修改时一起讨论什么？",
+      "options": ["旅游计划", "修改措辞方案", "办公室装修"],
+      "answerIndex": 1
+    },
+    {
+      "id": "legal-review-lc5",
+      "promptZh": "最终法务如何结论？",
+      "options": ["拒绝全部合作", "按修改后可接受并签核", "要求不做修改"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "async-timezone",
+  "titleZh": "和海外跨时区同事协作留言",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "atz-offline",
+      "phrase": "they're offline",
+      "glossZh": "对方已离线 / 下班",
+      "example": "They're offline — it's evening on their side."
+    },
+    {
+      "id": "atz-timezone",
+      "phrase": "time zone",
+      "glossZh": "时区",
+      "example": "We're eight hours apart in time zones."
+    },
+    {
+      "id": "atz-async",
+      "phrase": "async update",
+      "glossZh": "异步留言 / 异步同步",
+      "example": "I'll leave an async update for you."
+    },
+    {
+      "id": "atz-got-message",
+      "phrase": "Got your message",
+      "glossZh": "收到你的消息了",
+      "example": "Got your message about the API change."
+    },
+    {
+      "id": "atz-thanks-for",
+      "phrase": "Thanks for the update",
+      "glossZh": "谢谢你的同步",
+      "example": "Thanks for the update on the timeline."
+    },
+    {
+      "id": "atz-re",
+      "phrase": "Re: your question…",
+      "glossZh": "关于你的问题……",
+      "example": "Re: your question on the deadline — Friday works."
+    },
+    {
+      "id": "atz-answer",
+      "phrase": "Here's my answer",
+      "glossZh": "这是我的回答",
+      "example": "Here's my answer to both points."
+    },
+    {
+      "id": "atz-need-from-you",
+      "phrase": "I'll need the following from you",
+      "glossZh": "我这边需要你协助这些",
+      "example": "I'll need the following from you when you're back."
+    },
+    {
+      "id": "atz-action-items",
+      "phrase": "action items for you",
+      "glossZh": "需要你处理的事项",
+      "example": "Action items for you: 1) review the draft 2) confirm the date."
+    },
+    {
+      "id": "atz-blocker",
+      "phrase": "I'm blocked on…",
+      "glossZh": "我卡在……",
+      "example": "I'm blocked on the design assets."
+    },
+    {
+      "id": "atz-window",
+      "phrase": "my working hours / time window",
+      "glossZh": "我的工作时间窗口",
+      "example": "My time window is 9 a.m.–6 p.m. Beijing time."
+    },
+    {
+      "id": "atz-bjt",
+      "phrase": "Beijing time (BJT)",
+      "glossZh": "北京时间",
+      "example": "I can jump on a call at 9 a.m. Beijing time."
+    },
+    {
+      "id": "atz-overlap",
+      "phrase": "overlap window",
+      "glossZh": "双方重叠工作时段",
+      "example": "Our overlap window is 8–10 a.m. your time."
+    },
+    {
+      "id": "atz-no-rush",
+      "phrase": "No rush to reply",
+      "glossZh": "不用立刻回复",
+      "example": "No rush to reply — enjoy your evening."
+    },
+    {
+      "id": "atz-whenever",
+      "phrase": "whenever you're back online",
+      "glossZh": "等你下次上线时",
+      "example": "Whenever you're back online is fine."
+    },
+    {
+      "id": "atz-ping",
+      "phrase": "Feel free to ping me",
+      "glossZh": "随时找我",
+      "example": "Feel free to ping me during my window."
+    },
+    {
+      "id": "atz-summary",
+      "phrase": "quick summary",
+      "glossZh": "简要总结",
+      "example": "Quick summary below for easy scanning."
+    },
+    {
+      "id": "atz-numbered",
+      "phrase": "I've numbered the points",
+      "glossZh": "我把要点编号了",
+      "example": "I've numbered the points so it's easier to reply."
+    },
+    {
+      "id": "atz-eod",
+      "phrase": "by end of day (EOD)",
+      "glossZh": "在当天结束前",
+      "example": "If you can reply by EOD your time, that helps."
+    },
+    {
+      "id": "atz-catch-up",
+      "phrase": "Happy to catch up live",
+      "glossZh": "也可以约个同步通话",
+      "example": "Happy to catch up live during the overlap window."
+    }
+  ],
+  "steps": [
+    {
+      "id": "atz-s01",
+      "titleZh": "看到海外同事发来的消息，对方已经下班",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "Hey — can you confirm the Friday deadline? Also need the design assets when ready.",
+          "glossZh": "嗨——能确认一下周五截止日期吗？设计素材好了也请给我。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. They're offline — it's evening on their side. I'll leave an async update.",
+          "glossZh": "收到了。对方已下班——那边是晚上。我写一条异步留言。"
+        }
+      ]
+    },
+    {
+      "id": "atz-s02",
+      "titleZh": "组织文字留言",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay — structure it clearly. Quick summary, answers, then what I need. I've numbered the points.",
+          "glossZh": "好——结构写清楚。先简要总结，再回答，最后写我需要什么。要点编号。"
+        }
+      ]
+    },
+    {
+      "id": "atz-s03",
+      "titleZh": "先确认收到对方信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Got your message about the deadline and the design assets. Thanks for the update.",
+          "glossZh": "收到你关于截止日期和设计素材的消息了。谢谢同步。"
+        }
+      ]
+    },
+    {
+      "id": "atz-s04",
+      "titleZh": "回答对方提出的问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Re: your question on the deadline — Friday works on our side.",
+          "glossZh": "关于截止日期：我们这边周五可以。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's my answer: the draft is ready; assets are 80% done and will be in the shared folder by tomorrow EOD my time.",
+          "glossZh": "回答如下：草稿已好；素材完成约 80%，明天我这边下班前会放进共享文件夹。"
+        }
+      ]
+    },
+    {
+      "id": "atz-s05",
+      "titleZh": "列出我这边需要对方后续协助的事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll need the following from you when you're back:",
+          "glossZh": "等你回来后，我这边需要你协助这些："
+        },
+        {
+          "speaker": "You",
+          "text": "Action items for you: 1) review the draft 2) confirm the launch date 3) share the final brand colors. I'm blocked on the colors for now.",
+          "glossZh": "需要你处理：1）审草稿 2）确认上线日期 3）分享最终品牌色。我目前卡在品牌色上。"
+        }
+      ]
+    },
+    {
+      "id": "atz-s06",
+      "titleZh": "标注我这边的时间窗口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "My time window is 9 a.m.–6 p.m. Beijing time. Our overlap window is roughly 8–10 a.m. your time.",
+          "glossZh": "我的工作窗口是北京时间上午 9 点到下午 6 点。重叠时段大约是你那边上午 8–10 点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Happy to catch up live during the overlap, or feel free to ping me async.",
+          "glossZh": "重叠时段可以约个通话，或者异步找我也行。"
+        }
+      ]
+    },
+    {
+      "id": "atz-s07",
+      "titleZh": "告知对方不用立刻回复",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "No rush to reply — enjoy your evening. Whenever you're back online is fine.",
+          "glossZh": "不用立刻回复——好好休息。等你下次上线再回就行。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "atz-lc1",
+      "promptZh": "为什么选择留言而不是立刻通话？",
+      "options": ["对方已下班离线", "网络不好", "问题不重要"],
+      "answerIndex": 0
+    },
+    {
+      "id": "atz-lc2",
+      "promptZh": "关于周五截止日期，回复是什么？",
+      "options": ["改到下周一", "周五可以", "需要再商量"],
+      "answerIndex": 1
+    },
+    {
+      "id": "atz-lc3",
+      "promptZh": "需要对方协助的事项里不包括？",
+      "options": ["审草稿", "确认上线日期", "预订会议室"],
+      "answerIndex": 2
+    },
+    {
+      "id": "atz-lc4",
+      "promptZh": "留言者目前卡在什么上？",
+      "options": ["品牌色", "截止日期", "共享文件夹权限"],
+      "answerIndex": 0
+    },
+    {
+      "id": "atz-lc5",
+      "promptZh": "留言结尾对回复速度的要求是？",
+      "options": ["一小时内必回", "不用立刻回复", "必须当晚回复"],
+      "answerIndex": 1
+    }
+  ]
+}

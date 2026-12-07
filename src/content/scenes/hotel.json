@@ -1,8 +1,20 @@
 {
   "id": "hotel",
-  "titleZh": "酒店入住",
+  "titleZh": "酒店入住与客房求助",
   "wave": "A",
   "vocab": [
+    {
+      "id": "hotel-lobby",
+      "phrase": "hotel lobby",
+      "glossZh": "酒店大堂",
+      "example": "The front desk is in the hotel lobby."
+    },
+    {
+      "id": "hotel-front-desk",
+      "phrase": "front desk",
+      "glossZh": "前台",
+      "example": "I'll go to the front desk."
+    },
     {
       "id": "hotel-check-in",
       "phrase": "check in",
@@ -10,55 +22,31 @@
       "example": "I'd like to check in, please."
     },
     {
-      "id": "hotel-reservation-name",
-      "phrase": "reservation under...",
+      "id": "hotel-reservation",
+      "phrase": "reservation under…",
       "glossZh": "预订名是……",
       "example": "I have a reservation under Chen."
     },
     {
       "id": "hotel-passport",
-      "phrase": "passport",
-      "glossZh": "护照",
+      "phrase": "passport / ID",
+      "glossZh": "护照 / 证件",
       "example": "Here's my passport."
     },
     {
-      "id": "hotel-nights",
-      "phrase": "for two nights",
-      "glossZh": "住两晚",
-      "example": "It's for two nights."
-    },
-    {
       "id": "hotel-room-type",
-      "phrase": "a double room",
-      "glossZh": "双人间",
-      "example": "I booked a double room."
+      "phrase": "room type",
+      "glossZh": "房型",
+      "example": "Is this a double room?"
     },
     {
-      "id": "hotel-king",
-      "phrase": "king bed",
-      "glossZh": "大床",
-      "example": "Do you have a king bed available?"
+      "id": "hotel-checkout-time",
+      "phrase": "checkout time",
+      "glossZh": "退房时间",
+      "example": "What's the checkout time?"
     },
     {
-      "id": "hotel-twin",
-      "phrase": "twin beds",
-      "glossZh": "双床",
-      "example": "Twin beds, please."
-    },
-    {
-      "id": "hotel-non-smoking",
-      "phrase": "non-smoking",
-      "glossZh": "无烟",
-      "example": "A non-smoking room, please."
-    },
-    {
-      "id": "hotel-wifi",
-      "phrase": "Wi‑Fi password",
-      "glossZh": "Wi‑Fi 密码",
-      "example": "What's the Wi‑Fi password?"
-    },
-    {
-      "id": "hotel-breakfast-inc",
+      "id": "hotel-breakfast",
       "phrase": "Is breakfast included?",
       "glossZh": "含早餐吗？",
       "example": "Is breakfast included?"
@@ -70,298 +58,527 @@
       "example": "Here are your key cards."
     },
     {
+      "id": "hotel-elevator",
+      "phrase": "elevator / lift",
+      "glossZh": "电梯",
+      "example": "Where is the elevator?"
+    },
+    {
       "id": "hotel-floor",
       "phrase": "What floor am I on?",
       "glossZh": "我在几楼？",
-      "example": "What floor am I on?"
+      "example": "You're on the 8th floor."
     },
     {
-      "id": "hotel-elevator-h",
-      "phrase": "elevator",
-      "glossZh": "电梯",
-      "example": "The elevators are around the corner."
+      "id": "hotel-room-number",
+      "phrase": "room number",
+      "glossZh": "房间号",
+      "example": "Your room number is 812."
     },
     {
-      "id": "hotel-checkout-time",
-      "phrase": "checkout time",
-      "glossZh": "退房时间",
-      "example": "What time is checkout?"
+      "id": "hotel-tap-card",
+      "phrase": "tap / swipe the card",
+      "glossZh": "刷卡开门",
+      "example": "Tap the card on the door lock."
     },
     {
-      "id": "hotel-late-checkout",
-      "phrase": "late checkout",
-      "glossZh": "延迟退房",
-      "example": "Can I get a late checkout?"
+      "id": "hotel-problem",
+      "phrase": "There's a problem with the room",
+      "glossZh": "房间有问题",
+      "example": "There's a problem with the room."
     },
     {
-      "id": "hotel-luggage",
-      "phrase": "luggage / bags",
-      "glossZh": "行李",
-      "example": "Could someone help with my luggage?"
+      "id": "hotel-call-desk",
+      "phrase": "call the front desk",
+      "glossZh": "致电前台",
+      "example": "I'll call the front desk."
     },
     {
-      "id": "hotel-safe",
-      "phrase": "safe",
-      "glossZh": "保险箱",
-      "example": "Is there a safe in the room?"
-    },
-    {
-      "id": "hotel-towel-extra",
-      "phrase": "extra towels",
-      "glossZh": "额外毛巾",
-      "example": "Could I get extra towels?"
-    },
-    {
-      "id": "hotel-ac",
-      "phrase": "air conditioning",
-      "glossZh": "空调",
-      "example": "How do I turn on the air conditioning?"
-    },
-    {
-      "id": "hotel-quiet",
-      "phrase": "a quieter room",
-      "glossZh": "更安静的房间",
-      "example": "Could I move to a quieter room?"
-    },
-    {
-      "id": "hotel-view",
-      "phrase": "city view / garden view",
-      "glossZh": "城景/园景",
-      "example": "Is a city view available?"
-    },
-    {
-      "id": "hotel-gym",
-      "phrase": "gym / fitness center",
-      "glossZh": "健身房",
-      "example": "What time does the gym open?"
-    },
-    {
-      "id": "hotel-pool",
-      "phrase": "pool",
-      "glossZh": "游泳池",
-      "example": "Is the pool open today?"
-    },
-    {
-      "id": "hotel-restaurant-h",
-      "phrase": "hotel restaurant",
-      "glossZh": "酒店餐厅",
-      "example": "Until what time is the restaurant open?"
-    },
-    {
-      "id": "hotel-wakeup",
-      "phrase": "wake-up call",
-      "glossZh": "叫醒服务",
-      "example": "Could I have a wake-up call at 6:30?"
-    },
-    {
-      "id": "hotel-extend",
-      "phrase": "extend my stay",
-      "glossZh": "延长住宿",
-      "example": "I'd like to extend my stay one night."
-    },
-    {
-      "id": "hotel-invoice",
-      "phrase": "invoice / receipt",
-      "glossZh": "发票/收据",
-      "example": "Could I get an invoice, please?"
+      "id": "hotel-wifi",
+      "phrase": "Wi‑Fi password",
+      "glossZh": "Wi‑Fi 密码",
+      "example": "What's the Wi‑Fi password?"
     },
     {
       "id": "hotel-check-out",
       "phrase": "check out",
       "glossZh": "退房",
-      "example": "I'd like to check out."
+      "example": "I'd like to check out, please."
     },
     {
-      "id": "hotel-minibar",
-      "phrase": "minibar",
-      "glossZh": "迷你吧",
-      "example": "Are minibar items charged automatically?"
+      "id": "hotel-luggage",
+      "phrase": "luggage / bags",
+      "glossZh": "行李",
+      "example": "I'll pack my luggage."
     },
     {
-      "id": "hotel-thanks-h",
-      "phrase": "Enjoy your stay",
-      "glossZh": "祝您入住愉快",
-      "example": "Enjoy your stay!"
+      "id": "hotel-bill",
+      "phrase": "bill / receipt",
+      "glossZh": "账单 / 收据",
+      "example": "Could I have the bill, please?"
+    },
+    {
+      "id": "hotel-non-smoking",
+      "phrase": "non-smoking room",
+      "glossZh": "无烟房",
+      "example": "A non-smoking room, please."
+    },
+    {
+      "id": "hotel-phone-room",
+      "phrase": "in my room / guest room",
+      "glossZh": "在房间内",
+      "example": "There's a problem in my room."
+    },
+    {
+      "id": "hotel-phone-phone",
+      "phrase": "room phone / landline",
+      "glossZh": "座机",
+      "example": "I'll pick up the room phone."
+    },
+    {
+      "id": "hotel-phone-dial",
+      "phrase": "dial the front desk",
+      "glossZh": "拨打前台",
+      "example": "I'll dial the front desk."
+    },
+    {
+      "id": "hotel-phone-front-desk",
+      "phrase": "front desk / reception",
+      "glossZh": "前台",
+      "example": "Hello, front desk?"
+    },
+    {
+      "id": "hotel-phone-introduce",
+      "phrase": "This is room…",
+      "glossZh": "我是……房",
+      "example": "This is room 1208."
+    },
+    {
+      "id": "hotel-phone-describe",
+      "phrase": "describe the problem",
+      "glossZh": "描述问题",
+      "example": "I'd like to describe the problem."
+    },
+    {
+      "id": "hotel-phone-ac",
+      "phrase": "air conditioning / AC not working",
+      "glossZh": "空调坏了",
+      "example": "The air conditioning isn't working."
+    },
+    {
+      "id": "hotel-phone-leak",
+      "phrase": "leak / no hot water / broken…",
+      "glossZh": "漏水 / 没有热水 / ……坏了",
+      "example": "There's no hot water, and the AC won't turn on."
+    },
+    {
+      "id": "hotel-phone-send",
+      "phrase": "send someone / come up",
+      "glossZh": "派人上来",
+      "example": "Could you send someone up?"
+    },
+    {
+      "id": "hotel-phone-eta",
+      "phrase": "How long will it take? / When can you come?",
+      "glossZh": "多久能来？",
+      "example": "How long will it take for someone to come?"
+    },
+    {
+      "id": "hotel-phone-hang-up",
+      "phrase": "hang up",
+      "glossZh": "挂断电话",
+      "example": "Okay — I'll hang up and wait."
+    },
+    {
+      "id": "hotel-phone-wait",
+      "phrase": "wait in the room",
+      "glossZh": "在房间等待",
+      "example": "I'll wait in the room."
+    },
+    {
+      "id": "hotel-phone-help",
+      "phrase": "I need help / assistance",
+      "glossZh": "需要帮助",
+      "example": "I need some help with a room issue."
+    },
+    {
+      "id": "hotel-phone-maintenance",
+      "phrase": "maintenance / engineer",
+      "glossZh": "维修人员",
+      "example": "We'll send maintenance up shortly."
+    },
+    {
+      "id": "hotel-phone-thanks",
+      "phrase": "Thank you / Appreciate it",
+      "glossZh": "谢谢",
+      "example": "Thank you — I appreciate it."
     }
   ],
-  "dialogue": [
+  "steps": [
     {
-      "speaker": "Reception",
-      "text": "Good afternoon. Welcome! Checking in?",
-      "glossZh": "下午好，欢迎光临！办理入住吗？"
+      "id": "hotel-s01",
+      "titleZh": "抵达酒店大堂，走向前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This is the hotel lobby. I'll go to the front desk.",
+          "glossZh": "这是酒店大堂。我去前台。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Reception · Check-in",
+          "glossZh": "接待处 · 入住"
+        }
+      ],
+      "chapterZh": "酒店入住流程"
     },
     {
-      "speaker": "You",
-      "text": "Yes. I have a reservation under Chen, for two nights.",
-      "glossZh": "是。预订名是 Chen，两晚。"
+      "id": "hotel-s02",
+      "titleZh": "和前台工作人员打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Good afternoon. I'd like to check in, please.",
+          "glossZh": "下午好。我想办理入住。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Good afternoon. Do you have a reservation?",
+          "glossZh": "下午好。您有预订吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes. Under Chen.",
+          "glossZh": "有。预订名是 Chen。"
+        }
+      ],
+      "chapterZh": "酒店入住流程"
     },
     {
-      "speaker": "Reception",
-      "text": "I see you — a double room, non-smoking. May I see your passport?",
-      "glossZh": "找到了——双人间，无烟。可以看一下护照吗？"
+      "id": "hotel-s03",
+      "titleZh": "出示证件，办理入住",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "May I see your passport or ID, please?",
+          "glossZh": "请出示护照或证件，好吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. Here's my passport.",
+          "glossZh": "好的。这是我的护照。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Thank you. You're checked in for two nights.",
+          "glossZh": "谢谢。您已登记入住两晚。"
+        }
+      ],
+      "chapterZh": "酒店入住流程"
     },
     {
-      "speaker": "You",
-      "text": "Here you go. Is breakfast included?",
-      "glossZh": "给。含早餐吗？"
+      "id": "hotel-s04",
+      "titleZh": "确认房型、退房时间、早餐信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is this a double room? And what's the checkout time?",
+          "glossZh": "这是双人间吗？退房时间是几点？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes, a non-smoking double. Checkout is at 12:00.",
+          "glossZh": "是的，无烟双人间。退房时间是中午 12 点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is breakfast included?",
+          "glossZh": "含早餐吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes. Breakfast is from 7 to 10 on the second floor.",
+          "glossZh": "含。早餐在二楼，7 点到 10 点。"
+        }
+      ],
+      "chapterZh": "酒店入住流程"
     },
     {
-      "speaker": "Reception",
-      "text": "Yes, from 7 to 10 in the hotel restaurant. Wi‑Fi password is on your key card sleeve.",
-      "glossZh": "含，酒店餐厅早 7 到 10 点。Wi‑Fi 密码在房卡套上。"
+      "id": "hotel-s05",
+      "titleZh": "领取房卡，询问电梯位置",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "Here are your key cards. Room 812, 8th floor.",
+          "glossZh": "这是房卡。812 房，8 楼。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. Where is the elevator?",
+          "glossZh": "谢谢。电梯在哪里？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Behind you, on the left.",
+          "glossZh": "在您身后左边。"
+        }
+      ],
+      "chapterZh": "酒店入住流程"
     },
     {
-      "speaker": "You",
-      "text": "Great. What floor am I on? And checkout time?",
-      "glossZh": "好。我在几楼？退房几点？"
+      "id": "hotel-s06",
+      "titleZh": "找到房间，刷卡进门",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Room 812. I'll tap the card on the door lock.",
+          "glossZh": "812 房。我刷卡开门。"
+        },
+        {
+          "speaker": "You",
+          "text": "It works. I'm in.",
+          "glossZh": "可以了。进来了。"
+        }
+      ],
+      "chapterZh": "酒店入住流程"
     },
     {
-      "speaker": "Reception",
-      "text": "Floor 8, room 812. Checkout is at 11. Elevators are to your left.",
-      "glossZh": "8 楼 812。退房 11 点。电梯在左边。"
+      "id": "hotel-s07",
+      "titleZh": "发现房间问题，致电前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's a problem with the room. The air conditioning isn't working.",
+          "glossZh": "房间有问题。空调不制冷。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll call the front desk.",
+          "glossZh": "我打给前台。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Front desk. How can I help you?",
+          "glossZh": "前台。有什么可以帮您？"
+        },
+        {
+          "speaker": "You",
+          "text": "Hi — room 812. The AC isn't working. Can someone check it?",
+          "glossZh": "你好——812 房。空调坏了。能派人来看一下吗？"
+        }
+      ],
+      "chapterZh": "酒店入住流程"
     },
     {
-      "speaker": "You",
-      "text": "Could someone help with my luggage?",
-      "glossZh": "能有人帮我拿行李吗？"
+      "id": "hotel-s08",
+      "titleZh": "次日收拾行李，到前台退房",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've packed my luggage. Time to check out.",
+          "glossZh": "行李收拾好了。该退房了。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd like to check out, please. Room 812.",
+          "glossZh": "我想退房。812 房。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Of course. Here's your bill and receipt. Have a nice trip!",
+          "glossZh": "好的。这是账单和收据。旅途愉快！"
+        }
+      ],
+      "chapterZh": "酒店入住流程"
     },
     {
-      "speaker": "Reception",
-      "text": "Of course — the porter will meet you by the elevators.",
-      "glossZh": "当然——行李员在电梯口等您。"
+      "id": "hotel-phone-s01",
+      "titleZh": "房间内遇到问题，拿起座机",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The AC won't turn on, and there's no hot water. I'll pick up the room phone.",
+          "glossZh": "空调打不开，也没有热水。我拿起座机。"
+        }
+      ],
+      "chapterZh": "在酒店拨打前台电话求助"
     },
     {
-      "speaker": "You",
-      "text": "Is there a safe in the room? And extra towels?",
-      "glossZh": "房间有保险箱吗？能再要毛巾吗？"
+      "id": "hotel-phone-s02",
+      "titleZh": "拨通前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Dialing the front desk…",
+          "glossZh": "拨打前台……"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "Front desk, how may I help you?",
+          "glossZh": "前台，有什么可以帮您？"
+        }
+      ],
+      "chapterZh": "在酒店拨打前台电话求助"
     },
     {
-      "speaker": "Reception",
-      "text": "Yes to both. I'll send extra towels up in ten minutes.",
-      "glossZh": "都有。毛巾十分钟内送到。"
+      "id": "hotel-phone-s03",
+      "titleZh": "自我介绍房号",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — this is room 1208. I need some help.",
+          "glossZh": "你好——我是 1208 房。需要帮忙。"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "Room 1208, go ahead.",
+          "glossZh": "1208 房，请说。"
+        }
+      ],
+      "chapterZh": "在酒店拨打前台电话求助"
     },
     {
-      "speaker": "You",
-      "text": "How do I turn on the air conditioning?",
-      "glossZh": "空调怎么开？"
+      "id": "hotel-phone-s04",
+      "titleZh": "描述遇到的问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The air conditioning isn't working, and there's no hot water in the bathroom.",
+          "glossZh": "空调不工作，浴室也没有热水。"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "I'm sorry about that. We'll send maintenance up.",
+          "glossZh": "非常抱歉。我们会派维修上来。"
+        },
+        {
+          "speaker": "You",
+          "text": "Could you send someone as soon as possible?",
+          "glossZh": "能尽快派人来吗？"
+        }
+      ],
+      "chapterZh": "在酒店拨打前台电话求助"
     },
     {
-      "speaker": "Reception",
-      "text": "There's a panel by the door. Press power, then set the temperature.",
-      "glossZh": "门边有面板。先按电源再调温度。"
+      "id": "hotel-phone-s05",
+      "titleZh": "确认对方过来处理的时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How long will it take for someone to come?",
+          "glossZh": "大概多久能来？"
+        },
+        {
+          "speaker": "Front desk",
+          "text": "About ten to fifteen minutes. Please stay in your room.",
+          "glossZh": "大约十到十五分钟。请待在房间里。"
+        },
+        {
+          "speaker": "You",
+          "text": "Ten to fifteen minutes — got it. Thank you.",
+          "glossZh": "十到十五分钟——明白了。谢谢。"
+        }
+      ],
+      "chapterZh": "在酒店拨打前台电话求助"
     },
     {
-      "speaker": "You",
-      "text": "One more thing — could I have a wake-up call at 6:30?",
-      "glossZh": "还有——能 6:30 叫醒吗？"
-    },
-    {
-      "speaker": "Reception",
-      "text": "Done. Enjoy your stay!",
-      "glossZh": "已设好。祝您入住愉快！"
-    },
-    {
-      "speaker": "You",
-      "text": "Thanks. Oh — what time does the gym open?",
-      "glossZh": "谢谢。对了——健身房几点开？"
-    },
-    {
-      "speaker": "Reception",
-      "text": "6 a.m. to 10 p.m. Pool closes at 9.",
-      "glossZh": "早 6 到晚 10。泳池晚 9 关闭。"
-    },
-    {
-      "speaker": "You",
-      "text": "Perfect. See you at checkout.",
-      "glossZh": "太好了。退房时见。"
-    },
-    {
-      "speaker": "Reception",
-      "text": "If you need a late checkout, ask us tomorrow morning.",
-      "glossZh": "如果需要延迟退房，明天早上跟我们说。"
-    },
-    {
-      "speaker": "You",
-      "text": "I might extend my stay one night. I'll let you know.",
-      "glossZh": "我可能多住一晚。到时告诉你们。"
-    },
-    {
-      "speaker": "Reception",
-      "text": "No problem. Here's your invoice email option too.",
-      "glossZh": "没问题。也可以选邮件发收据。"
-    },
-    {
-      "speaker": "You",
-      "text": "I'll take the email invoice when I check out. Thanks!",
-      "glossZh": "退房时要邮件收据。谢谢！"
+      "id": "hotel-phone-s06",
+      "titleZh": "挂断电话等待",
+      "turns": [
+        {
+          "speaker": "Front desk",
+          "text": "We'll see you shortly. Goodbye.",
+          "glossZh": "我们很快就到。再见。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'll hang up and wait in the room.",
+          "glossZh": "好——我挂电话，在房间等着。"
+        }
+      ],
+      "chapterZh": "在酒店拨打前台电话求助"
     }
   ],
-  "roleplay": {
-    "systemPrompt": "You are a hotel front-desk clerk. Help with check-in, room preferences, Wi‑Fi, breakfast, facilities, wake-up calls, and checkout. Stay in the hotel scene. Keep turns short and polite.",
-    "successChecklist": [
-      "Check in with name/nights",
-      "Ask about breakfast, Wi‑Fi, or room needs",
-      "Confirm checkout or a service (wake-up / towels)"
-    ],
-    "hintPhrases": [
-      "I'd like to check in. Reservation under Chen.",
-      "Is breakfast included?",
-      "What's the Wi‑Fi password?",
-      "Could I get extra towels?",
-      "Could I have a wake-up call at 6:30?",
-      "I'd like to check out."
-    ]
-  },
   "listeningChecks": [
     {
-      "id": "hot-lc1",
-      "promptZh": "住几晚？",
+      "id": "hotel-lc1",
+      "promptZh": "退房时间是几点？",
       "options": [
-        "两晚",
-        "一晚",
-        "一周"
-      ],
-      "answerIndex": 0
-    },
-    {
-      "id": "hot-lc2",
-      "promptZh": "早餐时间？",
-      "options": [
-        "6–9",
-        "7–10",
-        "全天"
+        "上午 10 点",
+        "中午 12 点",
+        "下午 2 点"
       ],
       "answerIndex": 1
     },
     {
-      "id": "hot-lc3",
-      "promptZh": "房间号在哪层？",
+      "id": "hotel-lc2",
+      "promptZh": "房间号是多少、在几楼？",
       "options": [
-        "6 楼",
-        "12 楼",
-        "8 楼"
+        "812 房，8 楼",
+        "218 房，2 楼",
+        "801 房，1 楼"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "hotel-lc3",
+      "promptZh": "早餐在哪里、几点到几点？",
+      "options": [
+        "大堂，6 到 9 点",
+        "顶楼，全天",
+        "二楼，7 到 10 点"
       ],
       "answerIndex": 2
     },
     {
-      "id": "hot-lc4",
-      "promptZh": "标准退房时间？",
+      "id": "hotel-lc4",
+      "promptZh": "房间出了什么问题？",
       "options": [
-        "11 点",
-        "10 点",
-        "12 点"
+        "电视坏了",
+        "门锁打不开",
+        "空调不制冷"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "hotel-lc5",
+      "promptZh": "电梯在哪里？",
+      "options": [
+        "身后左边",
+        "正前方",
+        "外面马路边"
       ],
       "answerIndex": 0
     },
     {
-      "id": "hot-lc5",
-      "promptZh": "叫醒服务几点？",
+      "id": "hotel-phone-lc1",
+      "promptZh": "房间里出了什么问题？",
       "options": [
-        "6:00",
-        "6:30",
-        "7:00"
+        "空调不工作且没有热水",
+        "电视没信号",
+        "门锁打不开"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "hotel-phone-lc2",
+      "promptZh": "房号是多少？",
+      "options": [
+        "1008",
+        "1208",
+        "1802"
       ],
       "answerIndex": 1
+    },
+    {
+      "id": "hotel-phone-lc3",
+      "promptZh": "前台会派谁上来？",
+      "options": [
+        "清洁阿姨",
+        "经理用餐",
+        "维修人员"
+      ],
+      "answerIndex": 2
     }
   ]
 }

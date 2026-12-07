@@ -1,0 +1,63 @@
+{
+  "id": "bus-ask-route",
+  "titleZh": "在公交站等车，询问路人线路",
+  "wave": "A",
+  "vocab": [
+    { "id": "bus-ask-route-stop", "phrase": "bus stop / bus shelter", "glossZh": "公交站台", "example": "I'm waiting at the bus stop." },
+    { "id": "bus-ask-route-unsure", "phrase": "I'm not sure which bus…", "glossZh": "不确定坐哪路车", "example": "I'm not sure which bus goes downtown." },
+    { "id": "bus-ask-route-excuse", "phrase": "Excuse me — do you know…?", "glossZh": "打扰一下，请问……？", "example": "Excuse me — do you know which bus goes to City Hall?" },
+    { "id": "bus-ask-route-number", "phrase": "bus number / route number", "glossZh": "车次 / 线路号", "example": "Is the number 12 bus coming?" },
+    { "id": "bus-ask-route-direction", "phrase": "direction / which way", "glossZh": "方向", "example": "Does this bus go toward downtown?" },
+    { "id": "bus-ask-route-destination", "phrase": "Does this bus go to…?", "glossZh": "这班车到……吗？", "example": "Does this bus go to City Hall?" },
+    { "id": "bus-ask-route-arrive", "phrase": "arrive at / get to", "glossZh": "到达", "example": "Will it get me to City Hall?" },
+    { "id": "bus-ask-route-transfer", "phrase": "Do I need to transfer?", "glossZh": "需要换乘吗？", "example": "Do I need to transfer?" },
+    { "id": "bus-ask-route-thanks", "phrase": "Thanks so much / Appreciate it", "glossZh": "非常感谢", "example": "Thanks so much for your help." },
+    { "id": "bus-ask-route-wait", "phrase": "keep waiting / wait a bit more", "glossZh": "继续等候", "example": "I'll keep waiting here." },
+    { "id": "bus-ask-route-sign", "phrase": "route sign / timetable", "glossZh": "线路牌 / 时刻表", "example": "The route sign is hard to read." },
+    { "id": "bus-ask-route-coming", "phrase": "the next bus / it's coming soon", "glossZh": "下一班车 / 快来了", "example": "The next number 12 should be here in five minutes." },
+    { "id": "bus-ask-route-side", "phrase": "this side of the street", "glossZh": "马路这一侧", "example": "Is this the right side for downtown?" },
+    { "id": "bus-ask-route-confirm", "phrase": "Just to confirm…", "glossZh": "再确认一下……", "example": "Just to confirm — number 12 toward downtown, right?" },
+    { "id": "bus-ask-route-passenger", "phrase": "fellow passenger / someone waiting", "glossZh": "候车乘客", "example": "I'll ask a fellow passenger." }
+  ],
+  "steps": [
+    {
+      "id": "bus-ask-route-s01",
+      "titleZh": "站在公交站台，不确定线路",
+      "turns": [
+        { "speaker": "You", "text": "I'm at the bus stop, but I'm not sure which bus goes to City Hall. The route sign is hard to read.", "glossZh": "我在公交站台，但不确定哪路车去市政厅。线路牌看不清。" }
+      ]
+    },
+    {
+      "id": "bus-ask-route-s02",
+      "titleZh": "礼貌询问旁边候车乘客",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — do you know which bus goes to City Hall?", "glossZh": "打扰一下——请问哪路车去市政厅？" },
+        { "speaker": "Passenger", "text": "Sure. Take the number 12 toward downtown.", "glossZh": "当然。坐 12 路往市中心方向。" }
+      ]
+    },
+    {
+      "id": "bus-ask-route-s03",
+      "titleZh": "确认车次、方向、是否到达目的地",
+      "turns": [
+        { "speaker": "You", "text": "Just to confirm — number 12 toward downtown. Does it go all the way to City Hall?", "glossZh": "再确认一下——12 路往市中心。能直达市政厅吗？" },
+        { "speaker": "Passenger", "text": "Yes. No transfer needed. City Hall is about eight stops.", "glossZh": "能。不用换乘。市政厅大概八站。" },
+        { "speaker": "You", "text": "Is this the right side of the street for that direction?", "glossZh": "去那个方向是站在马路这一侧吗？" },
+        { "speaker": "Passenger", "text": "Yes. The next number 12 should be here in five minutes.", "glossZh": "对。下一班 12 路大概五分钟到。" }
+      ]
+    },
+    {
+      "id": "bus-ask-route-s04",
+      "titleZh": "道谢，继续等候",
+      "turns": [
+        { "speaker": "You", "text": "Thanks so much for your help. I'll keep waiting here.", "glossZh": "非常感谢。我继续在这儿等。" },
+        { "speaker": "Passenger", "text": "No problem. Have a good ride.", "glossZh": "没事。一路顺利。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "bar-lc1", "promptZh": "目的地是哪里？", "options": ["机场", "市政厅", "火车站"], "answerIndex": 1 },
+    { "id": "bar-lc2", "promptZh": "应坐哪路车、哪个方向？", "options": ["12 路往市中心", "8 路往机场", "5 路往港口"], "answerIndex": 0 },
+    { "id": "bar-lc3", "promptZh": "需要换乘吗？", "options": ["要换乘一次", "要换乘两次", "不用换乘"], "answerIndex": 2 },
+    { "id": "bar-lc4", "promptZh": "下一班大约多久到？", "options": ["一分钟", "五分钟", "二十分钟"], "answerIndex": 1 }
+  ]
+}

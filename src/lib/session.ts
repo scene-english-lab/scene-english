@@ -4,9 +4,8 @@ import { getDueCards } from "@/lib/srs";
 const FULL: SessionStage[] = [
   { kind: "srs", titleZh: "复习卡片" },
   { kind: "newVocab", titleZh: "本场新词" },
-  { kind: "listen", titleZh: "听对话" },
+  { kind: "listen", titleZh: "听旅程" },
   { kind: "shadow", titleZh: "跟读" },
-  { kind: "roleplay", titleZh: "情景对话" },
   { kind: "summary", titleZh: "收工小结" },
 ];
 
@@ -15,19 +14,15 @@ export function buildSessionPlan(
   progress: Progress,
   options?: { remainingMinutes?: number; now?: number },
 ): SessionStage[] {
-  const remaining = options?.remainingMinutes ?? 60;
   const now = options?.now ?? Date.now();
-  const dueCount = getDueCards(progress.cards, now).length;
+  const dueCount = getDueCards(progress.cards, now, {
+    sceneId: _scene.id,
+  }).length;
 
   let stages = FULL.map((s) => ({ ...s }));
 
   if (dueCount === 0) {
     stages = stages.filter((s) => s.kind !== "srs");
-  }
-
-  // Protect listening/vocab: cut roleplay first when short on time.
-  if (remaining < 45) {
-    stages = stages.filter((s) => s.kind !== "roleplay");
   }
 
   return stages;

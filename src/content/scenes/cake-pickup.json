@@ -1,0 +1,248 @@
+{
+  "id": "cake-pickup",
+  "titleZh": "生日蛋糕到店自提",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "cake-pickup-reservation",
+      "phrase": "reservation / order under…",
+      "glossZh": "预约 / ……名下的订单",
+      "example": "I have a reservation under Chen."
+    },
+    {
+      "id": "cake-pickup-pickup",
+      "phrase": "pickup / I'm here to pick up…",
+      "glossZh": "自提 / 我来取……",
+      "example": "I'm here to pick up a birthday cake."
+    },
+    {
+      "id": "cake-pickup-order-number",
+      "phrase": "order number / confirmation",
+      "glossZh": "订单号 / 确认信息",
+      "example": "My order number is A284."
+    },
+    {
+      "id": "cake-pickup-flavor",
+      "phrase": "flavor / design",
+      "glossZh": "口味 / 款式",
+      "example": "It should be the strawberry design."
+    },
+    {
+      "id": "cake-pickup-size",
+      "phrase": "six-inch / eight-inch",
+      "glossZh": "六寸 / 八寸",
+      "example": "We ordered a six-inch cake."
+    },
+    {
+      "id": "cake-pickup-message",
+      "phrase": "message / inscription",
+      "glossZh": "裱字 / 写的字",
+      "example": "Does it say 'Happy Birthday Mia'?"
+    },
+    {
+      "id": "cake-pickup-candles",
+      "phrase": "candles",
+      "glossZh": "蜡烛",
+      "example": "Did you include the candles?"
+    },
+    {
+      "id": "cake-pickup-utensils",
+      "phrase": "plates and forks / utensils",
+      "glossZh": "餐盘和叉子 / 餐具",
+      "example": "Are the plates and forks included?"
+    },
+    {
+      "id": "cake-pickup-toppers",
+      "phrase": "topper / decorations",
+      "glossZh": "蛋糕插牌 / 配饰",
+      "example": "Is the unicorn topper on it?"
+    },
+    {
+      "id": "cake-pickup-check",
+      "phrase": "Let me check / Can I look?",
+      "glossZh": "我看一下 / 能打开看看吗？",
+      "example": "Can I open the box and check?"
+    },
+    {
+      "id": "cake-pickup-correct",
+      "phrase": "Looks correct / That matches",
+      "glossZh": "看起来对 / 和订单一致",
+      "example": "Looks correct — that matches our order."
+    },
+    {
+      "id": "cake-pickup-bag",
+      "phrase": "cake box / carrier bag",
+      "glossZh": "蛋糕盒 / 提袋",
+      "example": "Please keep it level in the carrier bag."
+    },
+    {
+      "id": "cake-pickup-level",
+      "phrase": "keep it level / don't tip it",
+      "glossZh": "端平 / 别倾斜",
+      "example": "I'll keep it level on the way home."
+    },
+    {
+      "id": "cake-pickup-ready",
+      "phrase": "It's ready / Here's your cake",
+      "glossZh": "好了 / 这是您的蛋糕",
+      "example": "Here's your cake — all set."
+    },
+    {
+      "id": "cake-pickup-phone",
+      "phrase": "phone number on the order",
+      "glossZh": "订单上的电话",
+      "example": "The phone number ends in 3862."
+    },
+    {
+      "id": "cake-pickup-thanks",
+      "phrase": "Thanks — we'll take good care of it",
+      "glossZh": "谢谢——我们会小心拿好",
+      "example": "Thanks — we'll take good care of it."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cake-pickup-s01",
+      "titleZh": "按约定时间抵达蛋糕店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm here for a four-thirty cake pickup.",
+          "glossZh": "你好——我是来四点半自提蛋糕的。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "You're right on time. What's the name on the order?",
+          "glossZh": "你来得正好。订单是什么名字？"
+        }
+      ]
+    },
+    {
+      "id": "cake-pickup-s02",
+      "titleZh": "告知店员预约订单信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Reservation under Chen. Order number A284. Phone ends in 3862.",
+          "glossZh": "陈姓预约。订单号 A284。电话尾号 3862。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Got it — six-inch strawberry, pickup today. Let me grab it from the fridge.",
+          "glossZh": "找到了——六寸草莓，今天自提。我去冰箱拿。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great, thanks.",
+          "glossZh": "好的，谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "cake-pickup-s03",
+      "titleZh": "店员取出蛋糕",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "Here's your cake — all set. Want to check the box?",
+          "glossZh": "这是您的蛋糕——好了。要打开盒子看一下吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, please. Can I open it and check?",
+          "glossZh": "好的。我能打开检查一下吗？"
+        }
+      ]
+    },
+    {
+      "id": "cake-pickup-s04",
+      "titleZh": "检查款式、配饰是否符合订单",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It should be the strawberry design with the unicorn topper. Does it say 'Happy Birthday Mia'?",
+          "glossZh": "应该是草莓款，带独角兽插牌。上面写了「Happy Birthday Mia」吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes — strawberry cream, unicorn topper, and the message is right there.",
+          "glossZh": "对——草莓奶油、独角兽插牌，字也在这儿。"
+        },
+        {
+          "speaker": "You",
+          "text": "Looks correct — that matches our order.",
+          "glossZh": "看起来对——和订单一致。"
+        }
+      ]
+    },
+    {
+      "id": "cake-pickup-s05",
+      "titleZh": "确认蜡烛、餐具齐全",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Did you include the candles? And are the plates and forks in the bag?",
+          "glossZh": "蜡烛带了吗？餐盘和叉子也在袋子里吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Candles are in this small pouch — twelve of them. Plates and forks are underneath the box.",
+          "glossZh": "蜡烛在这个小袋里——十二支。餐盘和叉子在盒子下面。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. Everything's here.",
+          "glossZh": "完美。都齐了。"
+        }
+      ]
+    },
+    {
+      "id": "cake-pickup-s06",
+      "titleZh": "拎好蛋糕离开",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "Please keep it level in the carrier bag. Avoid bumps if you can.",
+          "glossZh": "请在提袋里端平。尽量别颠簸。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll keep it level on the way home. Thanks — we'll take good care of it.",
+          "glossZh": "回家路上我会端平。谢谢——我们会小心拿好。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cp-lc1",
+      "promptZh": "自提预约时间是几点？",
+      "options": ["三点半", "四点半", "五点半"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cp-lc2",
+      "promptZh": "订单号是多少？",
+      "options": ["A284", "B386", "C124"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cp-lc3",
+      "promptZh": "蛋糕是什么尺寸和口味？",
+      "options": ["八寸巧克力", "六寸草莓", "六寸抹茶"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cp-lc4",
+      "promptZh": "蜡烛有几支？",
+      "options": ["六支", "十支", "十二支"],
+      "answerIndex": 2
+    },
+    {
+      "id": "cp-lc5",
+      "promptZh": "店员提醒带走时要注意什么？",
+      "options": ["端平，别颠簸", "放进后备箱立着", "打开盖子透气"],
+      "answerIndex": 0
+    }
+  ]
+}

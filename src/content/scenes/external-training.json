@@ -1,0 +1,274 @@
+{
+  "id": "external-training",
+  "titleZh": "团队组织外部商务培训",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "et-training",
+      "phrase": "external training",
+      "glossZh": "外部培训",
+      "example": "We're organizing external training for the sales team."
+    },
+    {
+      "id": "et-topic",
+      "phrase": "training topic",
+      "glossZh": "培训主题",
+      "example": "The training topic is negotiation skills."
+    },
+    {
+      "id": "et-audience",
+      "phrase": "target audience",
+      "glossZh": "目标人群",
+      "example": "The target audience is new account managers."
+    },
+    {
+      "id": "et-provider",
+      "phrase": "training provider",
+      "glossZh": "培训服务商",
+      "example": "We compared three training providers."
+    },
+    {
+      "id": "et-trainer",
+      "phrase": "trainer",
+      "glossZh": "讲师",
+      "example": "The trainer has ten years of industry experience."
+    },
+    {
+      "id": "et-quote",
+      "phrase": "quote",
+      "glossZh": "报价",
+      "example": "Their quote is within our budget."
+    },
+    {
+      "id": "et-sign-up",
+      "phrase": "sign up",
+      "glossZh": "报名",
+      "example": "Please sign up by Wednesday."
+    },
+    {
+      "id": "et-seats",
+      "phrase": "seats available",
+      "glossZh": "名额",
+      "example": "There are twenty seats available."
+    },
+    {
+      "id": "et-room",
+      "phrase": "book the meeting room",
+      "glossZh": "预定会议室",
+      "example": "I'll book the meeting room."
+    },
+    {
+      "id": "et-projector",
+      "phrase": "projector and speakers",
+      "glossZh": "投影和音响",
+      "example": "Check the projector and speakers."
+    },
+    {
+      "id": "et-check-in",
+      "phrase": "check in",
+      "glossZh": "签到",
+      "example": "Please check in at the door."
+    },
+    {
+      "id": "et-handout",
+      "phrase": "handout",
+      "glossZh": "讲义",
+      "example": "The handout will be sent by email."
+    },
+    {
+      "id": "et-question",
+      "phrase": "collect questions",
+      "glossZh": "收集提问",
+      "example": "We'll collect questions after each session."
+    },
+    {
+      "id": "et-feedback",
+      "phrase": "feedback form",
+      "glossZh": "反馈表",
+      "example": "Please fill out the feedback form."
+    },
+    {
+      "id": "et-follow-up",
+      "phrase": "share the materials",
+      "glossZh": "分享资料",
+      "example": "I'll share the materials with the team."
+    }
+  ],
+  "steps": [
+    {
+      "id": "et-s01",
+      "titleZh": "确定培训主题、目标人群",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "The team needs better negotiation skills. Can you organize external training?",
+          "glossZh": "团队需要提升谈判技巧。你能组织外部培训吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. I'll focus on account managers with less than two years of experience.",
+          "glossZh": "可以。我面向入职两年内的客户经理。"
+        }
+      ]
+    },
+    {
+      "id": "et-s02",
+      "titleZh": "联系培训服务商，确认讲师、时间、报价",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'd like a one-day negotiation workshop for twenty people.",
+          "glossZh": "我们想要一天的谈判工作坊，二十人参加。"
+        },
+        {
+          "speaker": "Provider",
+          "text": "We can offer a trainer on the fifteenth. The quote is 18,000, including materials.",
+          "glossZh": "我们 15 号可以安排讲师。报价一万八，含资料。"
+        },
+        {
+          "speaker": "You",
+          "text": "That works. Please send the trainer's profile and the agenda.",
+          "glossZh": "可以。请发讲师简介和议程。"
+        }
+      ]
+    },
+    {
+      "id": "et-s03",
+      "titleZh": "内部发起培训报名",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm opening sign-up today. There are twenty seats, first come, first served.",
+          "glossZh": "今天开放报名。二十个名额，先到先得。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Can I join even though I'm not an account manager?",
+          "glossZh": "我不是客户经理也能参加吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, if there are seats left. Please sign up by Wednesday.",
+          "glossZh": "有位置的话可以。请周三前报名。"
+        }
+      ]
+    },
+    {
+      "id": "et-s04",
+      "titleZh": "预定会议室，调试投影音响",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll book the large meeting room and check the projector and speakers.",
+          "glossZh": "我订大会议室，检查投影和音响。"
+        },
+        {
+          "speaker": "IT",
+          "text": "The projector works. I'll leave a spare HDMI cable at the desk.",
+          "glossZh": "投影正常。我在桌边留一根备用 HDMI 线。"
+        }
+      ]
+    },
+    {
+      "id": "et-s05",
+      "titleZh": "培训当天签到，迎接讲师",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Welcome! The room is ready. Can I get you some water?",
+          "glossZh": "欢迎！房间准备好了。要喝点水吗？"
+        },
+        {
+          "speaker": "Trainer",
+          "text": "Yes, please. Are all the participants here?",
+          "glossZh": "好的。学员都到了吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Eighteen have checked in. Two are on their way.",
+          "glossZh": "十八人签到，还有两人在路上。"
+        }
+      ]
+    },
+    {
+      "id": "et-s06",
+      "titleZh": "培训进行，收集学员提问",
+      "turns": [
+        {
+          "speaker": "Trainer",
+          "text": "Let's practice a role-play. One of you is the supplier, and one is the buyer.",
+          "glossZh": "我们练习角色扮演。一人当供应商，一人当采购。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll write down the questions from the room so we can cover them at the end.",
+          "glossZh": "我把大家的提问记下来，最后统一回答。"
+        }
+      ]
+    },
+    {
+      "id": "et-s07",
+      "titleZh": "培训结束，收集反馈",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for the session. Please fill out the feedback form before you leave.",
+          "glossZh": "谢谢授课。离开前请填写反馈表。"
+        },
+        {
+          "speaker": "Trainer",
+          "text": "My pleasure. I'll send the handout this evening.",
+          "glossZh": "不客气。我今晚发讲义。"
+        }
+      ]
+    },
+    {
+      "id": "et-s08",
+      "titleZh": "整理培训资料同步团队",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "The feedback is very positive — people want a follow-up session.",
+          "glossZh": "反馈很好——大家希望再办一次进阶课。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I'll share the materials and the feedback summary with the team.",
+          "glossZh": "很好。我把资料和反馈总结同步给团队。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "et-lc1",
+      "promptZh": "培训的主题是什么？",
+      "options": ["谈判技巧", "项目管理", "英语口语"],
+      "answerIndex": 0
+    },
+    {
+      "id": "et-lc2",
+      "promptZh": "培训报价是多少？",
+      "options": ["1.8 万", "2 万", "2.5 万"],
+      "answerIndex": 0
+    },
+    {
+      "id": "et-lc3",
+      "promptZh": "培训共有多少名额？",
+      "options": ["15 个", "20 个", "25 个"],
+      "answerIndex": 1
+    },
+    {
+      "id": "et-lc4",
+      "promptZh": "培训当天到了多少人？",
+      "options": ["18 人", "20 人", "16 人"],
+      "answerIndex": 0
+    },
+    {
+      "id": "et-lc5",
+      "promptZh": "培训结束时收集什么？",
+      "options": ["反馈表", "报名费", "考勤卡"],
+      "answerIndex": 0
+    }
+  ]
+}

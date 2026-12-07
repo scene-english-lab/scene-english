@@ -1,0 +1,210 @@
+{
+  "id": "meeting-record",
+  "titleZh": "商务线上会议，需要录制会议",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "meeting-record-consent",
+      "phrase": "Do you consent to recording?",
+      "glossZh": "是否同意录制？",
+      "example": "Before we start — do you consent to recording?"
+    },
+    {
+      "id": "meeting-record-permission",
+      "phrase": "with your permission",
+      "glossZh": "征得你们许可后",
+      "example": "With your permission, I'll start recording."
+    },
+    {
+      "id": "meeting-record-start",
+      "phrase": "start recording",
+      "glossZh": "开启录制",
+      "example": "I'm starting the recording now."
+    },
+    {
+      "id": "meeting-record-announce",
+      "phrase": "This meeting is being recorded",
+      "glossZh": "本会议正在录制",
+      "example": "Just so everyone knows — this meeting is being recorded."
+    },
+    {
+      "id": "meeting-record-stop",
+      "phrase": "stop recording",
+      "glossZh": "停止录制",
+      "example": "I'll stop recording as we wrap up."
+    },
+    {
+      "id": "meeting-record-replay",
+      "phrase": "recording / replay link",
+      "glossZh": "回放链接",
+      "example": "I'll send the replay link after the call."
+    },
+    {
+      "id": "meeting-record-minutes",
+      "phrase": "meeting minutes / notes",
+      "glossZh": "会议纪要",
+      "example": "The email will include minutes and the replay link."
+    },
+    {
+      "id": "meeting-record-attendees",
+      "phrase": "all attendees",
+      "glossZh": "全体参会人",
+      "example": "I'll share this with all attendees."
+    },
+    {
+      "id": "meeting-record-purpose",
+      "phrase": "for internal reference only",
+      "glossZh": "仅供内部参考",
+      "example": "The recording is for internal reference only."
+    },
+    {
+      "id": "meeting-record-opt-out",
+      "phrase": "speak up if you object",
+      "glossZh": "若有异议请提出",
+      "example": "Please speak up if you object to recording."
+    },
+    {
+      "id": "meeting-record-confirm",
+      "phrase": "everyone's okay with that",
+      "glossZh": "大家都没问题",
+      "example": "Just checking everyone's okay with that."
+    },
+    {
+      "id": "meeting-record-wrap",
+      "phrase": "as we wrap up",
+      "glossZh": "会议收尾时",
+      "example": "As we wrap up, I'll stop the recording."
+    },
+    {
+      "id": "meeting-record-follow-up",
+      "phrase": "post-meeting follow-up",
+      "glossZh": "会后跟进",
+      "example": "Expect a post-meeting follow-up within an hour."
+    },
+    {
+      "id": "meeting-record-policy",
+      "phrase": "recording policy",
+      "glossZh": "录制政策",
+      "example": "We follow our recording policy and ask first."
+    }
+  ],
+  "steps": [
+    {
+      "id": "meeting-record-s01",
+      "titleZh": "会议开始前询问参会各方是否同意录制",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Before we start — do you consent to recording? Please speak up if you object.",
+          "glossZh": "开始前——各位是否同意录制？若有异议请提出。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Fine with us, as long as it's for internal reference only.",
+          "glossZh": "可以，只要仅供内部参考。"
+        },
+        {
+          "speaker": "You",
+          "text": "Agreed. Just checking everyone's okay with that.",
+          "glossZh": "同意。再确认大家都没问题。"
+        }
+      ]
+    },
+    {
+      "id": "meeting-record-s02",
+      "titleZh": "得到许可后开启录制",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "With your permission, I'm starting the recording now.",
+          "glossZh": "征得许可后，我现在开启录制。"
+        }
+      ]
+    },
+    {
+      "id": "meeting-record-s03",
+      "titleZh": "口头告知大家会议正在录制",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just so everyone knows — this meeting is being recorded.",
+          "glossZh": "告知各位——本会议正在录制。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Noted. Thanks for the reminder.",
+          "glossZh": "知道了。谢谢提醒。"
+        }
+      ]
+    },
+    {
+      "id": "meeting-record-s04",
+      "titleZh": "会议结束，停止录制",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "As we wrap up, I'll stop recording now.",
+          "glossZh": "会议收尾，我现在停止录制。"
+        },
+        {
+          "speaker": "You",
+          "text": "Recording stopped. Thanks, everyone.",
+          "glossZh": "录制已停。谢谢各位。"
+        }
+      ]
+    },
+    {
+      "id": "meeting-record-s05",
+      "titleZh": "会后把回放链接发给参会人，附上纪要",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Post-meeting follow-up: replay link plus meeting minutes for all attendees.",
+          "glossZh": "会后跟进：回放链接加纪要发给全体参会人。"
+        },
+        {
+          "speaker": "You",
+          "text": "Expect the email within an hour. Recording is for internal reference only.",
+          "glossZh": "一小时内发邮件。录制仅供内部参考。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Perfect — we'll review the notes.",
+          "glossZh": "很好——我们会看纪要。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "meeting-record-lc1",
+      "promptZh": "开启录制前必须做什么？",
+      "options": ["询问各方是否同意", "偷偷录制", "不告知任何人"],
+      "answerIndex": 0
+    },
+    {
+      "id": "meeting-record-lc2",
+      "promptZh": "得到许可后做什么？",
+      "options": ["取消会议", "开启录制", "立刻散会"],
+      "answerIndex": 1
+    },
+    {
+      "id": "meeting-record-lc3",
+      "promptZh": "录制中要口头告知什么？",
+      "options": ["会议正在录制", "可以随意离席不说", "密码分享"],
+      "answerIndex": 0
+    },
+    {
+      "id": "meeting-record-lc4",
+      "promptZh": "会议结束时应？",
+      "options": ["继续录一整晚", "停止录制", "删除所有参会人"],
+      "answerIndex": 1
+    },
+    {
+      "id": "meeting-record-lc5",
+      "promptZh": "会后发给参会人什么？",
+      "options": ["仅表情包", "回放链接并附纪要", "无关广告"],
+      "answerIndex": 1
+    }
+  ]
+}

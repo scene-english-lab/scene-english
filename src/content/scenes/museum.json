@@ -1,0 +1,85 @@
+{
+  "id": "museum",
+  "titleZh": "参观博物馆",
+  "wave": "A",
+  "vocab": [
+    { "id": "museum-entrance", "phrase": "museum entrance", "glossZh": "博物馆入口", "example": "Where is the museum entrance?" },
+    { "id": "museum-ticket", "phrase": "buy tickets online / at the window", "glossZh": "线上 / 窗口购票", "example": "I'll buy tickets at the window." },
+    { "id": "museum-security", "phrase": "security check", "glossZh": "安检", "example": "Please go through security." },
+    { "id": "museum-gallery", "phrase": "gallery / exhibition hall", "glossZh": "展馆 / 展厅", "example": "This gallery is on the second floor." },
+    { "id": "museum-map", "phrase": "floor map / visitor guide", "glossZh": "导览图", "example": "Let me check the floor map." },
+    { "id": "museum-route", "phrase": "plan a route / visit path", "glossZh": "规划参观路线", "example": "I'll plan a route starting with modern art." },
+    { "id": "museum-exhibit", "phrase": "exhibit / display", "glossZh": "展品", "example": "This exhibit is from the Qing dynasty." },
+    { "id": "museum-label", "phrase": "label / description / caption", "glossZh": "说明文字 / 展品说明", "example": "I'll read the label first." },
+    { "id": "museum-audio", "phrase": "audio guide", "glossZh": "语音导览", "example": "Do you rent audio guides?" },
+    { "id": "museum-photo", "phrase": "no flash photography", "glossZh": "禁止闪光灯拍照", "example": "No flash photography, please." },
+    { "id": "museum-exit", "phrase": "exit / leave in an orderly way", "glossZh": "出口 / 有序离场", "example": "Please exit through the main doors." },
+    { "id": "museum-hours", "phrase": "opening hours / last admission", "glossZh": "开放时间 / 最晚入场", "example": "Last admission is at 4:30." },
+    { "id": "museum-bag", "phrase": "bag check / lockers", "glossZh": "存包处", "example": "Large bags go to bag check." },
+    { "id": "museum-ticket-price", "phrase": "admission / ticket price", "glossZh": "门票价格", "example": "Adult admission is twenty dollars." },
+    { "id": "museum-special", "phrase": "special exhibition", "glossZh": "特展", "example": "Is the special exhibition included?" },
+    { "id": "museum-quiet", "phrase": "please keep your voice down", "glossZh": "请小声", "example": "Please keep your voice down in the galleries." }
+  ],
+  "steps": [
+    {
+      "id": "museum-s01",
+      "titleZh": "抵达博物馆入口",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — where is the museum entrance?", "glossZh": "打扰一下——博物馆入口在哪里？" },
+        { "speaker": "Staff", "text": "Straight ahead. Tickets on the left, security on the right.", "glossZh": "一直往前。左边购票，右边安检。" }
+      ]
+    },
+    {
+      "id": "museum-s02",
+      "titleZh": "线上 / 窗口购票",
+      "turns": [
+        { "speaker": "You", "text": "One adult ticket, please. Is the special exhibition included?", "glossZh": "一张成人票。特展包含在内吗？" },
+        { "speaker": "Staff", "text": "General admission is twenty dollars. Special exhibition is plus eight, or twenty-eight together.", "glossZh": "普通票二十美元。特展另加八美元，合买二十八。" },
+        { "speaker": "You", "text": "I'll take the combined ticket. Pay by card.", "glossZh": "我买合票。刷卡。" },
+        { "speaker": "Staff", "text": "Here you go. Last admission is at 4:30.", "glossZh": "给您。最晚入场四点半。" }
+      ]
+    },
+    {
+      "id": "museum-s03",
+      "titleZh": "安检，进入展馆",
+      "turns": [
+        { "speaker": "Staff", "text": "Please go through security. Bags on the belt. No liquids over 100 ml.", "glossZh": "请过安检。包放传送带。液体不超过 100 毫升。" },
+        { "speaker": "You", "text": "Sure. Here's my bag and ticket.", "glossZh": "好。这是包和票。" },
+        { "speaker": "Staff", "text": "You're clear. Enjoy the galleries — please keep your voice down.", "glossZh": "通过了。祝参观愉快——展厅里请小声。" }
+      ]
+    },
+    {
+      "id": "museum-s04",
+      "titleZh": "看导览图，规划参观路线",
+      "turns": [
+        { "speaker": "You", "text": "Let me check the floor map. I'll start with the special exhibition, then modern art on floor two.", "glossZh": "我看一下导览图。先看特展，再去二楼现代艺术。" },
+        { "speaker": "Sign", "text": "Floor 1 · Special Exhibition · Floor 2 · Modern Art · Floor 3 · Ancient China", "glossZh": "1 楼 · 特展 · 2 楼 · 现代艺术 · 3 楼 · 中国古代" }
+      ]
+    },
+    {
+      "id": "museum-s05",
+      "titleZh": "观看展品，阅读说明",
+      "turns": [
+        { "speaker": "You", "text": "I'll read the label first… Qing dynasty porcelain, 18th century.", "glossZh": "先看说明……清代瓷器，十八世纪。" },
+        { "speaker": "Sign", "text": "No flash photography. Do not touch the exhibits.", "glossZh": "禁止闪光灯拍照。请勿触摸展品。" },
+        { "speaker": "You", "text": "Got it — no flash, no touching.", "glossZh": "明白——不闪光、不触摸。" }
+      ]
+    },
+    {
+      "id": "museum-s06",
+      "titleZh": "参观结束，有序离场",
+      "turns": [
+        { "speaker": "Announcement", "text": "The museum will close in fifteen minutes. Please make your way to the exits.", "glossZh": "博物馆十五分钟后闭馆。请有序前往出口。" },
+        { "speaker": "You", "text": "Time to leave. Exit through the main doors.", "glossZh": "该走了。从大门有序离场。" },
+        { "speaker": "Staff", "text": "Thank you for visiting. Have a nice day.", "glossZh": "感谢参观。祝您愉快。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "mu-lc1", "promptZh": "合票（普通+特展）多少钱？", "options": ["二十美元", "二十八美元", "八美元"], "answerIndex": 1 },
+    { "id": "mu-lc2", "promptZh": "最晚入场时间是？", "options": ["三点", "五点", "四点半"], "answerIndex": 2 },
+    { "id": "mu-lc3", "promptZh": "规划的参观顺序是？", "options": ["先特展，再二楼现代艺术", "先三楼，再一楼", "只看商店"], "answerIndex": 0 },
+    { "id": "mu-lc4", "promptZh": "展厅内拍照要注意什么？", "options": ["必须用闪光灯", "禁止闪光灯、勿触摸展品", "可以随便摸"], "answerIndex": 1 },
+    { "id": "mu-lc5", "promptZh": "闭馆前广播提醒什么？", "options": ["十五分钟后闭馆，请前往出口", "可以过夜", "立刻灭火"], "answerIndex": 0 }
+  ]
+}

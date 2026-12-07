@@ -1,0 +1,318 @@
+{
+  "id": "negative-feedback",
+  "titleZh": "收到上级负面反馈",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "nf-listen",
+      "phrase": "I'm listening",
+      "glossZh": "我在认真听",
+      "example": "Go ahead — I'm listening."
+    },
+    {
+      "id": "nf-concern",
+      "phrase": "I have some concerns about...",
+      "glossZh": "我对……有些顾虑",
+      "example": "I have some concerns about the last release."
+    },
+    {
+      "id": "nf-confirm",
+      "phrase": "Just to make sure I understand...",
+      "glossZh": "为确认我理解对了……",
+      "example": "Just to make sure I understand — the issue is timing?"
+    },
+    {
+      "id": "nf-paraphrase",
+      "phrase": "So you're saying...",
+      "glossZh": "所以你的意思是……",
+      "example": "So you're saying the docs were incomplete?"
+    },
+    {
+      "id": "nf-acknowledge",
+      "phrase": "You're right",
+      "glossZh": "你说得对",
+      "example": "You're right — I should have caught that."
+    },
+    {
+      "id": "nf-own",
+      "phrase": "I take responsibility for that",
+      "glossZh": "这件事我承担责任",
+      "example": "I take responsibility for the missed update."
+    },
+    {
+      "id": "nf-expectation",
+      "phrase": "What would you like me to do differently?",
+      "glossZh": "你希望我怎么调整？",
+      "example": "What would you like me to do differently going forward?"
+    },
+    {
+      "id": "nf-prefer",
+      "phrase": "Would you prefer...?",
+      "glossZh": "你更希望……吗？",
+      "example": "Would you prefer a daily written update?"
+    },
+    {
+      "id": "nf-plan",
+      "phrase": "Here's what I'll change",
+      "glossZh": "我打算这样调整",
+      "example": "Here's what I'll change starting this week."
+    },
+    {
+      "id": "nf-specific",
+      "phrase": "I'll be more specific about...",
+      "glossZh": "我会更明确地……",
+      "example": "I'll be more specific about risks in my updates."
+    },
+    {
+      "id": "nf-check-in",
+      "phrase": "Can we set a check-in?",
+      "glossZh": "我们可以定个检查节点吗？",
+      "example": "Can we set a check-in for next Friday?"
+    },
+    {
+      "id": "nf-follow-up",
+      "phrase": "I'll follow up by...",
+      "glossZh": "我会在……之前跟进",
+      "example": "I'll follow up by Wednesday with a written plan."
+    },
+    {
+      "id": "nf-appreciate",
+      "phrase": "I appreciate the candid feedback",
+      "glossZh": "感谢你坦诚的反馈",
+      "example": "I appreciate the candid feedback — it helps."
+    },
+    {
+      "id": "nf-improve",
+      "phrase": "I'm committed to improving",
+      "glossZh": "我决心改进",
+      "example": "I'm committed to improving on this."
+    },
+    {
+      "id": "nf-missed",
+      "phrase": "I missed that",
+      "glossZh": "这一点我疏忽了",
+      "example": "You're right — I missed that risk."
+    },
+    {
+      "id": "nf-impact",
+      "phrase": "I see how that affected the team",
+      "glossZh": "我明白这给团队带来了影响",
+      "example": "I see how that affected the team's trust."
+    },
+    {
+      "id": "nf-clarify-bar",
+      "phrase": "What does good look like?",
+      "glossZh": "怎样才算做到位？",
+      "example": "What does good look like for status updates?"
+    },
+    {
+      "id": "nf-action",
+      "phrase": "My first action will be...",
+      "glossZh": "我的第一步行动是……",
+      "example": "My first action will be rewriting the runbook."
+    },
+    {
+      "id": "nf-thanks-time",
+      "phrase": "Thanks for taking the time",
+      "glossZh": "谢谢你花时间谈这个",
+      "example": "Thanks for taking the time to talk this through."
+    },
+    {
+      "id": "nf-hold-accountable",
+      "phrase": "Please hold me accountable",
+      "glossZh": "请监督我做到",
+      "example": "Please hold me accountable to the Friday check-in."
+    }
+  ],
+  "steps": [
+    {
+      "id": "nf-s01",
+      "titleZh": "认真听完领导指出的问题",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "I have some concerns about last week's release. The client-facing notes were late, and two bugs slipped into production.",
+          "glossZh": "我对上周的发布有些顾虑。面向客户的说明发晚了，还有两个 bug 进了生产。"
+        },
+        {
+          "speaker": "You",
+          "text": "Go ahead — I'm listening.",
+          "glossZh": "请说——我在认真听。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "The team had to scramble, and the client noticed. That's not the standard we need.",
+          "glossZh": "团队被迫救火，客户也注意到了。这不是我们需要的标准。"
+        }
+      ]
+    },
+    {
+      "id": "nf-s02",
+      "titleZh": "先确认自己理解对了反馈内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to make sure I understand — the core issues are late release notes and insufficient QA before ship?",
+          "glossZh": "为确认我理解对了——核心问题是发布说明滞后，以及上线前 QA 不够？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Yes. And communication — the risk wasn't flagged early enough.",
+          "glossZh": "对。还有沟通——风险没有及早标出来。"
+        },
+        {
+          "speaker": "You",
+          "text": "So you're saying I need tighter QA gates and earlier risk visibility. Is that right?",
+          "glossZh": "所以你的意思是我要收紧 QA 门槛，并更早暴露风险。对吗？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Exactly.",
+          "glossZh": "正是。"
+        }
+      ]
+    },
+    {
+      "id": "nf-s03",
+      "titleZh": "承认存在的问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "You're right. I take responsibility for that — I missed the regression risk and sent notes too late.",
+          "glossZh": "你说得对。这件事我承担责任——我疏忽了回归风险，说明也发得太晚。"
+        },
+        {
+          "speaker": "You",
+          "text": "I see how that affected the team's trust and the client's confidence.",
+          "glossZh": "我明白这影响了团队信任和客户信心。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Good. Owning it is the first step.",
+          "glossZh": "好。承担责任是第一步。"
+        }
+      ]
+    },
+    {
+      "id": "nf-s04",
+      "titleZh": "询问领导期望的改进方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What would you like me to do differently going forward?",
+          "glossZh": "接下来你希望我怎么调整？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Flag risks by Wednesday, finish notes before the deploy window, and don't ship without a second reviewer.",
+          "glossZh": "周三前标出风险，部署窗口前写完说明，没有第二评审人不要发版。"
+        },
+        {
+          "speaker": "You",
+          "text": "What does good look like for the weekly update — would you prefer a short written note or a standup call?",
+          "glossZh": "周报怎样才算做到位——你更希望短书面更新，还是站会？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "A short written note by Thursday noon is enough.",
+          "glossZh": "周四中午前一份短书面更新就够。"
+        }
+      ]
+    },
+    {
+      "id": "nf-s05",
+      "titleZh": "说出自己打算怎么调整",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's what I'll change: I'll be more specific about risks every Wednesday, and my first action will be rewriting the release checklist today.",
+          "glossZh": "我打算这样调整：每周三更明确地写出风险，第一步是今天重写发布清单。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll also require a peer review before every production push. I'm committed to improving on this.",
+          "glossZh": "每次生产推送前我也会要求同行评审。我决心在这点上改进。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "That sounds solid. Put it in writing so we both have it.",
+          "glossZh": "听起来扎实。写成书面，我们双方都有依据。"
+        }
+      ]
+    },
+    {
+      "id": "nf-s06",
+      "titleZh": "确认后续检查节点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can we set a check-in for next Friday to review whether the new process is working?",
+          "glossZh": "我们能定下周五检查节点，看新流程是否奏效吗？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Yes. And I'll follow up by Wednesday if anything looks off before then.",
+          "glossZh": "可以。如果之前有不对，我会在周三前跟进。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please hold me accountable to that Friday check-in — I'll send the written plan by end of day.",
+          "glossZh": "请监督我做到周五检查——今天下班前我发书面计划。"
+        }
+      ]
+    },
+    {
+      "id": "nf-s07",
+      "titleZh": "感谢对方坦诚反馈",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I appreciate the candid feedback — it helps me course-correct faster.",
+          "glossZh": "感谢你坦诚的反馈——能帮我更快纠偏。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for taking the time to talk this through.",
+          "glossZh": "谢谢你花时间把这件事谈清楚。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Thank you for taking it seriously. Let's make next release cleaner.",
+          "glossZh": "谢谢你认真对待。下次发布我们做得更干净。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "nf-lc1",
+      "promptZh": "领导指出的两个具体问题是？",
+      "options": ["迟到和请假", "发布说明滞后与生产 bug", "预算和招聘"],
+      "answerIndex": 1
+    },
+    {
+      "id": "nf-lc2",
+      "promptZh": "风险需要在周几前标出？",
+      "options": ["周一", "周三", "周五"],
+      "answerIndex": 1
+    },
+    {
+      "id": "nf-lc3",
+      "promptZh": "领导更希望周报以什么形式？",
+      "options": ["周四中午前短书面更新", "每天长会", "只发表情"],
+      "answerIndex": 0
+    },
+    {
+      "id": "nf-lc4",
+      "promptZh": "双方约定的检查节点是？",
+      "options": ["下周五", "下个月", "年底"],
+      "answerIndex": 0
+    },
+    {
+      "id": "nf-lc5",
+      "promptZh": "结束时学习者主要表达了什么？",
+      "options": ["推卸责任", "感谢坦诚反馈并承诺改进", "要求加薪"],
+      "answerIndex": 1
+    }
+  ]
+}

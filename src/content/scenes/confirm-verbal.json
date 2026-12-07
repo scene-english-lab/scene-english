@@ -1,0 +1,227 @@
+{
+  "id": "confirm-verbal",
+  "titleZh": "收到客户发来的口头需求，书面确认",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "confirm-verbal-listen",
+      "phrase": "I've got everything you said",
+      "glossZh": "您说的我都记下了",
+      "example": "I've got everything you said — let me restate it."
+    },
+    {
+      "id": "confirm-verbal-restate",
+      "phrase": "Just to restate…",
+      "glossZh": "我复述一下……",
+      "example": "Just to restate — you need delivery by Friday."
+    },
+    {
+      "id": "confirm-verbal-on-call",
+      "phrase": "Does that match what you meant?",
+      "glossZh": "这和您的意思一致吗？",
+      "example": "Does that match what you meant on the call?"
+    },
+    {
+      "id": "confirm-verbal-summary",
+      "phrase": "written summary",
+      "glossZh": "书面摘要",
+      "example": "I'll send a written summary after the call."
+    },
+    {
+      "id": "confirm-verbal-bullet",
+      "phrase": "key points / bullets",
+      "glossZh": "要点",
+      "example": "Here are the key points in short bullets."
+    },
+    {
+      "id": "confirm-verbal-email",
+      "phrase": "follow-up email / message",
+      "glossZh": "跟进邮件 / 消息",
+      "example": "I'm sending a follow-up email for confirmation."
+    },
+    {
+      "id": "confirm-verbal-aligned",
+      "phrase": "aligned with our discussion",
+      "glossZh": "与刚才沟通一致",
+      "example": "Please confirm this is aligned with our discussion."
+    },
+    {
+      "id": "confirm-verbal-reply",
+      "phrase": "Please reply to confirm",
+      "glossZh": "请回复确认",
+      "example": "Please reply to confirm or note any corrections."
+    },
+    {
+      "id": "confirm-verbal-await",
+      "phrase": "awaiting your confirmation",
+      "glossZh": "等待您的确认",
+      "example": "We're awaiting your confirmation before we proceed."
+    },
+    {
+      "id": "confirm-verbal-record",
+      "phrase": "keep a confirmation record",
+      "glossZh": "保存确认记录",
+      "example": "I'll keep a confirmation record in the project folder."
+    },
+    {
+      "id": "confirm-verbal-scope",
+      "phrase": "scope as discussed",
+      "glossZh": "按讨论的范围",
+      "example": "We'll proceed with the scope as discussed."
+    },
+    {
+      "id": "confirm-verbal-correction",
+      "phrase": "any corrections?",
+      "glossZh": "有需要更正的吗？",
+      "example": "Any corrections before we lock this in?"
+    },
+    {
+      "id": "confirm-verbal-verbal",
+      "phrase": "verbal request",
+      "glossZh": "口头需求",
+      "example": "Thanks for the verbal request on the call."
+    },
+    {
+      "id": "confirm-verbal-in-writing",
+      "phrase": "confirm in writing",
+      "glossZh": "书面确认",
+      "example": "Please confirm in writing when you can."
+    },
+    {
+      "id": "confirm-verbal-proceed",
+      "phrase": "once confirmed, we'll proceed",
+      "glossZh": "确认后我们再推进",
+      "example": "Once confirmed, we'll proceed with the order."
+    }
+  ],
+  "steps": [
+    {
+      "id": "confirm-verbal-s01",
+      "titleZh": "听完客户口头需求",
+      "turns": [
+        {
+          "speaker": "Customer",
+          "text": "We need 200 units by Friday, blue packaging, and invoice to HQ.",
+          "glossZh": "我们周五前要 200 件，蓝色包装，发票开给总部。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for the verbal request — I've got everything you said.",
+          "glossZh": "感谢口头需求——您说的我都记下了。"
+        }
+      ]
+    },
+    {
+      "id": "confirm-verbal-s02",
+      "titleZh": "复述一遍需求，当场确认",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to restate — 200 units by Friday, blue packaging, invoice to HQ.",
+          "glossZh": "我复述一下——周五前 200 件、蓝色包装、发票开总部。"
+        },
+        {
+          "speaker": "You",
+          "text": "Does that match what you meant on the call?",
+          "glossZh": "这和您电话里的意思一致吗？"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes, that's correct.",
+          "glossZh": "对，没错。"
+        }
+      ]
+    },
+    {
+      "id": "confirm-verbal-s03",
+      "titleZh": "结束通话后，写消息 / 邮件整理要点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "After the call, I'll draft a written summary with the key points in short bullets.",
+          "glossZh": "通话结束后，我会写一份书面摘要，用要点列出关键内容。"
+        }
+      ]
+    },
+    {
+      "id": "confirm-verbal-s04",
+      "titleZh": "发给客户确认是否和刚刚沟通一致",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm sending a follow-up email for confirmation.",
+          "glossZh": "我发一封跟进邮件请您确认。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please confirm this is aligned with our discussion — or note any corrections.",
+          "glossZh": "请确认是否与刚才沟通一致——或注明需要更正的地方。"
+        }
+      ]
+    },
+    {
+      "id": "confirm-verbal-s05",
+      "titleZh": "等待客户回复确认",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're awaiting your confirmation before we proceed.",
+          "glossZh": "我们等您确认后再推进。"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Confirmed in writing — please proceed with the scope as discussed.",
+          "glossZh": "书面确认——请按讨论的范围推进。"
+        }
+      ]
+    },
+    {
+      "id": "confirm-verbal-s06",
+      "titleZh": "保存确认记录",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll keep a confirmation record in the project folder.",
+          "glossZh": "我会把确认记录保存在项目文件夹里。"
+        },
+        {
+          "speaker": "You",
+          "text": "Once confirmed, we'll proceed with the order. Done.",
+          "glossZh": "确认后我们就推进订单。完成。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "confirm-verbal-lc1",
+      "promptZh": "客户口头需求包括什么？",
+      "options": ["周五前 200 件、蓝色包装、发票开总部", "只改颜色", "取消订单"],
+      "answerIndex": 0
+    },
+    {
+      "id": "confirm-verbal-lc2",
+      "promptZh": "当场复述后要做什么？",
+      "options": ["直接挂断", "确认是否理解正确", "立刻发货不确认"],
+      "answerIndex": 1
+    },
+    {
+      "id": "confirm-verbal-lc3",
+      "promptZh": "通话结束后应如何处理？",
+      "options": ["仅口头记住", "写消息 / 邮件整理要点", "不做任何记录"],
+      "answerIndex": 1
+    },
+    {
+      "id": "confirm-verbal-lc4",
+      "promptZh": "发给客户的邮件目的是？",
+      "options": ["推销新产品", "确认是否与沟通一致", "要求涨价"],
+      "answerIndex": 1
+    },
+    {
+      "id": "confirm-verbal-lc5",
+      "promptZh": "客户确认后要做什么？",
+      "options": ["删除邮件", "保存确认记录并推进", "再等一周"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "id": "glasses-order",
+  "titleZh": "眼镜店配镜与取镜",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "glasses-order-shop",
+      "phrase": "optical shop / glasses store",
+      "glossZh": "眼镜店",
+      "example": "Is there an optical shop nearby?"
+    },
+    {
+      "id": "glasses-order-staff",
+      "phrase": "sales associate",
+      "glossZh": "店员",
+      "example": "The sales associate can help you."
+    },
+    {
+      "id": "glasses-order-pair",
+      "phrase": "get a new pair of glasses",
+      "glossZh": "配一副新眼镜",
+      "example": "I'd like to get a new pair of glasses."
+    },
+    {
+      "id": "glasses-order-optometrist",
+      "phrase": "optometrist",
+      "glossZh": "验光师",
+      "example": "The optometrist will check your eyes."
+    },
+    {
+      "id": "glasses-order-exam",
+      "phrase": "eye exam / vision test",
+      "glossZh": "验光",
+      "example": "Please take a seat for the eye exam."
+    },
+    {
+      "id": "glasses-order-prescription",
+      "phrase": "prescription",
+      "glossZh": "验光处方 / 度数",
+      "example": "Here's your new prescription."
+    },
+    {
+      "id": "glasses-order-frames",
+      "phrase": "try on frames",
+      "glossZh": "试戴镜框",
+      "example": "You can try on these frames."
+    },
+    {
+      "id": "glasses-order-style",
+      "phrase": "style / model",
+      "glossZh": "款式",
+      "example": "Which style do you like?"
+    },
+    {
+      "id": "glasses-order-lenses",
+      "phrase": "lens type",
+      "glossZh": "镜片类型",
+      "example": "Do you want single-vision or progressive lenses?"
+    },
+    {
+      "id": "glasses-order-coating",
+      "phrase": "anti-reflective coating",
+      "glossZh": "防反射镀膜",
+      "example": "Anti-reflective coating reduces glare."
+    },
+    {
+      "id": "glasses-order-price",
+      "phrase": "price / total cost",
+      "glossZh": "价格 / 总价",
+      "example": "What's the total price?"
+    },
+    {
+      "id": "glasses-order-ready",
+      "phrase": "ready in… days",
+      "glossZh": "配镜周期 / ……天后取",
+      "example": "Your glasses will be ready in five days."
+    },
+    {
+      "id": "glasses-order-pay",
+      "phrase": "pay / checkout",
+      "glossZh": "付款",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "glasses-order-contact",
+      "phrase": "leave a phone number",
+      "glossZh": "留下联系方式",
+      "example": "Please leave a phone number for pickup."
+    },
+    {
+      "id": "glasses-order-pickup",
+      "phrase": "come back to pick them up",
+      "glossZh": "回来取眼镜",
+      "example": "You can come back on Friday to pick them up."
+    },
+    {
+      "id": "glasses-order-blurry",
+      "phrase": "My vision is blurry",
+      "glossZh": "看东西模糊",
+      "example": "My vision is blurry when I read."
+    },
+    {
+      "id": "glasses-pickup-arrive",
+      "phrase": "I'm here to pick up…",
+      "glossZh": "我来取……",
+      "example": "I'm here to pick up my glasses."
+    },
+    {
+      "id": "glasses-pickup-order",
+      "phrase": "order / under my name",
+      "glossZh": "订单 / 登记在我名下",
+      "example": "The order is under my name."
+    },
+    {
+      "id": "glasses-pickup-ready",
+      "phrase": "They're ready",
+      "glossZh": "已经做好了",
+      "example": "Your glasses are ready."
+    },
+    {
+      "id": "glasses-pickup-try-on",
+      "phrase": "try them on",
+      "glossZh": "试戴",
+      "example": "Please try them on."
+    },
+    {
+      "id": "glasses-pickup-clarity",
+      "phrase": "clarity / how clear things look",
+      "glossZh": "清晰度",
+      "example": "How is the clarity?"
+    },
+    {
+      "id": "glasses-pickup-sharp",
+      "phrase": "Everything looks sharp",
+      "glossZh": "看起来很清晰",
+      "example": "Everything looks sharp."
+    },
+    {
+      "id": "glasses-pickup-adjust",
+      "phrase": "adjust the frames",
+      "glossZh": "调整镜架",
+      "example": "We can adjust the frames for you."
+    },
+    {
+      "id": "glasses-pickup-fit",
+      "phrase": "too tight / too loose",
+      "glossZh": "太紧 / 太松",
+      "example": "These feel a bit too tight."
+    },
+    {
+      "id": "glasses-pickup-nose",
+      "phrase": "nose pads",
+      "glossZh": "鼻托",
+      "example": "I'll loosen the nose pads a little."
+    },
+    {
+      "id": "glasses-pickup-care",
+      "phrase": "care tips / how to clean",
+      "glossZh": "保养方法",
+      "example": "Here are a few care tips."
+    },
+    {
+      "id": "glasses-pickup-cloth",
+      "phrase": "microfiber cloth",
+      "glossZh": "眼镜布",
+      "example": "Use the microfiber cloth to clean the lenses."
+    },
+    {
+      "id": "glasses-pickup-case",
+      "phrase": "glasses case",
+      "glossZh": "眼镜盒",
+      "example": "Keep them in the case when you're not wearing them."
+    },
+    {
+      "id": "glasses-pickup-confirm",
+      "phrase": "Everything looks good",
+      "glossZh": "一切都没问题",
+      "example": "Everything looks good. I'll take them."
+    },
+    {
+      "id": "glasses-pickup-warranty",
+      "phrase": "warranty / free adjustment",
+      "glossZh": "质保 / 免费调整",
+      "example": "Free adjustments are included for three months."
+    },
+    {
+      "id": "glasses-pickup-leave",
+      "phrase": "Thank you. I'll wear them out",
+      "glossZh": "谢谢，我戴着走",
+      "example": "Thank you. I'll wear them out."
+    }
+  ],
+  "steps": [
+    {
+      "id": "glasses-order-s01",
+      "titleZh": "走进眼镜店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hello — is this the optical shop?",
+          "glossZh": "你好——这是眼镜店吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes, welcome in. How can I help you?",
+          "glossZh": "是的，请进。有什么可以帮您？"
+        }
+      ],
+      "chapterZh": "去眼镜店配眼镜"
+    },
+    {
+      "id": "glasses-order-s02",
+      "titleZh": "和店员说明要配眼镜",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to get a new pair of glasses. My vision is blurry.",
+          "glossZh": "我想配一副新眼镜。看东西有点模糊。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "No problem. We can do an eye exam first.",
+          "glossZh": "没问题。我们可以先验光。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I don't have a recent prescription.",
+          "glossZh": "好。我没有近期的验光单。"
+        }
+      ],
+      "chapterZh": "去眼镜店配眼镜"
+    },
+    {
+      "id": "glasses-order-s03",
+      "titleZh": "验光师带你验光",
+      "turns": [
+        {
+          "speaker": "Optometrist",
+          "text": "Please take a seat for the eye exam. Look at the chart.",
+          "glossZh": "请坐，开始验光。看视力表。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. Which is clearer — one or two?",
+          "glossZh": "好。一和二哪个更清楚？"
+        },
+        {
+          "speaker": "Optometrist",
+          "text": "Here's your new prescription. You're all set for frames.",
+          "glossZh": "这是新验光处方。可以去选镜框了。"
+        }
+      ],
+      "chapterZh": "去眼镜店配眼镜"
+    },
+    {
+      "id": "glasses-order-s04",
+      "titleZh": "试戴镜框，挑选喜欢的款式",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "You can try on these frames. Which style do you like?",
+          "glossZh": "您可以试戴这些镜框。喜欢哪款？"
+        },
+        {
+          "speaker": "You",
+          "text": "I like this black pair. Do you have a thinner model?",
+          "glossZh": "我喜欢这副黑色的。有更纤细的款式吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Try this one. It suits your face.",
+          "glossZh": "试试这副。很适合您的脸型。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll take this style.",
+          "glossZh": "就要这款。"
+        }
+      ],
+      "chapterZh": "去眼镜店配眼镜"
+    },
+    {
+      "id": "glasses-order-s05",
+      "titleZh": "确认镜片类型、价格、配镜周期",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Single-vision or progressive lenses? Anti-reflective coating is optional.",
+          "glossZh": "单光还是渐进镜片？防反射镀膜可选。"
+        },
+        {
+          "speaker": "You",
+          "text": "Single-vision with coating. What's the total price? Ready in how many days?",
+          "glossZh": "单光加镀膜。总价多少？几天能好？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Total is 680. Ready in five days.",
+          "glossZh": "一共 680。五天后可以取。"
+        }
+      ],
+      "chapterZh": "去眼镜店配眼镜"
+    },
+    {
+      "id": "glasses-order-s06",
+      "titleZh": "付款，留下联系方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll pay by card. Here's my phone number for pickup.",
+          "glossZh": "我刷卡付款。这是取镜用的手机号。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Thanks. We'll text you when they're ready.",
+          "glossZh": "谢谢。做好了我们发短信通知您。"
+        }
+      ],
+      "chapterZh": "去眼镜店配眼镜"
+    },
+    {
+      "id": "glasses-order-s07",
+      "titleZh": "约定时间来取眼镜",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "You can come back on Friday afternoon to pick them up.",
+          "glossZh": "周五下午可以来取。"
+        },
+        {
+          "speaker": "You",
+          "text": "Friday afternoon works. See you then.",
+          "glossZh": "周五下午可以。到时候见。"
+        }
+      ],
+      "chapterZh": "去眼镜店配眼镜"
+    },
+    {
+      "id": "glasses-pickup-s01",
+      "titleZh": "来到眼镜店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm back. I ordered glasses last week.",
+          "glossZh": "你好——我又来了。上周在这里配了眼镜。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Welcome back. Come to the counter, please.",
+          "glossZh": "欢迎再来。请到柜台这边。"
+        }
+      ],
+      "chapterZh": "去眼镜店取配好的眼镜"
+    },
+    {
+      "id": "glasses-pickup-s02",
+      "titleZh": "告知店员来取眼镜",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm here to pick up my glasses. The order is under my name.",
+          "glossZh": "我来取眼镜。订单登记在我名下。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "One moment… Yes, they're ready. Here you go.",
+          "glossZh": "稍等……是的，已经做好了。给您。"
+        }
+      ],
+      "chapterZh": "去眼镜店取配好的眼镜"
+    },
+    {
+      "id": "glasses-pickup-s03",
+      "titleZh": "拿到眼镜，试戴感受清晰度",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Please try them on. How is the clarity?",
+          "glossZh": "请试戴一下。清晰度怎么样？"
+        },
+        {
+          "speaker": "You",
+          "text": "Everything looks sharp. Reading the sign is easy now.",
+          "glossZh": "看起来很清晰。现在看指示牌很容易。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Good. Walk around a bit if you like.",
+          "glossZh": "很好。您可以走几步再感受一下。"
+        }
+      ],
+      "chapterZh": "去眼镜店取配好的眼镜"
+    },
+    {
+      "id": "glasses-pickup-s04",
+      "titleZh": "学习调整镜架、保养方法",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "These feel a bit too tight on the sides.",
+          "glossZh": "两边有点太紧了。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "I'll adjust the frames and loosen the nose pads. Use the microfiber cloth, and keep them in the case when you're not wearing them.",
+          "glossZh": "我帮您调镜架、松一下鼻托。用眼镜布擦，不戴时放进眼镜盒。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Any free adjustments later?",
+          "glossZh": "明白了。以后还能免费调整吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes — free adjustments for three months.",
+          "glossZh": "可以——三个月内免费调整。"
+        }
+      ],
+      "chapterZh": "去眼镜店取配好的眼镜"
+    },
+    {
+      "id": "glasses-pickup-s05",
+      "titleZh": "确认无误，离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Everything looks good. I'll take them. Thank you — I'll wear them out.",
+          "glossZh": "一切都没问题。我拿走了。谢谢——我戴着走。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're welcome. See you next time.",
+          "glossZh": "不客气。下次见。"
+        }
+      ],
+      "chapterZh": "去眼镜店取配好的眼镜"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "go-lc1",
+      "promptZh": "顾客为什么来配眼镜？",
+      "options": [
+        "只买墨镜",
+        "看东西模糊",
+        "修手表"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "go-lc2",
+      "promptZh": "顾客最终选了什么镜片？",
+      "options": [
+        "单光加镀膜",
+        "渐进无镀膜",
+        "彩色美瞳"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "go-lc3",
+      "promptZh": "总价和配镜周期是？",
+      "options": [
+        "480，三天",
+        "880，七天",
+        "680，五天"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "go-lc4",
+      "promptZh": "付款后店员还要什么？",
+      "options": [
+        "护照原件",
+        "取镜用的手机号",
+        "旧眼镜销毁证明"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "go-lc5",
+      "promptZh": "约定什么时候来取？",
+      "options": [
+        "周五下午",
+        "周一早上",
+        "当天晚上"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "gp-lc1",
+      "promptZh": "顾客来店里做什么？",
+      "options": [
+        "重新验光",
+        "取配好的眼镜",
+        "买隐形护理液"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "gp-lc2",
+      "promptZh": "试戴后清晰度如何？",
+      "options": [
+        "看起来很清晰",
+        "完全看不清",
+        "需要再验一次"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "gp-lc3",
+      "promptZh": "镜架哪里不合适？",
+      "options": [
+        "镜片颜色不对",
+        "两边太紧",
+        "镜腿太长且无法调"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -3,15 +3,12 @@
 import { useMemo, useState } from "react";
 import { ListenStage } from "@/components/stages/ListenStage";
 import { NewVocabStage } from "@/components/stages/NewVocabStage";
-import { RoleplayStage } from "@/components/stages/RoleplayStage";
 import { ShadowStage } from "@/components/stages/ShadowStage";
 import { SummaryStage } from "@/components/stages/SummaryStage";
 import { VocabReviewStage } from "@/components/stages/VocabReviewStage";
 import {
-  isRoleplayUnlocked,
   loadProgress,
   recordListeningPass,
-  recordRoleplayDone,
   saveProgress,
   touchStreak,
   upsertCards,
@@ -34,14 +31,13 @@ export function SessionRunner({ scene }: Props) {
   );
   const [stageIndex, setStageIndex] = useState(0);
   const [dueCards, setDueCards] = useState<SrsCard[]>(() =>
-    getDueCards(loadProgress().cards),
+    getDueCards(loadProgress().cards, Date.now(), { sceneId: scene.id }),
   );
   const [dueIndex, setDueIndex] = useState(0);
   const [addedCount, setAddedCount] = useState(0);
   const [listeningPassed, setListeningPassed] = useState(
     () => loadProgress().scenes[scene.id]?.listeningPassL1 ?? false,
   );
-  const [roleplayDone, setRoleplayDone] = useState(false);
 
   const stage = plan[stageIndex];
 
@@ -105,13 +101,6 @@ export function SessionRunner({ scene }: Props) {
     goNext();
   }
 
-  function onRoleplayDone() {
-    const next = recordRoleplayDone(progress, scene.id);
-    persist(next);
-    setRoleplayDone(true);
-    goNext();
-  }
-
   if (!stage) {
     return <p>会话已结束。</p>;
   }
@@ -155,22 +144,13 @@ export function SessionRunner({ scene }: Props) {
         />
       )}
       {stage.kind === "shadow" && (
-        <ShadowStage dialogue={scene.dialogue} onDone={goNext} />
-      )}
-      {stage.kind === "roleplay" && (
-        <RoleplayStage
-          scene={scene}
-          unlocked={isRoleplayUnlocked(progress, scene.id) || listeningPassed}
-          onDone={onRoleplayDone}
-          onSkip={goNext}
-        />
+        <ShadowStage steps={scene.steps} onDone={goNext} />
       )}
       {stage.kind === "summary" && (
         <SummaryStage
           scene={scene}
           addedCount={addedCount}
           listeningPassed={listeningPassed}
-          roleplayDone={roleplayDone}
         />
       )}
     </div>

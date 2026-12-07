@@ -1,0 +1,258 @@
+{
+  "id": "courier-home-pickup",
+  "titleZh": "快递上门取件",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "courier-home-pickup-book",
+      "phrase": "schedule a pickup / book a pickup",
+      "glossZh": "预约上门取件",
+      "example": "I'd like to schedule a home pickup online."
+    },
+    {
+      "id": "courier-home-pickup-app",
+      "phrase": "courier app / shipping app",
+      "glossZh": "快递 App",
+      "example": "I booked it on the courier app."
+    },
+    {
+      "id": "courier-home-pickup-wait",
+      "phrase": "wait at home",
+      "glossZh": "在家等候",
+      "example": "I'll wait at home for the courier."
+    },
+    {
+      "id": "courier-home-pickup-courier",
+      "phrase": "courier / delivery person",
+      "glossZh": "快递员",
+      "example": "The courier will arrive soon."
+    },
+    {
+      "id": "courier-home-pickup-package",
+      "phrase": "package / parcel",
+      "glossZh": "包裹",
+      "example": "Here's the package."
+    },
+    {
+      "id": "courier-home-pickup-hand-over",
+      "phrase": "hand over the package",
+      "glossZh": "把包裹交给……",
+      "example": "I'll hand over the package to you."
+    },
+    {
+      "id": "courier-home-pickup-address",
+      "phrase": "delivery address / recipient address",
+      "glossZh": "收件地址",
+      "example": "The delivery address is 12 Oak Street."
+    },
+    {
+      "id": "courier-home-pickup-weigh",
+      "phrase": "weigh the package",
+      "glossZh": "称重",
+      "example": "Let me weigh the package."
+    },
+    {
+      "id": "courier-home-pickup-shipping-fee",
+      "phrase": "shipping fee / postage",
+      "glossZh": "运费",
+      "example": "What's the shipping fee?"
+    },
+    {
+      "id": "courier-home-pickup-allowed",
+      "phrase": "allowed items / compliant",
+      "glossZh": "物品合规",
+      "example": "Are these items allowed for shipping?"
+    },
+    {
+      "id": "courier-home-pickup-prohibited",
+      "phrase": "prohibited items",
+      "glossZh": "违禁品",
+      "example": "No liquids or batteries — those are prohibited items."
+    },
+    {
+      "id": "courier-home-pickup-tracking",
+      "phrase": "tracking number / waybill number",
+      "glossZh": "运单号",
+      "example": "Here's your tracking number."
+    },
+    {
+      "id": "courier-home-pickup-label",
+      "phrase": "shipping label",
+      "glossZh": "运单标签",
+      "example": "I'll stick the shipping label on the box."
+    },
+    {
+      "id": "courier-home-pickup-goodbye",
+      "phrase": "goodbye / see you",
+      "glossZh": "道别",
+      "example": "Thanks — goodbye!"
+    },
+    {
+      "id": "courier-home-pickup-recipient",
+      "phrase": "recipient / addressee",
+      "glossZh": "收件人",
+      "example": "The recipient is Li Ming."
+    }
+  ],
+  "steps": [
+    {
+      "id": "courier-home-pickup-s01",
+      "titleZh": "线上预约快递上门取件",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll schedule a home pickup on the courier app for this afternoon.",
+          "glossZh": "我在快递 App 上预约今天下午上门取件。"
+        },
+        {
+          "speaker": "App",
+          "text": "Pickup booked for 2–4 p.m. Please keep your phone on.",
+          "glossZh": "已预约下午两点到四点取件。请保持手机畅通。"
+        }
+      ]
+    },
+    {
+      "id": "courier-home-pickup-s02",
+      "titleZh": "在家等候快递员",
+      "turns": [
+        {
+          "speaker": "Phone",
+          "text": "Your courier is nearby. Please wait at home.",
+          "glossZh": "快递员即将到达。请在家等候。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'm ready with the package.",
+          "glossZh": "好——包裹已经准备好了。"
+        }
+      ]
+    },
+    {
+      "id": "courier-home-pickup-s03",
+      "titleZh": "把包裹交给快递员",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "Hi — I'm here for your pickup.",
+          "glossZh": "你好——我来取件。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I'll hand over the package to you.",
+          "glossZh": "好。我把包裹交给您。"
+        }
+      ]
+    },
+    {
+      "id": "courier-home-pickup-s04",
+      "titleZh": "告知收件地址",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "What's the delivery address and recipient's name?",
+          "glossZh": "收件地址和收件人姓名是？"
+        },
+        {
+          "speaker": "You",
+          "text": "12 Oak Street, Apt 3B. Recipient is Li Ming. Phone ending 6688.",
+          "glossZh": "橡树街 12 号 3B。收件人李明。电话尾号 6688。"
+        },
+        {
+          "speaker": "Courier",
+          "text": "Got it — I've entered the address.",
+          "glossZh": "好了——地址已录入。"
+        }
+      ]
+    },
+    {
+      "id": "courier-home-pickup-s05",
+      "titleZh": "快递员称重，确认运费",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "Let me weigh it… two kilograms. Shipping fee is eight dollars.",
+          "glossZh": "我称一下……两公斤。运费八美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Eight dollars is fine. I'll pay on the app.",
+          "glossZh": "八美元可以。我在 App 上付款。"
+        }
+      ]
+    },
+    {
+      "id": "courier-home-pickup-s06",
+      "titleZh": "确认物品合规，拿到运单号",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "Any liquids, batteries, or prohibited items inside?",
+          "glossZh": "里面有液体、电池或违禁品吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "No — just clothes and a book. Everything is allowed.",
+          "glossZh": "没有——只有衣服和一本书。都是合规物品。"
+        },
+        {
+          "speaker": "Courier",
+          "text": "Good. Here's your tracking number — save it.",
+          "glossZh": "好。这是运单号——请保存。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Thanks!",
+          "glossZh": "收到了。谢谢！"
+        }
+      ]
+    },
+    {
+      "id": "courier-home-pickup-s07",
+      "titleZh": "道别",
+      "turns": [
+        {
+          "speaker": "Courier",
+          "text": "All set. Have a good day!",
+          "glossZh": "都办好了。祝您愉快！"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — goodbye!",
+          "glossZh": "谢谢——再见！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "courier-home-pickup-lc1",
+      "promptZh": "预约的取件时间段是？",
+      "options": ["上午九点到十一点", "下午两点到四点", "晚上七点到九点"],
+      "answerIndex": 1
+    },
+    {
+      "id": "courier-home-pickup-lc2",
+      "promptZh": "收件地址是哪里？",
+      "options": ["橡树街 12 号 3B", "枫叶路 5 号", "公园大道 100 号"],
+      "answerIndex": 0
+    },
+    {
+      "id": "courier-home-pickup-lc3",
+      "promptZh": "包裹多重？运费多少？",
+      "options": ["一公斤，五美元", "两公斤，八美元", "三公斤，十二美元"],
+      "answerIndex": 1
+    },
+    {
+      "id": "courier-home-pickup-lc4",
+      "promptZh": "包裹里装的是什么？",
+      "options": ["液体和电池", "衣服和一本书", "易碎玻璃"],
+      "answerIndex": 1
+    },
+    {
+      "id": "courier-home-pickup-lc5",
+      "promptZh": "取件完成后顾客拿到了什么？",
+      "options": ["优惠券", "运单号", "会员卡"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -14,6 +14,26 @@ describe("srs", () => {
     expect(getDueCards({ a: card }, now)).toHaveLength(1);
   });
 
+  it("filters due cards by sceneId when provided", () => {
+    const now = 1_700_000_000_000;
+    const menu = createCard({
+      id: "menu",
+      sceneId: "restaurant",
+      phrase: "menu",
+      glossZh: "菜单",
+      now,
+    });
+    const ticket = createCard({
+      id: "ticket",
+      sceneId: "subway",
+      phrase: "ticket",
+      glossZh: "车票",
+      now,
+    });
+    const due = getDueCards({ menu, ticket }, now, { sceneId: "subway" });
+    expect(due.map((c) => c.id)).toEqual(["ticket"]);
+  });
+
   it("again reschedules sooner than good", () => {
     const now = 1_700_000_000_000;
     const card = createCard({

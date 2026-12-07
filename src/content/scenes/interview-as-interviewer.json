@@ -1,0 +1,290 @@
+{
+  "id": "interview-as-interviewer",
+  "titleZh": "面试候选人，作为面试官",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "interview-as-interviewer-prep",
+      "phrase": "review the résumé",
+      "glossZh": "准备 / 审阅简历",
+      "example": "I'll review the résumé before they join."
+    },
+    {
+      "id": "interview-as-interviewer-welcome",
+      "phrase": "Thanks for joining today",
+      "glossZh": "感谢今天来参加",
+      "example": "Thanks for joining today — nice to meet you."
+    },
+    {
+      "id": "interview-as-interviewer-intro-self",
+      "phrase": "I'll briefly introduce myself",
+      "glossZh": "我简单介绍一下自己",
+      "example": "I'll briefly introduce myself and the role."
+    },
+    {
+      "id": "interview-as-interviewer-self-intro",
+      "phrase": "Could you walk me through your background?",
+      "glossZh": "能请您做一下自我介绍吗？",
+      "example": "Could you walk me through your background?"
+    },
+    {
+      "id": "interview-as-interviewer-project",
+      "phrase": "Tell me about a project…",
+      "glossZh": "聊聊一个项目……",
+      "example": "Tell me about a project you're proud of."
+    },
+    {
+      "id": "interview-as-interviewer-probe",
+      "phrase": "Can you go deeper on…?",
+      "glossZh": "能再展开讲讲……吗？",
+      "example": "Can you go deeper on your role in that launch?"
+    },
+    {
+      "id": "interview-as-interviewer-motivation",
+      "phrase": "What are you looking for next?",
+      "glossZh": "您接下来的求职诉求是什么？",
+      "example": "What are you looking for next in your career?"
+    },
+    {
+      "id": "interview-as-interviewer-salary",
+      "phrase": "salary expectations",
+      "glossZh": "期望薪资",
+      "example": "Could you share your salary expectations?"
+    },
+    {
+      "id": "interview-as-interviewer-role",
+      "phrase": "Here's the role and team…",
+      "glossZh": "岗位和团队情况是……",
+      "example": "Here's the role and team you'd join."
+    },
+    {
+      "id": "interview-as-interviewer-q-time",
+      "phrase": "Do you have any questions for me?",
+      "glossZh": "您有什么想问我的吗？",
+      "example": "Do you have any questions for me?"
+    },
+    {
+      "id": "interview-as-interviewer-next-steps",
+      "phrase": "next steps in the process",
+      "glossZh": "后续招聘流程",
+      "example": "I'll outline the next steps in the process."
+    },
+    {
+      "id": "interview-as-interviewer-timeline",
+      "phrase": "You'll hear from us by…",
+      "glossZh": "您会在……前收到回复",
+      "example": "You'll hear from us by next Wednesday."
+    },
+    {
+      "id": "interview-as-interviewer-thanks",
+      "phrase": "Thanks for your time today",
+      "glossZh": "感谢您今天抽出时间",
+      "example": "Thanks for your time today."
+    },
+    {
+      "id": "interview-as-interviewer-room",
+      "phrase": "join the meeting room early",
+      "glossZh": "提前进入会议室",
+      "example": "I'll join the meeting room early to get ready."
+    },
+    {
+      "id": "interview-as-interviewer-fit",
+      "phrase": "how this role fits",
+      "glossZh": "这个岗位如何匹配",
+      "example": "I'll explain how this role fits the team."
+    },
+    {
+      "id": "interview-as-interviewer-goodbye",
+      "phrase": "We'll be in touch",
+      "glossZh": "我们会再联系",
+      "example": "We'll be in touch. Take care."
+    }
+  ],
+  "steps": [
+    {
+      "id": "interview-as-interviewer-s01",
+      "titleZh": "提前进入会议室，准备简历",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll join the meeting room early and review the résumé once more.",
+          "glossZh": "我提前进入会议室，再看一遍简历。"
+        }
+      ]
+    },
+    {
+      "id": "interview-as-interviewer-s02",
+      "titleZh": "候选人接入，问好，简单介绍自己",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Jordan — thanks for joining today. Nice to meet you.",
+          "glossZh": "你好 Jordan——感谢今天来参加。很高兴认识你。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll briefly introduce myself — I'm Maya, hiring manager for the product team.",
+          "glossZh": "我简单介绍一下——我是 Maya，产品团队的招聘负责人。"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Nice to meet you, Maya.",
+          "glossZh": "很高兴认识你，Maya。"
+        }
+      ]
+    },
+    {
+      "id": "interview-as-interviewer-s03",
+      "titleZh": "请候选人自我介绍",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you walk me through your background?",
+          "glossZh": "能请你做一下自我介绍吗？"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Sure — five years in B2B product, most recently leading checkout.",
+          "glossZh": "好的——五年 B2B 产品经验，最近负责结账流程。"
+        }
+      ]
+    },
+    {
+      "id": "interview-as-interviewer-s04",
+      "titleZh": "针对简历、项目经历提问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Tell me about a project you're proud of on your résumé.",
+          "glossZh": "聊聊简历上你觉得最有成就感的一个项目。"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "We cut checkout drop-off by 18% last year.",
+          "glossZh": "去年我们把结账流失降了 18%。"
+        },
+        {
+          "speaker": "You",
+          "text": "Can you go deeper on your role in that launch?",
+          "glossZh": "能再展开讲讲你在那次上线里的角色吗？"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "I owned the roadmap and partnered with eng and research.",
+          "glossZh": "我负责路线图，并和研发、研究合作。"
+        }
+      ]
+    },
+    {
+      "id": "interview-as-interviewer-s05",
+      "titleZh": "询问候选人求职诉求、期望薪资",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What are you looking for next in your career?",
+          "glossZh": "你接下来的求职诉求是什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "Could you also share your salary expectations?",
+          "glossZh": "也能分享一下期望薪资吗？"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "I'd like more ownership. Target range is 180–200k.",
+          "glossZh": "我想要更多主导权。目标区间 18–20 万。"
+        }
+      ]
+    },
+    {
+      "id": "interview-as-interviewer-s06",
+      "titleZh": "介绍岗位和团队情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the role and team you'd join — growth product, eight people.",
+          "glossZh": "岗位和团队情况是——增长产品，八人团队。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll explain how this role fits: you'd own activation metrics.",
+          "glossZh": "我说明岗位如何匹配：你会负责激活指标。"
+        }
+      ]
+    },
+    {
+      "id": "interview-as-interviewer-s07",
+      "titleZh": "留给候选人提问时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do you have any questions for me?",
+          "glossZh": "你有什么想问我的吗？"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "How is success measured in the first six months?",
+          "glossZh": "前六个月如何衡量成功？"
+        },
+        {
+          "speaker": "You",
+          "text": "Mainly activation lift and cross-team delivery quality.",
+          "glossZh": "主要看激活提升和跨团队交付质量。"
+        }
+      ]
+    },
+    {
+      "id": "interview-as-interviewer-s08",
+      "titleZh": "说明后续招聘流程，道别",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll outline the next steps — panel interview, then offer discussion.",
+          "glossZh": "我说明后续流程——小组面试，然后谈 offer。"
+        },
+        {
+          "speaker": "You",
+          "text": "You'll hear from us by next Wednesday. Thanks for your time today — we'll be in touch.",
+          "glossZh": "下周三前你会收到回复。感谢今天抽出时间——我们会再联系。"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Thank you. Looking forward to it.",
+          "glossZh": "谢谢。期待后续。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "interview-as-interviewer-lc1",
+      "promptZh": "面试开始前面试官做什么？",
+      "options": ["提前进会议室并准备简历", "迟到进场", "不看简历"],
+      "answerIndex": 0
+    },
+    {
+      "id": "interview-as-interviewer-lc2",
+      "promptZh": "请候选人先做什么？",
+      "options": ["立刻谈薪", "自我介绍", "签字入职"],
+      "answerIndex": 1
+    },
+    {
+      "id": "interview-as-interviewer-lc3",
+      "promptZh": "候选人期望薪资区间是？",
+      "options": ["100–120k", "180–200k", "50–60k"],
+      "answerIndex": 1
+    },
+    {
+      "id": "interview-as-interviewer-lc4",
+      "promptZh": "留给候选人什么时间？",
+      "options": ["提问时间", "独自离开", "笔试两小时"],
+      "answerIndex": 0
+    },
+    {
+      "id": "interview-as-interviewer-lc5",
+      "promptZh": "何时告知后续回复？",
+      "options": ["下周三前", "三个月后", "不回复"],
+      "answerIndex": 0
+    }
+  ]
+}

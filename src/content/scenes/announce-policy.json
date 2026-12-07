@@ -1,0 +1,286 @@
+{
+  "id": "announce-policy",
+  "titleZh": "给团队发布新的工作规范通知",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "ap-outline",
+      "phrase": "key points of the new process",
+      "glossZh": "新流程的要点",
+      "example": "Let me outline the key points of the new process."
+    },
+    {
+      "id": "ap-channel",
+      "phrase": "post in the team channel",
+      "glossZh": "在团队频道发布",
+      "example": "I'll post this in the team channel."
+    },
+    {
+      "id": "ap-policy",
+      "phrase": "updated work guidelines",
+      "glossZh": "更新后的工作规范",
+      "example": "Here are the updated work guidelines."
+    },
+    {
+      "id": "ap-reason",
+      "phrase": "The reason for this update is...",
+      "glossZh": "本次更新的原因是……",
+      "example": "The reason for this update is clearer handoffs."
+    },
+    {
+      "id": "ap-effective",
+      "phrase": "effective starting...",
+      "glossZh": "自……起生效",
+      "example": "These changes are effective starting next Monday."
+    },
+    {
+      "id": "ap-walk-through",
+      "phrase": "I'll walk through each requirement",
+      "glossZh": "我会逐条说明要求",
+      "example": "I'll walk through each requirement briefly."
+    },
+    {
+      "id": "ap-requirement",
+      "phrase": "new requirement",
+      "glossZh": "新要求",
+      "example": "The first new requirement is same-day ticket updates."
+    },
+    {
+      "id": "ap-must",
+      "phrase": "Please make sure to...",
+      "glossZh": "请务必……",
+      "example": "Please make sure to log blockers before standup."
+    },
+    {
+      "id": "ap-questions",
+      "phrase": "Any questions so far?",
+      "glossZh": "到目前有问题吗？",
+      "example": "Any questions so far on the new rules?"
+    },
+    {
+      "id": "ap-clarify",
+      "phrase": "Happy to clarify",
+      "glossZh": "很乐意澄清",
+      "example": "Happy to clarify anything that's unclear."
+    },
+    {
+      "id": "ap-answer",
+      "phrase": "Great question — here's how it works",
+      "glossZh": "好问题——是这样运作的",
+      "example": "Great question — here's how it works for remote folks."
+    },
+    {
+      "id": "ap-exception",
+      "phrase": "exceptions and edge cases",
+      "glossZh": "例外和边界情况",
+      "example": "We'll document exceptions and edge cases in the wiki."
+    },
+    {
+      "id": "ap-ack",
+      "phrase": "Please acknowledge you've read this",
+      "glossZh": "请确认你已阅知",
+      "example": "Please acknowledge you've read this by reacting with a check."
+    },
+    {
+      "id": "ap-confirm",
+      "phrase": "Can everyone confirm?",
+      "glossZh": "大家都能确认吗？",
+      "example": "Can everyone confirm they're clear on the changes?"
+    },
+    {
+      "id": "ap-doc-link",
+      "phrase": "full details in the doc",
+      "glossZh": "完整细节见文档",
+      "example": "Full details are in the linked doc."
+    },
+    {
+      "id": "ap-owner",
+      "phrase": "process owner",
+      "glossZh": "流程负责人",
+      "example": "Ping the process owner if you're unsure."
+    },
+    {
+      "id": "ap-deadline",
+      "phrase": "please adopt by...",
+      "glossZh": "请在……前落实",
+      "example": "Please adopt the new checklist by Friday."
+    },
+    {
+      "id": "ap-summary",
+      "phrase": "quick summary",
+      "glossZh": "简要总结",
+      "example": "Here's a quick summary of what changes."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ap-s01",
+      "titleZh": "整理新流程、规范要点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay — I've pulled the key points of the new process into a short summary and linked the full doc.",
+          "glossZh": "好——我把新流程要点整理成简要总结，并附上完整文档链接。"
+        },
+        {
+          "speaker": "You",
+          "text": "Focus areas: ticket updates, blocker logging, and Friday handoff notes.",
+          "glossZh": "重点：工单更新、阻塞记录，以及周五交接备注。"
+        }
+      ]
+    },
+    {
+      "id": "ap-s02",
+      "titleZh": "在团队频道发送通知",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll post this in the team channel now with the updated work guidelines.",
+          "glossZh": "我现在把更新后的工作规范发到团队频道。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Got the ping. Reading now.",
+          "glossZh": "收到提醒了。正在看。"
+        }
+      ]
+    },
+    {
+      "id": "ap-s03",
+      "titleZh": "说明更新原因、生效时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The reason for this update is clearer handoffs and fewer dropped tickets.",
+          "glossZh": "本次更新是为了交接更清晰、减少工单遗漏。"
+        },
+        {
+          "speaker": "You",
+          "text": "These changes are effective starting next Monday. Please adopt the new checklist by Friday.",
+          "glossZh": "自下周一起生效。请在周五前落实新清单。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Clear on the timing. Thanks.",
+          "glossZh": "时间点清楚了。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "ap-s04",
+      "titleZh": "逐条解释新要求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll walk through each requirement briefly. First: same-day ticket updates when status changes.",
+          "glossZh": "我简要逐条说明。第一：状态变更当天更新工单。"
+        },
+        {
+          "speaker": "You",
+          "text": "Second: please make sure to log blockers before standup. Third: Friday handoff notes for anything open.",
+          "glossZh": "第二：请务必在站会前记录阻塞。第三：周五为未完成事项写交接备注。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Where do we log blockers?",
+          "glossZh": "阻塞记在哪里？"
+        },
+        {
+          "speaker": "You",
+          "text": "In the shared board — full details are in the linked doc.",
+          "glossZh": "在共享看板上——完整细节见链接文档。"
+        }
+      ]
+    },
+    {
+      "id": "ap-s05",
+      "titleZh": "留出时间给大家提问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Any questions so far on the new rules? Happy to clarify.",
+          "glossZh": "对新规则目前有问题吗？很乐意澄清。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "What about exceptions when someone's out sick?",
+          "glossZh": "如果有人请病假，例外怎么处理？"
+        }
+      ]
+    },
+    {
+      "id": "ap-s06",
+      "titleZh": "解答团队疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Great question — here's how it works: your backup owner covers the update that day.",
+          "glossZh": "好问题——是这样：当天由备份负责人代更新。"
+        },
+        {
+          "speaker": "You",
+          "text": "We'll document exceptions and edge cases in the wiki. Ping the process owner if you're unsure.",
+          "glossZh": "例外和边界情况会写进 wiki。不确定就找流程负责人。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "That answers it. Thanks.",
+          "glossZh": "清楚了。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "ap-s07",
+      "titleZh": "确认大家知悉",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please acknowledge you've read this by reacting with a check. Can everyone confirm they're clear?",
+          "glossZh": "请用勾选表情确认已阅。大家都能确认清楚了吗？"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Confirmed — we're clear and will start Monday.",
+          "glossZh": "确认——清楚了，周一开始执行。"
+        },
+        {
+          "speaker": "You",
+          "text": "Appreciate it. Thanks, everyone.",
+          "glossZh": "谢谢大家。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ap-lc1",
+      "promptZh": "新规范何时生效？",
+      "options": ["立即生效", "下周一", "下个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ap-lc2",
+      "promptZh": "更新的主要原因是？",
+      "options": ["裁员", "交接更清晰、减少遗漏工单", "换办公软件"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ap-lc3",
+      "promptZh": "站会前需要做什么？",
+      "options": ["记录阻塞", "删除全部工单", "关闭频道"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ap-lc4",
+      "promptZh": "有人病假时，更新由谁负责？",
+      "options": ["无人负责", "备份负责人", "客户自己更新"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ap-lc5",
+      "promptZh": "如何确认大家已阅知？",
+      "options": ["勾选表情确认", "不用确认", "打电话给老板"],
+      "answerIndex": 0
+    }
+  ]
+}

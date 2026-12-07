@@ -1,0 +1,100 @@
+{
+  "id": "gym",
+  "titleZh": "去健身房锻炼",
+  "wave": "A",
+  "vocab": [
+    { "id": "gym-front-desk", "phrase": "front desk", "glossZh": "前台", "example": "Check in at the front desk." },
+    { "id": "gym-scan", "phrase": "scan the QR code", "glossZh": "扫码", "example": "Please scan the QR code to enter." },
+    { "id": "gym-swipe", "phrase": "swipe your card", "glossZh": "刷卡", "example": "Or swipe your membership card." },
+    { "id": "gym-locker-room", "phrase": "locker room / changing room", "glossZh": "更衣室", "example": "The locker room is on the left." },
+    { "id": "gym-workout-clothes", "phrase": "workout clothes", "glossZh": "运动服", "example": "Change into your workout clothes." },
+    { "id": "gym-equipment-area", "phrase": "equipment area", "glossZh": "器械区", "example": "The equipment area is upstairs." },
+    { "id": "gym-warm-up", "phrase": "warm up", "glossZh": "热身", "example": "I'll warm up for five minutes." },
+    { "id": "gym-machine", "phrase": "machine / equipment", "glossZh": "器械", "example": "Is this machine free?" },
+    { "id": "gym-set", "phrase": "set / reps", "glossZh": "组 / 次数", "example": "Three sets of ten reps." },
+    { "id": "gym-mindful", "phrase": "watch out for others", "glossZh": "留意周围人", "example": "Please watch out for people nearby." },
+    { "id": "gym-share", "phrase": "Can I work in?", "glossZh": "可以穿插练吗？", "example": "Can I work in between your sets?" },
+    { "id": "gym-rack", "phrase": "rack the weights", "glossZh": "把器械放回原位", "example": "Please rack the weights when you're done." },
+    { "id": "gym-wipe", "phrase": "wipe down the machine", "glossZh": "擦拭器械", "example": "Wipe down the machine after use." },
+    { "id": "gym-shower", "phrase": "shower", "glossZh": "淋浴", "example": "I'm going to shower after my workout." },
+    { "id": "gym-towel", "phrase": "towel", "glossZh": "毛巾", "example": "Don't forget your towel." },
+    { "id": "gym-done", "phrase": "I'm done training", "glossZh": "训练结束", "example": "I'm done training for today." },
+    { "id": "gym-exit", "phrase": "leave the gym", "glossZh": "离开健身房", "example": "See you next time. The exit is ahead." },
+    { "id": "gym-trainer", "phrase": "trainer", "glossZh": "教练", "example": "Ask a trainer if you need help." }
+  ],
+  "steps": [
+    {
+      "id": "gym-s01",
+      "titleZh": "到健身房前台",
+      "turns": [
+        { "speaker": "You", "text": "Hi — checking in at the front desk.", "glossZh": "你好——来前台登记入场。" },
+        { "speaker": "Staff", "text": "Welcome. Scan or swipe to enter.", "glossZh": "欢迎。扫码或刷卡入场。" }
+      ]
+    },
+    {
+      "id": "gym-s02",
+      "titleZh": "扫码或者刷卡入场",
+      "turns": [
+        { "speaker": "You", "text": "I'll scan the QR code… or swipe my membership card.", "glossZh": "我扫二维码……或者刷会员卡。" },
+        { "speaker": "Machine", "text": "Access granted. Have a good workout.", "glossZh": "通行成功。训练愉快。" }
+      ]
+    },
+    {
+      "id": "gym-s03",
+      "titleZh": "到更衣室换运动服",
+      "turns": [
+        { "speaker": "Staff", "text": "Locker room is on the left. Don't forget your towel.", "glossZh": "更衣室在左边。别忘了毛巾。" },
+        { "speaker": "You", "text": "Thanks. I'll change into workout clothes.", "glossZh": "谢谢。我去换运动服。" }
+      ]
+    },
+    {
+      "id": "gym-s04",
+      "titleZh": "走到器械区，准备训练",
+      "turns": [
+        { "speaker": "You", "text": "Where is the equipment area?", "glossZh": "器械区在哪？" },
+        { "speaker": "Staff", "text": "Upstairs. Warm up first if you can.", "glossZh": "楼上。可以的话先热身。" },
+        { "speaker": "You", "text": "I'll warm up for five minutes, then start.", "glossZh": "我热身五分钟再开始。" }
+      ]
+    },
+    {
+      "id": "gym-s05",
+      "titleZh": "使用器械，留意周围人",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — is this machine free? Can I work in between your sets?", "glossZh": "打扰一下——这台器械有人吗？可以穿插练吗？" },
+        { "speaker": "Member", "text": "Sure. One more set. Please watch out for people walking behind you.", "glossZh": "可以。我再一组。注意身后有人走动。" },
+        { "speaker": "You", "text": "Got it. Three sets of ten for me.", "glossZh": "明白。我做三组，每组十次。" }
+      ]
+    },
+    {
+      "id": "gym-s06",
+      "titleZh": "用完器械放回原位",
+      "turns": [
+        { "speaker": "Sign", "text": "Please rack the weights and wipe down the machine.", "glossZh": "请将负重放回原位并擦拭器械。" },
+        { "speaker": "You", "text": "Done. Weights racked and machine wiped.", "glossZh": "好了。负重归位，器械擦过了。" }
+      ]
+    },
+    {
+      "id": "gym-s07",
+      "titleZh": "训练结束去淋浴",
+      "turns": [
+        { "speaker": "You", "text": "I'm done training for today. Where are the showers?", "glossZh": "今天练完了。淋浴间在哪？" },
+        { "speaker": "Staff", "text": "Back in the locker room, past the lockers.", "glossZh": "回更衣室，过了储物柜就是。" }
+      ]
+    },
+    {
+      "id": "gym-s08",
+      "titleZh": "换好衣服，离开健身房",
+      "turns": [
+        { "speaker": "You", "text": "Changed and ready. See you next time.", "glossZh": "衣服换好了。下次见。" },
+        { "speaker": "Staff", "text": "Have a good day. The exit is straight ahead.", "glossZh": "祝你今天愉快。出口一直往前。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "gym-lc1", "promptZh": "入场可以用什么方式？", "options": ["扫码或刷卡", "只交现金", "写名字"], "answerIndex": 0 },
+    { "id": "gym-lc2", "promptZh": "更衣室在哪边？", "options": ["右边", "楼上前台", "左边"], "answerIndex": 2 },
+    { "id": "gym-lc3", "promptZh": "器械区在哪里？", "options": ["地下室", "楼上", "停车场"], "answerIndex": 1 },
+    { "id": "gym-lc4", "promptZh": "用完器械应做什么？", "options": ["放回原位并擦拭", "留在原地", "搬去更衣室"], "answerIndex": 0 },
+    { "id": "gym-lc5", "promptZh": "顾客计划做几组、每组几次？", "options": ["两组八次", "五组五次", "三组十次"], "answerIndex": 2 }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "report-mistake",
+  "titleZh": "发现工作出错，主动上报补救",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "rm-double-check",
+      "phrase": "double-check",
+      "glossZh": "再次核对",
+      "example": "Let me double-check the numbers."
+    },
+    {
+      "id": "rm-spot-error",
+      "phrase": "I spotted an error",
+      "glossZh": "我发现了一个错误",
+      "example": "I spotted an error in yesterday's report."
+    },
+    {
+      "id": "rm-impact",
+      "phrase": "assess the impact",
+      "glossZh": "评估影响",
+      "example": "I need to assess the impact first."
+    },
+    {
+      "id": "rm-scope",
+      "phrase": "scope of the issue",
+      "glossZh": "问题影响范围",
+      "example": "What's the scope of the issue?"
+    },
+    {
+      "id": "rm-affected",
+      "phrase": "who is affected",
+      "glossZh": "影响到谁",
+      "example": "Two clients are affected so far."
+    },
+    {
+      "id": "rm-flag",
+      "phrase": "I need to flag something",
+      "glossZh": "我需要汇报一件事",
+      "example": "Do you have a minute? I need to flag something."
+    },
+    {
+      "id": "rm-own-up",
+      "phrase": "I made a mistake",
+      "glossZh": "我犯了一个错",
+      "example": "I made a mistake on the shipment list."
+    },
+    {
+      "id": "rm-what-went-wrong",
+      "phrase": "Here's what went wrong",
+      "glossZh": "出错的地方是这样的",
+      "example": "Here's what went wrong: I used last week's data."
+    },
+    {
+      "id": "rm-root-cause",
+      "phrase": "root cause",
+      "glossZh": "根本原因",
+      "example": "The root cause was a wrong filter."
+    },
+    {
+      "id": "rm-fix",
+      "phrase": "Here's my fix plan",
+      "glossZh": "这是我的补救方案",
+      "example": "Here's my fix plan for today."
+    },
+    {
+      "id": "rm-option-a",
+      "phrase": "Option A is…",
+      "glossZh": "方案一是……",
+      "example": "Option A is to resend the corrected file."
+    },
+    {
+      "id": "rm-option-b",
+      "phrase": "Option B is…",
+      "glossZh": "方案二是……",
+      "example": "Option B is to call the client first."
+    },
+    {
+      "id": "rm-prefer",
+      "phrase": "Which approach do you prefer?",
+      "glossZh": "您倾向哪种处理方式？",
+      "example": "Which approach do you prefer?"
+    },
+    {
+      "id": "rm-go-ahead",
+      "phrase": "I'll go ahead and…",
+      "glossZh": "我马上执行……",
+      "example": "I'll go ahead and send the corrected version."
+    },
+    {
+      "id": "rm-on-it",
+      "phrase": "I'm on it",
+      "glossZh": "我这就处理",
+      "example": "Got it. I'm on it."
+    },
+    {
+      "id": "rm-postmortem",
+      "phrase": "postmortem / retro",
+      "glossZh": "复盘",
+      "example": "Let's do a short postmortem tomorrow."
+    },
+    {
+      "id": "rm-prevent",
+      "phrase": "to prevent this next time",
+      "glossZh": "避免再次发生",
+      "example": "I'll add a checklist to prevent this next time."
+    },
+    {
+      "id": "rm-lesson",
+      "phrase": "key takeaway",
+      "glossZh": "关键教训 / 收获",
+      "example": "The key takeaway is to verify the date range."
+    },
+    {
+      "id": "rm-sorry",
+      "phrase": "Sorry for the inconvenience",
+      "glossZh": "抱歉造成不便",
+      "example": "Sorry for the inconvenience — we're fixing it now."
+    },
+    {
+      "id": "rm-update-you",
+      "phrase": "I'll keep you updated",
+      "glossZh": "我会持续同步进度",
+      "example": "I'll keep you updated once it's done."
+    }
+  ],
+  "steps": [
+    {
+      "id": "rm-s01",
+      "titleZh": "自己核对工作，发现出错",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me double-check yesterday's shipment list before I send it out.",
+          "glossZh": "发出去之前，我再核对一下昨天的发货清单。"
+        },
+        {
+          "speaker": "You",
+          "text": "Wait — I spotted an error. I used last week's quantities.",
+          "glossZh": "等等——我发现出错了。我用了上周的数量。"
+        }
+      ]
+    },
+    {
+      "id": "rm-s02",
+      "titleZh": "评估这个错误带来的影响范围",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay, assess the impact. Who received the wrong file?",
+          "glossZh": "好，评估一下影响。谁收到了错误文件？"
+        },
+        {
+          "speaker": "You",
+          "text": "Two clients so far. The warehouse hasn't shipped yet — that's good.",
+          "glossZh": "目前两个客户。仓库还没发货——还好。"
+        }
+      ]
+    },
+    {
+      "id": "rm-s03",
+      "titleZh": "第一时间找领导同步这件事",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do you have a minute? I need to flag something.",
+          "glossZh": "您有一分钟吗？我需要汇报一件事。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Sure. What's up?",
+          "glossZh": "可以。怎么了？"
+        }
+      ]
+    },
+    {
+      "id": "rm-s04",
+      "titleZh": "如实说明哪里出错了",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I made a mistake on the shipment list. Here's what went wrong: I used last week's data.",
+          "glossZh": "我在发货清单上犯了错。出错点是：我用了上周的数据。"
+        },
+        {
+          "speaker": "You",
+          "text": "The root cause was a wrong date filter. Two clients got the file; warehouse hasn't shipped.",
+          "glossZh": "根本原因是日期筛选设错了。两个客户已收到文件；仓库还没发货。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Thanks for catching it early. What's your plan?",
+          "glossZh": "谢谢你尽早发现。你打算怎么处理？"
+        }
+      ]
+    },
+    {
+      "id": "rm-s05",
+      "titleZh": "给出你想到的补救方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's my fix plan. Option A: resend the corrected file right away with a short apology.",
+          "glossZh": "这是我的补救方案。方案一：马上重发更正文件，并附上简短致歉。"
+        },
+        {
+          "speaker": "You",
+          "text": "Option B: call the two clients first, then send the corrected file.",
+          "glossZh": "方案二：先给两位客户打电话，再发更正文件。"
+        }
+      ]
+    },
+    {
+      "id": "rm-s06",
+      "titleZh": "询问领导倾向哪一种处理方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Which approach do you prefer?",
+          "glossZh": "您倾向哪一种处理方式？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Go with Option A — faster. And keep me updated.",
+          "glossZh": "用方案一——更快。持续同步我。"
+        }
+      ]
+    },
+    {
+      "id": "rm-s07",
+      "titleZh": "立刻执行补救动作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Got it. I'm on it — I'll go ahead and send the corrected version now.",
+          "glossZh": "明白。我这就处理——马上发出更正版。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sorry for the inconvenience — please use this corrected shipment list.",
+          "glossZh": "抱歉造成不便——请使用这份更正后的发货清单。"
+        },
+        {
+          "speaker": "You",
+          "text": "Done. Both clients have the corrected file. I'll keep you updated if anything comes back.",
+          "glossZh": "完成了。两位客户都已收到更正文件。若有反馈我会继续同步您。"
+        }
+      ]
+    },
+    {
+      "id": "rm-s08",
+      "titleZh": "后续复盘，避免再次发生",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Good work today. Let's do a short postmortem tomorrow.",
+          "glossZh": "今天处理得不错。明天我们简单复盘一下。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. The key takeaway: I'll add a date-range checklist to prevent this next time.",
+          "glossZh": "好的。关键教训：我会加一个日期范围核对清单，避免再次发生。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rm-lc1",
+      "promptZh": "出错的原因是什么？",
+      "options": ["用了上周的数据", "仓库发错货", "客户改了订单"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rm-lc2",
+      "promptZh": "目前有多少客户受到影响？",
+      "options": ["一个", "两个", "全部客户"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rm-lc3",
+      "promptZh": "仓库当时是否已经发货？",
+      "options": ["已经发了", "还没发货", "正在打包"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rm-lc4",
+      "promptZh": "领导最终倾向哪种方案？",
+      "options": ["先打电话再发文件", "马上重发更正文件", "等明天再处理"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rm-lc5",
+      "promptZh": "复盘后打算如何避免再犯？",
+      "options": ["换人负责", "加日期范围核对清单", "不再发文件"],
+      "answerIndex": 1
+    }
+  ]
+}

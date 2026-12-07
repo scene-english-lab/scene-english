@@ -1,0 +1,270 @@
+{
+  "id": "contract-amendment",
+  "titleZh": "和客户沟通合同变更补充协议",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "ca-reach",
+      "phrase": "I need to discuss a contract change",
+      "glossZh": "我需要讨论合同变更",
+      "example": "I need to discuss a contract change with you."
+    },
+    {
+      "id": "ca-amendment",
+      "phrase": "amendment / supplemental agreement",
+      "glossZh": "变更 / 补充协议",
+      "example": "We'll capture this in a supplemental agreement."
+    },
+    {
+      "id": "ca-background",
+      "phrase": "Here's the background...",
+      "glossZh": "背景是这样……",
+      "example": "Here's the background for the change."
+    },
+    {
+      "id": "ca-reason",
+      "phrase": "The reason we need to amend is...",
+      "glossZh": "需要变更的原因是……",
+      "example": "The reason we need to amend is expanded scope."
+    },
+    {
+      "id": "ca-clause",
+      "phrase": "clause by clause",
+      "glossZh": "逐条条款",
+      "example": "Let me walk through the changes clause by clause."
+    },
+    {
+      "id": "ca-term",
+      "phrase": "updated term",
+      "glossZh": "更新后的条款",
+      "example": "The updated term extends delivery by two weeks."
+    },
+    {
+      "id": "ca-scope-change",
+      "phrase": "scope change",
+      "glossZh": "范围变更",
+      "example": "This is a scope change, not a price-only tweak."
+    },
+    {
+      "id": "ca-impact",
+      "phrase": "impact of the change",
+      "glossZh": "变更带来的影响",
+      "example": "I want to confirm you understand the impact of the change."
+    },
+    {
+      "id": "ca-cost",
+      "phrase": "fee adjustment",
+      "glossZh": "费用调整",
+      "example": "There is a fee adjustment tied to the extra work."
+    },
+    {
+      "id": "ca-confirm",
+      "phrase": "Does this match your understanding?",
+      "glossZh": "这和你的理解一致吗？",
+      "example": "Does this match your understanding of the impact?"
+    },
+    {
+      "id": "ca-align",
+      "phrase": "Once we're aligned...",
+      "glossZh": "双方一致后……",
+      "example": "Once we're aligned, I'll draft the amendment."
+    },
+    {
+      "id": "ca-draft",
+      "phrase": "draft the supplemental agreement",
+      "glossZh": "起草补充协议",
+      "example": "I'll draft the supplemental agreement today."
+    },
+    {
+      "id": "ca-review",
+      "phrase": "please review the draft",
+      "glossZh": "请审核草稿",
+      "example": "Please review the draft with your legal team."
+    },
+    {
+      "id": "ca-sign",
+      "phrase": "sign the amendment",
+      "glossZh": "签署补充协议",
+      "example": "We can both sign the amendment electronically."
+    },
+    {
+      "id": "ca-redline",
+      "phrase": "redlines / markups",
+      "glossZh": "红线修订 / 批注",
+      "example": "Send any redlines by Thursday."
+    },
+    {
+      "id": "ca-effective",
+      "phrase": "effective upon signature",
+      "glossZh": "签署后生效",
+      "example": "The amendment is effective upon signature."
+    },
+    {
+      "id": "ca-original",
+      "phrase": "original agreement remains...",
+      "glossZh": "原协议其余部分仍然……",
+      "example": "The original agreement remains in force except as amended."
+    },
+    {
+      "id": "ca-mutual",
+      "phrase": "mutual agreement",
+      "glossZh": "双方协商一致",
+      "example": "We'll proceed only with mutual agreement."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ca-s01",
+      "titleZh": "联系客户，说明需要变更合同内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Jordan — I need to discuss a contract change. Can we walk through an amendment?",
+          "glossZh": "你好 Jordan——我需要讨论合同变更。能一起过一下补充协议吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Sure. What's changing?",
+          "glossZh": "可以。要改什么？"
+        }
+      ]
+    },
+    {
+      "id": "ca-s02",
+      "titleZh": "讲清楚变更的背景、原因",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the background: your team asked for two extra reporting modules after kickoff.",
+          "glossZh": "背景是这样：开工后你们团队又要求增加两个报表模块。"
+        },
+        {
+          "speaker": "You",
+          "text": "The reason we need to amend is expanded scope — this is a scope change, not a price-only tweak.",
+          "glossZh": "需要变更是因为范围扩大——这是范围变更，不只是调价。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Understood. Let's see the details.",
+          "glossZh": "理解。我们看细节吧。"
+        }
+      ]
+    },
+    {
+      "id": "ca-s03",
+      "titleZh": "逐条说明变更条款",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me walk through the changes clause by clause. First: Scope Schedule A adds modules R3 and R4.",
+          "glossZh": "我逐条说明。第一：范围附表 A 增加模块 R3 和 R4。"
+        },
+        {
+          "speaker": "You",
+          "text": "Second: the updated term extends delivery by two weeks. Third: there is a fee adjustment of eight percent for the extra work.",
+          "glossZh": "第二：更新后的条款将交付延长两周。第三：额外工作对应百分之八的费用调整。"
+        },
+        {
+          "speaker": "You",
+          "text": "The original agreement remains in force except as amended.",
+          "glossZh": "除变更部分外，原协议其余仍然有效。"
+        }
+      ]
+    },
+    {
+      "id": "ca-s04",
+      "titleZh": "确认客户理解变更带来的影响",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I want to confirm you understand the impact of the change — timeline, fees, and added deliverables.",
+          "glossZh": "想确认你理解变更影响——时间线、费用和新增交付物。"
+        },
+        {
+          "speaker": "You",
+          "text": "Does this match your understanding?",
+          "glossZh": "这和你的理解一致吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Yes — two modules, two weeks, eight percent. We're aligned.",
+          "glossZh": "是——两个模块、两周、百分之八。我们一致。"
+        }
+      ]
+    },
+    {
+      "id": "ca-s05",
+      "titleZh": "协商一致后，起草补充协议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Great — once we're aligned with mutual agreement, I'll draft the supplemental agreement today.",
+          "glossZh": "很好——双方协商一致后，我今天就起草补充协议。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Please send it over when ready.",
+          "glossZh": "准备好了请发过来。"
+        },
+        {
+          "speaker": "You",
+          "text": "Will do. Please review the draft with your legal team and send any redlines by Thursday.",
+          "glossZh": "好的。请和法律一起审核草稿，周四前发回红线修订。"
+        }
+      ]
+    },
+    {
+      "id": "ca-s06",
+      "titleZh": "双方审核、签署补充协议",
+      "turns": [
+        {
+          "speaker": "Client",
+          "text": "We've reviewed — no further markups. Ready to sign.",
+          "glossZh": "我们审完了——没有更多批注。可以签了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. We can both sign the amendment electronically. It's effective upon signature.",
+          "glossZh": "完美。双方可电子签署补充协议。签署后生效。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Signed on our side. Thanks for keeping this clear.",
+          "glossZh": "我们这边已签。感谢说明清楚。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ca-lc1",
+      "promptZh": "变更的主要原因是？",
+      "options": ["范围扩大", "单纯降价", "换公司名称"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ca-lc2",
+      "promptZh": "交付期限如何变化？",
+      "options": ["缩短一周", "延长两周", "不变"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ca-lc3",
+      "promptZh": "费用调整幅度是？",
+      "options": ["百分之八", "翻倍", "免费"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ca-lc4",
+      "promptZh": "红线修订最晚何时发回？",
+      "options": ["周四前", "明年", "不用发"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ca-lc5",
+      "promptZh": "补充协议何时生效？",
+      "options": ["口头说说即可", "签署后生效", "永远不生效"],
+      "answerIndex": 1
+    }
+  ]
+}

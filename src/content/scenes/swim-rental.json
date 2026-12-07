@@ -1,0 +1,251 @@
+{
+  "id": "swim-rental",
+  "titleZh": "在游泳馆租借储物柜、浮板",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "swim-rental-front-desk",
+      "phrase": "front desk / reception",
+      "glossZh": "前台",
+      "example": "I'd like to rent something at the front desk."
+    },
+    {
+      "id": "swim-rental-rent",
+      "phrase": "rent / hire",
+      "glossZh": "租借",
+      "example": "I'd like to rent a locker and a kickboard."
+    },
+    {
+      "id": "swim-rental-locker",
+      "phrase": "locker",
+      "glossZh": "储物柜",
+      "example": "Can I rent a locker?"
+    },
+    {
+      "id": "swim-rental-kickboard",
+      "phrase": "kickboard / float board",
+      "glossZh": "浮板",
+      "example": "I'd also like a kickboard."
+    },
+    {
+      "id": "swim-rental-fee",
+      "phrase": "rental fee",
+      "glossZh": "租金",
+      "example": "What's the rental fee?"
+    },
+    {
+      "id": "swim-rental-deposit",
+      "phrase": "deposit",
+      "glossZh": "押金",
+      "example": "How much is the deposit?"
+    },
+    {
+      "id": "swim-rental-register",
+      "phrase": "register / fill in info",
+      "glossZh": "登记信息",
+      "example": "Please register your name and phone."
+    },
+    {
+      "id": "swim-rental-receive",
+      "phrase": "here's your… / take these",
+      "glossZh": "拿到物品",
+      "example": "Here's your locker key and kickboard."
+    },
+    {
+      "id": "swim-rental-return",
+      "phrase": "return / hand back",
+      "glossZh": "归还",
+      "example": "I'd like to return these items."
+    },
+    {
+      "id": "swim-rental-refund",
+      "phrase": "refund the deposit",
+      "glossZh": "退回押金",
+      "example": "Please refund the deposit."
+    },
+    {
+      "id": "swim-rental-check",
+      "phrase": "check / confirm everything is okay",
+      "glossZh": "核对无误",
+      "example": "Let me check — everything looks fine."
+    },
+    {
+      "id": "swim-rental-key",
+      "phrase": "locker key / wristband",
+      "glossZh": "储物柜钥匙 / 手环",
+      "example": "Here's your locker key."
+    },
+    {
+      "id": "swim-rental-done",
+      "phrase": "I'm done / finished using",
+      "glossZh": "使用完毕",
+      "example": "I'm done — I'd like to return them."
+    },
+    {
+      "id": "swim-rental-total",
+      "phrase": "total / how much in total",
+      "glossZh": "合计",
+      "example": "What's the total with deposit?"
+    },
+    {
+      "id": "swim-rental-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Here's your deposit receipt."
+    }
+  ],
+  "steps": [
+    {
+      "id": "swim-rental-s01",
+      "titleZh": "到前台说明要租借物品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to rent a locker and a kickboard.",
+          "glossZh": "你好——我想租一个储物柜和一块浮板。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. We have lockers and kickboards available.",
+          "glossZh": "好的。储物柜和浮板都有。"
+        }
+      ]
+    },
+    {
+      "id": "swim-rental-s02",
+      "titleZh": "确认租金、押金",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the rental fee and the deposit?",
+          "glossZh": "租金和押金分别是多少？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Locker is three dollars, kickboard two dollars. Deposit is twenty dollars for both.",
+          "glossZh": "储物柜三美元，浮板两美元。两项押金一共二十美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. Five dollars rental plus twenty deposit — that's fine.",
+          "glossZh": "好。租金五美元加押金二十——可以。"
+        }
+      ]
+    },
+    {
+      "id": "swim-rental-s03",
+      "titleZh": "登记信息，拿到物品",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Please write your name and phone here.",
+          "glossZh": "请在这里填写姓名和电话。"
+        },
+        {
+          "speaker": "You",
+          "text": "Done. Here's my ID and payment.",
+          "glossZh": "填好了。这是证件和付款。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Here's your locker key — number 42 — and your kickboard. Keep the receipt.",
+          "glossZh": "这是储物柜钥匙——42 号——还有浮板。请收好收据。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks!",
+          "glossZh": "谢谢！"
+        }
+      ]
+    },
+    {
+      "id": "swim-rental-s04",
+      "titleZh": "使用完毕，归还物品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm done. I'd like to return the locker key and the kickboard.",
+          "glossZh": "用完了。我要归还储物柜钥匙和浮板。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Let me check… key 42 and kickboard look fine.",
+          "glossZh": "我核对一下……42 号钥匙和浮板都没问题。"
+        }
+      ]
+    },
+    {
+      "id": "swim-rental-s05",
+      "titleZh": "退回押金，核对无误",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Here's your twenty-dollar deposit back. Please confirm.",
+          "glossZh": "这是退还给您的二十美元押金。请确认。"
+        },
+        {
+          "speaker": "You",
+          "text": "Twenty dollars — everything checks out. Thanks!",
+          "glossZh": "二十美元——核对无误。谢谢！"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're all set. See you next time!",
+          "glossZh": "都办好了。下次见！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "swim-rental-lc1",
+      "promptZh": "顾客要租借什么？",
+      "options": [
+        "储物柜和浮板",
+        "泳镜和泳帽",
+        "救生圈"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "swim-rental-lc2",
+      "promptZh": "租金分别是多少？押金多少？",
+      "options": [
+        "各五美元，押金十美元",
+        "储物柜三、浮板二，押金二十",
+        "免费，无押金"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "swim-rental-lc3",
+      "promptZh": "储物柜号码是？",
+      "options": [
+        "12 号",
+        "88 号",
+        "42 号"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "swim-rental-lc4",
+      "promptZh": "归还时物品状况如何？",
+      "options": [
+        "钥匙和浮板都没问题",
+        "钥匙丢失",
+        "浮板损坏"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "swim-rental-lc5",
+      "promptZh": "退回了多少押金？",
+      "options": [
+        "十美元",
+        "二十美元",
+        "二十五美元"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

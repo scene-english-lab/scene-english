@@ -1,0 +1,255 @@
+{
+  "id": "supplier-quality",
+  "titleZh": "和供应商沟通交付质量不达标",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "sq-contact",
+      "phrase": "account contact / supplier lead",
+      "glossZh": "供应商对接人",
+      "example": "I'd like to speak with our account contact."
+    },
+    {
+      "id": "sq-open",
+      "phrase": "Thanks for taking my call",
+      "glossZh": "谢谢接听电话",
+      "example": "Hi Chen — thanks for taking my call."
+    },
+    {
+      "id": "sq-issue",
+      "phrase": "We have a quality issue with…",
+      "glossZh": "……出现了质量问题",
+      "example": "We have a quality issue with the latest shipment."
+    },
+    {
+      "id": "sq-defect",
+      "phrase": "defective / below standard",
+      "glossZh": "有缺陷 / 不达标",
+      "example": "About 12% of the units are defective."
+    },
+    {
+      "id": "sq-evidence",
+      "phrase": "I've attached photos and a report",
+      "glossZh": "我附上了照片和报告",
+      "example": "I've attached photos and an inspection report."
+    },
+    {
+      "id": "sq-spec",
+      "phrase": "doesn't meet the agreed spec",
+      "glossZh": "不符合约定标准",
+      "example": "This doesn't meet the agreed spec on finish quality."
+    },
+    {
+      "id": "sq-impact",
+      "phrase": "This is delaying our project",
+      "glossZh": "这耽误了我们的项目",
+      "example": "This is delaying our project by at least a week."
+    },
+    {
+      "id": "sq-risk",
+      "phrase": "We risk missing our launch date",
+      "glossZh": "我们有错过上线日期的风险",
+      "example": "We risk missing our launch date."
+    },
+    {
+      "id": "sq-request",
+      "phrase": "We need a replacement batch",
+      "glossZh": "我们需要换货批次",
+      "example": "We need a replacement batch that meets the spec."
+    },
+    {
+      "id": "sq-deadline",
+      "phrase": "by end of next week",
+      "glossZh": "下周末之前",
+      "example": "Please deliver the replacements by end of next week."
+    },
+    {
+      "id": "sq-listen",
+      "phrase": "What's your remediation plan?",
+      "glossZh": "你们的整改方案是什么？",
+      "example": "What's your remediation plan?"
+    },
+    {
+      "id": "sq-root",
+      "phrase": "root cause",
+      "glossZh": "根本原因",
+      "example": "Can you share the root cause?"
+    },
+    {
+      "id": "sq-accept",
+      "phrase": "acceptance criteria / re-inspection",
+      "glossZh": "验收标准 / 复检",
+      "example": "We'll confirm acceptance criteria before re-inspection."
+    },
+    {
+      "id": "sq-recheck",
+      "phrase": "We'll schedule a quality recheck",
+      "glossZh": "我们会安排质量复查",
+      "example": "We'll schedule a quality recheck once you deliver."
+    },
+    {
+      "id": "sq-date",
+      "phrase": "Let's set a recheck date",
+      "glossZh": "我们定一个复查日期",
+      "example": "Let's set a recheck date for Friday the 18th."
+    },
+    {
+      "id": "sq-confirm",
+      "phrase": "Just to confirm…",
+      "glossZh": "确认一下……",
+      "example": "Just to confirm — replacements by next Friday, recheck on the 18th."
+    }
+  ],
+  "steps": [
+    {
+      "id": "sq-s01",
+      "titleZh": "联系供应商对接人，礼貌开场",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Chen — thanks for taking my call. I'd like to speak with our account contact about the latest shipment.",
+          "glossZh": "你好 Chen——谢谢接听。想和我们的对接人谈谈最新这批货。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Of course. What's going on?",
+          "glossZh": "当然。出什么事了？"
+        }
+      ]
+    },
+    {
+      "id": "sq-s02",
+      "titleZh": "清晰指出本次交付出现的质量问题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We have a quality issue with the latest shipment. About 12% of the units are defective.",
+          "glossZh": "最新交付出现了质量问题。大约 12% 的产品有缺陷。"
+        }
+      ]
+    },
+    {
+      "id": "sq-s03",
+      "titleZh": "附上对应的证据，说明不符合约定标准",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've attached photos and an inspection report. This doesn't meet the agreed spec on finish quality.",
+          "glossZh": "我附上了照片和检验报告。这不符合约定的表面工艺标准。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "We'll review the report right away.",
+          "glossZh": "我们马上看报告。"
+        }
+      ]
+    },
+    {
+      "id": "sq-s04",
+      "titleZh": "告知该问题对我方项目造成的影响",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This is delaying our project by at least a week. We risk missing our launch date.",
+          "glossZh": "这至少耽误我们项目一周。我们有错过上线日期的风险。"
+        }
+      ]
+    },
+    {
+      "id": "sq-s05",
+      "titleZh": "提出我方希望的整改要求和时间期限",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We need a replacement batch that meets the spec. Please deliver the replacements by end of next week.",
+          "glossZh": "我们需要符合标准的换货批次。请在下周末之前交付换货。"
+        }
+      ]
+    },
+    {
+      "id": "sq-s06",
+      "titleZh": "倾听供应商给出的解释和整改方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's your remediation plan? Can you share the root cause?",
+          "glossZh": "你们的整改方案是什么？能说明根本原因吗？"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "A coating line drifted out of tolerance. We'll rework and ship replacements by next Friday.",
+          "glossZh": "镀膜线公差偏移了。我们会返工，下周五前发出换货。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. Thanks for explaining.",
+          "glossZh": "明白了。谢谢说明。"
+        }
+      ]
+    },
+    {
+      "id": "sq-s07",
+      "titleZh": "确认整改完成后的验收方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We'll confirm acceptance criteria before re-inspection. We'll schedule a quality recheck once you deliver.",
+          "glossZh": "复检前我们会确认验收标准。你们交付后我们安排质量复查。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Agreed. We'll send the rework checklist with the shipment.",
+          "glossZh": "同意。发货时附上返工清单。"
+        }
+      ]
+    },
+    {
+      "id": "sq-s08",
+      "titleZh": "约定时间复查结果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's set a recheck date for Friday the 18th. Just to confirm — replacements by next Friday, recheck on the 18th.",
+          "glossZh": "复查定在 18 号周五。确认一下——换货下周五前，复查 18 号。"
+        },
+        {
+          "speaker": "Supplier",
+          "text": "Confirmed. We'll meet that timeline.",
+          "glossZh": "确认。我们会按这个时间节点完成。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "sq-lc1",
+      "promptZh": "有缺陷产品大约占比多少？",
+      "options": ["2%", "12%", "50%"],
+      "answerIndex": 1
+    },
+    {
+      "id": "sq-lc2",
+      "promptZh": "证据包括什么？",
+      "options": ["仅口头描述", "照片和检验报告", "新闻稿"],
+      "answerIndex": 1
+    },
+    {
+      "id": "sq-lc3",
+      "promptZh": "我方要求何时交付换货？",
+      "options": ["下周末之前", "三个月后", "不需要换货"],
+      "answerIndex": 0
+    },
+    {
+      "id": "sq-lc4",
+      "promptZh": "供应商给出的根本原因是？",
+      "options": ["运输丢件", "镀膜线公差偏移", "客户测错了"],
+      "answerIndex": 1
+    },
+    {
+      "id": "sq-lc5",
+      "promptZh": "复查日期约定在哪天？",
+      "options": ["周一 10 号", "周五 18 号", "下下周一"],
+      "answerIndex": 1
+    }
+  ]
+}

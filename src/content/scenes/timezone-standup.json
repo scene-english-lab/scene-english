@@ -1,0 +1,312 @@
+{
+  "id": "timezone-standup",
+  "titleZh": "和跨时区客户开早会",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "timezone-standup-early",
+      "phrase": "I'll join a few minutes early",
+      "glossZh": "我提前几分钟上线",
+      "example": "I'll join a few minutes early to test audio."
+    },
+    {
+      "id": "timezone-standup-test-av",
+      "phrase": "test audio and screen share",
+      "glossZh": "测试音频和屏幕共享",
+      "example": "Let me test audio and screen share."
+    },
+    {
+      "id": "timezone-standup-good-morning",
+      "phrase": "Good morning / Good evening",
+      "glossZh": "早上好 / 晚上好",
+      "example": "Good morning from our side — good evening to you."
+    },
+    {
+      "id": "timezone-standup-timezone",
+      "phrase": "Thanks for joining across time zones",
+      "glossZh": "感谢跨时区参加",
+      "example": "Thanks for joining across time zones."
+    },
+    {
+      "id": "timezone-standup-recap",
+      "phrase": "Quick recap of last time",
+      "glossZh": "快速同步上次结论",
+      "example": "Quick recap of last time's decisions."
+    },
+    {
+      "id": "timezone-standup-decisions",
+      "phrase": "We agreed that…",
+      "glossZh": "我们上次同意……",
+      "example": "We agreed that Phase 1 ships Friday."
+    },
+    {
+      "id": "timezone-standup-open-items",
+      "phrase": "open items / unresolved items",
+      "glossZh": "待解决事项",
+      "example": "Let's walk through the open items."
+    },
+    {
+      "id": "timezone-standup-one-by-one",
+      "phrase": "One by one…",
+      "glossZh": "依次……",
+      "example": "One by one — first the API latency."
+    },
+    {
+      "id": "timezone-standup-concern",
+      "phrase": "Any concerns on your side?",
+      "glossZh": "你们这边有顾虑吗？",
+      "example": "Any concerns on your side about the timeline?"
+    },
+    {
+      "id": "timezone-standup-need",
+      "phrase": "What do you need from us?",
+      "glossZh": "你们需要我们做什么？",
+      "example": "What do you need from us this week?"
+    },
+    {
+      "id": "timezone-standup-action-items",
+      "phrase": "action items after this call",
+      "glossZh": "会后行动项",
+      "example": "Let's lock action items after this call."
+    },
+    {
+      "id": "timezone-standup-owner-due",
+      "phrase": "owner and due date",
+      "glossZh": "负责人和截止日期",
+      "example": "Each action needs an owner and due date."
+    },
+    {
+      "id": "timezone-standup-next-meeting",
+      "phrase": "When should we meet next?",
+      "glossZh": "下次何时沟通？",
+      "example": "When should we meet next — same slot?"
+    },
+    {
+      "id": "timezone-standup-same-slot",
+      "phrase": "same time next week",
+      "glossZh": "下周同一时间",
+      "example": "Same time next week works for us."
+    },
+    {
+      "id": "timezone-standup-wrap",
+      "phrase": "That's all from our side",
+      "glossZh": "我们这边就这些",
+      "example": "That's all from our side."
+    },
+    {
+      "id": "timezone-standup-goodbye",
+      "phrase": "Have a good rest of your day / night",
+      "glossZh": "祝你白天 / 晚上顺利",
+      "example": "Have a good rest of your evening."
+    },
+    {
+      "id": "timezone-standup-can-you-hear",
+      "phrase": "Can you hear me clearly?",
+      "glossZh": "能听清吗？",
+      "example": "Can you hear me clearly?"
+    },
+    {
+      "id": "timezone-standup-screen",
+      "phrase": "Sharing my screen now",
+      "glossZh": "现在共享屏幕",
+      "example": "Sharing my screen now — can you see the board?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "timezone-standup-s01",
+      "titleZh": "提前上线会议，测试音频屏幕",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll join a few minutes early. Let me test audio and screen share.",
+          "glossZh": "我提前几分钟上线。测试一下音频和屏幕共享。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sharing my screen now — can you hear me clearly? … Good, AV looks fine.",
+          "glossZh": "现在共享屏幕——能听清吗？……好，音视频正常。"
+        }
+      ]
+    },
+    {
+      "id": "timezone-standup-s02",
+      "titleZh": "客户陆续进入，问候早安 / 晚安",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Good morning from our side — good evening to you. Thanks for joining across time zones.",
+          "glossZh": "我们这边早上好——你们晚上好。感谢跨时区参加。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Good evening — glad we could sync.",
+          "glossZh": "晚上好——很高兴能同步。"
+        }
+      ]
+    },
+    {
+      "id": "timezone-standup-s03",
+      "titleZh": "快速同步上次会议结论",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Quick recap of last time's decisions: we agreed that Phase 1 ships Friday.",
+          "glossZh": "快速同步上次结论：我们同意一期周五上线。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Correct — and staging access was granted to your team.",
+          "glossZh": "对——预发环境权限也给你们了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes. Those two are closed.",
+          "glossZh": "是。这两项已闭环。"
+        }
+      ]
+    },
+    {
+      "id": "timezone-standup-s04",
+      "titleZh": "依次沟通待解决事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's walk through the open items. One by one — first the API latency.",
+          "glossZh": "我们过待解决事项。依次来——先说 API 延迟。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Latency improved after the cache change. Next is the SSO edge case.",
+          "glossZh": "加缓存后延迟好了。下一个是 SSO 边界情况。"
+        },
+        {
+          "speaker": "You",
+          "text": "We're reproducing that today and will patch by Thursday.",
+          "glossZh": "我们今天在复现，周四前打补丁。"
+        }
+      ]
+    },
+    {
+      "id": "timezone-standup-s05",
+      "titleZh": "确认客户的顾虑和需求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Any concerns on your side about the timeline?",
+          "glossZh": "时间线上你们有顾虑吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Main concern is SSO before the pilot users land Monday.",
+          "glossZh": "主要担心周一试点用户进来前 SSO 要好。"
+        },
+        {
+          "speaker": "You",
+          "text": "What do you need from us this week besides the SSO fix?",
+          "glossZh": "除了 SSO 修复，这周还需要我们做什么？"
+        },
+        {
+          "speaker": "Client",
+          "text": "A short status note for their internal stakeholders.",
+          "glossZh": "给内部干系人一份简短状态说明。"
+        }
+      ]
+    },
+    {
+      "id": "timezone-standup-s06",
+      "titleZh": "约定本次会后行动项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's lock action items after this call — each needs an owner and due date.",
+          "glossZh": "敲定会后行动项——每项要有负责人和截止日期。"
+        },
+        {
+          "speaker": "You",
+          "text": "We'll own the SSO patch by Thursday and the stakeholder note by tomorrow.",
+          "glossZh": "我们负责周四前 SSO 补丁，明天前出干系人说明。"
+        },
+        {
+          "speaker": "Client",
+          "text": "We'll validate SSO on Friday morning our time.",
+          "glossZh": "我们周五上午（我们时区）验证 SSO。"
+        }
+      ]
+    },
+    {
+      "id": "timezone-standup-s07",
+      "titleZh": "确认下一次沟通时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "When should we meet next — same slot?",
+          "glossZh": "下次何时沟通——同一时段？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Same time next week works for us.",
+          "glossZh": "下周同一时间可以。"
+        },
+        {
+          "speaker": "You",
+          "text": "Booked. Invite updated.",
+          "glossZh": "约好了。邀请已更新。"
+        }
+      ]
+    },
+    {
+      "id": "timezone-standup-s08",
+      "titleZh": "道别结束会议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That's all from our side. Thanks again for the early — or late — sync.",
+          "glossZh": "我们这边就这些。再次感谢这次早晚错峰同步。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Have a good rest of your day.",
+          "glossZh": "祝你接下来白天顺利。"
+        },
+        {
+          "speaker": "You",
+          "text": "Have a good rest of your evening. Bye for now.",
+          "glossZh": "祝你晚上顺利。先再见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ts-lc1",
+      "promptZh": "开会前做了什么？",
+      "options": ["直接开讲", "提前上线测试音频和屏幕", "取消会议"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ts-lc2",
+      "promptZh": "上次会议同意一期何时上线？",
+      "options": ["周五", "下个月", "未定"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ts-lc3",
+      "promptZh": "客户主要顾虑是？",
+      "options": ["差旅预算", "周一试点前 SSO 要好", "更换供应商"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ts-lc4",
+      "promptZh": "SSO 补丁承诺何时完成？",
+      "options": ["周四前", "下季度", "今天立刻全量"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ts-lc5",
+      "promptZh": "下次会议时间？",
+      "options": ["取消例会", "下周同一时间", "改成月底"],
+      "answerIndex": 1
+    }
+  ]
+}

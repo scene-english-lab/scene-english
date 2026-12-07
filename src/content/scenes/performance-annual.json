@@ -1,0 +1,316 @@
+{
+  "id": "performance-annual",
+  "titleZh": "绩效一对一沟通（年度复盘）",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "pa-small-talk",
+      "phrase": "How have you been?",
+      "glossZh": "最近怎么样？",
+      "example": "How have you been since the holidays?"
+    },
+    {
+      "id": "pa-purpose",
+      "phrase": "The purpose of this talk is…",
+      "glossZh": "这次谈话的目的是……",
+      "example": "The purpose of this talk is to review the year."
+    },
+    {
+      "id": "pa-review",
+      "phrase": "performance review",
+      "glossZh": "绩效评估 / 复盘",
+      "example": "This is your annual performance review."
+    },
+    {
+      "id": "pa-feedback",
+      "phrase": "I'd like to share some feedback",
+      "glossZh": "我想分享一些反馈",
+      "example": "I'd like to share some feedback on your year."
+    },
+    {
+      "id": "pa-strength",
+      "phrase": "One of your strengths is…",
+      "glossZh": "你的一个优点是……",
+      "example": "One of your strengths is clear communication."
+    },
+    {
+      "id": "pa-improve",
+      "phrase": "An area to improve is…",
+      "glossZh": "待改进的方面是……",
+      "example": "An area to improve is prioritizing under pressure."
+    },
+    {
+      "id": "pa-my-view",
+      "phrase": "From my side…",
+      "glossZh": "从我这边看……",
+      "example": "From my side, I felt the Q3 launch went well."
+    },
+    {
+      "id": "pa-feel",
+      "phrase": "I feel that…",
+      "glossZh": "我觉得……",
+      "example": "I feel that I grew a lot this year."
+    },
+    {
+      "id": "pa-highlight",
+      "phrase": "highlight / win",
+      "glossZh": "亮点 / 成绩",
+      "example": "A big highlight was shipping the dashboard."
+    },
+    {
+      "id": "pa-growth",
+      "phrase": "development plan",
+      "glossZh": "个人发展计划",
+      "example": "Let's talk about your development plan."
+    },
+    {
+      "id": "pa-goal",
+      "phrase": "goals for next year",
+      "glossZh": "下一年目标",
+      "example": "What are your goals for next year?"
+    },
+    {
+      "id": "pa-expectation",
+      "phrase": "My expectation is…",
+      "glossZh": "我的期望是……",
+      "example": "My expectation is that you lead one major project."
+    },
+    {
+      "id": "pa-support",
+      "phrase": "What support do you need?",
+      "glossZh": "你需要什么支持？",
+      "example": "What support do you need from me?"
+    },
+    {
+      "id": "pa-rating",
+      "phrase": "performance rating",
+      "glossZh": "绩效结果 / 评级",
+      "example": "Your performance rating is 'Exceeds Expectations'."
+    },
+    {
+      "id": "pa-question",
+      "phrase": "Do you have any questions?",
+      "glossZh": "你有什么疑问吗？",
+      "example": "Do you have any questions about the rating?"
+    },
+    {
+      "id": "pa-thanks",
+      "phrase": "Thanks for the feedback",
+      "glossZh": "感谢反馈",
+      "example": "Thanks for the feedback and guidance."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pa-s01",
+      "titleZh": "进入会议室，简单寒暄",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — thanks for making time. How have you been?",
+          "glossZh": "嗨——谢谢抽时间。最近怎么样？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Good, thanks. Grab a seat. Coffee if you want.",
+          "glossZh": "挺好的，谢谢。坐吧。想喝咖啡就拿。"
+        }
+      ]
+    },
+    {
+      "id": "pa-s02",
+      "titleZh": "主管开场，说明本次绩效谈话目的",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "The purpose of this talk is your annual performance review.",
+          "glossZh": "这次谈话的目的是做年度绩效复盘。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "We'll cover wins, growth areas, and next year's plan.",
+          "glossZh": "我们会聊成绩、待改进点，和下一年计划。"
+        }
+      ]
+    },
+    {
+      "id": "pa-s03",
+      "titleZh": "主管先对你过去周期表现做评价",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "I'd like to share some feedback on your year overall.",
+          "glossZh": "我想先分享对你这一年整体表现的反馈。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "You delivered consistently, especially on the Q3 launch.",
+          "glossZh": "你交付很稳定，尤其是三季度上线那次。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "One of your strengths is clear communication with partners.",
+          "glossZh": "你的一个优点是和合作方沟通很清晰。"
+        }
+      ]
+    },
+    {
+      "id": "pa-s04",
+      "titleZh": "你听完，表达自己的看法与感受",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks — that means a lot. From my side, I feel I grew a lot this year.",
+          "glossZh": "谢谢——这对我很重要。从我这边看，我觉得这一年成长很大。"
+        },
+        {
+          "speaker": "You",
+          "text": "I also felt stretched in Q4 when priorities kept shifting.",
+          "glossZh": "四季度优先级老变，我也感到压力挺大。"
+        }
+      ]
+    },
+    {
+      "id": "pa-s05",
+      "titleZh": "沟通做得好的亮点，以及待改进项",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "A big highlight was shipping the dashboard on time.",
+          "glossZh": "一个大亮点是仪表盘按时上线。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "An area to improve is prioritizing under pressure.",
+          "glossZh": "待改进的方面是压力下的优先级排序。"
+        },
+        {
+          "speaker": "You",
+          "text": "Agreed — I want to get better at saying no to low-impact work.",
+          "glossZh": "同意——我想更好地拒绝低影响的工作。"
+        }
+      ]
+    },
+    {
+      "id": "pa-s06",
+      "titleZh": "一起讨论接下来的个人发展计划",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Let's talk about your development plan for the next year.",
+          "glossZh": "我们聊聊你接下来的个人发展计划。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd like more ownership on cross-team projects, and maybe mentorship training.",
+          "glossZh": "我想在跨团队项目上有更多主导权，也许再做些带人培训。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "That aligns well. We can pair you with a senior mentor.",
+          "glossZh": "很契合。我们可以给你配一位资深导师。"
+        }
+      ]
+    },
+    {
+      "id": "pa-s07",
+      "titleZh": "沟通下一年目标、期望和资源支持",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "My expectation is that you lead one major project next year.",
+          "glossZh": "我的期望是你明年主导一个重点项目。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "What support do you need from me?",
+          "glossZh": "你需要我提供什么支持？"
+        },
+        {
+          "speaker": "You",
+          "text": "Clear priorities early each quarter, and budget for a course.",
+          "glossZh": "每季度尽早明确优先级，以及一门课的预算。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Done — I'll back both of those.",
+          "glossZh": "没问题——这两点我都支持。"
+        }
+      ]
+    },
+    {
+      "id": "pa-s08",
+      "titleZh": "确认绩效结果，交流疑问",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Your performance rating is 'Exceeds Expectations'.",
+          "glossZh": "你的绩效结果是「超出预期」。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Do you have any questions about the rating or the write-up?",
+          "glossZh": "对评级或评语有什么疑问吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Just one — when will the formal letter go out?",
+          "glossZh": "就一个——正式信什么时候发出？"
+        },
+        {
+          "speaker": "Manager",
+          "text": "HR will send it by end of next week.",
+          "glossZh": "HR 会在下周末前发出。"
+        }
+      ]
+    },
+    {
+      "id": "pa-s09",
+      "titleZh": "收尾，感谢主管的反馈与指导",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for the feedback and guidance — this was really helpful.",
+          "glossZh": "感谢反馈与指导——这次谈话很有帮助。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Proud of your year. Let's keep the momentum.",
+          "glossZh": "为你这一年骄傲。咱们保持势头。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pa-lc1",
+      "promptZh": "这次谈话的目的是什么？",
+      "options": ["谈加薪细节", "年度绩效复盘", "项目紧急排期"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pa-lc2",
+      "promptZh": "主管提到的一个优点是？",
+      "options": ["和合作方沟通清晰", "打字很快", "从不请假"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pa-lc3",
+      "promptZh": "待改进的方面是什么？",
+      "options": ["英语发音", "压力下的优先级排序", "着装规范"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pa-lc4",
+      "promptZh": "主管对下一年的期望是？",
+      "options": ["换部门", "主导一个重点项目", "每周加班"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pa-lc5",
+      "promptZh": "绩效结果是什么？",
+      "options": ["Needs Improvement", "Meets Expectations", "Exceeds Expectations"],
+      "answerIndex": 2
+    }
+  ]
+}

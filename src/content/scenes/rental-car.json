@@ -1,0 +1,295 @@
+{
+  "id": "rental-car",
+  "titleZh": "出差抵达外地，租车",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "rc-counter",
+      "phrase": "rental counter / desk",
+      "glossZh": "租车服务台",
+      "example": "I'll head to the rental counter."
+    },
+    {
+      "id": "rc-reservation",
+      "phrase": "I have a reservation",
+      "glossZh": "我有预订",
+      "example": "I have a reservation under Chen."
+    },
+    {
+      "id": "rc-booking",
+      "phrase": "booking confirmation",
+      "glossZh": "预订确认信息",
+      "example": "Here's my booking confirmation."
+    },
+    {
+      "id": "rc-license",
+      "phrase": "driver's license",
+      "glossZh": "驾驶证",
+      "example": "Here's my driver's license and passport."
+    },
+    {
+      "id": "rc-vehicle",
+      "phrase": "vehicle type / car class",
+      "glossZh": "车型",
+      "example": "I booked a midsize sedan."
+    },
+    {
+      "id": "rc-rental-period",
+      "phrase": "rental period",
+      "glossZh": "租期",
+      "example": "The rental period is three days."
+    },
+    {
+      "id": "rc-insurance",
+      "phrase": "insurance coverage",
+      "glossZh": "保险覆盖",
+      "example": "Does this include full insurance coverage?"
+    },
+    {
+      "id": "rc-pickup",
+      "phrase": "pick-up time",
+      "glossZh": "取车时间",
+      "example": "What's the official pick-up time?"
+    },
+    {
+      "id": "rc-return",
+      "phrase": "return location",
+      "glossZh": "还车地点",
+      "example": "Where is the return location?"
+    },
+    {
+      "id": "rc-inspect",
+      "phrase": "inspect the car / walk-around",
+      "glossZh": "验车 / 绕车检查",
+      "example": "Let's do a quick walk-around to inspect the car."
+    },
+    {
+      "id": "rc-scratch",
+      "phrase": "scratch / dent",
+      "glossZh": "划痕 / 凹痕",
+      "example": "There's a small scratch on the rear bumper."
+    },
+    {
+      "id": "rc-keys",
+      "phrase": "Here are your keys",
+      "glossZh": "这是您的钥匙",
+      "example": "Here are your keys — stall B12."
+    },
+    {
+      "id": "rc-fuel",
+      "phrase": "fuel level / gas tank",
+      "glossZh": "油量 / 油箱",
+      "example": "Please return it with a full tank. Current fuel level is full."
+    },
+    {
+      "id": "rc-condition",
+      "phrase": "condition of the car",
+      "glossZh": "车况",
+      "example": "Please note the condition of the car on the form."
+    },
+    {
+      "id": "rc-return-notes",
+      "phrase": "return instructions",
+      "glossZh": "还车注意事项",
+      "example": "Any return instructions I should know?"
+    },
+    {
+      "id": "rc-drive-off",
+      "phrase": "You're all set",
+      "glossZh": "可以出发了",
+      "example": "You're all set — drive safely."
+    }
+  ],
+  "steps": [
+    {
+      "id": "rc-s01",
+      "titleZh": "抵达租车门店，走向服务台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay — rental counter is this way. I'll head over.",
+          "glossZh": "好——服务台在这边。我过去。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Car Rental · Please wait here for next available agent",
+          "glossZh": "租车 · 请在此等候下一位服务员"
+        }
+      ]
+    },
+    {
+      "id": "rc-s02",
+      "titleZh": "和工作人员打招呼，出示预订信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I have a reservation under Chen. Here's my booking confirmation.",
+          "glossZh": "您好——我有预订，姓 Chen。这是预订确认信息。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Welcome. Let me pull that up — midsize sedan for three days?",
+          "glossZh": "欢迎。我查一下——中型轿车，三天？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, that's right.",
+          "glossZh": "对，没错。"
+        }
+      ]
+    },
+    {
+      "id": "rc-s03",
+      "titleZh": "核验证件，确认车型、租期、保险",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "May I see your driver's license and a credit card for the hold?",
+          "glossZh": "请出示驾驶证和用于预授权的信用卡？"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. Does this include full insurance coverage?",
+          "glossZh": "好的。这包含全险吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Basic is included. Full coverage is an extra $20 a day — want it?",
+          "glossZh": "基础险已含。全险每天多 20 美元——要加吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, please add full coverage for the rental period.",
+          "glossZh": "好，请按租期加上全险。"
+        }
+      ]
+    },
+    {
+      "id": "rc-s04",
+      "titleZh": "确认取车时间、还车地点与要求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the official pick-up time, and where is the return location?",
+          "glossZh": "正式取车时间是？还车地点在哪？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Pick-up starts now. Return to this same lot by 10 a.m. on day four.",
+          "glossZh": "现在就可以取。第四天上午 10 点前还到同一停车场。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Please return it with a full tank.",
+          "glossZh": "请加满油再还。"
+        }
+      ]
+    },
+    {
+      "id": "rc-s05",
+      "titleZh": "工作人员带你去验车，检查车身划痕",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Let's do a quick walk-around to inspect the car.",
+          "glossZh": "我们快速绕车验一下。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's a small scratch on the rear bumper — can we note that?",
+          "glossZh": "后保险杠有道小划痕——能记下来吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Noted on the form. Anything else looks fine.",
+          "glossZh": "已记在单上。其他看起来没问题。"
+        }
+      ]
+    },
+    {
+      "id": "rc-s06",
+      "titleZh": "拿到钥匙，确认油量、车况",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Here are your keys — stall B12. Current fuel level is full.",
+          "glossZh": "这是钥匙——B12 车位。当前油量是满的。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. I'll note the condition of the car on my copy too.",
+          "glossZh": "好。我也会在自己那份上记下车况。"
+        }
+      ]
+    },
+    {
+      "id": "rc-s07",
+      "titleZh": "确认还车注意事项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Any other return instructions I should know?",
+          "glossZh": "还有其他还车注意事项吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Drop the keys in the box if the desk is closed. Keep receipts for fuel.",
+          "glossZh": "如果柜台关门，钥匙投进箱子。保留加油小票。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood — full tank, same lot, keys in the box if needed.",
+          "glossZh": "明白——加满油、同一停车场，必要时钥匙投箱。"
+        }
+      ]
+    },
+    {
+      "id": "rc-s08",
+      "titleZh": "开车离开门店",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "You're all set — drive safely.",
+          "glossZh": "可以出发了——一路平安。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Heading out now.",
+          "glossZh": "谢谢。我出发了。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rc-lc1",
+      "promptZh": "到店后应走向哪里？",
+      "options": ["餐厅", "租车服务台", "登机口"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rc-lc2",
+      "promptZh": "核验证件时需要出示什么？",
+      "options": ["仅学生证", "驾驶证和信用卡", "仅名片"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rc-lc3",
+      "promptZh": "验车时发现了什么？",
+      "options": ["后保险杠小划痕", "发动机故障", "没有车"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rc-lc4",
+      "promptZh": "还车时油量要求是？",
+      "options": ["空箱即可", "加满油再还", "半箱"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rc-lc5",
+      "promptZh": "柜台关门时钥匙怎么处理？",
+      "options": ["带走回家", "扔在车上", "投进钥匙箱"],
+      "answerIndex": 2
+    }
+  ]
+}

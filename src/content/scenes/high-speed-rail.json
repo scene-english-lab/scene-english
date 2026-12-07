@@ -1,0 +1,631 @@
+{
+  "id": "high-speed-rail",
+  "titleZh": "火车站高铁（含改签）",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "hsr-hall",
+      "phrase": "station hall",
+      "glossZh": "火车站大厅",
+      "example": "I've arrived at the station hall."
+    },
+    {
+      "id": "hsr-board",
+      "phrase": "departure board / big screen",
+      "glossZh": "大屏 / 列车信息屏",
+      "example": "Check the departure board for your train."
+    },
+    {
+      "id": "hsr-gate",
+      "phrase": "ticket gate / boarding gate",
+      "glossZh": "检票口",
+      "example": "My gate is A12."
+    },
+    {
+      "id": "hsr-security",
+      "phrase": "security check",
+      "glossZh": "安检",
+      "example": "Please go through the security check."
+    },
+    {
+      "id": "hsr-waiting",
+      "phrase": "waiting area",
+      "glossZh": "候车区",
+      "example": "Wait in the waiting area near your gate."
+    },
+    {
+      "id": "hsr-announce",
+      "phrase": "boarding announcement",
+      "glossZh": "检票通知",
+      "example": "Listen for the boarding announcement."
+    },
+    {
+      "id": "hsr-check-ticket",
+      "phrase": "have your ticket checked",
+      "glossZh": "检票",
+      "example": "Line up to have your ticket checked."
+    },
+    {
+      "id": "hsr-platform",
+      "phrase": "platform",
+      "glossZh": "站台",
+      "example": "Follow signs to Platform 6."
+    },
+    {
+      "id": "hsr-car",
+      "phrase": "car number / coach number",
+      "glossZh": "车厢号",
+      "example": "My car number is 5."
+    },
+    {
+      "id": "hsr-train-arrive",
+      "phrase": "The train is arriving",
+      "glossZh": "列车到站了",
+      "example": "The train is arriving. Please queue up."
+    },
+    {
+      "id": "hsr-board-train",
+      "phrase": "board the train",
+      "glossZh": "上车",
+      "example": "Let passengers off before you board."
+    },
+    {
+      "id": "hsr-seat",
+      "phrase": "seat / seat number",
+      "glossZh": "座位 / 座位号",
+      "example": "My seat is 12A by the window."
+    },
+    {
+      "id": "hsr-luggage",
+      "phrase": "luggage / baggage",
+      "glossZh": "行李",
+      "example": "Put your luggage on the rack."
+    },
+    {
+      "id": "hsr-rack",
+      "phrase": "luggage rack",
+      "glossZh": "行李架",
+      "example": "Stow your suitcase on the luggage rack."
+    },
+    {
+      "id": "hsr-arrival",
+      "phrase": "arrival reminder / next station",
+      "glossZh": "到站提醒",
+      "example": "Listen for the arrival reminder."
+    },
+    {
+      "id": "hsr-get-off",
+      "phrase": "get off / alight",
+      "glossZh": "下车",
+      "example": "This is my stop. Time to get off."
+    },
+    {
+      "id": "hsr-exit",
+      "phrase": "exit the station",
+      "glossZh": "出站",
+      "example": "Follow the exit signs to leave the station."
+    },
+    {
+      "id": "hsr-which-gate",
+      "phrase": "Which gate for train…?",
+      "glossZh": "……次列车是几号检票口？",
+      "example": "Which gate for train G123?"
+    },
+    {
+      "id": "hsr-platform-num",
+      "phrase": "Which platform?",
+      "glossZh": "几号站台？",
+      "example": "Excuse me — which platform for car 5?"
+    },
+    {
+      "id": "hsr-help",
+      "phrase": "Excuse me, can you help me?",
+      "glossZh": "打扰一下，能帮我一下吗？",
+      "example": "Excuse me, can you help me find Gate A12?"
+    },
+    {
+      "id": "hsr-id",
+      "phrase": "ID / passport",
+      "glossZh": "身份证 / 证件",
+      "example": "Have your ID ready at the gate."
+    },
+    {
+      "id": "hsr-on-time",
+      "phrase": "on time",
+      "glossZh": "准点",
+      "example": "The train is on time."
+    },
+    {
+      "id": "train-reschedule-station",
+      "phrase": "train station",
+      "glossZh": "火车站",
+      "example": "I'm at the train station."
+    },
+    {
+      "id": "train-reschedule-kiosk",
+      "phrase": "self-service machine / ticket window",
+      "glossZh": "自助机 / 窗口",
+      "example": "I'll use the self-service machine."
+    },
+    {
+      "id": "train-reschedule-id",
+      "phrase": "ID card / passport",
+      "glossZh": "身份证 / 证件",
+      "example": "Please show your ID card."
+    },
+    {
+      "id": "train-reschedule-ticket",
+      "phrase": "ticket details / booking",
+      "glossZh": "车票信息",
+      "example": "Pull up your ticket details."
+    },
+    {
+      "id": "train-reschedule-change",
+      "phrase": "reschedule / change the ticket",
+      "glossZh": "改签",
+      "example": "I'd like to reschedule my ticket."
+    },
+    {
+      "id": "train-reschedule-availability",
+      "phrase": "available seats / remaining tickets",
+      "glossZh": "余票",
+      "example": "Are there seats available on the 3:30 train?"
+    },
+    {
+      "id": "train-reschedule-select",
+      "phrase": "select a new train / new departure",
+      "glossZh": "选定新班次",
+      "example": "I'll select the 3:30 departure."
+    },
+    {
+      "id": "train-reschedule-fare-diff",
+      "phrase": "fare difference / pay the difference",
+      "glossZh": "补差价",
+      "example": "You need to pay a fifteen-dollar fare difference."
+    },
+    {
+      "id": "train-reschedule-refund",
+      "phrase": "refund / credit back",
+      "glossZh": "退款",
+      "example": "You'll get a ten-dollar refund."
+    },
+    {
+      "id": "train-reschedule-confirm",
+      "phrase": "confirm the change",
+      "glossZh": "确认改签",
+      "example": "Please confirm the change."
+    },
+    {
+      "id": "train-reschedule-new-ticket",
+      "phrase": "new ticket / boarding pass",
+      "glossZh": "新的乘车凭证",
+      "example": "Here's your new ticket."
+    },
+    {
+      "id": "train-reschedule-original",
+      "phrase": "original train / original departure",
+      "glossZh": "原班次",
+      "example": "My original train is at 1:00 p.m."
+    },
+    {
+      "id": "train-reschedule-print",
+      "phrase": "print the ticket",
+      "glossZh": "打印车票",
+      "example": "Please print the new ticket."
+    },
+    {
+      "id": "train-reschedule-fee",
+      "phrase": "change fee",
+      "glossZh": "改签手续费",
+      "example": "Is there a change fee?"
+    },
+    {
+      "id": "train-reschedule-same-day",
+      "phrase": "same-day change",
+      "glossZh": "当日改签",
+      "example": "Same-day changes are allowed."
+    },
+    {
+      "id": "train-reschedule-seat",
+      "phrase": "seat number / car number",
+      "glossZh": "座位号 / 车厢号",
+      "example": "Car 5, seat 12A."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hsr-s01",
+      "titleZh": "抵达火车站大厅",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've arrived at the station hall. Where's the departure board?",
+          "glossZh": "我到火车站大厅了。大屏在哪里？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Straight ahead. Check your train and gate there.",
+          "glossZh": "一直往前。在那里看车次和检票口。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s02",
+      "titleZh": "查看大屏，找到检票口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Train G123 to Shanghai… Gate A12. On time.",
+          "glossZh": "G123 次去上海……检票口 A12。准点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — which gate for train G123?",
+          "glossZh": "打扰一下——G123 次是几号检票口？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Gate A12. Waiting area is nearby.",
+          "glossZh": "A12 检票口。候车区就在附近。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s03",
+      "titleZh": "安检进站",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Please go through the security check. Bags on the belt. ID ready.",
+          "glossZh": "请过安检。包放传送带。准备好证件。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. Here's my bag and ID.",
+          "glossZh": "好的。这是我的包和证件。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s04",
+      "titleZh": "在候车区等候",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Waiting area · Gate A12 · Please wait for boarding call",
+          "glossZh": "候车区 · A12 检票口 · 请等候检票通知"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll wait here near Gate A12.",
+          "glossZh": "我就在 A12 附近等着。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s05",
+      "titleZh": "听到检票通知，排队检票",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Now boarding train G123 to Shanghai at Gate A12. Please line up.",
+          "glossZh": "开往上海的 G123 次现在 A12 检票口检票。请排队。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's my train. I'll line up to have my ticket checked.",
+          "glossZh": "是我的车。我去排队检票。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s06",
+      "titleZh": "找到站台，核对车厢号",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Platform 6 · Cars 1–8 this way",
+          "glossZh": "6 号站台 · 1–8 车厢往这边"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — which way for car 5?",
+          "glossZh": "打扰一下——5 号车厢往哪边？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Straight ahead. Car 5 is marked on the platform.",
+          "glossZh": "一直往前。站台上有 5 车厢标识。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Car 5, Platform 6.",
+          "glossZh": "明白了。6 站台，5 车厢。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s07",
+      "titleZh": "列车到站，排队上车",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "The train is arriving. Please queue up and let passengers off first.",
+          "glossZh": "列车进站了。请排队，先下后上。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll wait, then board after people get off.",
+          "glossZh": "我先等一下，等人下完再上车。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s08",
+      "titleZh": "找到座位，放行李",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Seat 12A — window seat. Here it is.",
+          "glossZh": "12A——靠窗。找到了。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll stow my suitcase on the luggage rack.",
+          "glossZh": "我把箱子放到行李架上。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s09",
+      "titleZh": "留意到站提醒",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Next station: Shanghai Hongqiao. Please prepare to get off.",
+          "glossZh": "下一站：上海虹桥。请准备下车。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's my stop. I'll get my luggage ready.",
+          "glossZh": "到我站了。我准备好行李。"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Hongqiao is next. About five minutes.",
+          "glossZh": "下一站就是虹桥。大概五分钟。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "hsr-s10",
+      "titleZh": "到站下车，出站",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Shanghai Hongqiao. Please take your belongings and exit the train.",
+          "glossZh": "上海虹桥到了。请带好随身物品下车。"
+        },
+        {
+          "speaker": "You",
+          "text": "Time to get off and follow the exit signs.",
+          "glossZh": "该下车了，跟着出站标识走。"
+        },
+        {
+          "speaker": "You",
+          "text": "Done. I'm outside the station.",
+          "glossZh": "好了。出站了。"
+        }
+      ],
+      "chapterZh": "在火车站乘坐高铁"
+    },
+    {
+      "id": "train-reschedule-s01",
+      "titleZh": "抵达火车站自助机 / 窗口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm at the train station. I'll use the self-service machine to change my ticket.",
+          "glossZh": "我到火车站了。用自助机改签。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Ticket changes · Self-service machines · Window 4 for assistance",
+          "glossZh": "改签 · 自助机 · 需人工请到 4 号窗口"
+        }
+      ],
+      "chapterZh": "买火车票改签"
+    },
+    {
+      "id": "train-reschedule-s02",
+      "titleZh": "出示身份证，调出车票信息",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please scan your ID card to pull up your ticket details.",
+          "glossZh": "请扫描身份证以调出车票信息。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — ID scanned. Here's my booking: 1:00 p.m. to Riverside.",
+          "glossZh": "好——身份证已扫。订单是下午一点去 Riverside。"
+        }
+      ],
+      "chapterZh": "买火车票改签"
+    },
+    {
+      "id": "train-reschedule-s03",
+      "titleZh": "选择改签，查看余票",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to reschedule. Show available trains this afternoon.",
+          "glossZh": "我要改签。看看今天下午还有哪些车。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Available: 2:15 — few seats; 3:30 — seats available; 4:45 — seats available.",
+          "glossZh": "余票：2:15 余票紧张；3:30 有票；4:45 有票。"
+        },
+        {
+          "speaker": "You",
+          "text": "Are there seats on the 3:30 train?",
+          "glossZh": "3:30 那班有座吗？"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Yes. Seats available in Car 5.",
+          "glossZh": "有。5 车厢有座。"
+        }
+      ],
+      "chapterZh": "买火车票改签"
+    },
+    {
+      "id": "train-reschedule-s04",
+      "titleZh": "选定新班次",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll select the 3:30 departure — Car 5, any window seat.",
+          "glossZh": "我选 3:30 那班——5 车厢，靠窗座位都行。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Selected: 3:30 to Riverside, Car 5, seat 12A. Please confirm.",
+          "glossZh": "已选：3:30 开往 Riverside，5 车 12A。请确认。"
+        }
+      ],
+      "chapterZh": "买火车票改签"
+    },
+    {
+      "id": "train-reschedule-s05",
+      "titleZh": "确认补差价或者退款",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Fare difference: fifteen dollars. No separate change fee for same-day changes. Pay to confirm.",
+          "glossZh": "需补差价十五美元。当日改签无额外手续费。支付后确认。"
+        },
+        {
+          "speaker": "You",
+          "text": "Fifteen dollars difference. I'll pay by card.",
+          "glossZh": "补差价十五美元。刷卡支付。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Payment received. Change confirmed.",
+          "glossZh": "付款成功。改签已确认。"
+        }
+      ],
+      "chapterZh": "买火车票改签"
+    },
+    {
+      "id": "train-reschedule-s06",
+      "titleZh": "拿到新的乘车凭证",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please take your new ticket. Car 5, seat 12A. Have a good trip.",
+          "glossZh": "请取新票。5 车 12A。旅途愉快。"
+        },
+        {
+          "speaker": "You",
+          "text": "New ticket printed. All set.",
+          "glossZh": "新票打出来了。搞定。"
+        }
+      ],
+      "chapterZh": "买火车票改签"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "hsr-lc1",
+      "promptZh": "G123 次是几号检票口？",
+      "options": [
+        "B3",
+        "A12",
+        "C7"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "hsr-lc2",
+      "promptZh": "进站前需要做什么？",
+      "options": [
+        "先过安检",
+        "先找出口",
+        "先买零食"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "hsr-lc3",
+      "promptZh": "5 号车厢在几号站台？",
+      "options": [
+        "2 号站台",
+        "9 号站台",
+        "6 号站台"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "hsr-lc4",
+      "promptZh": "座位号是多少？",
+      "options": [
+        "12A",
+        "5C",
+        "8B"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "hsr-lc5",
+      "promptZh": "到站后应做什么？",
+      "options": [
+        "继续坐着",
+        "下车并跟着出站标识走",
+        "把行李留在车上"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "tr-lc1",
+      "promptZh": "原班次是几点？",
+      "options": [
+        "上午十点",
+        "下午一点",
+        "下午四点"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "tr-lc2",
+      "promptZh": "最终选定的新班次是？",
+      "options": [
+        "2:15",
+        "3:30",
+        "4:45"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "tr-lc3",
+      "promptZh": "新座位是？",
+      "options": [
+        "5 车 12A",
+        "3 车 8B",
+        "1 车 1A"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

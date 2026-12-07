@@ -1,0 +1,253 @@
+{
+  "id": "library-borrow",
+  "titleZh": "公共图书馆借书",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "library-borrow-hall",
+      "phrase": "library lobby / main hall",
+      "glossZh": "图书馆大厅",
+      "example": "I'll meet you in the library lobby."
+    },
+    {
+      "id": "library-borrow-catalog",
+      "phrase": "catalog computer / search terminal",
+      "glossZh": "检索机 / 查询终端",
+      "example": "Use the catalog computer to find the call number."
+    },
+    {
+      "id": "library-borrow-search",
+      "phrase": "search by title / author",
+      "glossZh": "按书名 / 作者检索",
+      "example": "I'll search by title."
+    },
+    {
+      "id": "library-borrow-call-number",
+      "phrase": "call number / shelf location",
+      "glossZh": "索书号 / 书架位置",
+      "example": "The call number is 813.54 H466."
+    },
+    {
+      "id": "library-borrow-shelf",
+      "phrase": "bookshelf / stacks",
+      "glossZh": "书架 / 书库",
+      "example": "It's on the third-floor stacks."
+    },
+    {
+      "id": "library-borrow-available",
+      "phrase": "available / checked out",
+      "glossZh": "在架 / 已借出",
+      "example": "Good — it shows as available."
+    },
+    {
+      "id": "library-borrow-self-checkout",
+      "phrase": "self-checkout machine",
+      "glossZh": "自助借还机",
+      "example": "You can borrow at the self-checkout machine."
+    },
+    {
+      "id": "library-borrow-desk",
+      "phrase": "circulation desk / front desk",
+      "glossZh": "借还柜台 / 服务台",
+      "example": "Or take it to the circulation desk."
+    },
+    {
+      "id": "library-borrow-card",
+      "phrase": "library card",
+      "glossZh": "借书证 / 读者证",
+      "example": "Please scan your library card."
+    },
+    {
+      "id": "library-borrow-due",
+      "phrase": "due date / return by…",
+      "glossZh": "归还日期 / 请于……前归还",
+      "example": "What's the due date?"
+    },
+    {
+      "id": "library-borrow-renew",
+      "phrase": "renew / renewal",
+      "glossZh": "续借",
+      "example": "Can I renew it online later?"
+    },
+    {
+      "id": "library-borrow-limit",
+      "phrase": "loan period / how many books",
+      "glossZh": "借期 / 可借几本",
+      "example": "The loan period is three weeks."
+    },
+    {
+      "id": "library-borrow-scan",
+      "phrase": "scan the barcode",
+      "glossZh": "扫描条码",
+      "example": "Scan the barcode on the back cover."
+    },
+    {
+      "id": "library-borrow-receipt",
+      "phrase": "print a receipt / due-date slip",
+      "glossZh": "打印小票 / 还书日期条",
+      "example": "Would you like a due-date slip?"
+    },
+    {
+      "id": "library-borrow-quiet",
+      "phrase": "please keep quiet / silent floor",
+      "glossZh": "请保持安静 / 静音楼层",
+      "example": "This is a silent floor — please keep quiet."
+    },
+    {
+      "id": "library-borrow-leave",
+      "phrase": "I'm all set / heading out",
+      "glossZh": "办好了 / 要走了",
+      "example": "I'm all set. Heading out."
+    }
+  ],
+  "steps": [
+    {
+      "id": "library-borrow-s01",
+      "titleZh": "进入图书馆大厅",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay — into the library lobby. I need to find one book today.",
+          "glossZh": "好——进图书馆大厅。今天要找一本书。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Welcome. Catalog computers straight ahead. Please keep quiet on reading floors.",
+          "glossZh": "欢迎光临。检索机在正前方。阅览楼层请保持安静。"
+        }
+      ]
+    },
+    {
+      "id": "library-borrow-s02",
+      "titleZh": "使用检索机查找图书位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll search by title on the catalog computer… here it is.",
+          "glossZh": "我在检索机上按书名查……找到了。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Status: available. Call number 813.54 H466. Third-floor stacks, aisle B.",
+          "glossZh": "状态：在架。索书号 813.54 H466。三楼书库，B 通道。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it — third floor, aisle B. Call number 813.54 H466.",
+          "glossZh": "记下了——三楼 B 通道。索书号 813.54 H466。"
+        }
+      ]
+    },
+    {
+      "id": "library-borrow-s03",
+      "titleZh": "到书架找到目标书籍",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Aisle B… 813.54… here we go. This is the one.",
+          "glossZh": "B 通道……813.54……找到了。就是这本。"
+        },
+        {
+          "speaker": "Patron",
+          "text": "Excuse me — is this a silent floor?",
+          "glossZh": "请问——这层是静音楼层吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — please keep quiet. I'm heading to checkout.",
+          "glossZh": "是的——请保持安静。我去办理借阅。"
+        }
+      ]
+    },
+    {
+      "id": "library-borrow-s04",
+      "titleZh": "到自助机或者柜台办理借阅",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll use the self-checkout machine. Scan library card… then the barcode on the back cover.",
+          "glossZh": "我用自助机。先扫借书证……再扫封底条码。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Item checked out successfully. Loan period: three weeks.",
+          "glossZh": "借阅成功。借期：三周。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "If the machine glitches, bring it to the circulation desk anytime.",
+          "glossZh": "如果自助机出问题，随时拿到借还柜台。"
+        }
+      ]
+    },
+    {
+      "id": "library-borrow-s05",
+      "titleZh": "确认归还日期",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the due date? Can I renew it online later?",
+          "glossZh": "归还日期是哪天？之后能网上续借吗？"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Due March 27. One online renewal allowed if no one places a hold. Print due-date slip?",
+          "glossZh": "还书日期：3 月 27 日。无人预约时可网上续借一次。打印还书日期条？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — print a receipt, please.",
+          "glossZh": "要——请打印小票。"
+        }
+      ]
+    },
+    {
+      "id": "library-borrow-s06",
+      "titleZh": "离开图书馆",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm all set. Heading out — due March 27.",
+          "glossZh": "办好了。要走了——3 月 27 日前还。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Enjoy the book. See you next time.",
+          "glossZh": "祝阅读愉快。下次见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "lb-lc1",
+      "promptZh": "目标书的索书号是多少？",
+      "options": ["813.54 H466", "914.20 A100", "001.64 B220"],
+      "answerIndex": 0
+    },
+    {
+      "id": "lb-lc2",
+      "promptZh": "书在几楼哪个通道？",
+      "options": ["二楼 A 通道", "三楼 B 通道", "一楼大厅"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lb-lc3",
+      "promptZh": "借期是多久？",
+      "options": ["三天", "三周", "三个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "lb-lc4",
+      "promptZh": "还书日期是哪天？",
+      "options": ["3 月 7 日", "3 月 17 日", "3 月 27 日"],
+      "answerIndex": 2
+    },
+    {
+      "id": "lb-lc5",
+      "promptZh": "自助机出问题时可以去哪里？",
+      "options": ["停车场", "借还柜台", "咖啡馆"],
+      "answerIndex": 1
+    }
+  ]
+}

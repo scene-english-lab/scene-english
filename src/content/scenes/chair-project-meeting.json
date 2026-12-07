@@ -1,0 +1,343 @@
+{
+  "id": "chair-project-meeting",
+  "titleZh": "线下主持一场项目会议",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "cpm-projector",
+      "phrase": "test the projector",
+      "glossZh": "调试投影",
+      "example": "Let me test the projector before people arrive."
+    },
+    {
+      "id": "cpm-mic",
+      "phrase": "check the microphone",
+      "glossZh": "检查麦克风",
+      "example": "Can you hear me? I'm checking the microphone."
+    },
+    {
+      "id": "cpm-welcome",
+      "phrase": "Thanks for coming",
+      "glossZh": "谢谢大家过来",
+      "example": "Thanks for coming, everyone."
+    },
+    {
+      "id": "cpm-all-here",
+      "phrase": "Is everyone here?",
+      "glossZh": "人都到齐了吗？",
+      "example": "Is everyone here? We can start."
+    },
+    {
+      "id": "cpm-kick-off",
+      "phrase": "Let's get started",
+      "glossZh": "我们开始吧",
+      "example": "Okay — let's get started."
+    },
+    {
+      "id": "cpm-agenda",
+      "phrase": "Here's today's agenda",
+      "glossZh": "这是今天的议程",
+      "example": "Here's today's agenda and our goals."
+    },
+    {
+      "id": "cpm-goal",
+      "phrase": "Our goal today is…",
+      "glossZh": "今天的目标是……",
+      "example": "Our goal today is to lock the sprint plan."
+    },
+    {
+      "id": "cpm-invite",
+      "phrase": "Would you like to share…?",
+      "glossZh": "请你分享一下……？",
+      "example": "Maya, would you like to share your update?"
+    },
+    {
+      "id": "cpm-off-track",
+      "phrase": "Let's park that for now",
+      "glossZh": "这个我们先放一放",
+      "example": "Good point — let's park that for now."
+    },
+    {
+      "id": "cpm-back",
+      "phrase": "Can we come back to…?",
+      "glossZh": "我们回到……好吗？",
+      "example": "Can we come back to the timeline?"
+    },
+    {
+      "id": "cpm-disagreement",
+      "phrase": "Let's dig into the disagreement",
+      "glossZh": "我们来讨论一下分歧",
+      "example": "Let's dig into the disagreement on scope."
+    },
+    {
+      "id": "cpm-summarize",
+      "phrase": "To summarize…",
+      "glossZh": "总结一下……",
+      "example": "To summarize, we agreed on three action items."
+    },
+    {
+      "id": "cpm-action",
+      "phrase": "action item",
+      "glossZh": "待办事项",
+      "example": "I'll capture that as an action item."
+    },
+    {
+      "id": "cpm-owner",
+      "phrase": "Who owns this?",
+      "glossZh": "这项谁负责？",
+      "example": "Who owns this, and what's the due date?"
+    },
+    {
+      "id": "cpm-due",
+      "phrase": "due by…",
+      "glossZh": "截止到……",
+      "example": "This is due by Friday."
+    },
+    {
+      "id": "cpm-wrap",
+      "phrase": "That wraps it up",
+      "glossZh": "今天就到这里",
+      "example": "That wraps it up. Thanks, everyone."
+    },
+    {
+      "id": "cpm-adjourn",
+      "phrase": "Meeting adjourned",
+      "glossZh": "会议结束 / 散会",
+      "example": "Meeting adjourned. Have a good afternoon."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cpm-s01",
+      "titleZh": "提前进入会议室，调试投影、麦克风",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm early — let me test the projector and the microphone.",
+          "glossZh": "我提前到了——先调试投影和麦克风。"
+        },
+        {
+          "speaker": "You",
+          "text": "Can everyone hear me? Mic check — one, two.",
+          "glossZh": "大家听得到吗？麦测一下——一、二。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Loud and clear. Screen looks good too.",
+          "glossZh": "很清楚。屏幕也没问题。"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s02",
+      "titleZh": "参会人员陆续到场，互相问好",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Maya — thanks for coming. Grab a seat anywhere.",
+          "glossZh": "嗨 Maya——谢谢过来。随便坐。"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Morning! Good to see you.",
+          "glossZh": "早！见到你真好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Hey Tom — how are you?",
+          "glossZh": "嘿 Tom——最近怎么样？"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s03",
+      "titleZh": "确认所有人到齐，宣布会议开始",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is everyone here? I think we're just waiting on Priya… oh, there she is.",
+          "glossZh": "人都到齐了吗？好像就差 Priya……哦，她来了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great — we're all set. Let's get started.",
+          "glossZh": "很好——都到了。我们开始吧。"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s04",
+      "titleZh": "介绍本次会议议程和预期目标",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's today's agenda: status updates, blockers, then next steps.",
+          "glossZh": "今天的议程是：进度同步、阻塞项，然后下一步。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our goal today is to lock the sprint plan and owners.",
+          "glossZh": "今天的目标是敲定冲刺计划和负责人。"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s05",
+      "titleZh": "依次邀请各位成员发言",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Maya, would you like to share your update first?",
+          "glossZh": "Maya，请你先分享一下进展？"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Sure. Search is almost done; I'm waiting on API review.",
+          "glossZh": "好。搜索差不多了；我在等 API 评审。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Tom — you're up next.",
+          "glossZh": "谢谢。Tom——接下来你说。"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s06",
+      "titleZh": "有人跑题，礼貌把话题拉回来",
+      "turns": [
+        {
+          "speaker": "Tom",
+          "text": "That reminds me — we should rethink the whole onboarding flow…",
+          "glossZh": "这让我想到——我们应该重新考虑整个入职流程……"
+        },
+        {
+          "speaker": "You",
+          "text": "Good point — let's park that for now. Can we come back to the timeline?",
+          "glossZh": "说得好——这个我们先放一放。能回到时间线上吗？"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Yeah, fair. Back to the timeline.",
+          "glossZh": "行，没问题。回到时间线。"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s07",
+      "titleZh": "引导大家讨论分歧点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I hear two views on scope. Let's dig into the disagreement.",
+          "glossZh": "范围上有两种意见。我们来讨论一下分歧。"
+        },
+        {
+          "speaker": "Maya",
+          "text": "I think we should cut the export feature this sprint.",
+          "glossZh": "我觉得这个冲刺应该砍掉导出功能。"
+        },
+        {
+          "speaker": "Tom",
+          "text": "I'd rather keep it and slip the date by two days.",
+          "glossZh": "我更想保留，把日期往后推两天。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — let's weigh impact, then decide.",
+          "glossZh": "好——我们权衡影响，再做决定。"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s08",
+      "titleZh": "梳理讨论结果，记录待办",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To summarize: we keep export, and the date slips two days.",
+          "glossZh": "总结一下：保留导出，日期往后推两天。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll capture three action items in the notes.",
+          "glossZh": "我会在纪要里记三条待办。"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s09",
+      "titleZh": "确认每项任务负责人与截止时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Who owns the API review? Maya — due by Wednesday?",
+          "glossZh": "API 评审谁负责？Maya——周三截止？"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Yes, I've got it. Due by Wednesday.",
+          "glossZh": "对，我来。周三截止。"
+        },
+        {
+          "speaker": "You",
+          "text": "Tom owns QA prep — due by Friday. Sound good?",
+          "glossZh": "Tom 负责 QA 准备——周五截止。可以吗？"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Works for me.",
+          "glossZh": "没问题。"
+        }
+      ]
+    },
+    {
+      "id": "cpm-s10",
+      "titleZh": "总结会议，宣布散会",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That wraps it up. Thanks for the focused discussion, everyone.",
+          "glossZh": "今天就到这里。谢谢大家的高效讨论。"
+        },
+        {
+          "speaker": "You",
+          "text": "Meeting adjourned. Notes will be in the channel shortly.",
+          "glossZh": "散会。纪要稍后发到群里。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cpm-lc1",
+      "promptZh": "会议开始前主持人在调试什么？",
+      "options": ["咖啡机", "投影和麦克风", "打印机"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cpm-lc2",
+      "promptZh": "今天会议的目标是什么？",
+      "options": ["敲定冲刺计划和负责人", "招聘新同事", "改公司 Logo"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cpm-lc3",
+      "promptZh": "有人跑题时，主持人怎么说？",
+      "options": ["直接打断批评", "先放一放，回到时间线", "立刻散会"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cpm-lc4",
+      "promptZh": "关于导出功能最终怎么决定？",
+      "options": ["砍掉导出", "保留导出，日期推两天", "无限期搁置"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cpm-lc5",
+      "promptZh": "Maya 的 API 评审截止时间是？",
+      "options": ["周一", "周五", "周三"],
+      "answerIndex": 2
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "station-lost-found",
+  "titleZh": "去车站失物招领处寻找物品",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "station-lost-found-counter",
+      "phrase": "lost and found / lost-property counter",
+      "glossZh": "失物招领处 / 失物招领窗口",
+      "example": "Where is the lost-and-found counter?"
+    },
+    {
+      "id": "station-lost-found-lost",
+      "phrase": "I lost… / I've lost…",
+      "glossZh": "我丢了……",
+      "example": "I lost my blue backpack."
+    },
+    {
+      "id": "station-lost-found-describe",
+      "phrase": "It looks like… / It's…",
+      "glossZh": "它看起来…… / 它是……",
+      "example": "It's a blue backpack with a gray zipper."
+    },
+    {
+      "id": "station-lost-found-when",
+      "phrase": "about an hour ago / this afternoon",
+      "glossZh": "大约一小时前 / 今天下午",
+      "example": "I noticed it was missing about an hour ago."
+    },
+    {
+      "id": "station-lost-found-where",
+      "phrase": "I last saw it… / on the train / on the platform",
+      "glossZh": "我最后看见它在…… / 在车上 / 在站台",
+      "example": "I last saw it on the Platform 3 bench."
+    },
+    {
+      "id": "station-lost-found-search",
+      "phrase": "check the records / look it up",
+      "glossZh": "查登记记录 / 帮我查一下",
+      "example": "Let me check today's lost-item records."
+    },
+    {
+      "id": "station-lost-found-found",
+      "phrase": "We found something that matches",
+      "glossZh": "找到一件匹配的",
+      "example": "We found a blue backpack that matches."
+    },
+    {
+      "id": "station-lost-found-id",
+      "phrase": "ID / prove ownership",
+      "glossZh": "证件 / 证明是你的",
+      "example": "Please show your ID to claim it."
+    },
+    {
+      "id": "station-lost-found-claim",
+      "phrase": "claim / pick it up",
+      "glossZh": "领取",
+      "example": "I'd like to claim it, please."
+    },
+    {
+      "id": "station-lost-found-not-found",
+      "phrase": "Nothing yet / We don't have it",
+      "glossZh": "暂时没有 / 还没找到",
+      "example": "Nothing matching that yet."
+    },
+    {
+      "id": "station-lost-found-contact",
+      "phrase": "leave my contact information",
+      "glossZh": "留下联系方式",
+      "example": "I'll leave my contact information."
+    },
+    {
+      "id": "station-lost-found-notify",
+      "phrase": "We'll call you if it turns up",
+      "glossZh": "找到了会给你打电话",
+      "example": "We'll call you if it turns up."
+    },
+    {
+      "id": "station-lost-found-contents",
+      "phrase": "There's a… inside",
+      "glossZh": "里面有……",
+      "example": "There's a gray lunch box and a red notebook inside."
+    },
+    {
+      "id": "station-lost-found-form",
+      "phrase": "fill out a form / lost-item report",
+      "glossZh": "填表 / 丢失登记",
+      "example": "Please fill out this lost-item form."
+    },
+    {
+      "id": "station-lost-found-train",
+      "phrase": "train number / line",
+      "glossZh": "车次 / 线路",
+      "example": "I was on the 2:10 train on Line 2."
+    },
+    {
+      "id": "station-lost-found-thanks",
+      "phrase": "Thank you for checking",
+      "glossZh": "谢谢你们帮忙查",
+      "example": "Thank you for checking. I really appreciate it."
+    }
+  ],
+  "steps": [
+    {
+      "id": "station-lost-found-s01",
+      "titleZh": "前往车站失物招领窗口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the lost-and-found counter?",
+          "glossZh": "打扰一下——失物招领窗口在哪里？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Near Exit B, next to the information desk.",
+          "glossZh": "在 B 出口附近，问讯处旁边。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll go there now.",
+          "glossZh": "谢谢。我现在过去。"
+        }
+      ]
+    },
+    {
+      "id": "station-lost-found-s02",
+      "titleZh": "向工作人员说明丢失物品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I lost my blue backpack. Can you help me check?",
+          "glossZh": "你好——我丢了一个蓝色双肩包。能帮我查一下吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Of course. Tell me more about it.",
+          "glossZh": "当然。再跟我说详细一点。"
+        }
+      ]
+    },
+    {
+      "id": "station-lost-found-s03",
+      "titleZh": "描述物品外观、丢失时间地点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It's a blue backpack with a gray zipper. There's a gray lunch box and a red notebook inside.",
+          "glossZh": "蓝色双肩包，灰色拉链。里面有灰色饭盒和红色笔记本。"
+        },
+        {
+          "speaker": "You",
+          "text": "I last saw it on the Platform 3 bench about an hour ago. I was on the 2:10 train on Line 2.",
+          "glossZh": "大约一小时前最后看见在 3 号站台长椅上。我坐的是 2 号线 2:10 那趟车。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Got it. Let me write that down.",
+          "glossZh": "记下了。我写一下。"
+        }
+      ]
+    },
+    {
+      "id": "station-lost-found-s04",
+      "titleZh": "工作人员帮忙查询登记记录",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Let me check today's lost-item records… one moment.",
+          "glossZh": "我查一下今天的失物登记……稍等。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "I'm searching by color, time, and Platform 3.",
+          "glossZh": "我按颜色、时间和 3 号站台筛选。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you for checking.",
+          "glossZh": "谢谢你们帮忙查。"
+        }
+      ]
+    },
+    {
+      "id": "station-lost-found-s05",
+      "titleZh": "找到物品，核验身份领取",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Good news — we found a blue backpack that matches. There's a gray lunch box and a red notebook inside.",
+          "glossZh": "好消息——找到一个匹配的蓝色双肩包。里面有灰色饭盒和红色笔记本。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Please show your ID to claim it, and sign here.",
+          "glossZh": "请出示证件领取，并在这里签字。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's my ID. I'd like to claim it, please. Yes — this is mine. Thank you so much!",
+          "glossZh": "这是我的证件。我想领取。对——是我的。太感谢了！"
+        }
+      ]
+    },
+    {
+      "id": "station-lost-found-s06",
+      "titleZh": "没有找到，留下联系方式",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "If it hadn't turned up, we'd ask you to fill out a lost-item form and leave your contact information.",
+          "glossZh": "如果当时没找到，我们会请你填丢失登记表并留下联系方式。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood — and you'd call me if it turns up later, right?",
+          "glossZh": "明白——如果之后找到了会给我打电话，对吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Exactly. We'll call you if anything matching comes in. Glad we found yours today.",
+          "glossZh": "对。有匹配的会给你打电话。今天找到了就好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks again. I'll keep this number just in case.",
+          "glossZh": "再次谢谢。我先留着这个电话备用。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "slf-lc1",
+      "promptZh": "失物招领窗口在哪里？",
+      "options": ["B 出口附近，问讯处旁边", "A 出口旁", "检票口里面"],
+      "answerIndex": 0
+    },
+    {
+      "id": "slf-lc2",
+      "promptZh": "丢失的物品是什么？",
+      "options": ["黑色行李箱", "蓝色双肩包", "棕色手提包"],
+      "answerIndex": 1
+    },
+    {
+      "id": "slf-lc3",
+      "promptZh": "物品最后出现在哪里？",
+      "options": ["1 号站台", "售票大厅", "3 号站台长椅"],
+      "answerIndex": 2
+    },
+    {
+      "id": "slf-lc4",
+      "promptZh": "领取物品时需要做什么？",
+      "options": ["出示证件并签字", "再买一张票", "只说姓名即可"],
+      "answerIndex": 0
+    },
+    {
+      "id": "slf-lc5",
+      "promptZh": "如果没找到，工作人员会怎么做？",
+      "options": ["立刻报警", "请留下联系方式，找到再通知", "让你第二天再来一次就行"],
+      "answerIndex": 1
+    }
+  ]
+}

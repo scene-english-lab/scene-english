@@ -1,0 +1,280 @@
+{
+  "id": "ski-resort",
+  "titleZh": "滑雪场滑雪",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "ski-resort",
+      "phrase": "ski resort",
+      "glossZh": "滑雪场",
+      "example": "The ski resort opens at eight."
+    },
+    {
+      "id": "ski-hall",
+      "phrase": "main hall / rental area",
+      "glossZh": "大厅 / 租赁区",
+      "example": "The rental area is on the first floor."
+    },
+    {
+      "id": "ski-ticket",
+      "phrase": "lift ticket",
+      "glossZh": "缆车票 / 雪票",
+      "example": "I'd like a day lift ticket."
+    },
+    {
+      "id": "ski-rent",
+      "phrase": "rent skis",
+      "glossZh": "租滑雪板",
+      "example": "I'd like to rent skis and boots."
+    },
+    {
+      "id": "ski-boots",
+      "phrase": "ski boots",
+      "glossZh": "雪鞋",
+      "example": "What boot size do you wear?"
+    },
+    {
+      "id": "ski-skis",
+      "phrase": "skis / snowboard",
+      "glossZh": "雪板 / 单板",
+      "example": "Do you want skis or a snowboard?"
+    },
+    {
+      "id": "ski-helmet",
+      "phrase": "helmet",
+      "glossZh": "头盔",
+      "example": "A helmet is included in the rental."
+    },
+    {
+      "id": "ski-bindings",
+      "phrase": "adjust the bindings",
+      "glossZh": "调整固定器",
+      "example": "The staff will adjust the bindings."
+    },
+    {
+      "id": "ski-too-tight",
+      "phrase": "too tight / too loose",
+      "glossZh": "太紧 / 太松",
+      "example": "These boots are too tight."
+    },
+    {
+      "id": "ski-magic-carpet",
+      "phrase": "magic carpet",
+      "glossZh": "魔毯",
+      "example": "Take the magic carpet to the top of the beginner slope."
+    },
+    {
+      "id": "ski-lift",
+      "phrase": "chairlift",
+      "glossZh": "缆车",
+      "example": "The chairlift is over there."
+    },
+    {
+      "id": "ski-slope",
+      "phrase": "slope / trail",
+      "glossZh": "雪道",
+      "example": "This is a beginner slope."
+    },
+    {
+      "id": "ski-fall",
+      "phrase": "fall down",
+      "glossZh": "摔倒",
+      "example": "I fell down twice, but I'm fine."
+    },
+    {
+      "id": "ski-return",
+      "phrase": "return the gear",
+      "glossZh": "归还装备",
+      "example": "We need to return the gear by five."
+    },
+    {
+      "id": "ski-deposit",
+      "phrase": "deposit",
+      "glossZh": "押金",
+      "example": "There's a 500 deposit for the gear."
+    },
+    {
+      "id": "ski-settle",
+      "phrase": "settle the bill",
+      "glossZh": "结算",
+      "example": "Let's settle the bill at the counter."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ski-s01",
+      "titleZh": "抵达滑雪场大厅",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're at the ski resort. Let's go to the main hall first.",
+          "glossZh": "到滑雪场了。我们先去大厅。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Ticket counter · Rentals · Lockers",
+          "glossZh": "售票处 · 租赁 · 储物柜"
+        }
+      ]
+    },
+    {
+      "id": "ski-s02",
+      "titleZh": "购票，租赁滑雪装备",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "One day pass, please. And I'd like to rent skis, boots, and a helmet.",
+          "glossZh": "请给我一张日票。我还想租雪板、雪鞋和头盔。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. The rental deposit is 500, refunded when you return the gear.",
+          "glossZh": "好的。租赁押金 500，归还装备时退还。"
+        }
+      ]
+    },
+    {
+      "id": "ski-s03",
+      "titleZh": "领取雪鞋、雪板、头盔",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "What's your boot size?",
+          "glossZh": "您穿多大码的雪鞋？"
+        },
+        {
+          "speaker": "You",
+          "text": "Size forty-two. And these skis look good.",
+          "glossZh": "42 码。这双雪板看起来不错。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Here are your boots, skis, poles, and helmet.",
+          "glossZh": "这是您的雪鞋、雪板、雪杖和头盔。"
+        }
+      ]
+    },
+    {
+      "id": "ski-s04",
+      "titleZh": "穿戴装备，简单调整",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "These boots feel too tight. Could you adjust them?",
+          "glossZh": "这双鞋太紧了。能调一下吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "I'll loosen the buckles and check the bindings.",
+          "glossZh": "我放松卡扣，再检查固定器。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's better. Helmet on — I'm ready.",
+          "glossZh": "好多了。头盔戴好——可以了。"
+        }
+      ]
+    },
+    {
+      "id": "ski-s05",
+      "titleZh": "乘坐魔毯或者缆车到雪道上方",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "For the beginner slope, take the magic carpet on the left.",
+          "glossZh": "初级道请坐左边的魔毯。"
+        },
+        {
+          "speaker": "You",
+          "text": "Magic carpet it is. I'll go up slowly.",
+          "glossZh": "那就坐魔毯。我慢慢上去。"
+        }
+      ]
+    },
+    {
+      "id": "ski-s06",
+      "titleZh": "滑行体验",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Keep the tips apart and lean forward. Here I go.",
+          "glossZh": "板头分开，身体前倾。我来了。"
+        },
+        {
+          "speaker": "Instructor",
+          "text": "Good! Bend your knees and look ahead, not down.",
+          "glossZh": "很好！屈膝，看前方，别低头。"
+        },
+        {
+          "speaker": "You",
+          "text": "I fell once, but I'm getting the hang of it.",
+          "glossZh": "我摔了一次，但慢慢找到感觉了。"
+        }
+      ]
+    },
+    {
+      "id": "ski-s07",
+      "titleZh": "结束后归还装备",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That was fun. Let's return the gear before five.",
+          "glossZh": "很好玩。我们五点前把装备还了。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Everything's here. I'll check the skis and boots.",
+          "glossZh": "东西都在。我检查一下雪板和雪鞋。"
+        }
+      ]
+    },
+    {
+      "id": "ski-s08",
+      "titleZh": "结算，离场",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "The rental is 180, and your 500 deposit will be refunded.",
+          "glossZh": "租赁费 180，500 押金会退还。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I'll settle the bill by mobile and head out.",
+          "glossZh": "好的。我手机结账然后离开。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ski-lc1",
+      "promptZh": "客户租了哪些装备？",
+      "options": ["只租雪板", "雪板、雪鞋和头盔", "雪服和手套"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ski-lc2",
+      "promptZh": "租赁押金多少？",
+      "options": ["180", "300", "500"],
+      "answerIndex": 2
+    },
+    {
+      "id": "ski-lc3",
+      "promptZh": "雪鞋哪里不舒服？",
+      "options": ["太紧", "太松", "码数太大"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ski-lc4",
+      "promptZh": "去初级道应该坐什么？",
+      "options": ["缆车", "魔毯", "摆渡车"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ski-lc5",
+      "promptZh": "租赁费是多少？",
+      "options": ["100", "180", "500"],
+      "answerIndex": 1
+    }
+  ]
+}

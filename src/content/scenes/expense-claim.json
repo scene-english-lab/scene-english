@@ -1,0 +1,227 @@
+{
+  "id": "expense-claim",
+  "titleZh": "出差报销，和财务核对报销单据",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "expense-claim-receipts",
+      "phrase": "travel receipts",
+      "glossZh": "出差票据",
+      "example": "I've organized all the travel receipts."
+    },
+    {
+      "id": "expense-claim-form",
+      "phrase": "expense report / claim form",
+      "glossZh": "报销单",
+      "example": "Please attach the receipts to the expense report."
+    },
+    {
+      "id": "expense-claim-submit",
+      "phrase": "submit the expense claim",
+      "glossZh": "提交报销申请",
+      "example": "I'll submit the expense claim today."
+    },
+    {
+      "id": "expense-claim-issue",
+      "phrase": "there's an issue with the documents",
+      "glossZh": "单据有问题",
+      "example": "Finance said there's an issue with the documents."
+    },
+    {
+      "id": "expense-claim-noncompliant",
+      "phrase": "non-compliant item",
+      "glossZh": "不合规项",
+      "example": "Which line items are non-compliant?"
+    },
+    {
+      "id": "expense-claim-clarify",
+      "phrase": "clarify what's missing",
+      "glossZh": "弄清缺什么",
+      "example": "Can you clarify what's missing or incorrect?"
+    },
+    {
+      "id": "expense-claim-supplement",
+      "phrase": "supplement the materials",
+      "glossZh": "补充材料",
+      "example": "I'll supplement the materials this afternoon."
+    },
+    {
+      "id": "expense-claim-revise",
+      "phrase": "revise the claim entries",
+      "glossZh": "修改填报内容",
+      "example": "I'll revise the claim entries per your notes."
+    },
+    {
+      "id": "expense-claim-resubmit",
+      "phrase": "resubmit for approval",
+      "glossZh": "重新提交审核",
+      "example": "I've resubmitted for approval."
+    },
+    {
+      "id": "expense-claim-approved",
+      "phrase": "approved / cleared",
+      "glossZh": "审核通过",
+      "example": "Great — the claim is approved."
+    },
+    {
+      "id": "expense-claim-policy",
+      "phrase": "expense policy",
+      "glossZh": "报销政策",
+      "example": "Per expense policy, alcohol isn't reimbursable."
+    },
+    {
+      "id": "expense-claim-itemized",
+      "phrase": "itemized invoice",
+      "glossZh": "明细发票",
+      "example": "We need an itemized invoice for the hotel."
+    },
+    {
+      "id": "expense-claim-finance",
+      "phrase": "Finance team",
+      "glossZh": "财务团队",
+      "example": "I'll follow up with the Finance team."
+    },
+    {
+      "id": "expense-claim-mismatch",
+      "phrase": "amount mismatch",
+      "glossZh": "金额不符",
+      "example": "There's an amount mismatch on the taxi receipt."
+    },
+    {
+      "id": "expense-claim-confirm",
+      "phrase": "confirm it's cleared",
+      "glossZh": "确认已通过",
+      "example": "Please confirm it's cleared so I can close this out."
+    }
+  ],
+  "steps": [
+    {
+      "id": "expense-claim-s01",
+      "titleZh": "整理出差票据、报销单",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've organized all the travel receipts and filled in the expense report.",
+          "glossZh": "我已整理好出差票据并填好报销单。"
+        }
+      ]
+    },
+    {
+      "id": "expense-claim-s02",
+      "titleZh": "提交报销申请",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Submitting the expense claim now — flights, hotel, and local transport.",
+          "glossZh": "现在提交报销申请——机票、酒店和市内交通。"
+        }
+      ]
+    },
+    {
+      "id": "expense-claim-s03",
+      "titleZh": "财务反馈单据有问题",
+      "turns": [
+        {
+          "speaker": "Finance",
+          "text": "Hi — there's an issue with the documents on your claim.",
+          "glossZh": "你好——你的报销单据有问题。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for flagging. I'll follow up with the Finance team right away.",
+          "glossZh": "谢谢指出。我马上和财务跟进。"
+        }
+      ]
+    },
+    {
+      "id": "expense-claim-s04",
+      "titleZh": "和财务沟通哪里不合规",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can you clarify what's missing or incorrect? Which items are non-compliant?",
+          "glossZh": "能否说明缺什么或不对？哪些项不合规？"
+        },
+        {
+          "speaker": "Finance",
+          "text": "Hotel needs an itemized invoice. Also an amount mismatch on the taxi receipt.",
+          "glossZh": "酒店需要明细发票。出租车票金额也不符。"
+        },
+        {
+          "speaker": "Finance",
+          "text": "Per expense policy, the minibar line isn't reimbursable.",
+          "glossZh": "按报销政策，迷你吧那一行不能报。"
+        }
+      ]
+    },
+    {
+      "id": "expense-claim-s05",
+      "titleZh": "补充材料或者修改填报内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll supplement the materials this afternoon and revise the claim entries.",
+          "glossZh": "今天下午我补充材料并修改填报内容。"
+        },
+        {
+          "speaker": "You",
+          "text": "Removing the minibar line and attaching the itemized hotel invoice.",
+          "glossZh": "去掉迷你吧，并附上酒店明细发票。"
+        }
+      ]
+    },
+    {
+      "id": "expense-claim-s06",
+      "titleZh": "重新提交，确认审核通过",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've resubmitted for approval. Please confirm it's cleared.",
+          "glossZh": "已重新提交审核。请确认是否通过。"
+        },
+        {
+          "speaker": "Finance",
+          "text": "Reviewed — the claim is approved. You're all set.",
+          "glossZh": "已审——报销通过。可以了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great, thanks. Closing this out.",
+          "glossZh": "太好了，谢谢。我结案。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "expense-claim-lc1",
+      "promptZh": "提交前应整理什么？",
+      "options": ["出差票据和报销单", "仅个人日记", "无关广告"],
+      "answerIndex": 0
+    },
+    {
+      "id": "expense-claim-lc2",
+      "promptZh": "财务反馈了什么？",
+      "options": ["单据有问题", "立刻打款无条件", "无需审核"],
+      "answerIndex": 0
+    },
+    {
+      "id": "expense-claim-lc3",
+      "promptZh": "不合规问题包括？",
+      "options": ["缺明细发票、金额不符、迷你吧不可报", "字体颜色", "没有问题"],
+      "answerIndex": 0
+    },
+    {
+      "id": "expense-claim-lc4",
+      "promptZh": "发现问题后应怎么做？",
+      "options": ["放弃报销", "补充材料或修改填报", "争吵升级"],
+      "answerIndex": 1
+    },
+    {
+      "id": "expense-claim-lc5",
+      "promptZh": "重新提交后的结果是？",
+      "options": ["再次全部驳回", "审核通过", "永久冻结"],
+      "answerIndex": 1
+    }
+  ]
+}

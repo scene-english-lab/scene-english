@@ -1,0 +1,210 @@
+{
+  "id": "welcome-newcomer",
+  "titleZh": "新人入职欢迎，团队群介绍",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "welcome-newcomer-hr",
+      "phrase": "HR notified us…",
+      "glossZh": "HR 通知我们……",
+      "example": "HR notified us a new teammate starts Monday."
+    },
+    {
+      "id": "welcome-newcomer-join",
+      "phrase": "joining the team",
+      "glossZh": "加入团队",
+      "example": "Alex is joining the team next week."
+    },
+    {
+      "id": "welcome-newcomer-welcome",
+      "phrase": "Please join me in welcoming…",
+      "glossZh": "请和我一起欢迎……",
+      "example": "Please join me in welcoming Alex to the team."
+    },
+    {
+      "id": "welcome-newcomer-name-role",
+      "phrase": "name and focus area",
+      "glossZh": "姓名和负责方向",
+      "example": "Alex will focus on customer onboarding."
+    },
+    {
+      "id": "welcome-newcomer-tools",
+      "phrase": "our communication tools",
+      "glossZh": "我们的沟通工具",
+      "example": "Our main communication tools are Slack and email."
+    },
+    {
+      "id": "welcome-newcomer-docs",
+      "phrase": "shared docs hub",
+      "glossZh": "常用文档入口",
+      "example": "Here's the link to our shared docs hub."
+    },
+    {
+      "id": "welcome-newcomer-say-hi",
+      "phrase": "feel free to say hi",
+      "glossZh": "欢迎主动打招呼",
+      "example": "Feel free to say hi when you see Alex online."
+    },
+    {
+      "id": "welcome-newcomer-channel",
+      "phrase": "team channel",
+      "glossZh": "团队群 / 频道",
+      "example": "I'll post the welcome in the team channel."
+    },
+    {
+      "id": "welcome-newcomer-start-date",
+      "phrase": "start date",
+      "glossZh": "入职日",
+      "example": "Start date is Monday, March 10."
+    },
+    {
+      "id": "welcome-newcomer-intro",
+      "phrase": "quick introduction",
+      "glossZh": "简短介绍",
+      "example": "Here's a quick introduction for everyone."
+    },
+    {
+      "id": "welcome-newcomer-encourage",
+      "phrase": "please reach out",
+      "glossZh": "请主动联系",
+      "example": "Please reach out and help Alex get settled."
+    },
+    {
+      "id": "welcome-newcomer-onboarding",
+      "phrase": "onboarding resources",
+      "glossZh": "入职资源",
+      "example": "Onboarding resources are pinned in the channel."
+    },
+    {
+      "id": "welcome-newcomer-glad",
+      "phrase": "We're glad to have you",
+      "glossZh": "很高兴你加入",
+      "example": "We're glad to have you with us, Alex."
+    },
+    {
+      "id": "welcome-newcomer-ping",
+      "phrase": "don't hesitate to ping us",
+      "glossZh": "随时 @ 我们",
+      "example": "Don't hesitate to ping us with questions."
+    }
+  ],
+  "steps": [
+    {
+      "id": "welcome-newcomer-s01",
+      "titleZh": "收到 HR 通知新人即将入职",
+      "turns": [
+        {
+          "speaker": "HR",
+          "text": "HR notified us — Alex is joining the team next week. Start date Monday, March 10.",
+          "glossZh": "HR 通知——Alex 下周加入团队。入职日 3 月 10 日周一。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. I'll post a welcome in the team channel.",
+          "glossZh": "收到。我会在团队群发欢迎消息。"
+        }
+      ]
+    },
+    {
+      "id": "welcome-newcomer-s02",
+      "titleZh": "在团队群发布欢迎消息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Team — please join me in welcoming Alex! We're glad to have you with us.",
+          "glossZh": "各位——请和我一起欢迎 Alex！很高兴你加入我们。"
+        }
+      ]
+    },
+    {
+      "id": "welcome-newcomer-s03",
+      "titleZh": "介绍新人姓名、负责方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Quick introduction: Alex will focus on customer onboarding.",
+          "glossZh": "简短介绍：Alex 负责客户开通方向。"
+        },
+        {
+          "speaker": "You",
+          "text": "Name and focus area are above — please keep Alex in the loop on related threads.",
+          "glossZh": "姓名和负责方向如上——相关讨论请把 Alex 拉上。"
+        }
+      ]
+    },
+    {
+      "id": "welcome-newcomer-s04",
+      "titleZh": "告知团队沟通工具、常用文档入口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Alex — our main communication tools are Slack and email.",
+          "glossZh": "Alex——我们主要沟通工具是 Slack 和邮件。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's the shared docs hub; onboarding resources are pinned in the channel.",
+          "glossZh": "这是常用文档入口；入职资源钉在群置顶。"
+        },
+        {
+          "speaker": "Newcomer",
+          "text": "Thanks — I'll bookmark these.",
+          "glossZh": "谢谢——我会收藏。"
+        }
+      ]
+    },
+    {
+      "id": "welcome-newcomer-s05",
+      "titleZh": "鼓励大家主动打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Everyone — feel free to say hi when you see Alex online.",
+          "glossZh": "各位——看到 Alex 在线欢迎主动打招呼。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please reach out and help Alex get settled. Don't hesitate to ping us with questions, Alex.",
+          "glossZh": "请主动联系，帮 Alex 安顿好。Alex，有问题随时 @ 我们。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Welcome, Alex! Ping me anytime.",
+          "glossZh": "欢迎 Alex！随时找我。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "welcome-newcomer-lc1",
+      "promptZh": "谁通知新人即将入职？",
+      "options": ["HR", "客户", "供应商"],
+      "answerIndex": 0
+    },
+    {
+      "id": "welcome-newcomer-lc2",
+      "promptZh": "欢迎消息发在哪里？",
+      "options": ["仅私人短信", "团队群", "报纸广告"],
+      "answerIndex": 1
+    },
+    {
+      "id": "welcome-newcomer-lc3",
+      "promptZh": "新人负责方向是？",
+      "options": ["客户开通", "财务审计", "安保门岗"],
+      "answerIndex": 0
+    },
+    {
+      "id": "welcome-newcomer-lc4",
+      "promptZh": "应告知新人什么入口？",
+      "options": ["沟通工具和常用文档入口", "仅周末聚餐地址", "无任何资料"],
+      "answerIndex": 0
+    },
+    {
+      "id": "welcome-newcomer-lc5",
+      "promptZh": "对团队的鼓励是？",
+      "options": ["忽略新人", "主动打招呼", "禁止交流"],
+      "answerIndex": 1
+    }
+  ]
+}

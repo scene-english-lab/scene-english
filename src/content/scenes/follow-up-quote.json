@@ -1,0 +1,249 @@
+{
+  "id": "follow-up-quote",
+  "titleZh": "对外发送报价方案之后跟进客户",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "fuq-reach",
+      "phrase": "I'm following up on…",
+      "glossZh": "我跟进一下……",
+      "example": "I'm following up on the quote we sent last week."
+    },
+    {
+      "id": "fuq-agreed",
+      "phrase": "as we agreed",
+      "glossZh": "按我们约定",
+      "example": "I'm calling as we agreed to check in today."
+    },
+    {
+      "id": "fuq-greeting",
+      "phrase": "Hope you're doing well",
+      "glossZh": "希望您一切顺利",
+      "example": "Hi Maya — hope you're doing well."
+    },
+    {
+      "id": "fuq-received",
+      "phrase": "Did you receive the quote?",
+      "glossZh": "您收到报价了吗？",
+      "example": "Did you receive the quote we emailed on Monday?"
+    },
+    {
+      "id": "fuq-review",
+      "phrase": "Have you had a chance to review it?",
+      "glossZh": "您有机会看过了吗？",
+      "example": "Have you had a chance to review it?"
+    },
+    {
+      "id": "fuq-questions",
+      "phrase": "Any questions so far?",
+      "glossZh": "目前有什么疑问吗？",
+      "example": "Any questions so far after reading it?"
+    },
+    {
+      "id": "fuq-clarify",
+      "phrase": "Happy to clarify…",
+      "glossZh": "很乐意澄清……",
+      "example": "Happy to clarify the implementation fee."
+    },
+    {
+      "id": "fuq-include",
+      "phrase": "That line item covers…",
+      "glossZh": "那一项包含……",
+      "example": "That line item covers onboarding and training."
+    },
+    {
+      "id": "fuq-decision",
+      "phrase": "Where are you in the decision process?",
+      "glossZh": "内部决策进展到哪一步了？",
+      "example": "Where are you in the decision process internally?"
+    },
+    {
+      "id": "fuq-stakeholders",
+      "phrase": "Who else needs to review this?",
+      "glossZh": "还有谁需要审阅？",
+      "example": "Who else needs to review this on your side?"
+    },
+    {
+      "id": "fuq-feedback",
+      "phrase": "When might you have feedback?",
+      "glossZh": "预计什么时候能给到反馈？",
+      "example": "When might you have feedback for us?"
+    },
+    {
+      "id": "fuq-timeline",
+      "phrase": "What's a realistic timeline?",
+      "glossZh": "比较现实的时间线是？",
+      "example": "What's a realistic timeline on your end?"
+    },
+    {
+      "id": "fuq-next",
+      "phrase": "Shall we schedule a follow-up?",
+      "glossZh": "我们约一下下次跟进吧？",
+      "example": "Shall we schedule a follow-up call next week?"
+    },
+    {
+      "id": "fuq-book",
+      "phrase": "How about Thursday at 3?",
+      "glossZh": "周四下午 3 点怎么样？",
+      "example": "How about Thursday at 3 p.m.?"
+    },
+    {
+      "id": "fuq-thanks",
+      "phrase": "Thanks for the update",
+      "glossZh": "谢谢您的最新情况",
+      "example": "Thanks for the update — talk soon."
+    },
+    {
+      "id": "fuq-confirm",
+      "phrase": "I'll send a calendar invite",
+      "glossZh": "我会发日历邀请",
+      "example": "I'll send a calendar invite right after this."
+    }
+  ],
+  "steps": [
+    {
+      "id": "fuq-s01",
+      "titleZh": "到了约定跟进时间，主动联系客户",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm following up on the quote we sent last week — calling as we agreed to check in today.",
+          "glossZh": "我跟进上周发出的报价——按约定今天联系确认一下。"
+        }
+      ]
+    },
+    {
+      "id": "fuq-s02",
+      "titleZh": "礼貌问候，确认对方是否已经收到报价",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Maya — hope you're doing well. Did you receive the quote we emailed on Monday?",
+          "glossZh": "你好 Maya——希望一切顺利。周一邮件发的报价您收到了吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Yes, we got it. Thanks for sending it over.",
+          "glossZh": "收到了。谢谢发过来。"
+        }
+      ]
+    },
+    {
+      "id": "fuq-s03",
+      "titleZh": "询问客户看完之后有没有疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Have you had a chance to review it? Any questions so far?",
+          "glossZh": "您有机会看过了吗？目前有什么疑问吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Mostly clear. I'm unsure about the implementation fee.",
+          "glossZh": "大体清楚。实施费这块还不太确定。"
+        }
+      ]
+    },
+    {
+      "id": "fuq-s04",
+      "titleZh": "针对客户不清楚的地方进一步解释",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Happy to clarify the implementation fee. That line item covers onboarding and training.",
+          "glossZh": "很乐意澄清实施费。那一项包含入职培训和辅导。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Got it — that helps.",
+          "glossZh": "明白了——这就清楚多了。"
+        }
+      ]
+    },
+    {
+      "id": "fuq-s05",
+      "titleZh": "了解客户内部的决策进度",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Where are you in the decision process internally? Who else needs to review this?",
+          "glossZh": "内部决策进展到哪一步了？还有谁需要审阅？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Finance still needs to sign off. Should be this week.",
+          "glossZh": "财务还要签字。应该这周内。"
+        }
+      ]
+    },
+    {
+      "id": "fuq-s06",
+      "titleZh": "询问客户预计什么时候可以给到反馈",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "When might you have feedback for us? What's a realistic timeline?",
+          "glossZh": "预计什么时候能给我们反馈？比较现实的时间线是？"
+        },
+        {
+          "speaker": "Client",
+          "text": "We should know by Friday.",
+          "glossZh": "周五前应该能有结果。"
+        }
+      ]
+    },
+    {
+      "id": "fuq-s07",
+      "titleZh": "约定下次沟通时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Shall we schedule a follow-up? How about Thursday at 3 p.m.?",
+          "glossZh": "我们约一下下次跟进吧？周四下午 3 点怎么样？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Thursday at 3 works.",
+          "glossZh": "周四 3 点可以。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. I'll send a calendar invite. Thanks for the update — talk soon.",
+          "glossZh": "太好了。我会发日历邀请。谢谢同步——稍后聊。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "fuq-lc1",
+      "promptZh": "客户是否已收到报价？",
+      "options": ["还没收到", "已收到", "发错人了"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fuq-lc2",
+      "promptZh": "客户对哪一项不清楚？",
+      "options": ["实施费", "差旅费", "年费折扣"],
+      "answerIndex": 0
+    },
+    {
+      "id": "fuq-lc3",
+      "promptZh": "实施费包含什么？",
+      "options": ["仅硬件", "入职培训和辅导", "广告投放"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fuq-lc4",
+      "promptZh": "客户预计何时给到反馈？",
+      "options": ["下个月", "明天早上", "周五前"],
+      "answerIndex": 2
+    },
+    {
+      "id": "fuq-lc5",
+      "promptZh": "下次沟通约在什么时候？",
+      "options": ["周四下午 3 点", "周一早上 9 点", "周五中午"],
+      "answerIndex": 0
+    }
+  ]
+}

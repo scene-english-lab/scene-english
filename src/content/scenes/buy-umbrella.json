@@ -1,0 +1,231 @@
+{
+  "id": "buy-umbrella",
+  "titleZh": "雨天买雨伞",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "buy-umbrella-raining",
+      "phrase": "It's raining hard",
+      "glossZh": "雨下得很大",
+      "example": "It's raining hard. I need an umbrella."
+    },
+    {
+      "id": "buy-umbrella-shop",
+      "phrase": "shop / store",
+      "glossZh": "商店",
+      "example": "I'll duck into this shop."
+    },
+    {
+      "id": "buy-umbrella-umbrella",
+      "phrase": "umbrella",
+      "glossZh": "雨伞",
+      "example": "Do you sell umbrellas?"
+    },
+    {
+      "id": "buy-umbrella-looking-for",
+      "phrase": "I'm looking for…",
+      "glossZh": "我想找……",
+      "example": "I'm looking for an umbrella."
+    },
+    {
+      "id": "buy-umbrella-compact",
+      "phrase": "compact / foldable",
+      "glossZh": "折叠伞 / 便携伞",
+      "example": "Do you have a compact umbrella?"
+    },
+    {
+      "id": "buy-umbrella-size",
+      "phrase": "size / larger / smaller",
+      "glossZh": "尺寸 / 更大 / 更小",
+      "example": "Do you have a larger size?"
+    },
+    {
+      "id": "buy-umbrella-style",
+      "phrase": "style / color",
+      "glossZh": "款式 / 颜色",
+      "example": "I like this style. Do you have it in black?"
+    },
+    {
+      "id": "buy-umbrella-try",
+      "phrase": "Can I open it?",
+      "glossZh": "我能撑开看看吗？",
+      "example": "Can I open it to check the size?"
+    },
+    {
+      "id": "buy-umbrella-sturdy",
+      "phrase": "sturdy / windproof",
+      "glossZh": "结实 / 防风",
+      "example": "Is this one sturdy enough for strong wind?"
+    },
+    {
+      "id": "buy-umbrella-how-much",
+      "phrase": "How much is this?",
+      "glossZh": "这个多少钱？",
+      "example": "How much is this umbrella?"
+    },
+    {
+      "id": "buy-umbrella-price",
+      "phrase": "It costs… / It's…",
+      "glossZh": "价格是……",
+      "example": "It's fifteen dollars."
+    },
+    {
+      "id": "buy-umbrella-cheaper",
+      "phrase": "Do you have anything cheaper?",
+      "glossZh": "有更便宜的吗？",
+      "example": "Do you have anything a bit cheaper?"
+    },
+    {
+      "id": "buy-umbrella-ill-take",
+      "phrase": "I'll take this one",
+      "glossZh": "我要这一把",
+      "example": "I'll take this one, please."
+    },
+    {
+      "id": "buy-umbrella-pay",
+      "phrase": "pay by card",
+      "glossZh": "刷卡付款",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "buy-umbrella-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Here's your receipt."
+    },
+    {
+      "id": "buy-umbrella-open",
+      "phrase": "open the umbrella",
+      "glossZh": "撑开雨伞",
+      "example": "I'll open the umbrella outside."
+    }
+  ],
+  "steps": [
+    {
+      "id": "buy-umbrella-s01",
+      "titleZh": "走进商店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It's raining hard. I'll duck into this shop.",
+          "glossZh": "雨下得很大。我先进这家店。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Hi there. Come in — you're soaked!",
+          "glossZh": "你好。快进来——你都湿透了！"
+        }
+      ]
+    },
+    {
+      "id": "buy-umbrella-s02",
+      "titleZh": "告诉店员想要一把雨伞",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm looking for an umbrella. Do you sell them?",
+          "glossZh": "你好——我想买把雨伞。你们有卖吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes. They're right over here by the door.",
+          "glossZh": "有。就在门口这边。"
+        }
+      ]
+    },
+    {
+      "id": "buy-umbrella-s03",
+      "titleZh": "挑选款式，查看大小",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do you have a compact one? And can I open it to check the size?",
+          "glossZh": "有折叠伞吗？我能撑开看看大小吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure. This black one is foldable and pretty sturdy. Here's a larger one if you prefer.",
+          "glossZh": "当然。这把黑色的能折叠，也比较结实。如果你想要更大的，这边还有。"
+        },
+        {
+          "speaker": "You",
+          "text": "The compact one looks good. Is it windproof?",
+          "glossZh": "折叠的这把不错。防风吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes — it holds up well in strong wind.",
+          "glossZh": "是的——大风天也比较扛得住。"
+        }
+      ]
+    },
+    {
+      "id": "buy-umbrella-s04",
+      "titleZh": "确认价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is this umbrella?",
+          "glossZh": "这把伞多少钱？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "It's fifteen dollars. The larger one is twenty.",
+          "glossZh": "十五美元。大的那把二十。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll take this compact one, please.",
+          "glossZh": "那我要这把折叠伞。"
+        }
+      ]
+    },
+    {
+      "id": "buy-umbrella-s05",
+      "titleZh": "付款，撑开雨伞离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll pay by card.",
+          "glossZh": "我刷卡。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "All set. Here's your receipt. Stay dry!",
+          "glossZh": "好了。这是收据。小心别淋湿！"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll open the umbrella outside.",
+          "glossZh": "谢谢。出门再撑开。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bu-lc1",
+      "promptZh": "雨伞摆在店里什么位置？",
+      "options": ["收银台后面", "门口旁边", "试衣间里"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bu-lc2",
+      "promptZh": "折叠伞多少钱？",
+      "options": ["十美元", "十五美元", "二十美元"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bu-lc3",
+      "promptZh": "更大的那把多少钱？",
+      "options": ["十五美元", "十八美元", "二十美元"],
+      "answerIndex": 2
+    },
+    {
+      "id": "bu-lc4",
+      "promptZh": "顾客最后买了哪一把？",
+      "options": ["折叠伞", "大号伞", "透明伞"],
+      "answerIndex": 0
+    }
+  ]
+}

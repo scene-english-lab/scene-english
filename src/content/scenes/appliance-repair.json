@@ -1,0 +1,585 @@
+{
+  "id": "appliance-repair",
+  "titleZh": "家电故障维修与旧家电回收",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "ar-appliance",
+      "phrase": "home appliance",
+      "glossZh": "家用电器",
+      "example": "The washing machine is a common home appliance."
+    },
+    {
+      "id": "ar-not-working",
+      "phrase": "It stopped working",
+      "glossZh": "它不工作了",
+      "example": "The refrigerator stopped working last night."
+    },
+    {
+      "id": "ar-service-line",
+      "phrase": "customer service hotline",
+      "glossZh": "客服热线",
+      "example": "I called the customer service hotline."
+    },
+    {
+      "id": "ar-model",
+      "phrase": "model number",
+      "glossZh": "型号",
+      "example": "Can you tell me the model number?"
+    },
+    {
+      "id": "ar-symptom",
+      "phrase": "describe the problem",
+      "glossZh": "描述故障现象",
+      "example": "Let me describe the problem to the agent."
+    },
+    {
+      "id": "ar-noise",
+      "phrase": "It makes a loud noise",
+      "glossZh": "它噪音很大",
+      "example": "The machine makes a loud noise when it spins."
+    },
+    {
+      "id": "ar-leak",
+      "phrase": "It's leaking water",
+      "glossZh": "它漏水",
+      "example": "The dishwasher is leaking water."
+    },
+    {
+      "id": "ar-appointment",
+      "phrase": "book a repair visit",
+      "glossZh": "预约上门维修",
+      "example": "I'd like to book a repair visit."
+    },
+    {
+      "id": "ar-time-slot",
+      "phrase": "time slot",
+      "glossZh": "时间段",
+      "example": "Is there a morning time slot tomorrow?"
+    },
+    {
+      "id": "ar-address",
+      "phrase": "service address",
+      "glossZh": "上门地址",
+      "example": "Let me confirm the service address."
+    },
+    {
+      "id": "ar-id-check",
+      "phrase": "Can I see your ID / work order?",
+      "glossZh": "能看下证件 / 工单吗？",
+      "example": "Can I see your ID and work order?"
+    },
+    {
+      "id": "ar-diagnose",
+      "phrase": "take a look / diagnose",
+      "glossZh": "拆机检测",
+      "example": "The technician will take a look first."
+    },
+    {
+      "id": "ar-part",
+      "phrase": "replace the part",
+      "glossZh": "更换零件",
+      "example": "He needs to replace the part."
+    },
+    {
+      "id": "ar-quote",
+      "phrase": "How much will it cost?",
+      "glossZh": "要多少钱？",
+      "example": "How much will it cost in total?"
+    },
+    {
+      "id": "ar-approve",
+      "phrase": "Go ahead with the repair",
+      "glossZh": "同意维修",
+      "example": "Please go ahead with the repair."
+    },
+    {
+      "id": "ar-test",
+      "phrase": "test it",
+      "glossZh": "试机",
+      "example": "Let's test it before you leave."
+    },
+    {
+      "id": "ar-warranty",
+      "phrase": "warranty / repair receipt",
+      "glossZh": "保修凭证",
+      "example": "Could I have the warranty receipt?"
+    },
+    {
+      "id": "ar-pay",
+      "phrase": "pay by card or mobile",
+      "glossZh": "刷卡或手机支付",
+      "example": "Can I pay by card or mobile?"
+    },
+    {
+      "id": "arc-recycle",
+      "phrase": "recycle / trade in",
+      "glossZh": "回收",
+      "example": "I want to recycle my old refrigerator."
+    },
+    {
+      "id": "arc-pickup",
+      "phrase": "door-to-door pickup",
+      "glossZh": "上门回收",
+      "example": "Do you offer door-to-door pickup?"
+    },
+    {
+      "id": "arc-type",
+      "phrase": "what kind of appliance",
+      "glossZh": "什么类型的家电",
+      "example": "What kind of appliance is it?"
+    },
+    {
+      "id": "arc-condition",
+      "phrase": "condition",
+      "glossZh": "成色",
+      "example": "The condition is fair."
+    },
+    {
+      "id": "arc-working",
+      "phrase": "It still works",
+      "glossZh": "还能用",
+      "example": "It still works, but it's old."
+    },
+    {
+      "id": "arc-price",
+      "phrase": "What's your best price?",
+      "glossZh": "你最高能给多少？",
+      "example": "What's your best price for it?"
+    },
+    {
+      "id": "arc-deal",
+      "phrase": "That works for me",
+      "glossZh": "我可以接受",
+      "example": "Eighty yuan? That works for me."
+    },
+    {
+      "id": "arc-move",
+      "phrase": "move it out",
+      "glossZh": "搬走",
+      "example": "They will move it out this afternoon."
+    },
+    {
+      "id": "arc-stairs",
+      "phrase": "no elevator",
+      "glossZh": "没有电梯",
+      "example": "There's no elevator in the building."
+    },
+    {
+      "id": "arc-payment",
+      "phrase": "cash or mobile payment",
+      "glossZh": "现金或手机支付",
+      "example": "Do you pay cash or by mobile?"
+    },
+    {
+      "id": "arc-done",
+      "phrase": "Deal done",
+      "glossZh": "交易完成",
+      "example": "Deal done. Thank you."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ar-s01",
+      "titleZh": "发现家电无法正常使用",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The washing machine stopped working. It fills with water but won't spin.",
+          "glossZh": "洗衣机不工作了。进水后不脱水。"
+        },
+        {
+          "speaker": "Roommate",
+          "text": "It makes a loud noise too. We should call someone.",
+          "glossZh": "噪音也很大。我们得找人修。"
+        }
+      ]
+    },
+    {
+      "id": "ar-s02",
+      "titleZh": "联系维修客服，说明故障现象",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "Customer service. How can I help?",
+          "glossZh": "客服您好，请问有什么可以帮您？"
+        },
+        {
+          "speaker": "You",
+          "text": "My washing machine won't spin, and it's leaking water from the bottom.",
+          "glossZh": "我的洗衣机不脱水，底部还漏水。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "What's the model number? It's on the sticker at the back.",
+          "glossZh": "型号是多少？在背面的标签上。"
+        },
+        {
+          "speaker": "You",
+          "text": "It's XQG80. It's still under warranty.",
+          "glossZh": "型号 XQG80。还在保修期内。"
+        }
+      ]
+    },
+    {
+      "id": "ar-s03",
+      "titleZh": "约定上门维修时间",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "We can send a technician tomorrow. Morning or afternoon?",
+          "glossZh": "我们明天可以派师傅。上午还是下午？"
+        },
+        {
+          "speaker": "You",
+          "text": "Afternoon works. Between two and four, if possible.",
+          "glossZh": "下午可以。如果方便，两点到四点之间。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Booked. Please confirm your address and phone number.",
+          "glossZh": "约好了。请确认地址和电话。"
+        }
+      ]
+    },
+    {
+      "id": "ar-s04",
+      "titleZh": "师傅上门，核验身份",
+      "turns": [
+        {
+          "speaker": "Technician",
+          "text": "Hello, I'm from the service center. Here's my ID and work order.",
+          "glossZh": "您好，我是服务中心的。这是我的证件和工单。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Let me check the work order. Yes, that's my address.",
+          "glossZh": "谢谢。我看下工单。对，是我的地址。"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Good. Where is the washing machine?",
+          "glossZh": "好。洗衣机在哪？"
+        }
+      ]
+    },
+    {
+      "id": "ar-s05",
+      "titleZh": "师傅拆机检测，告知故障和报价",
+      "turns": [
+        {
+          "speaker": "Technician",
+          "text": "The drain pump is broken. I'll need to replace the part.",
+          "glossZh": "排水泵坏了，需要换零件。"
+        },
+        {
+          "speaker": "You",
+          "text": "How much will it cost in total?",
+          "glossZh": "一共多少钱？"
+        },
+        {
+          "speaker": "Technician",
+          "text": "The part is 180, and the labor is 80. The visit fee is waived under warranty.",
+          "glossZh": "零件 180，人工 80。保修期内免上门费。"
+        }
+      ]
+    },
+    {
+      "id": "ar-s06",
+      "titleZh": "确认同意维修",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That's fine. Please go ahead with the repair.",
+          "glossZh": "可以。请开始维修吧。"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Okay. It will take about forty minutes.",
+          "glossZh": "好的，大概四十分钟。"
+        }
+      ]
+    },
+    {
+      "id": "ar-s07",
+      "titleZh": "维修完成，试机检查效果",
+      "turns": [
+        {
+          "speaker": "Technician",
+          "text": "Done. Let's test it with a short cycle.",
+          "glossZh": "修好了。我们跑个短程序试一下。"
+        },
+        {
+          "speaker": "You",
+          "text": "It spins now, and there's no leak. Great.",
+          "glossZh": "现在能脱水，也不漏水了。太好了。"
+        }
+      ]
+    },
+    {
+      "id": "ar-s08",
+      "titleZh": "付款，索要保修凭证",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I pay by card or mobile?",
+          "glossZh": "可以刷卡或手机支付吗？"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Either is fine. Here's your receipt and the warranty for the new part.",
+          "glossZh": "都可以。这是收据和新零件的保修凭证。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. How long is the part covered?",
+          "glossZh": "谢谢。这个零件保修多久？"
+        },
+        {
+          "speaker": "Technician",
+          "text": "Six months. Call us if anything goes wrong.",
+          "glossZh": "六个月。有问题再打电话给我们。"
+        }
+      ]
+    },
+    {
+      "id": "arc-s01",
+      "titleZh": "线上联系回收商家，说明家电品类",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi, do you recycle old appliances? I have a refrigerator and a washing machine.",
+          "glossZh": "你好，你们回收旧家电吗？我有一台冰箱和一台洗衣机。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, we do door-to-door pickup. How old are they?",
+          "glossZh": "收的，可以上门。用了多久了？"
+        },
+        {
+          "speaker": "You",
+          "text": "About eight years. The fridge still works.",
+          "glossZh": "大概八年。冰箱还能用。"
+        }
+      ],
+      "chapterZh": "旧家电回收，上门回收"
+    },
+    {
+      "id": "arc-s02",
+      "titleZh": "约定上门时间",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "We can come tomorrow between ten and twelve.",
+          "glossZh": "我们明天十点到十二点可以上门。"
+        },
+        {
+          "speaker": "You",
+          "text": "That works. I'm on the fifth floor, and there's no elevator.",
+          "glossZh": "可以。我住五楼，没有电梯。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Got it. Please send me the address.",
+          "glossZh": "明白，请把地址发我。"
+        }
+      ],
+      "chapterZh": "旧家电回收，上门回收"
+    },
+    {
+      "id": "arc-s03",
+      "titleZh": "回收人员上门，查看家电成色",
+      "turns": [
+        {
+          "speaker": "Worker",
+          "text": "We're here for the pickup. Is this the fridge?",
+          "glossZh": "我们来回收，这是冰箱吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, and the washing machine is in the bathroom.",
+          "glossZh": "对，洗衣机在卫生间。"
+        },
+        {
+          "speaker": "Worker",
+          "text": "Let me take a look at the condition and check if it works.",
+          "glossZh": "我看看成色，再试试能不能用。"
+        }
+      ],
+      "chapterZh": "旧家电回收，上门回收"
+    },
+    {
+      "id": "arc-s04",
+      "titleZh": "双方确认回收价格",
+      "turns": [
+        {
+          "speaker": "Worker",
+          "text": "The fridge is in fair condition. We can offer eighty for both.",
+          "glossZh": "冰箱成色一般。两台一共给八十。"
+        },
+        {
+          "speaker": "You",
+          "text": "Eighty for both? The washing machine still works. How about one hundred?",
+          "glossZh": "两台八十？洗衣机还能用。一百可以吗？"
+        },
+        {
+          "speaker": "Worker",
+          "text": "Ninety is our best price, including carrying them downstairs.",
+          "glossZh": "九十是最高价，包含搬下楼。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay, ninety works for me.",
+          "glossZh": "好，九十可以。"
+        }
+      ],
+      "chapterZh": "旧家电回收，上门回收"
+    },
+    {
+      "id": "arc-s05",
+      "titleZh": "工人搬运家电",
+      "turns": [
+        {
+          "speaker": "Worker",
+          "text": "We'll take the fridge first. Please clear the hallway.",
+          "glossZh": "我们先搬冰箱。请把走廊清一下。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. Do you need me to unplug anything?",
+          "glossZh": "好的。需要我拔掉电源吗？"
+        },
+        {
+          "speaker": "Worker",
+          "text": "We've unplugged both. We'll be careful on the stairs.",
+          "glossZh": "两台都拔了。楼梯上我们会小心。"
+        }
+      ],
+      "chapterZh": "旧家电回收，上门回收"
+    },
+    {
+      "id": "arc-s06",
+      "titleZh": "收款，确认交易完成",
+      "turns": [
+        {
+          "speaker": "Worker",
+          "text": "All done. Do you want cash or mobile payment?",
+          "glossZh": "都搬完了。现金还是手机支付？"
+        },
+        {
+          "speaker": "You",
+          "text": "Mobile is fine. Let me confirm the amount — ninety, right?",
+          "glossZh": "手机支付吧。我确认下金额——九十，对吧？"
+        },
+        {
+          "speaker": "Worker",
+          "text": "Yes, ninety. Payment sent. Thanks for the business.",
+          "glossZh": "对，九十。转好了。谢谢成交。"
+        }
+      ],
+      "chapterZh": "旧家电回收，上门回收"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ar-lc1",
+      "promptZh": "洗衣机的问题是什么？",
+      "options": [
+        "不进水",
+        "不脱水且漏水",
+        "无法开机"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ar-lc2",
+      "promptZh": "师傅什么时候上门？",
+      "options": [
+        "明天下午",
+        "今天上午",
+        "后天傍晚"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "ar-lc3",
+      "promptZh": "维修总共多少钱？",
+      "options": [
+        "180",
+        "260",
+        "340"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ar-lc4",
+      "promptZh": "保修期内哪项费用被免除？",
+      "options": [
+        "零件费",
+        "上门费",
+        "人工费"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ar-lc5",
+      "promptZh": "新零件保修多久？",
+      "options": [
+        "三个月",
+        "六个月",
+        "一年"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "arc-lc1",
+      "promptZh": "要回收哪两件家电？",
+      "options": [
+        "冰箱和洗衣机",
+        "电视和空调",
+        "微波炉和烤箱"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "arc-lc2",
+      "promptZh": "上门回收有什么额外情况？",
+      "options": [
+        "住五楼且无电梯",
+        "需要拆门",
+        "只有早上在家"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "arc-lc3",
+      "promptZh": "双方最终成交价是多少？",
+      "options": [
+        "80",
+        "90",
+        "100"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "arc-lc4",
+      "promptZh": "报价是否包含搬下楼？",
+      "options": [
+        "包含",
+        "不包含",
+        "需另加 50"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "arc-lc5",
+      "promptZh": "如何收款？",
+      "options": [
+        "现金",
+        "手机支付",
+        "银行卡转账"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

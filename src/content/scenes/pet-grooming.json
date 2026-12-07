@@ -1,0 +1,86 @@
+{
+  "id": "pet-grooming",
+  "titleZh": "宠物店给宠物洗澡美容",
+  "wave": "A",
+  "vocab": [
+    { "id": "pet-grooming-shop", "phrase": "pet shop / grooming salon", "glossZh": "宠物店 / 美容店", "example": "I'd like to bring my dog to the grooming salon." },
+    { "id": "pet-grooming-bath", "phrase": "bath / wash", "glossZh": "洗澡", "example": "Can I book a bath for my dog?" },
+    { "id": "pet-grooming-trim", "phrase": "trim / haircut", "glossZh": "修剪 / 美容剪毛", "example": "A bath and a trim, please." },
+    { "id": "pet-grooming-service", "phrase": "grooming service / package", "glossZh": "美容项目 / 套餐", "example": "Which grooming package do you recommend?" },
+    { "id": "pet-grooming-temperament", "phrase": "temperament / habits", "glossZh": "习性 / 性格", "example": "He's friendly but a bit nervous around clippers." },
+    { "id": "pet-grooming-allergy", "phrase": "allergies / sensitive skin", "glossZh": "过敏 / 皮肤敏感", "example": "He has sensitive skin — no strong fragrance, please." },
+    { "id": "pet-grooming-price", "phrase": "price / how much", "glossZh": "价格", "example": "How much is a bath and trim?" },
+    { "id": "pet-grooming-duration", "phrase": "how long will it take?", "glossZh": "需要多久？", "example": "How long will it take?" },
+    { "id": "pet-grooming-contact", "phrase": "leave a contact number", "glossZh": "留下联系方式", "example": "I'll leave my phone number." },
+    { "id": "pet-grooming-wait", "phrase": "wait / we'll call you", "glossZh": "等候 / 我们会通知你", "example": "We'll call you when he's ready." },
+    { "id": "pet-grooming-ready", "phrase": "ready for pickup", "glossZh": "可以取宠了", "example": "Your dog is ready for pickup." },
+    { "id": "pet-grooming-check", "phrase": "check the result / look over", "glossZh": "检查效果", "example": "Let me check the trim." },
+    { "id": "pet-grooming-pay", "phrase": "pay and leave", "glossZh": "付款离开", "example": "I'll pay by card and head out." },
+    { "id": "pet-grooming-breed", "phrase": "breed / size", "glossZh": "品种 / 体型", "example": "He's a medium-sized poodle mix." },
+    { "id": "pet-grooming-nail", "phrase": "nail trim", "glossZh": "剪指甲", "example": "Please include a nail trim." },
+    { "id": "pet-grooming-calm", "phrase": "keep him calm", "glossZh": "让他保持安静", "example": "Please keep him calm during the trim." }
+  ],
+  "steps": [
+    {
+      "id": "pet-grooming-s01",
+      "titleZh": "带宠物到宠物店",
+      "turns": [
+        { "speaker": "You", "text": "Hi — I'd like to bring my dog in for grooming.", "glossZh": "你好——我想带狗狗来做美容。" },
+        { "speaker": "Staff", "text": "Welcome. Please come in. What's his name?", "glossZh": "欢迎。请进。狗狗叫什么名字？" },
+        { "speaker": "You", "text": "Momo. He's a medium-sized poodle mix.", "glossZh": "叫 Momo。中等体型的泰迪混血。" }
+      ]
+    },
+    {
+      "id": "pet-grooming-s02",
+      "titleZh": "和店员说明项目：洗澡、修剪",
+      "turns": [
+        { "speaker": "You", "text": "A bath and a trim, please. Nail trim too if possible.", "glossZh": "洗澡加修剪。可以的话也剪一下指甲。" },
+        { "speaker": "Staff", "text": "Sure — bath, haircut, and nail trim. Any style preference?", "glossZh": "好——洗澡、剪毛和剪指甲。有造型偏好吗？" },
+        { "speaker": "You", "text": "Just a neat, short trim. Nothing fancy.", "glossZh": "整齐短一点就行。不用花哨。" }
+      ]
+    },
+    {
+      "id": "pet-grooming-s03",
+      "titleZh": "告知宠物习性、过敏情况",
+      "turns": [
+        { "speaker": "Staff", "text": "Any habits or allergies we should know?", "glossZh": "有什么习性或过敏情况需要我们知道吗？" },
+        { "speaker": "You", "text": "He's friendly but nervous around clippers. Sensitive skin — no strong fragrance, please.", "glossZh": "他很友好，但怕推子。皮肤敏感——请不要用刺激香味的产品。" },
+        { "speaker": "Staff", "text": "Got it. Mild shampoo, and we'll keep him calm.", "glossZh": "记下了。用温和洗护，并让他保持安静。" }
+      ]
+    },
+    {
+      "id": "pet-grooming-s04",
+      "titleZh": "确认价格、时长",
+      "turns": [
+        { "speaker": "You", "text": "How much is that, and how long will it take?", "glossZh": "多少钱？要多久？" },
+        { "speaker": "Staff", "text": "Sixty-five dollars. About ninety minutes.", "glossZh": "六十五美元。大约九十分钟。" },
+        { "speaker": "You", "text": "Sixty-five for ninety minutes. That works.", "glossZh": "六十五美元，九十分钟。可以。" }
+      ]
+    },
+    {
+      "id": "pet-grooming-s05",
+      "titleZh": "留下联系方式，等候",
+      "turns": [
+        { "speaker": "Staff", "text": "Please leave a contact number. We'll call when he's ready.", "glossZh": "请留个联系电话。好了我们会打给你。" },
+        { "speaker": "You", "text": "Sure — here's my number. I'll wait nearby.", "glossZh": "好——这是我的号码。我就在附近等。" }
+      ]
+    },
+    {
+      "id": "pet-grooming-s06",
+      "titleZh": "通知取宠，检查效果，付款离开",
+      "turns": [
+        { "speaker": "Staff", "text": "Hi — Momo is ready for pickup.", "glossZh": "你好——Momo 可以接了。" },
+        { "speaker": "You", "text": "He looks great. Let me check the trim… perfect. I'll pay by card.", "glossZh": "看起来很好。我看一下修剪效果……很棒。我刷卡。" },
+        { "speaker": "Staff", "text": "Payment received. Have a nice day!", "glossZh": "付款成功。祝你们愉快！" },
+        { "speaker": "You", "text": "Thank you. We're heading out.", "glossZh": "谢谢。我们走了。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "pg-lc1", "promptZh": "选择了哪些项目？", "options": ["只洗澡", "洗澡、修剪和剪指甲", "只看病"], "answerIndex": 1 },
+    { "id": "pg-lc2", "promptZh": "关于过敏和习性，主人说了什么？", "options": ["皮肤敏感、怕推子", "什么都能用", "不能碰水"], "answerIndex": 0 },
+    { "id": "pg-lc3", "promptZh": "价格和时长是多少？", "options": ["四十美元，一小时", "八十美元，两小时", "六十五美元，约九十分钟"], "answerIndex": 2 },
+    { "id": "pg-lc4", "promptZh": "等候期间店员会怎么通知？", "options": ["发邮件", "打电话", "贴公告"], "answerIndex": 1 },
+    { "id": "pg-lc5", "promptZh": "取宠后你做了什么？", "options": ["检查效果并付款离开", "立刻再预约明天", "把狗留在店里"], "answerIndex": 0 }
+  ]
+}

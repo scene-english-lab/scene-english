@@ -1,0 +1,64 @@
+{
+  "id": "cafe-refill",
+  "titleZh": "在咖啡馆办公，续杯 / 要热水",
+  "wave": "A",
+  "vocab": [
+    { "id": "cafe-refill-seat", "phrase": "at my seat / working at a table", "glossZh": "坐在座位上办公", "example": "I'm working at my table." },
+    { "id": "cafe-refill-wave", "phrase": "wave / catch the server's eye", "glossZh": "招手示意店员", "example": "I'll wave to catch the barista's eye." },
+    { "id": "cafe-refill-refill", "phrase": "refill / top-up", "glossZh": "续杯", "example": "Could I get a refill, please?" },
+    { "id": "cafe-refill-policy", "phrase": "refill policy", "glossZh": "续杯政策", "example": "What's your refill policy?" },
+    { "id": "cafe-refill-hot-water", "phrase": "hot water", "glossZh": "热水", "example": "Could I have some hot water, please?" },
+    { "id": "cafe-refill-charge", "phrase": "Is there a charge? / Is it free?", "glossZh": "收费吗？ / 免费吗？", "example": "Is there a charge for a refill?" },
+    { "id": "cafe-refill-free", "phrase": "free refill / complimentary", "glossZh": "免费续杯", "example": "Filter coffee refills are free." },
+    { "id": "cafe-refill-same", "phrase": "the same drink / another one", "glossZh": "同样的饮品 / 再来一杯", "example": "The same latte, please — or just hot water." },
+    { "id": "cafe-refill-cup", "phrase": "bring my cup / empty cup", "glossZh": "把杯子拿过去 / 空杯", "example": "Should I bring my empty cup?" },
+    { "id": "cafe-refill-thanks", "phrase": "Thanks so much", "glossZh": "非常感谢", "example": "Thanks so much." },
+    { "id": "cafe-refill-work", "phrase": "get back to work", "glossZh": "继续办公", "example": "I'll get back to work." },
+    { "id": "cafe-refill-barista", "phrase": "barista / server", "glossZh": "店员 / 咖啡师", "example": "The barista is coming over." },
+    { "id": "cafe-refill-filter", "phrase": "filter coffee / drip coffee", "glossZh": "滴滤咖啡", "example": "Filter coffee has free refills." },
+    { "id": "cafe-refill-espresso", "phrase": "espresso drinks", "glossZh": "意式咖啡饮品", "example": "Espresso drinks aren't free to refill." },
+    { "id": "cafe-refill-small", "phrase": "a small pot / a cup of hot water", "glossZh": "一小壶 / 一杯热水", "example": "A cup of hot water is fine." }
+  ],
+  "steps": [
+    {
+      "id": "cafe-refill-s01",
+      "titleZh": "坐在座位上，招手示意店员",
+      "turns": [
+        { "speaker": "You", "text": "I've been working at this table for a while. I'll wave to catch the barista's eye.", "glossZh": "我在这桌办公有一会儿了。招手示意一下店员。" },
+        { "speaker": "Barista", "text": "Hi — need anything?", "glossZh": "你好——需要点什么吗？" }
+      ]
+    },
+    {
+      "id": "cafe-refill-s02",
+      "titleZh": "询问饮品续杯政策或者索要热水",
+      "turns": [
+        { "speaker": "You", "text": "What's your refill policy? Or could I just have some hot water, please?", "glossZh": "续杯政策是怎样的？或者可以给我一点热水吗？" },
+        { "speaker": "Barista", "text": "Filter coffee has free refills. Espresso drinks don't. Hot water is fine — bring your cup if you like.", "glossZh": "滴滤咖啡可免费续杯。意式咖啡不行。热水可以——愿意的话把杯子拿过来。" },
+        { "speaker": "You", "text": "Hot water is perfect. Here's my empty cup.", "glossZh": "热水就好。这是我的空杯。" }
+      ]
+    },
+    {
+      "id": "cafe-refill-s03",
+      "titleZh": "确认是否收费",
+      "turns": [
+        { "speaker": "You", "text": "Is there a charge for hot water?", "glossZh": "热水收费吗？" },
+        { "speaker": "Barista", "text": "No charge. Complimentary.", "glossZh": "不收费。免费的。" },
+        { "speaker": "You", "text": "Great, thanks so much.", "glossZh": "太好了，非常感谢。" }
+      ]
+    },
+    {
+      "id": "cafe-refill-s04",
+      "titleZh": "拿到饮品，继续办公",
+      "turns": [
+        { "speaker": "Barista", "text": "Here's your hot water. Enjoy.", "glossZh": "热水好了。请慢用。" },
+        { "speaker": "You", "text": "Thanks. I'll get back to work.", "glossZh": "谢谢。我继续办公了。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "cr-lc1", "promptZh": "哪种饮品可以免费续杯？", "options": ["意式咖啡", "滴滤咖啡", "所有饮品"], "answerIndex": 1 },
+    { "id": "cr-lc2", "promptZh": "顾客最终要的是什么？", "options": ["热水", "再来一杯拿铁", "冰块"], "answerIndex": 0 },
+    { "id": "cr-lc3", "promptZh": "热水收费吗？", "options": ["收五美元", "收两美元", "不收费"], "answerIndex": 2 },
+    { "id": "cr-lc4", "promptZh": "店员建议顾客怎么做？", "options": ["把空杯拿过去", "去别的店", "先结账离开"], "answerIndex": 0 }
+  ]
+}

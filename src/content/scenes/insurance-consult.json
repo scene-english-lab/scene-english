@@ -1,0 +1,269 @@
+{
+  "id": "insurance-consult",
+  "titleZh": "保险线下咨询",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "ins-store",
+      "phrase": "insurance office",
+      "glossZh": "保险门店",
+      "example": "The insurance office is on the second floor."
+    },
+    {
+      "id": "ins-advisor",
+      "phrase": "insurance advisor",
+      "glossZh": "保险顾问",
+      "example": "The insurance advisor will meet you at the desk."
+    },
+    {
+      "id": "ins-need",
+      "phrase": "I'm looking for coverage for…",
+      "glossZh": "我想找……方面的保障",
+      "example": "I'm looking for coverage for my family."
+    },
+    {
+      "id": "ins-health",
+      "phrase": "health insurance",
+      "glossZh": "健康险",
+      "example": "Do you offer health insurance?"
+    },
+    {
+      "id": "ins-age",
+      "phrase": "I'm thirty-two",
+      "glossZh": "我三十二岁",
+      "example": "I'm thirty-two and married."
+    },
+    {
+      "id": "ins-family",
+      "phrase": "married with one child",
+      "glossZh": "已婚，有一个孩子",
+      "example": "I'm married with one child."
+    },
+    {
+      "id": "ins-policy",
+      "phrase": "policy / plan",
+      "glossZh": "保单 / 方案",
+      "example": "This plan covers hospital costs."
+    },
+    {
+      "id": "ins-coverage",
+      "phrase": "coverage",
+      "glossZh": "保障范围",
+      "example": "What's the coverage for outpatient visits?"
+    },
+    {
+      "id": "ins-premium",
+      "phrase": "premium",
+      "glossZh": "保费",
+      "example": "The annual premium is 4,800."
+    },
+    {
+      "id": "ins-waiting-period",
+      "phrase": "waiting period",
+      "glossZh": "等待期",
+      "example": "There's a ninety-day waiting period."
+    },
+    {
+      "id": "ins-exclusion",
+      "phrase": "exclusion / pre-existing condition",
+      "glossZh": "免责条款 / 既往症",
+      "example": "Pre-existing conditions are an exclusion."
+    },
+    {
+      "id": "ins-deductible",
+      "phrase": "deductible",
+      "glossZh": "免赔额",
+      "example": "The deductible is 10,000 a year."
+    },
+    {
+      "id": "ins-brochure",
+      "phrase": "brochure / plan summary",
+      "glossZh": "方案资料",
+      "example": "Could I take the brochure home?"
+    },
+    {
+      "id": "ins-follow-up",
+      "phrase": "follow up",
+      "glossZh": "后续跟进",
+      "example": "Can we follow up by phone next week?"
+    },
+    {
+      "id": "ins-contact",
+      "phrase": "contact details",
+      "glossZh": "联系方式",
+      "example": "Let me confirm your contact details."
+    },
+    {
+      "id": "ins-think",
+      "phrase": "I'll review it and get back to you",
+      "glossZh": "我先看看再回复你",
+      "example": "I'll review it and get back to you."
+    }
+  ],
+  "steps": [
+    {
+      "id": "ins-s01",
+      "titleZh": "抵达保险门店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Good afternoon. I have an appointment with an insurance advisor.",
+          "glossZh": "下午好。我约了保险顾问。"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Welcome. Please take a seat. She'll be with you in a minute.",
+          "glossZh": "欢迎。请坐。她马上过来。"
+        }
+      ]
+    },
+    {
+      "id": "ins-s02",
+      "titleZh": "和保险顾问打招呼，说明需求",
+      "turns": [
+        {
+          "speaker": "Advisor",
+          "text": "Hi, I'm Lily. What kind of insurance are you looking for?",
+          "glossZh": "你好，我是 Lily。您在找哪类保险？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd like to look at health insurance for my family.",
+          "glossZh": "我想看看家庭健康险。"
+        }
+      ]
+    },
+    {
+      "id": "ins-s03",
+      "titleZh": "告知年龄、家庭情况、保障诉求",
+      "turns": [
+        {
+          "speaker": "Advisor",
+          "text": "Could you tell me a little about your family?",
+          "glossZh": "能简单说说您的家庭情况吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm thirty-two, married, with one child. I mainly want hospital and outpatient coverage.",
+          "glossZh": "我三十二岁，已婚，有一个孩子。主要想要住院和门诊保障。"
+        }
+      ]
+    },
+    {
+      "id": "ins-s04",
+      "titleZh": "听顾问讲解险种、保障范围",
+      "turns": [
+        {
+          "speaker": "Advisor",
+          "text": "This plan covers hospitalization, outpatient visits, and annual checkups.",
+          "glossZh": "这个方案覆盖住院、门诊和年度体检。"
+        },
+        {
+          "speaker": "You",
+          "text": "Does it cover my child as well, or is that a separate plan?",
+          "glossZh": "孩子也包含吗，还是需要单独买？"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Children can be added for an extra premium.",
+          "glossZh": "孩子可以加保，保费另算。"
+        }
+      ]
+    },
+    {
+      "id": "ins-s05",
+      "titleZh": "询问保费、等待期、免责条款",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the annual premium, and is there a waiting period?",
+          "glossZh": "年保费多少？有等待期吗？"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "The premium is 4,800 a year. There's a ninety-day waiting period.",
+          "glossZh": "年保费 4,800。等待期九十天。"
+        },
+        {
+          "speaker": "You",
+          "text": "And what about exclusions? Are pre-existing conditions covered?",
+          "glossZh": "免责条款呢？既往症保吗？"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Pre-existing conditions aren't covered. It's listed in the policy.",
+          "glossZh": "既往症不保，保单里有写。"
+        }
+      ]
+    },
+    {
+      "id": "ins-s06",
+      "titleZh": "拿到方案资料，确认后续跟进方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could I take the plan summary home to review?",
+          "glossZh": "我能把方案摘要带回去看吗？"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Of course. Can we follow up by phone next week?",
+          "glossZh": "当然。下周电话跟进可以吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, Thursday afternoon is best. I'll review it and get back to you.",
+          "glossZh": "可以，周四下午最好。我看完回复你。"
+        }
+      ]
+    },
+    {
+      "id": "ins-s07",
+      "titleZh": "道别离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for explaining everything. I'll see you next week.",
+          "glossZh": "谢谢讲解。下周见。"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "My pleasure. Have a good afternoon.",
+          "glossZh": "不客气。下午愉快。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ins-lc1",
+      "promptZh": "客户想咨询哪类保险？",
+      "options": ["车险", "家庭健康险", "旅行险"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ins-lc2",
+      "promptZh": "方案覆盖哪些内容？",
+      "options": ["只有住院", "住院、门诊和年度体检", "只保孩子"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ins-lc3",
+      "promptZh": "年保费是多少？",
+      "options": ["3,800", "4,800", "5,800"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ins-lc4",
+      "promptZh": "等待期多久？",
+      "options": ["30 天", "60 天", "90 天"],
+      "answerIndex": 2
+    },
+    {
+      "id": "ins-lc5",
+      "promptZh": "哪类情况不保？",
+      "options": ["既往症", "门诊", "儿童住院"],
+      "answerIndex": 0
+    }
+  ]
+}

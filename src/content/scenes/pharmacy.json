@@ -1,0 +1,247 @@
+{
+  "id": "pharmacy",
+  "titleZh": "在药店自助买药 + 咨询药师",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "pharmacy-enter",
+      "phrase": "pharmacy / drugstore",
+      "glossZh": "药店",
+      "example": "Is there a pharmacy nearby?"
+    },
+    {
+      "id": "pharmacy-shelf",
+      "phrase": "shelf / aisle",
+      "glossZh": "货架 / 过道",
+      "example": "Cold medicine is on that shelf."
+    },
+    {
+      "id": "pharmacy-self-serve",
+      "phrase": "look for it myself",
+      "glossZh": "自行寻找",
+      "example": "I'll look for it myself on the shelves."
+    },
+    {
+      "id": "pharmacy-pharmacist",
+      "phrase": "pharmacist",
+      "glossZh": "药师",
+      "example": "Could I speak to the pharmacist?"
+    },
+    {
+      "id": "pharmacy-counter",
+      "phrase": "pharmacy counter",
+      "glossZh": "药师柜台",
+      "example": "Please go to the pharmacy counter."
+    },
+    {
+      "id": "pharmacy-symptoms",
+      "phrase": "symptoms",
+      "glossZh": "症状",
+      "example": "I have a sore throat and a mild fever."
+    },
+    {
+      "id": "pharmacy-recommend",
+      "phrase": "recommend / suitable medicine",
+      "glossZh": "推荐 / 适用药品",
+      "example": "What medicine would you recommend?"
+    },
+    {
+      "id": "pharmacy-allergy",
+      "phrase": "allergy / allergic to",
+      "glossZh": "过敏",
+      "example": "I'm allergic to penicillin."
+    },
+    {
+      "id": "pharmacy-contraindication",
+      "phrase": "contraindication / warnings",
+      "glossZh": "禁忌",
+      "example": "Are there any contraindications I should know?"
+    },
+    {
+      "id": "pharmacy-dosage",
+      "phrase": "dosage / how to take",
+      "glossZh": "用法用量",
+      "example": "What's the correct dosage?"
+    },
+    {
+      "id": "pharmacy-otc",
+      "phrase": "over-the-counter / OTC",
+      "glossZh": "非处方药",
+      "example": "This is an over-the-counter medicine."
+    },
+    {
+      "id": "pharmacy-checkout",
+      "phrase": "checkout / cashier",
+      "glossZh": "收银台",
+      "example": "I'll pay at the checkout."
+    },
+    {
+      "id": "pharmacy-label",
+      "phrase": "label / instructions on the box",
+      "glossZh": "药品说明书 / 标签",
+      "example": "Please read the label carefully."
+    },
+    {
+      "id": "pharmacy-side-effects",
+      "phrase": "side effects",
+      "glossZh": "副作用",
+      "example": "Does this have any side effects?"
+    },
+    {
+      "id": "pharmacy-take-with-food",
+      "phrase": "take with food / after meals",
+      "glossZh": "随餐 / 饭后服用",
+      "example": "Take one tablet after meals."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pharmacy-s01",
+      "titleZh": "进入药店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — is this the pharmacy entrance?",
+          "glossZh": "打扰一下——这是药店入口吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes. Come in. Cold and flu aisle is on the left.",
+          "glossZh": "是的。请进。感冒药在左边过道。"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-s02",
+      "titleZh": "先自行在货架寻找药品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll look for something myself on the shelves first.",
+          "glossZh": "我先自己在货架上找找。"
+        },
+        {
+          "speaker": "You",
+          "text": "Hmm… I see painkillers, but not what I need for a sore throat.",
+          "glossZh": "嗯……有止痛药，但找不到治嗓子痛的。"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-s03",
+      "titleZh": "找不到，前往药师柜台咨询",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — I can't find what I need. Could I speak to the pharmacist?",
+          "glossZh": "打扰一下——找不到需要的药。能咨询一下药师吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. Please go to the pharmacy counter — she'll help you.",
+          "glossZh": "可以。请到药师柜台——她会帮您。"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-s04",
+      "titleZh": "描述症状，询问适用药品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have a sore throat and a mild fever since yesterday.",
+          "glossZh": "我从昨天开始嗓子痛，还有点低烧。"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "I'd recommend this throat lozenge and an OTC fever reducer.",
+          "glossZh": "我建议这种润喉糖，再加一种非处方退烧药。"
+        },
+        {
+          "speaker": "You",
+          "text": "Do I need a prescription for either of them?",
+          "glossZh": "这两种需要处方吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "No — both are over-the-counter.",
+          "glossZh": "不需要——都是非处方药。"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-s05",
+      "titleZh": "确认禁忌、用法用量",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm allergic to penicillin. Any contraindications? And what's the dosage?",
+          "glossZh": "我对青霉素过敏。有什么禁忌吗？用法用量呢？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "These are fine with a penicillin allergy. Take one tablet after meals, up to three times a day. Don't drink alcohol.",
+          "glossZh": "青霉素过敏没问题。饭后一片，一天最多三次。不要喝酒。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it — after meals, max three times a day, no alcohol.",
+          "glossZh": "明白了——饭后服，一天最多三次，不喝酒。"
+        }
+      ]
+    },
+    {
+      "id": "pharmacy-s06",
+      "titleZh": "拿到药品，前往收银台结算",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Here you go. Please take them to the checkout.",
+          "glossZh": "给您。请拿到收银台结账。"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "That'll be fifteen dollars.",
+          "glossZh": "一共十五美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's my card. Thank you!",
+          "glossZh": "刷卡。谢谢！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pharmacy-lc1",
+      "promptZh": "顾客有哪些症状？",
+      "options": ["头痛和咳嗽", "嗓子痛和低烧", "胃痛和过敏"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pharmacy-lc2",
+      "promptZh": "药师推荐了什么？",
+      "options": ["润喉糖和退烧药", "抗生素和注射剂", "只买维生素"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pharmacy-lc3",
+      "promptZh": "这两种药需要处方吗？",
+      "options": ["需要", "不需要，都是非处方药", "只有退烧药需要"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pharmacy-lc4",
+      "promptZh": "用法用量是？",
+      "options": ["空腹一片，一天五次", "饭后一片，一天最多三次", "睡前两片"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pharmacy-lc5",
+      "promptZh": "服药期间要注意什么？",
+      "options": ["多喝酒", "不要喝酒", "停掉所有其他药"],
+      "answerIndex": 1
+    }
+  ]
+}

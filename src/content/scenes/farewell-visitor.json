@@ -1,0 +1,271 @@
+{
+  "id": "farewell-visitor",
+  "titleZh": "商务送别来访客户",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "fv-wrap",
+      "phrase": "That wraps up our discussion",
+      "glossZh": "我们的讨论到此告一段落",
+      "example": "That wraps up our discussion for today."
+    },
+    {
+      "id": "fv-productive",
+      "phrase": "a productive session",
+      "glossZh": "高效的一场沟通",
+      "example": "Thanks — that was a productive session."
+    },
+    {
+      "id": "fv-walk-out",
+      "phrase": "I'll walk you out",
+      "glossZh": "我送你出去",
+      "example": "I'll walk you out to the lobby."
+    },
+    {
+      "id": "fv-this-way",
+      "phrase": "This way, please",
+      "glossZh": "请这边走",
+      "example": "This way, please — elevators are on the left."
+    },
+    {
+      "id": "fv-small-talk",
+      "phrase": "How was the traffic today?",
+      "glossZh": "今天路上堵吗？",
+      "example": "How was the traffic today getting here?"
+    },
+    {
+      "id": "fv-light",
+      "phrase": "light conversation",
+      "glossZh": "轻松寒暄",
+      "example": "Just some light conversation on the way out."
+    },
+    {
+      "id": "fv-weather",
+      "phrase": "Nice weather for a visit",
+      "glossZh": "拜访的好天气",
+      "example": "Nice weather for a visit today."
+    },
+    {
+      "id": "fv-lobby",
+      "phrase": "I'll see you to the entrance",
+      "glossZh": "我送到门口",
+      "example": "I'll see you to the entrance."
+    },
+    {
+      "id": "fv-door",
+      "phrase": "company front door",
+      "glossZh": "公司正门",
+      "example": "Here we are at the company front door."
+    },
+    {
+      "id": "fv-thanks-visit",
+      "phrase": "Thanks for coming by",
+      "glossZh": "感谢你前来拜访",
+      "example": "Thanks for coming by today."
+    },
+    {
+      "id": "fv-appreciate",
+      "phrase": "We appreciate your time",
+      "glossZh": "感谢你抽出时间",
+      "example": "We appreciate your time on site."
+    },
+    {
+      "id": "fv-stay-connected",
+      "phrase": "Let's stay in touch online",
+      "glossZh": "后续线上保持联系",
+      "example": "Let's stay in touch online after this."
+    },
+    {
+      "id": "fv-follow-up",
+      "phrase": "I'll email the follow-ups",
+      "glossZh": "我会邮件跟进",
+      "example": "I'll email the follow-ups this afternoon."
+    },
+    {
+      "id": "fv-next",
+      "phrase": "Looking forward to the next call",
+      "glossZh": "期待下次通话",
+      "example": "Looking forward to the next call next week."
+    },
+    {
+      "id": "fv-wave",
+      "phrase": "Take care — bye for now",
+      "glossZh": "多保重——先再见",
+      "example": "Take care — bye for now."
+    },
+    {
+      "id": "fv-safe",
+      "phrase": "Safe trip back",
+      "glossZh": "回程一路顺风",
+      "example": "Safe trip back to your office."
+    },
+    {
+      "id": "fv-pleasure",
+      "phrase": "It was a pleasure hosting you",
+      "glossZh": "很高兴接待你们",
+      "example": "It was a pleasure hosting you."
+    },
+    {
+      "id": "fv-handshake",
+      "phrase": "Great meeting you in person",
+      "glossZh": "很高兴当面见面",
+      "example": "Great meeting you in person at last."
+    }
+  ],
+  "steps": [
+    {
+      "id": "fv-s01",
+      "titleZh": "业务沟通结束",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That wraps up our discussion for today. Thanks — that was a productive session.",
+          "glossZh": "今天的讨论到此告一段落。谢谢——这是一场高效沟通。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Agreed. We covered everything on our list.",
+          "glossZh": "同意。清单上的都谈完了。"
+        }
+      ]
+    },
+    {
+      "id": "fv-s02",
+      "titleZh": "和客户一起走出会议室",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll walk you out. This way, please — elevators are on the left.",
+          "glossZh": "我送你出去。请这边走——电梯在左边。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Lead the way.",
+          "glossZh": "你带路。"
+        }
+      ]
+    },
+    {
+      "id": "fv-s03",
+      "titleZh": "路上简单轻松寒暄",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How was the traffic today getting here? Nice weather for a visit.",
+          "glossZh": "今天过来路上堵吗？拜访的好天气。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Not bad at all — smoother than I expected.",
+          "glossZh": "还好——比预期顺。"
+        },
+        {
+          "speaker": "You",
+          "text": "Glad to hear. Just some light conversation on the way out.",
+          "glossZh": "那就好。路上轻松聊聊。"
+        }
+      ]
+    },
+    {
+      "id": "fv-s04",
+      "titleZh": "送到公司门口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll see you to the entrance. Here we are at the company front door.",
+          "glossZh": "我送到门口。到公司正门了。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Thank you for walking me down.",
+          "glossZh": "谢谢你送下来。"
+        }
+      ]
+    },
+    {
+      "id": "fv-s05",
+      "titleZh": "表达感谢对方来访",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for coming by today. We appreciate your time on site — it was a pleasure hosting you.",
+          "glossZh": "感谢你今天前来拜访。感谢你到现场抽出时间——很高兴接待你们。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Great meeting you in person at last.",
+          "glossZh": "终于当面见面，很高兴。"
+        }
+      ]
+    },
+    {
+      "id": "fv-s06",
+      "titleZh": "约定后续线上保持联系",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's stay in touch online after this. I'll email the follow-ups this afternoon.",
+          "glossZh": "后续线上保持联系。今天下午我发邮件跟进。"
+        },
+        {
+          "speaker": "You",
+          "text": "Looking forward to the next call next week.",
+          "glossZh": "期待下周的通话。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Perfect. We'll watch for your email.",
+          "glossZh": "好。等你的邮件。"
+        }
+      ]
+    },
+    {
+      "id": "fv-s07",
+      "titleZh": "挥手道别",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Safe trip back to your office. Take care — bye for now.",
+          "glossZh": "回程一路顺风。多保重——先再见。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Bye! Talk soon.",
+          "glossZh": "再见！回头聊。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "fv-lc1",
+      "promptZh": "会议室讨论结束后你做什么？",
+      "options": ["立刻消失", "送客户出去", "继续开会三小时"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fv-lc2",
+      "promptZh": "路上寒暄提到了什么？",
+      "options": ["交通和天气", "合同罚款", "裁员计划"],
+      "answerIndex": 0
+    },
+    {
+      "id": "fv-lc3",
+      "promptZh": "你把客户送到哪里？",
+      "options": ["地铁站台", "公司正门", "机场安检"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fv-lc4",
+      "promptZh": "后续跟进方式是？",
+      "options": ["下午发邮件，下周再通话", "不再联系", "只能寄明信片"],
+      "answerIndex": 0
+    },
+    {
+      "id": "fv-lc5",
+      "promptZh": "道别时你说了什么祝福？",
+      "options": ["回程一路顺风", "永远别再来", "请留下护照"],
+      "answerIndex": 0
+    }
+  ]
+}

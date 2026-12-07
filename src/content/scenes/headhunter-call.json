@@ -1,0 +1,262 @@
+{
+  "id": "headhunter-call",
+  "titleZh": "对接猎头，沟通新机会",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "hc-headhunter",
+      "phrase": "headhunter / recruiter",
+      "glossZh": "猎头",
+      "example": "A headhunter called me this morning."
+    },
+    {
+      "id": "hc-good-time",
+      "phrase": "Is this a good time?",
+      "glossZh": "现在方便吗？",
+      "example": "Is this a good time to talk?"
+    },
+    {
+      "id": "hc-role",
+      "phrase": "role / position",
+      "glossZh": "岗位",
+      "example": "The role is a senior product manager."
+    },
+    {
+      "id": "hc-company",
+      "phrase": "company background",
+      "glossZh": "公司情况",
+      "example": "She gave me some company background."
+    },
+    {
+      "id": "hc-experience",
+      "phrase": "my experience",
+      "glossZh": "我的工作经历",
+      "example": "I have six years of experience in supply chain."
+    },
+    {
+      "id": "hc-expectation",
+      "phrase": "salary expectation",
+      "glossZh": "预期薪资",
+      "example": "My salary expectation is 30 to 35 thousand a month."
+    },
+    {
+      "id": "hc-commute",
+      "phrase": "commute",
+      "glossZh": "通勤",
+      "example": "A long commute is a concern for me."
+    },
+    {
+      "id": "hc-growth",
+      "phrase": "career growth",
+      "glossZh": "发展方向",
+      "example": "I'm looking for career growth in a global team."
+    },
+    {
+      "id": "hc-cv",
+      "phrase": "send my CV",
+      "glossZh": "推送简历",
+      "example": "I'm happy to send my CV."
+    },
+    {
+      "id": "hc-permission",
+      "phrase": "share my profile",
+      "glossZh": "分享我的资料",
+      "example": "Please don't share my profile without asking."
+    },
+    {
+      "id": "hc-timeline",
+      "phrase": "timeline",
+      "glossZh": "时间安排",
+      "example": "What's the hiring timeline?"
+    },
+    {
+      "id": "hc-follow-up",
+      "phrase": "follow up next week",
+      "glossZh": "下周跟进",
+      "example": "Let's follow up next week."
+    },
+    {
+      "id": "hc-open",
+      "phrase": "I'm open to exploring",
+      "glossZh": "我愿意了解一下",
+      "example": "I'm open to exploring new opportunities."
+    },
+    {
+      "id": "hc-polish",
+      "phrase": "keep it confidential",
+      "glossZh": "保密",
+      "example": "Please keep this conversation confidential."
+    }
+  ],
+  "steps": [
+    {
+      "id": "hc-s01",
+      "titleZh": "猎头来电，确认是否方便沟通",
+      "turns": [
+        {
+          "speaker": "Recruiter",
+          "text": "Hi, this is Emma from a recruitment firm. Is this a good time to talk?",
+          "glossZh": "你好，我是猎头公司的 Emma。现在方便聊吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Hi, Emma. I have ten minutes now. What's it about?",
+          "glossZh": "你好，Emma。我现在有十分钟。什么事？"
+        }
+      ]
+    },
+    {
+      "id": "hc-s02",
+      "titleZh": "猎头介绍岗位信息、公司情况",
+      "turns": [
+        {
+          "speaker": "Recruiter",
+          "text": "I'm calling about a senior supply chain role at a global medical device company.",
+          "glossZh": "我想聊一个全球医疗器械公司的资深供应链岗位。"
+        },
+        {
+          "speaker": "You",
+          "text": "That sounds relevant. Could you tell me more about the company and the team?",
+          "glossZh": "听起来相关。能多介绍下公司和团队吗？"
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "It's a European company with a new Asia-Pacific team based in Shanghai.",
+          "glossZh": "是一家欧洲公司，在上海新设亚太团队。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s03",
+      "titleZh": "你介绍自己的工作经历、预期薪资",
+      "turns": [
+        {
+          "speaker": "Recruiter",
+          "text": "What's your current role and experience?",
+          "glossZh": "你现在的岗位和经历是什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "I have six years in supply chain, mostly in demand planning and supplier management.",
+          "glossZh": "我有六年供应链经验，主要做需求计划和供应商管理。"
+        },
+        {
+          "speaker": "You",
+          "text": "My salary expectation is 30 to 35 thousand a month, depending on the package.",
+          "glossZh": "我的预期薪资是月薪三万到三万五，看整体待遇。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s04",
+      "titleZh": "沟通意向岗位、通勤、发展方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Where is the office? A long commute is a concern for me.",
+          "glossZh": "办公室在哪？通勤太远我会有顾虑。"
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "It's in Pudong, near Line 9. They also offer two remote days a week.",
+          "glossZh": "在浦东，靠近 9 号线。每周还有两天远程。"
+        },
+        {
+          "speaker": "You",
+          "text": "That works. I'm looking for career growth in a global team.",
+          "glossZh": "那可以。我希望在全球团队里发展。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s05",
+      "titleZh": "确认是否愿意推送简历",
+      "turns": [
+        {
+          "speaker": "Recruiter",
+          "text": "Would you be open to sending your CV so I can share it with the hiring manager?",
+          "glossZh": "你愿意发简历吗？我可以转给招聘经理。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm open to exploring. Please keep it confidential and don't share it elsewhere.",
+          "glossZh": "我愿意了解。请保密，不要转给其他公司。"
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "Of course. I'll only share it for this role.",
+          "glossZh": "当然。只用于这个岗位。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s06",
+      "titleZh": "约定后续反馈时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the hiring timeline?",
+          "glossZh": "招聘流程大概多久？"
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "First interviews are next week. I should have feedback by Friday.",
+          "glossZh": "下周开始一面。我周五前应该有反馈。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. Let's follow up next Friday.",
+          "glossZh": "好。下周五联系。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s07",
+      "titleZh": "礼貌收尾",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for reaching out, Emma. I'll send my CV today.",
+          "glossZh": "谢谢联系，Emma。我今天发简历。"
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "Perfect. Talk soon.",
+          "glossZh": "很好。回头聊。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "hc-lc1",
+      "promptZh": "猎头推荐的是什么岗位？",
+      "options": ["资深供应链岗位", "财务经理", "销售总监"],
+      "answerIndex": 0
+    },
+    {
+      "id": "hc-lc2",
+      "promptZh": "新团队设在哪里？",
+      "options": ["北京", "上海", "深圳"],
+      "answerIndex": 1
+    },
+    {
+      "id": "hc-lc3",
+      "promptZh": "客户的预期月薪是多少？",
+      "options": ["2 万到 2.5 万", "3 万到 3.5 万", "4 万以上"],
+      "answerIndex": 1
+    },
+    {
+      "id": "hc-lc4",
+      "promptZh": "公司每周提供几天远程？",
+      "options": ["一天", "两天", "不提供"],
+      "answerIndex": 1
+    },
+    {
+      "id": "hc-lc5",
+      "promptZh": "客户对简历分享的要求是什么？",
+      "options": ["可以随意分享", "只用于这个岗位", "不要发简历"],
+      "answerIndex": 1
+    }
+  ]
+}

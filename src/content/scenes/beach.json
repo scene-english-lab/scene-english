@@ -1,0 +1,263 @@
+{
+  "id": "beach",
+  "titleZh": "海边沙滩游玩",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "beach-arrive",
+      "phrase": "We're at the beach / beach area",
+      "glossZh": "我们到沙滩了 / 沙滩区域",
+      "example": "We're at the beach area now."
+    },
+    {
+      "id": "beach-spot",
+      "phrase": "find a spot / set up here",
+      "glossZh": "找个位置 / 在这儿安顿",
+      "example": "Let's find a spot near the lifeguard stand."
+    },
+    {
+      "id": "beach-belongings",
+      "phrase": "belongings / bags and towels",
+      "glossZh": "随身物品 / 包和毛巾",
+      "example": "Keep your belongings together."
+    },
+    {
+      "id": "beach-towel",
+      "phrase": "beach towel / sunscreen",
+      "glossZh": "沙滩巾 / 防晒霜",
+      "example": "Don't forget sunscreen."
+    },
+    {
+      "id": "beach-swim",
+      "phrase": "go in the water / take a swim",
+      "glossZh": "下水 / 游一会儿",
+      "example": "Ready to go in the water?"
+    },
+    {
+      "id": "beach-safety",
+      "phrase": "safety signs / lifeguard",
+      "glossZh": "安全提示 / 救生员",
+      "example": "Check the safety signs by the lifeguard stand."
+    },
+    {
+      "id": "beach-flag",
+      "phrase": "flag warning / swim between the flags",
+      "glossZh": "旗帜警示 / 在旗之间游泳",
+      "example": "Swim between the red and yellow flags."
+    },
+    {
+      "id": "beach-photo",
+      "phrase": "take a photo / smile",
+      "glossZh": "拍照 / 笑一个",
+      "example": "Can you take a photo of us by the water?"
+    },
+    {
+      "id": "beach-waves",
+      "phrase": "waves / splash around",
+      "glossZh": "浪 / 玩水",
+      "example": "The waves are gentle today — let's splash around."
+    },
+    {
+      "id": "beach-rinse",
+      "phrase": "rinse off the sand / outdoor shower",
+      "glossZh": "冲掉沙子 / 户外淋浴",
+      "example": "Let's rinse off the sand at the outdoor shower."
+    },
+    {
+      "id": "beach-pack",
+      "phrase": "pack up / gather our things",
+      "glossZh": "收拾 / 把东西收好",
+      "example": "Time to pack up our things."
+    },
+    {
+      "id": "beach-leave",
+      "phrase": "leave the beach / head back",
+      "glossZh": "离开沙滩 / 往回走",
+      "example": "Let's leave the beach before sunset."
+    },
+    {
+      "id": "beach-tide",
+      "phrase": "tide / high tide",
+      "glossZh": "潮汐 / 涨潮",
+      "example": "High tide is in an hour — don't leave stuff too close."
+    },
+    {
+      "id": "beach-shade",
+      "phrase": "shade / umbrella",
+      "glossZh": "阴凉处 / 遮阳伞",
+      "example": "There's some shade under that umbrella."
+    },
+    {
+      "id": "beach-depth",
+      "phrase": "Don't go too deep / stay close to shore",
+      "glossZh": "别走太深 / 靠近岸边",
+      "example": "Stay close to shore — don't go too deep."
+    },
+    {
+      "id": "beach-trash",
+      "phrase": "take your trash / leave no litter",
+      "glossZh": "带走垃圾 / 不要乱扔",
+      "example": "Take your trash with you."
+    }
+  ],
+  "steps": [
+    {
+      "id": "beach-s01",
+      "titleZh": "抵达沙滩区域",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're at the beach area now. Feel that breeze?",
+          "glossZh": "我们到沙滩区域了。感觉到风了吗？"
+        },
+        {
+          "speaker": "Friend",
+          "text": "Beautiful. Let's find a good place before it gets crowded.",
+          "glossZh": "真漂亮。趁人还不多，先找个好位置。"
+        }
+      ]
+    },
+    {
+      "id": "beach-s02",
+      "titleZh": "找合适位置放好随身物品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's find a spot near the lifeguard stand — some shade under that umbrella.",
+          "glossZh": "在救生员亭附近找个位置吧——那把伞下面有阴凉。"
+        },
+        {
+          "speaker": "Friend",
+          "text": "High tide is in an hour — don't leave stuff too close to the water.",
+          "glossZh": "一小时后涨潮——东西别放太靠水边。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good call. Bags and towels together here. Don't forget sunscreen.",
+          "glossZh": "说得对。包和毛巾放一块儿。别忘了防晒霜。"
+        }
+      ]
+    },
+    {
+      "id": "beach-s03",
+      "titleZh": "准备下水，留意安全提示",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Swim between the red and yellow flags. No diving. Stay close to shore.",
+          "glossZh": "请在红黄旗之间游泳。禁止跳水。靠近岸边。"
+        },
+        {
+          "speaker": "You",
+          "text": "Check the safety signs by the lifeguard stand. Ready to go in the water?",
+          "glossZh": "看一下救生员亭旁的安全提示。准备下水了吗？"
+        },
+        {
+          "speaker": "Friend",
+          "text": "Yellow flag today — be careful. Don't go too deep.",
+          "glossZh": "今天是黄旗——小心点。别走太深。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Stay close to shore.",
+          "glossZh": "明白。靠近岸边。"
+        }
+      ]
+    },
+    {
+      "id": "beach-s04",
+      "titleZh": "玩水、拍照",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The waves are gentle today — let's splash around.",
+          "glossZh": "今天浪挺温柔——来玩水吧。"
+        },
+        {
+          "speaker": "Friend",
+          "text": "Can you take a photo of us by the water? Smile!",
+          "glossZh": "能帮我们在水边拍张照吗？笑一个！"
+        },
+        {
+          "speaker": "You",
+          "text": "Say cheese… nice one. One more with the horizon.",
+          "glossZh": "笑一个……拍好了。再来一张带海平线的。"
+        }
+      ]
+    },
+    {
+      "id": "beach-s05",
+      "titleZh": "结束后冲洗沙子",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay — let's rinse off the sand at the outdoor shower.",
+          "glossZh": "好——去户外淋浴冲掉沙子。"
+        },
+        {
+          "speaker": "Friend",
+          "text": "Feet first. There's still sand in my shoes.",
+          "glossZh": "先冲脚。鞋里还有沙子。"
+        },
+        {
+          "speaker": "You",
+          "text": "Much better. Towels are over by our spot.",
+          "glossZh": "好多了。毛巾还在我们那边。"
+        }
+      ]
+    },
+    {
+      "id": "beach-s06",
+      "titleZh": "收拾随身物品，离开沙滩",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Time to pack up our things. Take your trash with you.",
+          "glossZh": "该收拾东西了。垃圾带走。"
+        },
+        {
+          "speaker": "Friend",
+          "text": "All set. Let's leave the beach before sunset.",
+          "glossZh": "好了。日落前离开沙滩吧。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great day. Heading back.",
+          "glossZh": "今天真好。往回走。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "beach-lc1",
+      "promptZh": "他们把东西放在哪里附近？",
+      "options": ["救生员亭附近", "停车场", "餐厅门口"],
+      "answerIndex": 0
+    },
+    {
+      "id": "beach-lc2",
+      "promptZh": "安全提示要求在哪里游泳？",
+      "options": ["任意深水区", "红黄旗之间", "防波堤外面"],
+      "answerIndex": 1
+    },
+    {
+      "id": "beach-lc3",
+      "promptZh": "今天的旗帜是什么颜色？",
+      "options": ["绿旗", "红旗", "黄旗"],
+      "answerIndex": 2
+    },
+    {
+      "id": "beach-lc4",
+      "promptZh": "玩完后他们去哪里冲沙子？",
+      "options": ["户外淋浴", "海里再洗一次", "回家再说"],
+      "answerIndex": 0
+    },
+    {
+      "id": "beach-lc5",
+      "promptZh": "离开前还提醒了什么？",
+      "options": ["把伞留给下一个人", "带走垃圾", "把毛巾埋在沙子里"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "id": "photo-studio",
+  "titleZh": "照相馆拍照",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "photo-studio-front-desk",
+      "phrase": "front desk",
+      "glossZh": "前台",
+      "example": "I'll check in at the front desk."
+    },
+    {
+      "id": "photo-studio-id-photo",
+      "phrase": "ID photo / passport photo",
+      "glossZh": "证件照",
+      "example": "I need an ID photo for my passport."
+    },
+    {
+      "id": "photo-studio-portrait",
+      "phrase": "portrait session / portrait shoot",
+      "glossZh": "写真",
+      "example": "I'd like a portrait session, please."
+    },
+    {
+      "id": "photo-studio-package",
+      "phrase": "photo package",
+      "glossZh": "拍照套餐",
+      "example": "Which photo package do you recommend?"
+    },
+    {
+      "id": "photo-studio-price",
+      "phrase": "price / how much",
+      "glossZh": "价格",
+      "example": "How much is the basic package?"
+    },
+    {
+      "id": "photo-studio-pickup-time",
+      "phrase": "pickup time",
+      "glossZh": "取片时间",
+      "example": "When can I pick up the photos?"
+    },
+    {
+      "id": "photo-studio-outfit",
+      "phrase": "outfit / clothing",
+      "glossZh": "服装",
+      "example": "Can I choose an outfit from your wardrobe?"
+    },
+    {
+      "id": "photo-studio-styling",
+      "phrase": "styling / touch up",
+      "glossZh": "整理造型",
+      "example": "Let me do a quick styling before we shoot."
+    },
+    {
+      "id": "photo-studio-shooting-area",
+      "phrase": "shooting area / studio floor",
+      "glossZh": "拍摄区域",
+      "example": "Please step into the shooting area."
+    },
+    {
+      "id": "photo-studio-pose",
+      "phrase": "pose / adjust your pose",
+      "glossZh": "姿势 / 调整姿势",
+      "example": "Tilt your chin a little — adjust your pose."
+    },
+    {
+      "id": "photo-studio-photographer",
+      "phrase": "photographer",
+      "glossZh": "摄影师",
+      "example": "The photographer will guide you."
+    },
+    {
+      "id": "photo-studio-select",
+      "phrase": "select / choose photos",
+      "glossZh": "挑选照片",
+      "example": "Please select the photos you like."
+    },
+    {
+      "id": "photo-studio-retouch",
+      "phrase": "retouch / editing",
+      "glossZh": "修图",
+      "example": "I'd like light retouching only."
+    },
+    {
+      "id": "photo-studio-requirements",
+      "phrase": "editing requirements",
+      "glossZh": "修图要求",
+      "example": "Here are my editing requirements."
+    },
+    {
+      "id": "photo-studio-ready",
+      "phrase": "ready for pickup",
+      "glossZh": "可以取片",
+      "example": "Your photos will be ready for pickup on Friday."
+    },
+    {
+      "id": "photo-studio-appointment",
+      "phrase": "as scheduled / by appointment",
+      "glossZh": "按约定时间",
+      "example": "I'll pick them up as scheduled."
+    }
+  ],
+  "steps": [
+    {
+      "id": "photo-studio-s01",
+      "titleZh": "走进照相馆前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to get some photos taken.",
+          "glossZh": "你好——我想拍几张照片。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Welcome. Please come to the front desk.",
+          "glossZh": "欢迎光临。请到前台这边。"
+        }
+      ]
+    },
+    {
+      "id": "photo-studio-s02",
+      "titleZh": "和店员说明拍照类型（证件照 / 写真）",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I need an ID photo, and also a short portrait session.",
+          "glossZh": "我需要证件照，另外还想拍一组写真。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. We can do both today — ID photo first, then portraits.",
+          "glossZh": "可以。今天都能拍——先拍证件照，再拍写真。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. Let's do that.",
+          "glossZh": "太好了。就这么办。"
+        }
+      ]
+    },
+    {
+      "id": "photo-studio-s03",
+      "titleZh": "确认套餐、价格、取片时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Which photo package includes both? And how much is it?",
+          "glossZh": "哪个套餐包含这两种？多少钱？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "The standard package is sixty dollars. Ready for pickup in three days.",
+          "glossZh": "标准套餐六十美元。三天后可以取片。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. I'll take the standard package.",
+          "glossZh": "明白了。我选标准套餐。"
+        }
+      ]
+    },
+    {
+      "id": "photo-studio-s04",
+      "titleZh": "挑选服装，整理造型",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "You can choose an outfit from our wardrobe. Then we'll do a quick styling.",
+          "glossZh": "可以从我们的衣橱里选服装。然后我们简单整理一下造型。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll take the blue shirt. Is my hair okay?",
+          "glossZh": "我选这件蓝衬衫。头发还可以吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Almost — let me touch it up a little.",
+          "glossZh": "差不多——我再稍微整理一下。"
+        }
+      ]
+    },
+    {
+      "id": "photo-studio-s05",
+      "titleZh": "进入拍摄区域，配合摄影师调整姿势",
+      "turns": [
+        {
+          "speaker": "Photographer",
+          "text": "Please step into the shooting area. Stand here and face me.",
+          "glossZh": "请进入拍摄区域。站在这里，看向我。"
+        },
+        {
+          "speaker": "Photographer",
+          "text": "Tilt your chin up a little — adjust your pose. Good.",
+          "glossZh": "下巴稍微抬一点——调整一下姿势。很好。"
+        },
+        {
+          "speaker": "You",
+          "text": "Like this? Should I smile more?",
+          "glossZh": "这样吗？要再笑一点吗？"
+        },
+        {
+          "speaker": "Photographer",
+          "text": "A soft smile is fine. Hold still… and done.",
+          "glossZh": "淡淡一笑就好。别动……好了。"
+        }
+      ]
+    },
+    {
+      "id": "photo-studio-s06",
+      "titleZh": "拍摄完成，挑选满意照片",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "The shoot is done. Please select the photos you like on the screen.",
+          "glossZh": "拍摄完成了。请在屏幕上挑选满意的照片。"
+        },
+        {
+          "speaker": "You",
+          "text": "I like number three and number seven. Can I get both?",
+          "glossZh": "我喜欢三号和七号。两张都可以要吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes — both are included in your package.",
+          "glossZh": "可以——套餐里都包含。"
+        }
+      ]
+    },
+    {
+      "id": "photo-studio-s07",
+      "titleZh": "确认修图要求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "For retouching, I'd like light editing only — keep it natural.",
+          "glossZh": "修图的话，我只要轻度修饰——保持自然。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Understood. We'll note your editing requirements.",
+          "glossZh": "明白。我们会记下您的修图要求。"
+        }
+      ]
+    },
+    {
+      "id": "photo-studio-s08",
+      "titleZh": "按约定时间取照片",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm here to pick up my photos, as scheduled.",
+          "glossZh": "你好——我按约定时间来取照片。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "They're ready. Please check them and sign here.",
+          "glossZh": "都准备好了。请核对一下，在这里签字。"
+        },
+        {
+          "speaker": "You",
+          "text": "They look great. Thank you!",
+          "glossZh": "拍得很好。谢谢！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "photo-studio-lc1",
+      "promptZh": "顾客要拍哪两种照片？",
+      "options": ["只拍证件照", "证件照和写真", "只拍婚礼照"],
+      "answerIndex": 1
+    },
+    {
+      "id": "photo-studio-lc2",
+      "promptZh": "标准套餐多少钱？几天可取？",
+      "options": ["四十美元，当天取", "六十美元，三天后取", "八十美元，一周后取"],
+      "answerIndex": 1
+    },
+    {
+      "id": "photo-studio-lc3",
+      "promptZh": "顾客选了哪件衣服？",
+      "options": ["蓝衬衫", "红外套", "黑西装"],
+      "answerIndex": 0
+    },
+    {
+      "id": "photo-studio-lc4",
+      "promptZh": "顾客的修图要求是什么？",
+      "options": ["重度美颜", "不要修图", "轻度修饰，保持自然"],
+      "answerIndex": 2
+    },
+    {
+      "id": "photo-studio-lc5",
+      "promptZh": "顾客最终选了哪两张照片？",
+      "options": ["一号和五号", "三号和七号", "二号和八号"],
+      "answerIndex": 1
+    }
+  ]
+}

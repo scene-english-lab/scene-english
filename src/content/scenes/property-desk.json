@@ -1,0 +1,527 @@
+{
+  "id": "property-desk",
+  "titleZh": "小区物业咨询与报修",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "property-desk-front",
+      "phrase": "property desk / front desk",
+      "glossZh": "物业前台",
+      "example": "Where is the property front desk?"
+    },
+    {
+      "id": "property-desk-staff",
+      "phrase": "property staff",
+      "glossZh": "物业工作人员",
+      "example": "The property staff can help you."
+    },
+    {
+      "id": "property-desk-hello",
+      "phrase": "Good morning / Excuse me",
+      "glossZh": "早上好 / 打扰一下",
+      "example": "Excuse me — good morning."
+    },
+    {
+      "id": "property-desk-inquire",
+      "phrase": "I'd like to ask about…",
+      "glossZh": "我想咨询……",
+      "example": "I'd like to ask about visitor parking."
+    },
+    {
+      "id": "property-desk-issue",
+      "phrase": "issue / problem",
+      "glossZh": "问题 / 事项",
+      "example": "I have an issue with the access card."
+    },
+    {
+      "id": "property-desk-access",
+      "phrase": "access card / key fob",
+      "glossZh": "门禁卡",
+      "example": "My access card stopped working."
+    },
+    {
+      "id": "property-desk-option",
+      "phrase": "Here's what we can do",
+      "glossZh": "我们可以这样处理",
+      "example": "Here's what we can do for you."
+    },
+    {
+      "id": "property-desk-replace",
+      "phrase": "replace / reactivate",
+      "glossZh": "补办 / 重新开通",
+      "example": "We can replace or reactivate your card."
+    },
+    {
+      "id": "property-desk-documents",
+      "phrase": "documents / materials to submit",
+      "glossZh": "需要提交的材料",
+      "example": "What documents do I need to submit?"
+    },
+    {
+      "id": "property-desk-id",
+      "phrase": "ID / lease agreement",
+      "glossZh": "证件 / 租房合同",
+      "example": "Bring your ID and the lease agreement."
+    },
+    {
+      "id": "property-desk-form",
+      "phrase": "fill out a form",
+      "glossZh": "填表",
+      "example": "Please fill out this form."
+    },
+    {
+      "id": "property-desk-hours",
+      "phrase": "office hours / processing time",
+      "glossZh": "办公时间 / 办理时间",
+      "example": "What are your office hours?"
+    },
+    {
+      "id": "property-desk-note",
+      "phrase": "I'll make a note",
+      "glossZh": "我记一下",
+      "example": "I'll make a note of the time."
+    },
+    {
+      "id": "property-desk-thanks",
+      "phrase": "Thank you for your help",
+      "glossZh": "谢谢您的帮助",
+      "example": "Thank you for your help."
+    },
+    {
+      "id": "property-desk-fee",
+      "phrase": "replacement fee",
+      "glossZh": "补办费用",
+      "example": "Is there a replacement fee?"
+    },
+    {
+      "id": "property-desk-when",
+      "phrase": "Come back tomorrow morning",
+      "glossZh": "明天早上来办理",
+      "example": "Come back tomorrow morning between nine and eleven."
+    },
+    {
+      "id": "property-water-outage",
+      "phrase": "no water / water outage",
+      "glossZh": "停水",
+      "example": "There's no water in my apartment."
+    },
+    {
+      "id": "property-water-property",
+      "phrase": "property management / the property office",
+      "glossZh": "物业",
+      "example": "I'll call property management."
+    },
+    {
+      "id": "property-water-call",
+      "phrase": "call the property office",
+      "glossZh": "拨打物业电话",
+      "example": "I'm calling the property office now."
+    },
+    {
+      "id": "property-water-unit",
+      "phrase": "unit number / apartment number",
+      "glossZh": "门牌号 / 房号",
+      "example": "My unit number is 12B."
+    },
+    {
+      "id": "property-water-building",
+      "phrase": "building / block",
+      "glossZh": "楼栋",
+      "example": "I'm in Building 3, unit 12B."
+    },
+    {
+      "id": "property-water-report",
+      "phrase": "report a problem / file a repair request",
+      "glossZh": "报修",
+      "example": "I'd like to report a water outage."
+    },
+    {
+      "id": "property-water-reason",
+      "phrase": "reason for the outage",
+      "glossZh": "停水原因",
+      "example": "What's the reason for the outage?"
+    },
+    {
+      "id": "property-water-restore",
+      "phrase": "when will water be restored?",
+      "glossZh": "什么时候恢复供水？",
+      "example": "When will the water be restored?"
+    },
+    {
+      "id": "property-water-plumber",
+      "phrase": "plumber / maintenance worker",
+      "glossZh": "水管工 / 维修师傅",
+      "example": "Can a plumber come check?"
+    },
+    {
+      "id": "property-water-schedule",
+      "phrase": "schedule a visit / book a repair",
+      "glossZh": "预约上门检修",
+      "example": "Can we schedule a visit this afternoon?"
+    },
+    {
+      "id": "property-water-wait",
+      "phrase": "wait for an update / notification",
+      "glossZh": "等候通知",
+      "example": "I'll wait for your notification."
+    },
+    {
+      "id": "property-water-hang-up",
+      "phrase": "hang up",
+      "glossZh": "挂断电话",
+      "example": "Okay, I'll hang up and wait."
+    },
+    {
+      "id": "property-water-emergency",
+      "phrase": "emergency repair",
+      "glossZh": "紧急维修",
+      "example": "Is this an emergency repair?"
+    },
+    {
+      "id": "property-water-thanks",
+      "phrase": "Thank you for your help",
+      "glossZh": "谢谢帮忙",
+      "example": "Thank you for your help."
+    },
+    {
+      "id": "property-water-tap",
+      "phrase": "tap / faucet",
+      "glossZh": "水龙头",
+      "example": "No water from any tap."
+    },
+    {
+      "id": "property-water-hot",
+      "phrase": "hot and cold water",
+      "glossZh": "冷热水",
+      "example": "Neither hot nor cold water works."
+    }
+  ],
+  "steps": [
+    {
+      "id": "property-desk-s01",
+      "titleZh": "走到物业前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the property front desk?",
+          "glossZh": "打扰一下——物业前台在哪里？"
+        },
+        {
+          "speaker": "Neighbor",
+          "text": "In the lobby, next to the elevators.",
+          "glossZh": "在大堂，电梯旁边。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll go there.",
+          "glossZh": "谢谢。我过去。"
+        }
+      ],
+      "chapterZh": "小区物业前台咨询"
+    },
+    {
+      "id": "property-desk-s02",
+      "titleZh": "和工作人员打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — good morning.",
+          "glossZh": "打扰一下——早上好。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Good morning. How can I help you?",
+          "glossZh": "早上好。有什么可以帮您？"
+        }
+      ],
+      "chapterZh": "小区物业前台咨询"
+    },
+    {
+      "id": "property-desk-s03",
+      "titleZh": "说明自己要咨询的事情",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to ask about my access card. It stopped working.",
+          "glossZh": "我想咨询门禁卡的事。它刷不开了。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Which building and unit are you in?",
+          "glossZh": "您在哪栋哪户？"
+        },
+        {
+          "speaker": "You",
+          "text": "Building 3, unit 1202.",
+          "glossZh": "3 栋 1202。"
+        }
+      ],
+      "chapterZh": "小区物业前台咨询"
+    },
+    {
+      "id": "property-desk-s04",
+      "titleZh": "听工作人员给出方案",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Here's what we can do. We can reactivate it, or replace it if it's damaged.",
+          "glossZh": "可以这样处理：重新开通，如果坏了就补办。"
+        },
+        {
+          "speaker": "You",
+          "text": "It looks fine. Can you try reactivating first? Is there a fee?",
+          "glossZh": "卡看起来没事。能先试着重开吗？要收费吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Reactivation is free. A replacement fee is 30 if needed.",
+          "glossZh": "重开免费。如果要补办，费用 30。"
+        }
+      ],
+      "chapterZh": "小区物业前台咨询"
+    },
+    {
+      "id": "property-desk-s05",
+      "titleZh": "确认需要提交的材料",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What documents do I need to submit?",
+          "glossZh": "需要提交哪些材料？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Bring your ID and the lease agreement. Please fill out this form.",
+          "glossZh": "带上证件和租房合同。请填这张表。"
+        },
+        {
+          "speaker": "You",
+          "text": "ID, lease, and the form. Got it.",
+          "glossZh": "证件、合同和这张表。明白了。"
+        }
+      ],
+      "chapterZh": "小区物业前台咨询"
+    },
+    {
+      "id": "property-desk-s06",
+      "titleZh": "记下办理时间，道谢离开",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Come back tomorrow morning between nine and eleven.",
+          "glossZh": "明天早上九点到十一点来办理。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll make a note — 9 to 11 tomorrow. Thank you for your help.",
+          "glossZh": "我记一下——明天 9 到 11 点。谢谢您的帮助。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're welcome. See you tomorrow.",
+          "glossZh": "不客气。明天见。"
+        }
+      ],
+      "chapterZh": "小区物业前台咨询"
+    },
+    {
+      "id": "property-water-s01",
+      "titleZh": "发现停水",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's no water from any tap — neither hot nor cold. I need to call property management.",
+          "glossZh": "水龙头完全没水——冷热水都没有。我得给物业打电话。"
+        }
+      ],
+      "chapterZh": "家里停水，联系物业报修"
+    },
+    {
+      "id": "property-water-s02",
+      "titleZh": "拨打物业电话",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hello — is this the property office? I'd like to report a water outage.",
+          "glossZh": "你好——是物业吗？我想报修停水。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes, property office. Go ahead.",
+          "glossZh": "是的，物业。请说。"
+        }
+      ],
+      "chapterZh": "家里停水，联系物业报修"
+    },
+    {
+      "id": "property-water-s03",
+      "titleZh": "报上门牌号",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Your building and unit number, please.",
+          "glossZh": "请报一下楼栋和门牌号。"
+        },
+        {
+          "speaker": "You",
+          "text": "Building 3, unit 12B.",
+          "glossZh": "3 号楼，12B。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Got it — Building 3, 12B.",
+          "glossZh": "记下了——3 号楼 12B。"
+        }
+      ],
+      "chapterZh": "家里停水，联系物业报修"
+    },
+    {
+      "id": "property-water-s04",
+      "titleZh": "说明情况，询问停水原因和恢复时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's no water at all. What's the reason, and when will it be restored?",
+          "glossZh": "完全没水。什么原因？什么时候能恢复？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "There's a pipe issue in Building 3. We're checking now — it may take two to three hours.",
+          "glossZh": "3 号楼有管道问题。正在排查——可能需要两到三小时。"
+        },
+        {
+          "speaker": "You",
+          "text": "Two to three hours. Is it the whole building?",
+          "glossZh": "两到三小时。是整栋楼吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes, several units on your floor are affected.",
+          "glossZh": "是的，你们楼层好几户都受影响。"
+        }
+      ],
+      "chapterZh": "家里停水，联系物业报修"
+    },
+    {
+      "id": "property-water-s05",
+      "titleZh": "预约师傅上门检修（如需）",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "If it isn't fixed by then, can we schedule a plumber to visit my unit?",
+          "glossZh": "如果到时候还没修好，能预约师傅上门看一下吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure. If needed, we can book a visit for 4 p.m. today. Is that okay?",
+          "glossZh": "可以。需要的话今天下午四点上门。可以吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "4 p.m. works. Please call me first.",
+          "glossZh": "四点可以。请先打电话给我。"
+        }
+      ],
+      "chapterZh": "家里停水，联系物业报修"
+    },
+    {
+      "id": "property-water-s06",
+      "titleZh": "挂断电话等候通知",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "We'll update you by text or call. Hang tight.",
+          "glossZh": "我们会短信或电话通知您。请稍候。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. I'll hang up and wait for your notification. Thank you for your help.",
+          "glossZh": "好。我挂了，等你们通知。谢谢帮忙。"
+        }
+      ],
+      "chapterZh": "家里停水，联系物业报修"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pd-lc1",
+      "promptZh": "顾客咨询的是什么问题？",
+      "options": [
+        "快递丢失",
+        "门禁卡刷不开",
+        "水电费账单"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "pd-lc2",
+      "promptZh": "顾客住在哪一户？",
+      "options": [
+        "3 栋 1202",
+        "2 栋 301",
+        "5 栋 801"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "pd-lc3",
+      "promptZh": "重新开通门禁卡收费吗？",
+      "options": [
+        "收 30",
+        "免费",
+        "收 100"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "pd-lc4",
+      "promptZh": "需要提交哪些材料？",
+      "options": [
+        "只带钥匙",
+        "护照和机票",
+        "证件、租房合同和表格"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "pd-lc5",
+      "promptZh": "约定什么时候来办理？",
+      "options": [
+        "今天下午",
+        "明天早上 9 到 11 点",
+        "下周一全天"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "pw-lc1",
+      "promptZh": "报修的门牌号是？",
+      "options": [
+        "1 号楼 12A",
+        "3 号楼 12B",
+        "2 号楼 3C"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "pw-lc2",
+      "promptZh": "停水原因是什么？",
+      "options": [
+        "管道问题",
+        "欠费停水",
+        "市政施工通知"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "pw-lc3",
+      "promptZh": "预计多久可能恢复？",
+      "options": [
+        "半小时",
+        "半天",
+        "两到三小时"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

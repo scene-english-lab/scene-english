@@ -1,0 +1,268 @@
+{
+  "id": "visitor-center",
+  "titleZh": "在景区游客中心咨询",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "visitor-center-desk",
+      "phrase": "visitor center / visitor services",
+      "glossZh": "游客中心 / 游客服务中心",
+      "example": "Where is the visitor center?"
+    },
+    {
+      "id": "visitor-center-route",
+      "phrase": "suggested route / itinerary",
+      "glossZh": "推荐路线 / 游玩路线",
+      "example": "Can you suggest a route for a half-day visit?"
+    },
+    {
+      "id": "visitor-center-ticket",
+      "phrase": "admission ticket / entrance fee",
+      "glossZh": "门票 / 入园费",
+      "example": "How much is the admission ticket?"
+    },
+    {
+      "id": "visitor-center-shuttle",
+      "phrase": "sightseeing bus / shuttle",
+      "glossZh": "观光车 / 摆渡车",
+      "example": "Is there a sightseeing bus inside the park?"
+    },
+    {
+      "id": "visitor-center-hours",
+      "phrase": "opening hours / closing time",
+      "glossZh": "开放时间 / 关门时间",
+      "example": "What are the opening hours today?"
+    },
+    {
+      "id": "visitor-center-restroom",
+      "phrase": "restroom / bathroom",
+      "glossZh": "卫生间",
+      "example": "Where is the nearest restroom?"
+    },
+    {
+      "id": "visitor-center-water",
+      "phrase": "drinking fountain / water station",
+      "glossZh": "饮水点 / 直饮水",
+      "example": "Is there a drinking fountain nearby?"
+    },
+    {
+      "id": "visitor-center-map",
+      "phrase": "guide map / park map",
+      "glossZh": "导览地图",
+      "example": "Could I have a guide map, please?"
+    },
+    {
+      "id": "visitor-center-highlights",
+      "phrase": "must-see spots / highlights",
+      "glossZh": "必看景点 / 亮点",
+      "example": "What are the must-see spots here?"
+    },
+    {
+      "id": "visitor-center-how-long",
+      "phrase": "How long does it take…?",
+      "glossZh": "大概要多久……？",
+      "example": "How long does the main loop take?"
+    },
+    {
+      "id": "visitor-center-directions",
+      "phrase": "How do I get to…?",
+      "glossZh": "怎么去……？",
+      "example": "How do I get to the lake viewpoint?"
+    },
+    {
+      "id": "visitor-center-free",
+      "phrase": "Is it free? / Is there a charge?",
+      "glossZh": "免费吗？ / 收费吗？",
+      "example": "Is the sightseeing bus free?"
+    },
+    {
+      "id": "visitor-center-thanks",
+      "phrase": "Thank you for your help",
+      "glossZh": "谢谢你的帮助",
+      "example": "Thank you for your help. We'll start exploring."
+    },
+    {
+      "id": "visitor-center-start",
+      "phrase": "We'll start from…",
+      "glossZh": "我们从……开始",
+      "example": "We'll start from the east gate trail."
+    },
+    {
+      "id": "visitor-center-crowd",
+      "phrase": "less crowded / quieter path",
+      "glossZh": "人少一点 / 更安静的路线",
+      "example": "Is there a less crowded path?"
+    },
+    {
+      "id": "visitor-center-audio",
+      "phrase": "audio guide",
+      "glossZh": "语音导览",
+      "example": "Do you offer an audio guide?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "visitor-center-s01",
+      "titleZh": "走到景区游客服务中心",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the visitor center?",
+          "glossZh": "打扰一下——游客中心在哪里？"
+        },
+        {
+          "speaker": "Passerby",
+          "text": "Straight ahead, past the ticket booth. You'll see the big Visitor Services sign.",
+          "glossZh": "一直往前，过售票处。你会看到大大的「游客服务」牌子。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll head there.",
+          "glossZh": "谢谢。我过去。"
+        }
+      ]
+    },
+    {
+      "id": "visitor-center-s02",
+      "titleZh": "向工作人员咨询游玩路线",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — can you suggest a route for a half-day visit? What are the must-see spots?",
+          "glossZh": "你好——能推荐半天的游玩路线吗？有哪些必看景点？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Start at the lake viewpoint, then the temple trail, and finish at the east garden. About three hours if you walk.",
+          "glossZh": "先去湖边观景台，再走寺庙步道，最后到东花园。步行大约三小时。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is there a less crowded path?",
+          "glossZh": "有没有人少一点的路线？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Take the side path behind the temple — quieter, same views.",
+          "glossZh": "走寺庙后面的支路——更安静，风景一样。"
+        }
+      ]
+    },
+    {
+      "id": "visitor-center-s03",
+      "titleZh": "询问门票、观光车、开放时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is the admission ticket? And is there a sightseeing bus?",
+          "glossZh": "门票多少钱？有观光车吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Tickets are sixty yuan. The shuttle runs every twenty minutes — ten yuan per ride.",
+          "glossZh": "门票六十元。摆渡车二十分钟一班——一趟十元。"
+        },
+        {
+          "speaker": "You",
+          "text": "What are the opening hours today?",
+          "glossZh": "今天开放时间是几点到几点？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Eight to six. Last entry at five-thirty.",
+          "glossZh": "早八点到晚六点。五点半停止入园。"
+        }
+      ]
+    },
+    {
+      "id": "visitor-center-s04",
+      "titleZh": "询问卫生间、饮水点位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Where is the nearest restroom? And is there a drinking fountain?",
+          "glossZh": "最近的卫生间在哪？有饮水点吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Restrooms are behind this building. Water stations are marked with blue icons on the map.",
+          "glossZh": "卫生间在这栋楼后面。饮水点在地图上用蓝色图标标出来了。"
+        }
+      ]
+    },
+    {
+      "id": "visitor-center-s05",
+      "titleZh": "领取导览地图",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could I have a guide map, please?",
+          "glossZh": "可以给我一张导览地图吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Here you go. The red dots are the highlights I mentioned.",
+          "glossZh": "给你。红点就是我刚说的那些亮点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. Do you offer an audio guide too?",
+          "glossZh": "太好了。有语音导览吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes — scan the QR code on the map cover.",
+          "glossZh": "有——扫地图封面的二维码就行。"
+        }
+      ]
+    },
+    {
+      "id": "visitor-center-s06",
+      "titleZh": "道谢，开始游览",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thank you for your help. We'll start from the lake viewpoint.",
+          "glossZh": "谢谢你的帮助。我们从湖边观景台开始。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Enjoy your visit. Have a great day!",
+          "glossZh": "祝游览愉快。玩得开心！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "vc-lc1",
+      "promptZh": "工作人员推荐的半天路线大约需要多久？",
+      "options": ["一小时", "三小时", "一整天"],
+      "answerIndex": 1
+    },
+    {
+      "id": "vc-lc2",
+      "promptZh": "门票多少钱？",
+      "options": ["六十元", "十元", "免费"],
+      "answerIndex": 0
+    },
+    {
+      "id": "vc-lc3",
+      "promptZh": "今天最晚几点入园？",
+      "options": ["六点", "八点", "五点半"],
+      "answerIndex": 2
+    },
+    {
+      "id": "vc-lc4",
+      "promptZh": "饮水点在地图上用什么标记？",
+      "options": ["红色圆点", "蓝色图标", "黄色箭头"],
+      "answerIndex": 1
+    },
+    {
+      "id": "vc-lc5",
+      "promptZh": "人少一点的路线怎么走？",
+      "options": ["寺庙后面的支路", "正门大路", "售票处旁边"],
+      "answerIndex": 0
+    }
+  ]
+}

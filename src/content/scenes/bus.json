@@ -1,0 +1,759 @@
+{
+  "id": "bus",
+  "titleZh": "公交车乘车与公交卡充值",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "bus-ask-route-stop",
+      "phrase": "bus stop / bus shelter",
+      "glossZh": "公交站台",
+      "example": "I'm waiting at the bus stop."
+    },
+    {
+      "id": "bus-ask-route-unsure",
+      "phrase": "I'm not sure which bus…",
+      "glossZh": "不确定坐哪路车",
+      "example": "I'm not sure which bus goes downtown."
+    },
+    {
+      "id": "bus-ask-route-excuse",
+      "phrase": "Excuse me — do you know…?",
+      "glossZh": "打扰一下，请问……？",
+      "example": "Excuse me — do you know which bus goes to City Hall?"
+    },
+    {
+      "id": "bus-ask-route-number",
+      "phrase": "bus number / route number",
+      "glossZh": "车次 / 线路号",
+      "example": "Is the number 12 bus coming?"
+    },
+    {
+      "id": "bus-ask-route-direction",
+      "phrase": "direction / which way",
+      "glossZh": "方向",
+      "example": "Does this bus go toward downtown?"
+    },
+    {
+      "id": "bus-ask-route-destination",
+      "phrase": "Does this bus go to…?",
+      "glossZh": "这班车到……吗？",
+      "example": "Does this bus go to City Hall?"
+    },
+    {
+      "id": "bus-ask-route-arrive",
+      "phrase": "arrive at / get to",
+      "glossZh": "到达",
+      "example": "Will it get me to City Hall?"
+    },
+    {
+      "id": "bus-ask-route-transfer",
+      "phrase": "Do I need to transfer?",
+      "glossZh": "需要换乘吗？",
+      "example": "Do I need to transfer?"
+    },
+    {
+      "id": "bus-ask-route-thanks",
+      "phrase": "Thanks so much / Appreciate it",
+      "glossZh": "非常感谢",
+      "example": "Thanks so much for your help."
+    },
+    {
+      "id": "bus-ask-route-wait",
+      "phrase": "keep waiting / wait a bit more",
+      "glossZh": "继续等候",
+      "example": "I'll keep waiting here."
+    },
+    {
+      "id": "bus-ask-route-sign",
+      "phrase": "route sign / timetable",
+      "glossZh": "线路牌 / 时刻表",
+      "example": "The route sign is hard to read."
+    },
+    {
+      "id": "bus-ask-route-coming",
+      "phrase": "the next bus / it's coming soon",
+      "glossZh": "下一班车 / 快来了",
+      "example": "The next number 12 should be here in five minutes."
+    },
+    {
+      "id": "bus-ask-route-side",
+      "phrase": "this side of the street",
+      "glossZh": "马路这一侧",
+      "example": "Is this the right side for downtown?"
+    },
+    {
+      "id": "bus-ask-route-confirm",
+      "phrase": "Just to confirm…",
+      "glossZh": "再确认一下……",
+      "example": "Just to confirm — number 12 toward downtown, right?"
+    },
+    {
+      "id": "bus-ask-route-passenger",
+      "phrase": "fellow passenger / someone waiting",
+      "glossZh": "候车乘客",
+      "example": "I'll ask a fellow passenger."
+    },
+    {
+      "id": "bus-stop",
+      "phrase": "bus stop",
+      "glossZh": "公交站台",
+      "example": "Where is the nearest bus stop?"
+    },
+    {
+      "id": "bus-shelter",
+      "phrase": "bus shelter",
+      "glossZh": "候车亭",
+      "example": "Let's wait under the bus shelter."
+    },
+    {
+      "id": "bus-route-sign",
+      "phrase": "route sign / stop board",
+      "glossZh": "站牌",
+      "example": "Check the route sign for Line 12."
+    },
+    {
+      "id": "bus-route",
+      "phrase": "bus route / line",
+      "glossZh": "线路",
+      "example": "Which bus route goes downtown?"
+    },
+    {
+      "id": "bus-direction",
+      "phrase": "toward… / bound for…",
+      "glossZh": "开往……方向",
+      "example": "This stop is for buses toward the station."
+    },
+    {
+      "id": "bus-arrive",
+      "phrase": "The bus is coming",
+      "glossZh": "公交车来了",
+      "example": "The bus is coming. Please queue up."
+    },
+    {
+      "id": "bus-queue",
+      "phrase": "line up / queue up",
+      "glossZh": "排队",
+      "example": "Please line up to board."
+    },
+    {
+      "id": "bus-board",
+      "phrase": "board the bus",
+      "glossZh": "上车",
+      "example": "Let people off before you board."
+    },
+    {
+      "id": "bus-fare-code",
+      "phrase": "transit QR code",
+      "glossZh": "乘车码",
+      "example": "I'll scan my transit QR code."
+    },
+    {
+      "id": "bus-coin",
+      "phrase": "drop a coin / pay the fare",
+      "glossZh": "投币",
+      "example": "You can drop a coin in the fare box."
+    },
+    {
+      "id": "bus-fare-box",
+      "phrase": "fare box",
+      "glossZh": "投币箱",
+      "example": "Put the fare in the fare box."
+    },
+    {
+      "id": "bus-hold-on",
+      "phrase": "hold on tight",
+      "glossZh": "扶好站稳",
+      "example": "Please hold on tight. The bus may brake."
+    },
+    {
+      "id": "bus-handrail",
+      "phrase": "handrail / grab bar",
+      "glossZh": "扶手",
+      "example": "Grab the handrail and stand steady."
+    },
+    {
+      "id": "bus-announcement",
+      "phrase": "next stop",
+      "glossZh": "下一站",
+      "example": "The next stop is Central Park."
+    },
+    {
+      "id": "bus-getting-off",
+      "phrase": "I'm getting off soon",
+      "glossZh": "我快到站了",
+      "example": "Excuse me — I'm getting off soon."
+    },
+    {
+      "id": "bus-door",
+      "phrase": "move to the door",
+      "glossZh": "移步到车门",
+      "example": "Please move to the door before your stop."
+    },
+    {
+      "id": "bus-get-off",
+      "phrase": "get off the bus",
+      "glossZh": "下车",
+      "example": "This is my stop. I'm getting off."
+    },
+    {
+      "id": "bus-which-line",
+      "phrase": "Which bus goes to…?",
+      "glossZh": "哪路车去……？",
+      "example": "Which bus goes to the train station?"
+    },
+    {
+      "id": "bus-does-this-stop",
+      "phrase": "Does this bus stop at…?",
+      "glossZh": "这班车停……吗？",
+      "example": "Does this bus stop at City Library?"
+    },
+    {
+      "id": "bus-help",
+      "phrase": "Excuse me, can you help me?",
+      "glossZh": "打扰一下，能帮我一下吗？",
+      "example": "Excuse me, can you help me find the right bus?"
+    },
+    {
+      "id": "bct-topup",
+      "phrase": "top up a card",
+      "glossZh": "给卡充值",
+      "example": "I need to top up my transit card."
+    },
+    {
+      "id": "bct-transit-card",
+      "phrase": "transit card / bus card",
+      "glossZh": "公交卡",
+      "example": "Where can I top up my transit card?"
+    },
+    {
+      "id": "bct-service-point",
+      "phrase": "service point",
+      "glossZh": "充值网点",
+      "example": "There's a service point near the station."
+    },
+    {
+      "id": "bct-machine",
+      "phrase": "self-service machine",
+      "glossZh": "自助充值机",
+      "example": "You can use the self-service machine."
+    },
+    {
+      "id": "bct-place-card",
+      "phrase": "place your card on the reader",
+      "glossZh": "把卡放在读卡区",
+      "example": "Place your card on the reader."
+    },
+    {
+      "id": "bct-amount",
+      "phrase": "top-up amount",
+      "glossZh": "充值金额",
+      "example": "Choose a top-up amount."
+    },
+    {
+      "id": "bct-pay",
+      "phrase": "pay by mobile",
+      "glossZh": "手机支付",
+      "example": "You can pay by mobile."
+    },
+    {
+      "id": "bct-success",
+      "phrase": "top-up successful",
+      "glossZh": "充值成功",
+      "example": "The screen says top-up successful."
+    },
+    {
+      "id": "bct-balance",
+      "phrase": "check the balance",
+      "glossZh": "查看余额",
+      "example": "Check the balance before you leave."
+    },
+    {
+      "id": "bct-keep-card",
+      "phrase": "keep your card safe",
+      "glossZh": "收好卡",
+      "example": "Keep your card safe."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bus-ask-route-s01",
+      "titleZh": "站在公交站台，不确定线路",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm at the bus stop, but I'm not sure which bus goes to City Hall. The route sign is hard to read.",
+          "glossZh": "我在公交站台，但不确定哪路车去市政厅。线路牌看不清。"
+        }
+      ],
+      "chapterZh": "在公交站等车，询问路人线路"
+    },
+    {
+      "id": "bus-ask-route-s02",
+      "titleZh": "礼貌询问旁边候车乘客",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — do you know which bus goes to City Hall?",
+          "glossZh": "打扰一下——请问哪路车去市政厅？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Sure. Take the number 12 toward downtown.",
+          "glossZh": "当然。坐 12 路往市中心方向。"
+        }
+      ],
+      "chapterZh": "在公交站等车，询问路人线路"
+    },
+    {
+      "id": "bus-ask-route-s03",
+      "titleZh": "确认车次、方向、是否到达目的地",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to confirm — number 12 toward downtown. Does it go all the way to City Hall?",
+          "glossZh": "再确认一下——12 路往市中心。能直达市政厅吗？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Yes. No transfer needed. City Hall is about eight stops.",
+          "glossZh": "能。不用换乘。市政厅大概八站。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is this the right side of the street for that direction?",
+          "glossZh": "去那个方向是站在马路这一侧吗？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Yes. The next number 12 should be here in five minutes.",
+          "glossZh": "对。下一班 12 路大概五分钟到。"
+        }
+      ],
+      "chapterZh": "在公交站等车，询问路人线路"
+    },
+    {
+      "id": "bus-ask-route-s04",
+      "titleZh": "道谢，继续等候",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks so much for your help. I'll keep waiting here.",
+          "glossZh": "非常感谢。我继续在这儿等。"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "No problem. Have a good ride.",
+          "glossZh": "没事。一路顺利。"
+        }
+      ],
+      "chapterZh": "在公交站等车，询问路人线路"
+    },
+    {
+      "id": "bus-s01",
+      "titleZh": "走到公交站台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the nearest bus stop?",
+          "glossZh": "打扰一下——最近的公交站台在哪里？"
+        },
+        {
+          "speaker": "Passerby",
+          "text": "Just around the corner. See the shelter?",
+          "glossZh": "就在拐角那边。看到候车亭了吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll head over there.",
+          "glossZh": "谢谢。我过去。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bus-s02",
+      "titleZh": "查看站牌，确认线路和方向",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me check the route sign. I need Line 12 toward the station.",
+          "glossZh": "我看一下站牌。我要坐 12 路开往火车站方向。"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — does Line 12 stop here toward the station?",
+          "glossZh": "打扰一下——12 路开往火车站是从这里坐吗？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Yes. This side is toward the station.",
+          "glossZh": "对。这一侧是开往火车站方向。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Line 12 toward the station.",
+          "glossZh": "明白了。12 路开往火车站。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bus-s03",
+      "titleZh": "等候公交车到来",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll wait under the bus shelter.",
+          "glossZh": "我在候车亭等着。"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Line 12 should be here in a few minutes.",
+          "glossZh": "12 路大概几分钟就到。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bus-s04",
+      "titleZh": "公交车到站，排队上车",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "The bus is arriving. Please line up and let passengers off first.",
+          "glossZh": "公交车到了。请排队，先下后上。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll wait, then board after people get off.",
+          "glossZh": "我先等一下，等人下完再上车。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bus-s05",
+      "titleZh": "刷乘车码或者投币",
+      "turns": [
+        {
+          "speaker": "Driver",
+          "text": "Fare, please. Scan your code or drop a coin.",
+          "glossZh": "请付车费。刷码或投币。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll scan my transit QR code.",
+          "glossZh": "我刷一下乘车码。"
+        },
+        {
+          "speaker": "Driver",
+          "text": "All set. Move back, please.",
+          "glossZh": "好了。请往后走。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bus-s06",
+      "titleZh": "往后走，站稳扶好",
+      "turns": [
+        {
+          "speaker": "Driver",
+          "text": "Please hold on tight. Standing room only.",
+          "glossZh": "请扶好站稳。没有座位了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'll grab the handrail and stand steady.",
+          "glossZh": "好——我抓住扶手站稳。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bus-s07",
+      "titleZh": "留意车内报站",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Next stop: Market Street. Then City Library.",
+          "glossZh": "下一站：市场街。然后是市图书馆。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sorry — I didn't catch that. Was City Library next?",
+          "glossZh": "抱歉——没听清。下一站是市图书馆吗？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Not yet. One more stop after Market Street.",
+          "glossZh": "还没到。市场街后再过一站。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bus-s08",
+      "titleZh": "快到站，移步到车门",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Next stop: City Library.",
+          "glossZh": "下一站：市图书馆。"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — I'm getting off soon. Could I get to the door?",
+          "glossZh": "借过——我快到站了。能让我到车门边吗？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Of course. Go ahead.",
+          "glossZh": "当然。请吧。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bus-s09",
+      "titleZh": "到站下车",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "City Library. Please watch your step getting off.",
+          "glossZh": "市图书馆到了。下车请小心脚下。"
+        },
+        {
+          "speaker": "You",
+          "text": "This is my stop. Time to get off.",
+          "glossZh": "到站了。该下车了。"
+        }
+      ],
+      "chapterZh": "公交车乘车"
+    },
+    {
+      "id": "bct-s01",
+      "titleZh": "到充值网点 / 自助充值机",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "My transit card is low. Let's find a top-up machine.",
+          "glossZh": "公交卡余额不多了。找个充值机。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "There's a self-service machine by the entrance.",
+          "glossZh": "入口旁边有自助充值机。"
+        }
+      ],
+      "chapterZh": "公交卡充值"
+    },
+    {
+      "id": "bct-s02",
+      "titleZh": "拿出公交卡",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Welcome. Please place your card on the reader.",
+          "glossZh": "欢迎。请把卡放在读卡区。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card on the reader. It shows a balance of six yuan.",
+          "glossZh": "卡放上去了。显示余额六元。"
+        }
+      ],
+      "chapterZh": "公交卡充值"
+    },
+    {
+      "id": "bct-s03",
+      "titleZh": "选择充值金额",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please select a top-up amount: 20, 50, or 100.",
+          "glossZh": "请选择充值金额：20、50 或 100。"
+        },
+        {
+          "speaker": "You",
+          "text": "Fifty, please. That should last a couple of weeks.",
+          "glossZh": "充五十。应该够用两三周。"
+        }
+      ],
+      "chapterZh": "公交卡充值"
+    },
+    {
+      "id": "bct-s04",
+      "titleZh": "付款",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please scan the QR code to pay fifty yuan.",
+          "glossZh": "请扫码支付五十元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Payment sent. The machine is processing.",
+          "glossZh": "付款好了。机器正在处理。"
+        }
+      ],
+      "chapterZh": "公交卡充值"
+    },
+    {
+      "id": "bct-s05",
+      "titleZh": "确认充值成功，查看余额",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Top-up successful. Your new balance is fifty-six yuan.",
+          "glossZh": "充值成功。新余额五十六元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Fifty-six. That's correct.",
+          "glossZh": "五十六。没错。"
+        }
+      ],
+      "chapterZh": "公交卡充值"
+    },
+    {
+      "id": "bct-s06",
+      "titleZh": "收好卡片离开",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please take your card.",
+          "glossZh": "请取走您的卡。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card in my wallet. Ready to catch the bus.",
+          "glossZh": "卡放进钱包。可以去坐公交了。"
+        }
+      ],
+      "chapterZh": "公交卡充值"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bar-lc1",
+      "promptZh": "目的地是哪里？",
+      "options": [
+        "机场",
+        "市政厅",
+        "火车站"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bar-lc2",
+      "promptZh": "应坐哪路车、哪个方向？",
+      "options": [
+        "12 路往市中心",
+        "8 路往机场",
+        "5 路往港口"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bar-lc3",
+      "promptZh": "需要换乘吗？",
+      "options": [
+        "要换乘一次",
+        "要换乘两次",
+        "不用换乘"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bar-lc4",
+      "promptZh": "下一班大约多久到？",
+      "options": [
+        "一分钟",
+        "五分钟",
+        "二十分钟"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bus-lc1",
+      "promptZh": "应坐哪路车、哪个方向？",
+      "options": [
+        "8 路开往机场",
+        "12 路开往火车站",
+        "5 路开往港口"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bus-lc2",
+      "promptZh": "上车时可以怎样付车费？",
+      "options": [
+        "刷乘车码或投币",
+        "只收现金找零",
+        "下车再付"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bus-lc3",
+      "promptZh": "市图书馆在市场街之后第几站？",
+      "options": [
+        "马上到",
+        "再过两站",
+        "再过一站"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "bus-lc4",
+      "promptZh": "站着乘车时应做什么？",
+      "options": [
+        "扶好站稳",
+        "站在车门中间",
+        "靠司机聊天"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bct-lc1",
+      "promptZh": "卡里原来有多少余额？",
+      "options": [
+        "6 元",
+        "20 元",
+        "56 元"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bct-lc2",
+      "promptZh": "客户充了多少钱？",
+      "options": [
+        "20",
+        "50",
+        "100"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bct-lc3",
+      "promptZh": "充值后余额多少？",
+      "options": [
+        "50",
+        "56",
+        "106"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bct-lc4",
+      "promptZh": "怎么付款？",
+      "options": [
+        "现金",
+        "扫码支付",
+        "银行卡"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

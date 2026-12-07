@@ -1,0 +1,539 @@
+{
+  "id": "rideshare",
+  "titleZh": "打车 / 网约车（含久等联系司机）",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "rideshare-call",
+      "phrase": "call a ride / book a car",
+      "glossZh": "叫车 / 约车",
+      "example": "I'll call a ride on the app."
+    },
+    {
+      "id": "rideshare-wait",
+      "phrase": "waiting for the car",
+      "glossZh": "等车",
+      "example": "I'm waiting for the car."
+    },
+    {
+      "id": "rideshare-eta",
+      "phrase": "arriving in… minutes",
+      "glossZh": "……分钟后到达",
+      "example": "Your driver is arriving in three minutes."
+    },
+    {
+      "id": "rideshare-plate",
+      "phrase": "license plate",
+      "glossZh": "车牌号",
+      "example": "Please check the license plate."
+    },
+    {
+      "id": "rideshare-driver",
+      "phrase": "driver",
+      "glossZh": "司机",
+      "example": "Is this my driver?"
+    },
+    {
+      "id": "rideshare-confirm",
+      "phrase": "confirm the car",
+      "glossZh": "核对车辆",
+      "example": "Let me confirm the car and plate."
+    },
+    {
+      "id": "rideshare-destination",
+      "phrase": "destination",
+      "glossZh": "目的地",
+      "example": "My destination is City Hall."
+    },
+    {
+      "id": "rideshare-drop-off",
+      "phrase": "drop me off at…",
+      "glossZh": "送到……",
+      "example": "Please drop me off at the main entrance."
+    },
+    {
+      "id": "rideshare-route",
+      "phrase": "route / way",
+      "glossZh": "路线",
+      "example": "Is this the best route?"
+    },
+    {
+      "id": "rideshare-highway",
+      "phrase": "take the highway / avoid…",
+      "glossZh": "走高速 / 避开……",
+      "example": "Can we take the highway?"
+    },
+    {
+      "id": "rideshare-traffic",
+      "phrase": "heavy traffic",
+      "glossZh": "堵车",
+      "example": "There's heavy traffic ahead."
+    },
+    {
+      "id": "rideshare-turn",
+      "phrase": "turn left / right",
+      "glossZh": "左转 / 右转",
+      "example": "Please turn left at the next light."
+    },
+    {
+      "id": "rideshare-here",
+      "phrase": "We're here / This is fine",
+      "glossZh": "到了 / 这里就行",
+      "example": "We're here. This is fine."
+    },
+    {
+      "id": "rideshare-pay",
+      "phrase": "pay in the app / cash",
+      "glossZh": "在 App 里付款 / 现金",
+      "example": "I'll pay in the app."
+    },
+    {
+      "id": "rideshare-fare",
+      "phrase": "fare",
+      "glossZh": "车费",
+      "example": "What's the fare?"
+    },
+    {
+      "id": "rideshare-thanks",
+      "phrase": "Thanks for the ride",
+      "glossZh": "谢谢载我",
+      "example": "Thanks for the ride!"
+    },
+    {
+      "id": "rideshare-seatbelt",
+      "phrase": "seatbelt",
+      "glossZh": "安全带",
+      "example": "Please buckle your seatbelt."
+    },
+    {
+      "id": "rideshare-name",
+      "phrase": "Are you…?",
+      "glossZh": "您是……吗？",
+      "example": "Hi — are you Alex?"
+    },
+    {
+      "id": "rideshare-pin",
+      "phrase": "pickup pin / meeting point",
+      "glossZh": "上车点",
+      "example": "I'm at the pickup pin."
+    },
+    {
+      "id": "rideshare-share",
+      "phrase": "share my trip",
+      "glossZh": "分享行程",
+      "example": "I'll share my trip with a friend."
+    },
+    {
+      "id": "rideshare-wait-book",
+      "phrase": "book a ride / call a car on the app",
+      "glossZh": "平台叫车",
+      "example": "I'll book a ride on the app."
+    },
+    {
+      "id": "rideshare-wait-accepted",
+      "phrase": "driver accepted / matched",
+      "glossZh": "司机接单",
+      "example": "A driver has accepted your ride."
+    },
+    {
+      "id": "rideshare-wait-delay",
+      "phrase": "still waiting / hasn't arrived",
+      "glossZh": "还没到 / 久等",
+      "example": "I've been waiting a long time and the car hasn't arrived."
+    },
+    {
+      "id": "rideshare-wait-call-driver",
+      "phrase": "call the driver",
+      "glossZh": "拨打司机电话",
+      "example": "I'll call the driver."
+    },
+    {
+      "id": "rideshare-wait-location",
+      "phrase": "Where are you now?",
+      "glossZh": "你现在在哪里？",
+      "example": "Hi — where are you now?"
+    },
+    {
+      "id": "rideshare-wait-eta",
+      "phrase": "ETA / estimated arrival",
+      "glossZh": "预计到达时间",
+      "example": "What's your ETA?"
+    },
+    {
+      "id": "rideshare-wait-pin",
+      "phrase": "pickup pin / exact spot",
+      "glossZh": "上车点 / 准确位置",
+      "example": "I'm at the exact pickup pin by the lobby."
+    },
+    {
+      "id": "rideshare-wait-landmark",
+      "phrase": "landmark / next to…",
+      "glossZh": "地标 / 在……旁边",
+      "example": "I'm next to the coffee shop entrance."
+    },
+    {
+      "id": "rideshare-wait-rain",
+      "phrase": "It's raining hard",
+      "glossZh": "雨下得很大",
+      "example": "It's raining hard — visibility is low."
+    },
+    {
+      "id": "rideshare-wait-still",
+      "phrase": "Can you still pick me up?",
+      "glossZh": "还能来接我吗？",
+      "example": "Can you still pick me up?"
+    },
+    {
+      "id": "rideshare-wait-traffic",
+      "phrase": "stuck in traffic",
+      "glossZh": "堵在路上",
+      "example": "I'm stuck in traffic two blocks away."
+    },
+    {
+      "id": "rideshare-wait-plate",
+      "phrase": "license plate",
+      "glossZh": "车牌号",
+      "example": "Your plate is ABC-123, right?"
+    },
+    {
+      "id": "rideshare-wait-cancel",
+      "phrase": "cancel the ride",
+      "glossZh": "取消订单",
+      "example": "Should I cancel and rebook?"
+    },
+    {
+      "id": "rideshare-wait-minutes",
+      "phrase": "about… minutes away",
+      "glossZh": "大约还有……分钟",
+      "example": "I'm about eight minutes away."
+    },
+    {
+      "id": "rideshare-wait-umbrella",
+      "phrase": "under the umbrella / covered entrance",
+      "glossZh": "在伞下 / 有顶入口",
+      "example": "I'm waiting under the covered entrance."
+    },
+    {
+      "id": "rideshare-wait-wave",
+      "phrase": "I'll wave when I see you",
+      "glossZh": "看到你我会招手",
+      "example": "I'll wave when I see your car."
+    }
+  ],
+  "steps": [
+    {
+      "id": "rideshare-s01",
+      "titleZh": "在路边 / 平台叫车，等候车辆",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll book a car on the app. Pickup is here on the curb.",
+          "glossZh": "我用 App 叫车。上车点就在路边。"
+        },
+        {
+          "speaker": "App",
+          "text": "Driver Alex · car ABC-1234 · arriving in three minutes.",
+          "glossZh": "司机 Alex · 车牌 ABC-1234 · 三分钟后到达。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. I'm waiting for the car.",
+          "glossZh": "好。我在等车。"
+        }
+      ],
+      "chapterZh": "打车 / 网约车流程"
+    },
+    {
+      "id": "rideshare-s02",
+      "titleZh": "车辆到达，核对车牌",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is this ABC-1234? Hi — are you Alex?",
+          "glossZh": "这是 ABC-1234 吗？你好——你是 Alex 吗？"
+        },
+        {
+          "speaker": "Driver",
+          "text": "Yes. For Chen to City Hall?",
+          "glossZh": "是的。Chen，去市政厅？"
+        },
+        {
+          "speaker": "You",
+          "text": "That's me. Plate matches. I'll get in.",
+          "glossZh": "是我。车牌对上了。我上车。"
+        }
+      ],
+      "chapterZh": "打车 / 网约车流程"
+    },
+    {
+      "id": "rideshare-s03",
+      "titleZh": "上车，告知司机目的地",
+      "turns": [
+        {
+          "speaker": "Driver",
+          "text": "Please buckle your seatbelt. Where to?",
+          "glossZh": "请系好安全带。去哪里？"
+        },
+        {
+          "speaker": "You",
+          "text": "City Hall, please. Drop me off at the main entrance.",
+          "glossZh": "去市政厅。送到正门就行。"
+        }
+      ],
+      "chapterZh": "打车 / 网约车流程"
+    },
+    {
+      "id": "rideshare-s04",
+      "titleZh": "确认路线，沟通是否走某条路",
+      "turns": [
+        {
+          "speaker": "Driver",
+          "text": "The app suggests the highway. Is that okay?",
+          "glossZh": "App 建议走高速。可以吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — take the highway. Please avoid the downtown rush if you can.",
+          "glossZh": "好——走高速。如果可以，尽量避开市中心拥堵。"
+        },
+        {
+          "speaker": "Driver",
+          "text": "Got it. Highway it is.",
+          "glossZh": "明白。就走高速。"
+        }
+      ],
+      "chapterZh": "打车 / 网约车流程"
+    },
+    {
+      "id": "rideshare-s05",
+      "titleZh": "途中留意路线",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hmm — is this the right way? The map shows a left turn soon.",
+          "glossZh": "嗯——这条路对吗？地图显示马上要左转。"
+        },
+        {
+          "speaker": "Driver",
+          "text": "Yes. There's heavy traffic ahead, so we'll turn left at the next light.",
+          "glossZh": "对。前面堵，所以下个红绿灯左转。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. Thanks for checking.",
+          "glossZh": "好。谢谢确认。"
+        }
+      ],
+      "chapterZh": "打车 / 网约车流程"
+    },
+    {
+      "id": "rideshare-s06",
+      "titleZh": "到达目的地，下车结算",
+      "turns": [
+        {
+          "speaker": "Driver",
+          "text": "We're here — City Hall main entrance.",
+          "glossZh": "到了——市政厅正门。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. This is fine. I'll pay in the app.",
+          "glossZh": "很好。这里就行。我在 App 里付款。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for the ride!",
+          "glossZh": "谢谢载我！"
+        },
+        {
+          "speaker": "Driver",
+          "text": "You're welcome. Have a good day!",
+          "glossZh": "不客气。祝你今天愉快！"
+        }
+      ],
+      "chapterZh": "打车 / 网约车流程"
+    },
+    {
+      "id": "rideshare-wait-s01",
+      "titleZh": "平台叫车，司机接单",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It's raining hard. I'll book a ride on the app.",
+          "glossZh": "雨下得很大。我在平台叫车。"
+        },
+        {
+          "speaker": "App",
+          "text": "Driver accepted. Plate ABC-123. Arriving in six minutes.",
+          "glossZh": "司机已接单。车牌 ABC-123。预计六分钟到达。"
+        }
+      ],
+      "chapterZh": "雨天打车长时间等不到车，联系司机"
+    },
+    {
+      "id": "rideshare-wait-s02",
+      "titleZh": "长时间没有抵达，拨打司机电话",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've been waiting over fifteen minutes and the car still hasn't arrived. I'll call the driver.",
+          "glossZh": "已经等了十五分钟以上，车还没到。我打给司机。"
+        },
+        {
+          "speaker": "You",
+          "text": "Hi — this is your passenger. Where are you now?",
+          "glossZh": "你好——我是你的乘客。你现在在哪里？"
+        }
+      ],
+      "chapterZh": "雨天打车长时间等不到车，联系司机"
+    },
+    {
+      "id": "rideshare-wait-s03",
+      "titleZh": "确认司机位置、预计到达时间",
+      "turns": [
+        {
+          "speaker": "Driver",
+          "text": "Sorry for the wait. I'm stuck in traffic two blocks away. About eight minutes.",
+          "glossZh": "抱歉久等了。我堵在两个街区外。大约还有八分钟。"
+        },
+        {
+          "speaker": "You",
+          "text": "Eight minutes. Got it. Plate ABC-123, right?",
+          "glossZh": "八分钟。明白了。车牌是 ABC-123 对吗？"
+        },
+        {
+          "speaker": "Driver",
+          "text": "Yes. ABC-123. Silver sedan.",
+          "glossZh": "对。ABC-123。银色轿车。"
+        }
+      ],
+      "chapterZh": "雨天打车长时间等不到车，联系司机"
+    },
+    {
+      "id": "rideshare-wait-s04",
+      "titleZh": "沟通自己所在的准确位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm at the exact pickup pin — under the covered entrance, next to the coffee shop.",
+          "glossZh": "我就在上车点——有顶入口下面，咖啡馆旁边。"
+        },
+        {
+          "speaker": "Driver",
+          "text": "Okay. Covered entrance by the coffee shop. I'll look for you.",
+          "glossZh": "好。咖啡馆旁有顶入口。我会找你。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll wave when I see your car.",
+          "glossZh": "看到你的车我会招手。"
+        }
+      ],
+      "chapterZh": "雨天打车长时间等不到车，联系司机"
+    },
+    {
+      "id": "rideshare-wait-s05",
+      "titleZh": "确认是否还能接到自己",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can you still pick me up, or should I cancel and rebook?",
+          "glossZh": "你还能来接我吗？还是我取消重叫？"
+        },
+        {
+          "speaker": "Driver",
+          "text": "I can still pick you up. Don't cancel — I'm almost there.",
+          "glossZh": "还能接。别取消——我快到了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. I'll keep waiting here. Thanks.",
+          "glossZh": "好。我继续在这儿等。谢谢。"
+        }
+      ],
+      "chapterZh": "雨天打车长时间等不到车，联系司机"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rs-lc1",
+      "promptZh": "车牌号是什么？",
+      "options": [
+        "ABC-1234",
+        "XYZ-5678",
+        "AAA-0001"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rs-lc2",
+      "promptZh": "目的地是哪里、在哪下车？",
+      "options": [
+        "机场，到达口",
+        "市政厅，正门",
+        "酒店，后门"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rs-lc3",
+      "promptZh": "乘客希望走哪条路？",
+      "options": [
+        "市区小路",
+        "高速",
+        "海边公路"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rs-lc4",
+      "promptZh": "为什么中途要左转？",
+      "options": [
+        "前面堵车",
+        "油快没了",
+        "司机想抄近路回家"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rs-lc5",
+      "promptZh": "最后怎么付款？",
+      "options": [
+        "现金给司机",
+        "在 App 里付款",
+        "到公司报销后再付"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rw-lc1",
+      "promptZh": "司机接单时显示的车牌是？",
+      "options": [
+        "XYZ-999",
+        "ABC-123",
+        "DEF-456"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rw-lc2",
+      "promptZh": "打电话时司机说自己在哪、还要多久？",
+      "options": [
+        "两个街区外，约八分钟",
+        "已经到楼下",
+        "在机场"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rw-lc3",
+      "promptZh": "乘客描述的准确位置是？",
+      "options": [
+        "地下停车场 B2",
+        "马路对面公交站",
+        "有顶入口、咖啡馆旁"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

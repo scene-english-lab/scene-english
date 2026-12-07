@@ -1,0 +1,236 @@
+{
+  "id": "food-delivery",
+  "titleZh": "叫外卖，电话沟通配送",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "food-delivery-app",
+      "phrase": "food delivery app / order online",
+      "glossZh": "外卖平台 / 线上点单",
+      "example": "I'll place an order on the food delivery app."
+    },
+    {
+      "id": "food-delivery-rider",
+      "phrase": "delivery rider / courier",
+      "glossZh": "骑手",
+      "example": "The delivery rider is on the way."
+    },
+    {
+      "id": "food-delivery-call",
+      "phrase": "call from the rider",
+      "glossZh": "骑手来电",
+      "example": "I'm getting a call from the rider."
+    },
+    {
+      "id": "food-delivery-confirm",
+      "phrase": "confirm the location",
+      "glossZh": "确认位置",
+      "example": "Can you confirm the location?"
+    },
+    {
+      "id": "food-delivery-building",
+      "phrase": "building / unit / floor",
+      "glossZh": "楼栋 / 单元 / 楼层",
+      "example": "I'm in Building 3, Unit 2, Floor 8."
+    },
+    {
+      "id": "food-delivery-door",
+      "phrase": "leave it at the door",
+      "glossZh": "放门口",
+      "example": "Please leave it at the door."
+    },
+    {
+      "id": "food-delivery-lobby",
+      "phrase": "front desk / lobby",
+      "glossZh": "前台 / 大堂",
+      "example": "Or leave it at the front desk."
+    },
+    {
+      "id": "food-delivery-arrive",
+      "phrase": "I've arrived / delivery arrived",
+      "glossZh": "已送达",
+      "example": "I've arrived downstairs."
+    },
+    {
+      "id": "food-delivery-received",
+      "phrase": "I've received the order",
+      "glossZh": "确认收到",
+      "example": "I've received the order. Thanks!"
+    },
+    {
+      "id": "food-delivery-check",
+      "phrase": "check the food / check the order",
+      "glossZh": "检查餐品",
+      "example": "Let me check the food first."
+    },
+    {
+      "id": "food-delivery-intact",
+      "phrase": "intact / undamaged",
+      "glossZh": "完好无损",
+      "example": "Everything looks intact."
+    },
+    {
+      "id": "food-delivery-spill",
+      "phrase": "spill / leak / damaged",
+      "glossZh": "洒出 / 破损",
+      "example": "Is anything spilled or damaged?"
+    },
+    {
+      "id": "food-delivery-address",
+      "phrase": "delivery address",
+      "glossZh": "配送地址",
+      "example": "Is this the right delivery address?"
+    },
+    {
+      "id": "food-delivery-wait",
+      "phrase": "waiting for the rider",
+      "glossZh": "等待骑手",
+      "example": "I'm waiting for the rider."
+    },
+    {
+      "id": "food-delivery-order",
+      "phrase": "order / delivery",
+      "glossZh": "订单 / 外卖",
+      "example": "This is my food order."
+    }
+  ],
+  "steps": [
+    {
+      "id": "food-delivery-s01",
+      "titleZh": "外卖平台下单，等待骑手",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Order placed. Now I'm waiting for the rider.",
+          "glossZh": "单已下好。现在等骑手。"
+        },
+        {
+          "speaker": "App",
+          "text": "Your rider is assigned. Estimated arrival in fifteen minutes.",
+          "glossZh": "已分配骑手。预计十五分钟送达。"
+        }
+      ]
+    },
+    {
+      "id": "food-delivery-s02",
+      "titleZh": "骑手来电，确认位置",
+      "turns": [
+        {
+          "speaker": "Rider",
+          "text": "Hi — I'm your delivery rider. Is this 88 Park Avenue?",
+          "glossZh": "你好——我是配送骑手。是公园大道 88 号吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, that's right. I'm in this building.",
+          "glossZh": "对，没错。我就在这栋楼。"
+        },
+        {
+          "speaker": "Rider",
+          "text": "Great. Which entrance should I use?",
+          "glossZh": "好。我走哪个入口？"
+        },
+        {
+          "speaker": "You",
+          "text": "The south gate. I'll give you more details.",
+          "glossZh": "南门。我再告诉你细节。"
+        }
+      ]
+    },
+    {
+      "id": "food-delivery-s03",
+      "titleZh": "告知楼栋、单元、放门口 / 前台",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Building 3, Unit 2, Floor 8. Please leave it at the door — or at the front desk if you can't get in.",
+          "glossZh": "3 栋 2 单元 8 楼。请放门口——进不来就放前台。"
+        },
+        {
+          "speaker": "Rider",
+          "text": "Got it. Door or front desk. On my way up.",
+          "glossZh": "明白。门口或前台。我上楼了。"
+        }
+      ]
+    },
+    {
+      "id": "food-delivery-s04",
+      "titleZh": "骑手送达，确认收到",
+      "turns": [
+        {
+          "speaker": "Rider",
+          "text": "I've arrived. Your order is at the door.",
+          "glossZh": "我到了。外卖放在门口了。"
+        },
+        {
+          "speaker": "You",
+          "text": "I've received the order. Thanks!",
+          "glossZh": "我收到了。谢谢！"
+        },
+        {
+          "speaker": "Rider",
+          "text": "Enjoy your meal!",
+          "glossZh": "用餐愉快！"
+        }
+      ]
+    },
+    {
+      "id": "food-delivery-s05",
+      "titleZh": "检查餐品是否完好",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me check the food… soup isn't spilled, and the bag is sealed.",
+          "glossZh": "我检查一下餐品……汤没洒，袋子也封好了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Everything looks intact. Perfect.",
+          "glossZh": "都完好无损。很好。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "food-delivery-lc1",
+      "promptZh": "预计多久送达？",
+      "options": [
+        "十五分钟",
+        "五分钟",
+        "四十分钟"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "food-delivery-lc2",
+      "promptZh": "配送地址是？",
+      "options": [
+        "橡树街 12 号",
+        "公园大道 88 号",
+        "市场路 5 号"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "food-delivery-lc3",
+      "promptZh": "顾客住在哪里？",
+      "options": [
+        "1 栋 1 单元 3 楼",
+        "5 栋大厅",
+        "3 栋 2 单元 8 楼"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "food-delivery-lc4",
+      "promptZh": "餐品应放在哪里？",
+      "options": [
+        "放门口，进不来就放前台",
+        "必须当面签收",
+        "放地下车库"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

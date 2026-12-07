@@ -1,0 +1,280 @@
+{
+  "id": "request-delay",
+  "titleZh": "跨团队请求延期交付",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "rd-reach-out",
+      "phrase": "Do you have a minute?",
+      "glossZh": "方便聊一下吗？",
+      "example": "Do you have a minute to talk about the handoff?"
+    },
+    {
+      "id": "rd-status",
+      "phrase": "Here's where we are…",
+      "glossZh": "目前现状是……",
+      "example": "Here's where we are on the integration."
+    },
+    {
+      "id": "rd-delay-reason",
+      "phrase": "The delay is due to…",
+      "glossZh": "延期是因为……",
+      "example": "The delay is due to a dependency from vendor API."
+    },
+    {
+      "id": "rd-objective",
+      "phrase": "To be clear / objectively…",
+      "glossZh": "客观地说……",
+      "example": "Objectively, the blocker wasn't on our side alone."
+    },
+    {
+      "id": "rd-risk",
+      "phrase": "There's a risk that…",
+      "glossZh": "有个风险是……",
+      "example": "There's a risk that your launch window slips."
+    },
+    {
+      "id": "rd-impact",
+      "phrase": "This may impact your team…",
+      "glossZh": "这可能影响你们团队……",
+      "example": "This may impact your team's testing schedule."
+    },
+    {
+      "id": "rd-new-date",
+      "phrase": "Our new estimate is…",
+      "glossZh": "新的预估时间是……",
+      "example": "Our new estimate is next Thursday."
+    },
+    {
+      "id": "rd-ask",
+      "phrase": "Would that work for you?",
+      "glossZh": "这个时间你们可以接受吗？",
+      "example": "Would that work for you?"
+    },
+    {
+      "id": "rd-pressure",
+      "phrase": "I understand the pressure",
+      "glossZh": "我理解压力",
+      "example": "I understand the pressure on your release."
+    },
+    {
+      "id": "rd-middle",
+      "phrase": "Can we meet in the middle?",
+      "glossZh": "能不能折中一下？",
+      "example": "Can we meet in the middle — Wednesday instead?"
+    },
+    {
+      "id": "rd-compromise",
+      "phrase": "compromise / middle ground",
+      "glossZh": "折中方案",
+      "example": "Let's find a compromise that protects both teams."
+    },
+    {
+      "id": "rd-confirm",
+      "phrase": "So we're aligned on…",
+      "glossZh": "那我们确认……",
+      "example": "So we're aligned on Wednesday as the new date."
+    },
+    {
+      "id": "rd-sync",
+      "phrase": "I'll sync with everyone",
+      "glossZh": "我会同步给相关人员",
+      "example": "I'll sync with everyone in the channel."
+    },
+    {
+      "id": "rd-write-up",
+      "phrase": "I'll send a short write-up",
+      "glossZh": "我会发个简短纪要",
+      "example": "I'll send a short write-up after this."
+    },
+    {
+      "id": "rd-thanks",
+      "phrase": "Thanks for being flexible",
+      "glossZh": "感谢灵活配合",
+      "example": "Thanks for being flexible on this."
+    },
+    {
+      "id": "rd-owner",
+      "phrase": "I'll own the update",
+      "glossZh": "更新由我负责同步",
+      "example": "I'll own the update to stakeholders."
+    }
+  ],
+  "steps": [
+    {
+      "id": "rd-s01",
+      "titleZh": "主动找到对接负责人，开启沟通",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Priya — do you have a minute to talk about the handoff?",
+          "glossZh": "嗨 Priya——方便聊一下交接吗？"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Sure. What's up?",
+          "glossZh": "可以。怎么了？"
+        }
+      ]
+    },
+    {
+      "id": "rd-s02",
+      "titleZh": "先说明当前项目现状",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's where we are — core features are done, but integration is still blocked.",
+          "glossZh": "目前现状是——核心功能完成了，但集成还被卡住。"
+        },
+        {
+          "speaker": "You",
+          "text": "We've been tracking this daily with the vendor.",
+          "glossZh": "我们每天都在跟供应商跟进。"
+        }
+      ]
+    },
+    {
+      "id": "rd-s03",
+      "titleZh": "客观讲清楚造成交付延迟的原因",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Objectively, the delay is due to a late vendor API change — not something we controlled.",
+          "glossZh": "客观地说，延期是因为供应商 API 变更来得晚——不是我们能控制的。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Okay… how late are we talking?",
+          "glossZh": "好……大概晚多久？"
+        }
+      ]
+    },
+    {
+      "id": "rd-s04",
+      "titleZh": "说明目前风险以及对对方团队的影响",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's a risk that your testing window slips if we stick to Friday.",
+          "glossZh": "如果还按周五，你们的测试窗口有风险被推迟。"
+        },
+        {
+          "speaker": "You",
+          "text": "This may impact your team's launch prep next week.",
+          "glossZh": "这可能影响你们团队下周的上线准备。"
+        }
+      ]
+    },
+    {
+      "id": "rd-s05",
+      "titleZh": "提出新的预估交付时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Our new estimate is next Thursday for a stable handoff.",
+          "glossZh": "新的预估是下周四稳定交接。"
+        },
+        {
+          "speaker": "You",
+          "text": "We'll still share a draft build earlier if that helps.",
+          "glossZh": "如果有帮助，我们仍可更早给一版草稿构建。"
+        }
+      ]
+    },
+    {
+      "id": "rd-s06",
+      "titleZh": "询问对方是否可以接受新时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Would that work for you — Thursday instead of Friday?",
+          "glossZh": "你们能接受吗——改到周四而不是周五？"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Thursday is tight for us. Our marketing freeze is Wednesday night.",
+          "glossZh": "周四对我们很紧。市场冻结是周三晚上。"
+        }
+      ]
+    },
+    {
+      "id": "rd-s07",
+      "titleZh": "对方提出压力和困难，一起协商折中方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I understand the pressure on your release. Can we meet in the middle?",
+          "glossZh": "我理解你们上线的压力。能不能折中一下？"
+        },
+        {
+          "speaker": "You",
+          "text": "What if we deliver a feature-complete build by Wednesday noon, with polish on Thursday?",
+          "glossZh": "我们周三中午前交功能完整版，周四再打磨，可以吗？"
+        },
+        {
+          "speaker": "Priya",
+          "text": "That compromise works — Wednesday noon is the key date for us.",
+          "glossZh": "这个折中可以——周三中午对我们是关键节点。"
+        }
+      ]
+    },
+    {
+      "id": "rd-s08",
+      "titleZh": "确认新时间节点，同步给相关人员",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "So we're aligned on Wednesday noon as the new date.",
+          "glossZh": "那我们确认新节点是周三中午。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll sync with everyone in the channel and send a short write-up.",
+          "glossZh": "我会在群里同步给相关人员，并发个简短纪要。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Thanks for being proactive — and for the flexibility.",
+          "glossZh": "谢谢主动沟通——也谢谢灵活配合。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll own the update to stakeholders. Thanks for meeting us halfway.",
+          "glossZh": "更新由我同步给干系人。谢谢一起折中。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rd-lc1",
+      "promptZh": "延期的客观原因是什么？",
+      "options": ["团队放假", "供应商 API 变更来得晚", "预算不够"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rd-lc2",
+      "promptZh": "最初提出的新预估交付日是？",
+      "options": ["下周一", "下周四", "下个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rd-lc3",
+      "promptZh": "对方团队的压力来自？",
+      "options": ["市场冻结在周三晚", "办公室搬家", "面试安排"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rd-lc4",
+      "promptZh": "最终折中方案的关键节点是？",
+      "options": ["周五下班", "周三中午功能完整版", "下下周一"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rd-lc5",
+      "promptZh": "确认后谁负责同步相关人员？",
+      "options": ["Priya", "市场部", "说话的人（You）"],
+      "answerIndex": 2
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "id": "product-demo",
+  "titleZh": "给客户做线上产品演示",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "pd-join-early",
+      "phrase": "I'll join a few minutes early",
+      "glossZh": "我提前几分钟上线",
+      "example": "I'll join a few minutes early to test everything."
+    },
+    {
+      "id": "pd-share-screen",
+      "phrase": "share my screen",
+      "glossZh": "共享屏幕",
+      "example": "Let me share my screen."
+    },
+    {
+      "id": "pd-audio-check",
+      "phrase": "Can you hear and see me okay?",
+      "glossZh": "声音和画面都正常吗？",
+      "example": "Can you hear and see me okay?"
+    },
+    {
+      "id": "pd-welcome",
+      "phrase": "Thanks for joining",
+      "glossZh": "感谢参加",
+      "example": "Thanks for joining today."
+    },
+    {
+      "id": "pd-intro",
+      "phrase": "I'm… from…",
+      "glossZh": "我是……，来自……",
+      "example": "I'm Alex from BrightTech."
+    },
+    {
+      "id": "pd-agenda",
+      "phrase": "Here's the demo outline",
+      "glossZh": "这是演示大纲",
+      "example": "Here's the demo outline for the next 30 minutes."
+    },
+    {
+      "id": "pd-pain-point",
+      "phrase": "pain point",
+      "glossZh": "痛点",
+      "example": "A common pain point is manual reporting."
+    },
+    {
+      "id": "pd-solve",
+      "phrase": "It helps you…",
+      "glossZh": "它能帮您……",
+      "example": "It helps you cut reporting time in half."
+    },
+    {
+      "id": "pd-walk-through",
+      "phrase": "Let me walk you through…",
+      "glossZh": "我带您过一遍……",
+      "example": "Let me walk you through the dashboard."
+    },
+    {
+      "id": "pd-any-questions",
+      "phrase": "Any questions so far?",
+      "glossZh": "目前有什么问题吗？",
+      "example": "Any questions so far before I continue?"
+    },
+    {
+      "id": "pd-concern",
+      "phrase": "I understand the concern",
+      "glossZh": "我理解这个顾虑",
+      "example": "I understand the concern about data security."
+    },
+    {
+      "id": "pd-address",
+      "phrase": "Here's how we handle that…",
+      "glossZh": "我们是这样处理的……",
+      "example": "Here's how we handle that — encryption at rest."
+    },
+    {
+      "id": "pd-q-and-a",
+      "phrase": "open Q&A",
+      "glossZh": "开放提问 / 集中答疑",
+      "example": "Let's open Q&A for the next ten minutes."
+    },
+    {
+      "id": "pd-follow-up",
+      "phrase": "I'll send the materials",
+      "glossZh": "我会发送资料",
+      "example": "I'll send the materials after this call."
+    },
+    {
+      "id": "pd-next-step",
+      "phrase": "next step / follow-up time",
+      "glossZh": "下一步 / 跟进时间",
+      "example": "Shall we schedule a follow-up next Tuesday?"
+    },
+    {
+      "id": "pd-goodbye",
+      "phrase": "Thanks again — talk soon",
+      "glossZh": "再次感谢——稍后聊",
+      "example": "Thanks again — talk soon."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pd-s01",
+      "titleZh": "提前上线会议，共享屏幕，测试声音画面",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll join a few minutes early to test audio and screen share.",
+          "glossZh": "我提前几分钟上线，测试声音和共享屏幕。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sharing my screen now… Can you hear and see me okay?",
+          "glossZh": "现在共享屏幕……声音和画面都正常吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Looks good on my end. You're all set.",
+          "glossZh": "我这边看起来没问题。准备好了。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s02",
+      "titleZh": "客户陆续进入，打招呼等候",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Sarah — welcome. We'll start in a minute once the team joins.",
+          "glossZh": "嗨 Sarah——欢迎。等团队到齐，一分钟后开始。"
+        },
+        {
+          "speaker": "Client",
+          "text": "No rush. Thanks for having us.",
+          "glossZh": "不急。谢谢安排。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s03",
+      "titleZh": "正式开场，自我介绍，说明演示大纲",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for joining. I'm Alex from BrightTech.",
+          "glossZh": "感谢参加。我是 BrightTech 的 Alex。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's the demo outline: background, live walk-through, then Q&A.",
+          "glossZh": "演示大纲：背景、现场操作，然后答疑。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s04",
+      "titleZh": "介绍产品背景、能帮客户解决的痛点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "A common pain point we hear is manual weekly reporting.",
+          "glossZh": "我们常听到的痛点是每周手工做报表。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our product helps you cut that reporting time in half.",
+          "glossZh": "我们的产品能帮您把报表时间砍掉一半。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s05",
+      "titleZh": "一步步操作演示功能",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me walk you through the dashboard — filters first, then export.",
+          "glossZh": "我带您过一遍仪表盘——先筛选，再导出。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll click here… and the report builds in a few seconds.",
+          "glossZh": "我点这里……报表几秒就能生成。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Nice — that looks faster than our current tool.",
+          "glossZh": "不错——比我们现在的工具快。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s06",
+      "titleZh": "中途停下来询问客户是否有疑问",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Any questions so far before I continue?",
+          "glossZh": "继续之前，目前有什么问题吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Not yet — keep going. This is clear.",
+          "glossZh": "暂时没有——继续吧。很清楚。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s07",
+      "titleZh": "客户提出顾虑，现场回应解释",
+      "turns": [
+        {
+          "speaker": "Client",
+          "text": "One concern — how do you handle data security?",
+          "glossZh": "有个顾虑——你们怎么处理数据安全？"
+        },
+        {
+          "speaker": "You",
+          "text": "I understand the concern. Here's how we handle that — encryption at rest and SSO.",
+          "glossZh": "我理解这个顾虑。我们是这样处理的——静态加密和单点登录。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Good to know. That helps.",
+          "glossZh": "了解了。有帮助。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s08",
+      "titleZh": "演示结束，开放集中提问环节",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That covers the main flow. Let's open Q&A for the next ten minutes.",
+          "glossZh": "主流程讲完了。接下来十分钟开放提问。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Can it integrate with Slack?",
+          "glossZh": "能和 Slack 集成吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — Slack alerts are built in. I'll show a quick example.",
+          "glossZh": "可以——Slack 提醒是内置的。我快速演示一下。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s09",
+      "titleZh": "约定后续发送资料和跟进时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll send the materials and a recording after this call.",
+          "glossZh": "会后我会发送资料和录像。"
+        },
+        {
+          "speaker": "You",
+          "text": "Shall we schedule a follow-up next Tuesday?",
+          "glossZh": "下周二安排一次跟进，可以吗？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Tuesday works. Looking forward to it.",
+          "glossZh": "周二可以。期待。"
+        }
+      ]
+    },
+    {
+      "id": "pd-s10",
+      "titleZh": "道别，结束会议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks again for your time — talk soon.",
+          "glossZh": "再次感谢您的时间——稍后聊。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Thank you, Alex. Bye for now.",
+          "glossZh": "谢谢你，Alex。先再见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pd-lc1",
+      "promptZh": "演示开始前需要测试什么？",
+      "options": ["打印机", "声音和共享屏幕", "打印机墨盒"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pd-lc2",
+      "promptZh": "产品主要帮客户解决什么痛点？",
+      "options": ["手工周报耗时", "办公室装修", "差旅报销"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pd-lc3",
+      "promptZh": "客户的安全顾虑如何回应？",
+      "options": ["忽略不答", "静态加密和 SSO", "让客户自己查"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pd-lc4",
+      "promptZh": "演示结束后开放什么环节？",
+      "options": ["午餐订餐", "集中提问 Q&A", "现场签约"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pd-lc5",
+      "promptZh": "约定的跟进时间是？",
+      "options": ["下周一", "下周五", "下周二"],
+      "answerIndex": 2
+    }
+  ]
+}

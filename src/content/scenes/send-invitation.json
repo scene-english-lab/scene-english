@@ -1,0 +1,275 @@
+{
+  "id": "send-invitation",
+  "titleZh": "对外发送商务邀请函",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "send-invitation-invitee",
+      "phrase": "invitee / guest list",
+      "glossZh": "邀请对象 / 嘉宾名单",
+      "example": "Let's finalize the invitee list first."
+    },
+    {
+      "id": "send-invitation-theme",
+      "phrase": "event theme / meeting theme",
+      "glossZh": "活动 / 会议主题",
+      "example": "The event theme is partnership growth."
+    },
+    {
+      "id": "send-invitation-draft",
+      "phrase": "draft the invitation",
+      "glossZh": "起草邀请函",
+      "example": "I'll draft the invitation this afternoon."
+    },
+    {
+      "id": "send-invitation-datetime",
+      "phrase": "date, time, and venue",
+      "glossZh": "时间、地点",
+      "example": "Please include the date, time, and venue."
+    },
+    {
+      "id": "send-invitation-agenda",
+      "phrase": "agenda highlights",
+      "glossZh": "议程要点",
+      "example": "Add the agenda highlights under the schedule."
+    },
+    {
+      "id": "send-invitation-send",
+      "phrase": "send the invite",
+      "glossZh": "发送邀约",
+      "example": "I'll send the invite by email today."
+    },
+    {
+      "id": "send-invitation-rsvp",
+      "phrase": "Please RSVP by…",
+      "glossZh": "请于……前回复是否出席",
+      "example": "Please RSVP by Friday."
+    },
+    {
+      "id": "send-invitation-track",
+      "phrase": "track confirmations",
+      "glossZh": "跟踪确认情况",
+      "example": "I'll track confirmations in the sheet."
+    },
+    {
+      "id": "send-invitation-confirm-attend",
+      "phrase": "Can you confirm your attendance?",
+      "glossZh": "能否确认是否出席？",
+      "example": "Can you confirm your attendance for Tuesday?"
+    },
+    {
+      "id": "send-invitation-accepted",
+      "phrase": "We've confirmed attendance",
+      "glossZh": "对方已确认出席",
+      "example": "We've confirmed attendance from five guests."
+    },
+    {
+      "id": "send-invitation-save-info",
+      "phrase": "save the attendee details",
+      "glossZh": "保存参会信息",
+      "example": "Please save the attendee details in the CRM."
+    },
+    {
+      "id": "send-invitation-dietary",
+      "phrase": "dietary needs / arrival time",
+      "glossZh": "饮食需求 / 到达时间",
+      "example": "Note dietary needs and arrival time."
+    },
+    {
+      "id": "send-invitation-reminder",
+      "phrase": "send a reminder",
+      "glossZh": "发送提醒",
+      "example": "I'll send a reminder two days before."
+    },
+    {
+      "id": "send-invitation-upcoming",
+      "phrase": "Looking forward to seeing you",
+      "glossZh": "期待与您会面",
+      "example": "Looking forward to seeing you at the forum."
+    },
+    {
+      "id": "send-invitation-logistics",
+      "phrase": "logistics reminder",
+      "glossZh": "后勤提醒",
+      "example": "Here's a quick logistics reminder for tomorrow."
+    },
+    {
+      "id": "send-invitation-check-in",
+      "phrase": "check-in opens at…",
+      "glossZh": "签到开始时间是……",
+      "example": "Check-in opens at 8:30 a.m."
+    },
+    {
+      "id": "send-invitation-decline",
+      "phrase": "Thank you for letting us know",
+      "glossZh": "感谢告知",
+      "example": "Thank you for letting us know you can't make it."
+    },
+    {
+      "id": "send-invitation-follow-up",
+      "phrase": "gentle follow-up",
+      "glossZh": "礼貌跟进",
+      "example": "I'll send a gentle follow-up if there's no RSVP."
+    }
+  ],
+  "steps": [
+    {
+      "id": "send-invitation-s01",
+      "titleZh": "确定邀请对象、会议 / 活动主题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's finalize the invitee list first — key partners and two analysts.",
+          "glossZh": "先定邀请对象——核心合作伙伴和两位分析师。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "The event theme is partnership growth for H2.",
+          "glossZh": "活动主题是下半年伙伴增长。"
+        },
+        {
+          "speaker": "You",
+          "text": "Locked. Theme and guest list look good.",
+          "glossZh": "定了。主题和嘉宾名单没问题。"
+        }
+      ]
+    },
+    {
+      "id": "send-invitation-s02",
+      "titleZh": "编辑邀请函内容：时间、地点、议程",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll draft the invitation — date, time, and venue first.",
+          "glossZh": "我起草邀请函——先写时间、地点。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Add the agenda highlights under the schedule: keynote, panel, networking.",
+          "glossZh": "在日程下加议程要点：主题演讲、圆桌、交流环节。"
+        },
+        {
+          "speaker": "You",
+          "text": "Done. Please RSVP by Friday is in the footer.",
+          "glossZh": "好了。页脚写了请周五前回复是否出席。"
+        }
+      ]
+    },
+    {
+      "id": "send-invitation-s03",
+      "titleZh": "发送邀约",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll send the invite by email today to the full guest list.",
+          "glossZh": "我今天用邮件把邀约发给全部嘉宾。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "CC me so I can track confirmations in the sheet.",
+          "glossZh": "抄送我，方便在表里跟踪确认。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sent. Gentle follow-up goes out if there's no RSVP by Wednesday.",
+          "glossZh": "已发。周三前没回复就礼貌跟进。"
+        }
+      ]
+    },
+    {
+      "id": "send-invitation-s04",
+      "titleZh": "跟踪对方是否确认出席",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Jordan — can you confirm your attendance for Tuesday's forum?",
+          "glossZh": "嗨 Jordan——能否确认周二论坛是否出席？"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Yes, I'll attend. Arriving around 8:45.",
+          "glossZh": "会出席。大概 8:45 到。"
+        },
+        {
+          "speaker": "You",
+          "text": "Wonderful — we've confirmed attendance. Thank you.",
+          "glossZh": "太好了——已确认出席。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "send-invitation-s05",
+      "titleZh": "对方确认后，保存参会信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please save the attendee details in the CRM — name, company, arrival time.",
+          "glossZh": "请把参会信息存进 CRM——姓名、公司、到达时间。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Noted dietary needs too — vegetarian lunch for Jordan.",
+          "glossZh": "饮食需求也记了——Jordan 要素食午餐。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. Sheet and CRM are in sync.",
+          "glossZh": "很好。表格和 CRM 一致了。"
+        }
+      ]
+    },
+    {
+      "id": "send-invitation-s06",
+      "titleZh": "临近活动前发送提醒",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll send a reminder two days before. Looking forward to seeing you at the forum.",
+          "glossZh": "活动前两天发提醒。期待在论坛与您会面。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's a quick logistics reminder: check-in opens at 8:30 a.m., Hall B.",
+          "glossZh": "后勤提醒：签到 8:30 开始，B 厅。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Thanks — see you Tuesday.",
+          "glossZh": "谢谢——周二见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "si-lc1",
+      "promptZh": "活动主题是什么？",
+      "options": ["年终聚餐", "下半年伙伴增长", "内部培训"],
+      "answerIndex": 1
+    },
+    {
+      "id": "si-lc2",
+      "promptZh": "邀请函要求何时前 RSVP？",
+      "options": ["周五前", "当天立刻", "活动结束后"],
+      "answerIndex": 0
+    },
+    {
+      "id": "si-lc3",
+      "promptZh": "Jordan 是否出席？",
+      "options": ["婉拒", "确认出席，约 8:45 到", "改派人"],
+      "answerIndex": 1
+    },
+    {
+      "id": "si-lc4",
+      "promptZh": "参会信息保存在哪里？",
+      "options": ["只记在纸上", "CRM（含到达时间等）", "不保存"],
+      "answerIndex": 1
+    },
+    {
+      "id": "si-lc5",
+      "promptZh": "签到几点开始？",
+      "options": ["上午 8:30", "中午 12:00", "晚上 8:00"],
+      "answerIndex": 0
+    }
+  ]
+}

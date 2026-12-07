@@ -1,0 +1,360 @@
+{
+  "id": "apartment-viewing",
+  "titleZh": "租房实地看房",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "apt-agent",
+      "phrase": "rental agent",
+      "glossZh": "租房中介",
+      "example": "The rental agent will meet us at the gate."
+    },
+    {
+      "id": "apt-appointment",
+      "phrase": "set up a viewing",
+      "glossZh": "约看房",
+      "example": "I'd like to set up a viewing this afternoon."
+    },
+    {
+      "id": "apt-gate",
+      "phrase": "meet at the community gate",
+      "glossZh": "在小区门口碰面",
+      "example": "Let's meet at the community gate at three."
+    },
+    {
+      "id": "apt-building",
+      "phrase": "building number",
+      "glossZh": "楼栋号",
+      "example": "Which building is the apartment in?"
+    },
+    {
+      "id": "apt-elevator",
+      "phrase": "take the elevator",
+      "glossZh": "坐电梯",
+      "example": "We can take the elevator to the sixth floor."
+    },
+    {
+      "id": "apt-layout",
+      "phrase": "layout",
+      "glossZh": "户型格局",
+      "example": "The layout is bright and open."
+    },
+    {
+      "id": "apt-bedroom",
+      "phrase": "one-bedroom apartment",
+      "glossZh": "一居室",
+      "example": "This is a one-bedroom apartment."
+    },
+    {
+      "id": "apt-square-meters",
+      "phrase": "square meters",
+      "glossZh": "平方米",
+      "example": "The apartment is about sixty square meters."
+    },
+    {
+      "id": "apt-furnished",
+      "phrase": "fully furnished",
+      "glossZh": "家具齐全",
+      "example": "Is it fully furnished?"
+    },
+    {
+      "id": "apt-water-heater",
+      "phrase": "water heater",
+      "glossZh": "热水器",
+      "example": "Does the water heater work?"
+    },
+    {
+      "id": "apt-air-conditioner",
+      "phrase": "air conditioner",
+      "glossZh": "空调",
+      "example": "Please turn on the air conditioner."
+    },
+    {
+      "id": "apt-leak",
+      "phrase": "leak / water stain",
+      "glossZh": "漏水 / 水渍",
+      "example": "I see a water stain on the ceiling."
+    },
+    {
+      "id": "apt-noise",
+      "phrase": "soundproofing / noise",
+      "glossZh": "隔音 / 噪音",
+      "example": "How is the soundproofing at night?"
+    },
+    {
+      "id": "apt-rent",
+      "phrase": "monthly rent",
+      "glossZh": "月租",
+      "example": "What's the monthly rent?"
+    },
+    {
+      "id": "apt-deposit",
+      "phrase": "security deposit",
+      "glossZh": "押金",
+      "example": "How much is the security deposit?"
+    },
+    {
+      "id": "apt-property-fee",
+      "phrase": "property management fee",
+      "glossZh": "物业费",
+      "example": "Is the property management fee included?"
+    },
+    {
+      "id": "apt-heating",
+      "phrase": "heating fee",
+      "glossZh": "供暖费",
+      "example": "Who pays the heating fee?"
+    },
+    {
+      "id": "apt-lease-term",
+      "phrase": "lease term",
+      "glossZh": "租期",
+      "example": "What's the lease term — one year?"
+    },
+    {
+      "id": "apt-repair",
+      "phrase": "who handles repairs",
+      "glossZh": "谁负责维修",
+      "example": "If something breaks, who handles repairs?"
+    },
+    {
+      "id": "apt-pets",
+      "phrase": "Are pets allowed?",
+      "glossZh": "可以养宠物吗？",
+      "example": "Are pets allowed in this building?"
+    },
+    {
+      "id": "apt-think",
+      "phrase": "I'll think about it",
+      "glossZh": "我考虑一下",
+      "example": "Thanks for the tour. I'll think about it."
+    }
+  ],
+  "steps": [
+    {
+      "id": "apt-s01",
+      "titleZh": "和中介约定时间，在小区门口碰面",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi, I'd like to set up a viewing for the one-bedroom on Maple Road.",
+          "glossZh": "你好，我想约看枫林路那套一居室。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Sure. Can you meet me at the community gate at three?",
+          "glossZh": "好的。三点在小区门口碰面可以吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Three works. I'll be at the gate. I'll send you my number.",
+          "glossZh": "三点可以。我在门口。我这就过去。"
+        }
+      ]
+    },
+    {
+      "id": "apt-s02",
+      "titleZh": "跟着中介进入楼栋、上楼",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "The apartment is in Building 6. We'll take the elevator to the sixth floor.",
+          "glossZh": "房子在 6 号楼。我们坐电梯到六楼。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is the elevator working? I saw a sign about maintenance.",
+          "glossZh": "电梯能用吗？我看到维修通知。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "It's fine now. The sign is old. After you.",
+          "glossZh": "现在没问题，通知是旧的。您先请。"
+        }
+      ]
+    },
+    {
+      "id": "apt-s03",
+      "titleZh": "开门进屋，整体查看房屋格局",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "Here we are. This is a one-bedroom, about sixty square meters.",
+          "glossZh": "到了。这是一居室，大概六十平方米。"
+        },
+        {
+          "speaker": "You",
+          "text": "The layout is bright. Is this the living room and that the bedroom?",
+          "glossZh": "格局挺亮堂。这是客厅，那是卧室吗？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes. The kitchen is on the left and the bathroom is at the end of the hall.",
+          "glossZh": "对。厨房在左边，卫生间在走廊尽头。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is it fully furnished, or do I need to buy a bed?",
+          "glossZh": "家具齐全吗，还是我得自己买床？"
+        }
+      ]
+    },
+    {
+      "id": "apt-s04",
+      "titleZh": "检查水电、空调、热水器、厨卫设施",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I check the water and power? And could you turn on the air conditioner?",
+          "glossZh": "我能看看水电吗？能开一下空调吗？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Of course. The water pressure is good, and the air conditioner was serviced last month.",
+          "glossZh": "当然。水压不错，空调上个月刚保养过。"
+        },
+        {
+          "speaker": "You",
+          "text": "How about the water heater? I want to make sure it heats up.",
+          "glossZh": "热水器呢？我想确认它能加热。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "It's electric. Give it ten minutes and you'll have hot water.",
+          "glossZh": "是电热的。等十分钟就有热水。"
+        }
+      ]
+    },
+    {
+      "id": "apt-s05",
+      "titleZh": "查看窗户、隔音、漏水情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The windows face the street. How is the noise at night?",
+          "glossZh": "窗户朝街。晚上噪音大吗？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "The glass is double-pane. It's quiet once the windows are closed.",
+          "glossZh": "是双层玻璃。关上窗就很安静。"
+        },
+        {
+          "speaker": "You",
+          "text": "I see a water stain near the window. Has it leaked before?",
+          "glossZh": "窗边有水渍。以前漏过水吗？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "The owner fixed the seal last year. It hasn't leaked since.",
+          "glossZh": "房东去年修过密封。之后没再漏。"
+        }
+      ]
+    },
+    {
+      "id": "apt-s06",
+      "titleZh": "询问租金、押金、物业费、供暖费",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the monthly rent, and how much is the deposit?",
+          "glossZh": "月租多少？押金多少？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "The rent is 3,200 a month. The deposit is one month's rent.",
+          "glossZh": "月租三千二，押金是一个月租金。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is the property management fee included? And who pays the heating fee?",
+          "glossZh": "物业费包含在内吗？供暖费谁付？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Utilities and heating are extra. The management fee is included.",
+          "glossZh": "水电暖另付。物业费包含在内。"
+        }
+      ]
+    },
+    {
+      "id": "apt-s07",
+      "titleZh": "确认租期、维修责任、能否养宠物",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the lease term? Is one year okay?",
+          "glossZh": "租期多久？一年可以吗？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "One year is standard. If something breaks, call me and the owner handles repairs.",
+          "glossZh": "一年是标准租期。东西坏了打给我，房东负责维修。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good. One more thing — are pets allowed? I have a small cat.",
+          "glossZh": "好。还有件事——能养宠物吗？我有一只小猫。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "A cat is fine, but please mention it in the contract.",
+          "glossZh": "猫可以，但请在合同里写明。"
+        }
+      ]
+    },
+    {
+      "id": "apt-s08",
+      "titleZh": "和中介告别，考虑是否租下",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for showing me around. I like it, but I need a day to think.",
+          "glossZh": "谢谢带我参观。我挺喜欢，但需要一天考虑。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "No problem. The owner wants an answer by Friday. I'll send you the details.",
+          "glossZh": "没问题。房东希望周五前答复。我把细节发你。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I'll get back to you tomorrow. Have a good afternoon.",
+          "glossZh": "好的。我明天回复你。下午愉快。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "apt-lc1",
+      "promptZh": "中介约在哪里碰面？",
+      "options": ["地铁站出口", "小区门口", "房产门店"],
+      "answerIndex": 1
+    },
+    {
+      "id": "apt-lc2",
+      "promptZh": "这套房子是什么户型？",
+      "options": ["一居室", "两居室", "合租单间"],
+      "answerIndex": 0
+    },
+    {
+      "id": "apt-lc3",
+      "promptZh": "押金怎么算？",
+      "options": ["半个月租金", "一个月租金", "两个月租金"],
+      "answerIndex": 1
+    },
+    {
+      "id": "apt-lc4",
+      "promptZh": "哪些费用需要另付？",
+      "options": ["物业费", "水电和供暖", "宽带费"],
+      "answerIndex": 1
+    },
+    {
+      "id": "apt-lc5",
+      "promptZh": "养宠物要注意什么？",
+      "options": ["不能养猫", "写进合同", "额外交五千押金"],
+      "answerIndex": 1
+    }
+  ]
+}

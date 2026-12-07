@@ -1,0 +1,265 @@
+{
+  "id": "meeting-minutes",
+  "titleZh": "会议结束之后，写会议纪要同步团队",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "mm-wrap-up",
+      "phrase": "Let me wrap up the key points",
+      "glossZh": "我来整理一下要点",
+      "example": "Let me wrap up the key points from today's call."
+    },
+    {
+      "id": "mm-discussion",
+      "phrase": "from our discussion",
+      "glossZh": "根据我们刚才的讨论",
+      "example": "From our discussion, three themes stood out."
+    },
+    {
+      "id": "mm-consensus",
+      "phrase": "We reached consensus on...",
+      "glossZh": "我们在……上达成了共识",
+      "example": "We reached consensus on the launch date."
+    },
+    {
+      "id": "mm-agreed",
+      "phrase": "We agreed that...",
+      "glossZh": "我们同意……",
+      "example": "We agreed that Phase 1 ships next Friday."
+    },
+    {
+      "id": "mm-action-items",
+      "phrase": "action items",
+      "glossZh": "待办事项",
+      "example": "Here are the action items from the meeting."
+    },
+    {
+      "id": "mm-owner",
+      "phrase": "owner / assignee",
+      "glossZh": "负责人",
+      "example": "Priya is the owner for the API review."
+    },
+    {
+      "id": "mm-due-date",
+      "phrase": "due by...",
+      "glossZh": "截止日期是……",
+      "example": "This is due by Thursday EOD."
+    },
+    {
+      "id": "mm-risk",
+      "phrase": "risk to watch",
+      "glossZh": "需要关注的风险",
+      "example": "One risk to watch is the vendor delay."
+    },
+    {
+      "id": "mm-follow-up",
+      "phrase": "needs close follow-up",
+      "glossZh": "需要重点跟进",
+      "example": "The payment integration needs close follow-up."
+    },
+    {
+      "id": "mm-next-meeting",
+      "phrase": "next meeting",
+      "glossZh": "下次会议",
+      "example": "Our next meeting is Wednesday at 10 a.m."
+    },
+    {
+      "id": "mm-invite",
+      "phrase": "I'll send the invite",
+      "glossZh": "我会发会议邀请",
+      "example": "I'll send the invite for next Wednesday."
+    },
+    {
+      "id": "mm-minutes",
+      "phrase": "meeting minutes",
+      "glossZh": "会议纪要",
+      "example": "I've attached the meeting minutes below."
+    },
+    {
+      "id": "mm-please-review",
+      "phrase": "Please review and confirm",
+      "glossZh": "请查阅并确认",
+      "example": "Please review and confirm if anything is missing."
+    },
+    {
+      "id": "mm-recap",
+      "phrase": "Quick recap",
+      "glossZh": "快速回顾",
+      "example": "Quick recap of what we decided today."
+    },
+    {
+      "id": "mm-flag",
+      "phrase": "I'd like to flag...",
+      "glossZh": "我想特别标出……",
+      "example": "I'd like to flag the dependency risk."
+    },
+    {
+      "id": "mm-cc",
+      "phrase": "looping in everyone who attended",
+      "glossZh": "抄送所有参会人",
+      "example": "Looping in everyone who attended."
+    },
+    {
+      "id": "mm-corrections",
+      "phrase": "Reply with any corrections",
+      "glossZh": "有修改请回复",
+      "example": "Reply with any corrections by end of day."
+    },
+    {
+      "id": "mm-shared-doc",
+      "phrase": "shared notes doc",
+      "glossZh": "共享纪要文档",
+      "example": "I've updated the shared notes doc."
+    }
+  ],
+  "steps": [
+    {
+      "id": "mm-s01",
+      "titleZh": "会议结束，整理刚刚讨论的内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay — meeting's over. Let me wrap up the key points from our discussion while they're fresh.",
+          "glossZh": "好——会开完了。趁记忆还清楚，我来整理刚才讨论的要点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Quick recap: we covered launch timing, API ownership, and the vendor dependency.",
+          "glossZh": "快速回顾：我们谈了上线时间、API 归属，还有供应商依赖。"
+        }
+      ]
+    },
+    {
+      "id": "mm-s02",
+      "titleZh": "梳理会议达成的共识",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We reached consensus on the launch date — Phase 1 ships next Friday.",
+          "glossZh": "我们在上线日期上达成了共识——第一阶段下周五发布。"
+        },
+        {
+          "speaker": "You",
+          "text": "We also agreed that Priya owns the API review and Jordan handles client comms.",
+          "glossZh": "我们也同意 Priya 负责 API 评审，Jordan 负责客户沟通。"
+        }
+      ]
+    },
+    {
+      "id": "mm-s03",
+      "titleZh": "逐条整理所有待办事项、负责人、截止时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Action items: one — Priya, API review, due by Thursday EOD.",
+          "glossZh": "待办：一——Priya，API 评审，周四下班前截止。"
+        },
+        {
+          "speaker": "You",
+          "text": "Two — Jordan, draft the client update, due by Wednesday noon. Three — I update the shared notes doc today.",
+          "glossZh": "二——Jordan，起草客户同步，周三中午前。三——我今天更新共享纪要文档。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Looks complete. Can you put owners and due dates in a table?",
+          "glossZh": "看起来齐了。能把负责人和截止日期做成表格吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes — table format in the minutes.",
+          "glossZh": "可以——纪要里用表格。"
+        }
+      ]
+    },
+    {
+      "id": "mm-s04",
+      "titleZh": "标记需要重点跟进的风险点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to flag one risk to watch: the vendor may slip on the payment SDK.",
+          "glossZh": "我想标出一个需要关注的风险：供应商的支付 SDK 可能延期。"
+        },
+        {
+          "speaker": "You",
+          "text": "That needs close follow-up — if it slips past Monday, launch is at risk.",
+          "glossZh": "这个需要重点跟进——如果拖过周一，上线就有风险。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Good call. Put that under Risks in bold.",
+          "glossZh": "说得对。纪要风险栏加粗写上。"
+        }
+      ]
+    },
+    {
+      "id": "mm-s05",
+      "titleZh": "补充下次会议时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Next meeting is Wednesday at 10 a.m. Same room — I'll send the invite.",
+          "glossZh": "下次会议是周三上午十点。同一间会议室——我发邀请。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Works for me. Add a 15-minute buffer in case the vendor update runs long.",
+          "glossZh": "可以。加十五分钟缓冲，以防供应商同步拖长。"
+        }
+      ]
+    },
+    {
+      "id": "mm-s06",
+      "titleZh": "发送给所有参会人员，确认大家查看",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Looping in everyone who attended. I've attached the meeting minutes and updated the shared notes doc.",
+          "glossZh": "抄送所有参会人。纪要已附上，共享文档也更新了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please review and confirm — reply with any corrections by end of day.",
+          "glossZh": "请查阅确认——有修改请今天下班前回复。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Got it. I'll read through after lunch and confirm.",
+          "glossZh": "收到。午饭后我会看完并确认。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "mm-lc1",
+      "promptZh": "第一阶段计划哪天发布？",
+      "options": ["下周一", "下周五", "下个月"],
+      "answerIndex": 1
+    },
+    {
+      "id": "mm-lc2",
+      "promptZh": "API 评审的负责人是谁？",
+      "options": ["Priya", "Jordan", "供应商"],
+      "answerIndex": 0
+    },
+    {
+      "id": "mm-lc3",
+      "promptZh": "需要重点跟进的风险是什么？",
+      "options": ["会议室不够", "支付 SDK 可能延期", "没有待办"],
+      "answerIndex": 1
+    },
+    {
+      "id": "mm-lc4",
+      "promptZh": "下次会议定在什么时候？",
+      "options": ["周五晚上", "周三上午十点", "下月再说"],
+      "answerIndex": 1
+    },
+    {
+      "id": "mm-lc5",
+      "promptZh": "纪要发出后希望大家做什么？",
+      "options": ["忽略邮件", "查阅并在下班前反馈修改", "立刻开会"],
+      "answerIndex": 1
+    }
+  ]
+}

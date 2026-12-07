@@ -1,0 +1,323 @@
+{
+  "id": "disagree-in-meeting",
+  "titleZh": "会议上提出不同意见",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "disagree-in-meeting-listen",
+      "phrase": "Let me make sure I follow",
+      "glossZh": "我确认一下听懂了",
+      "example": "Let me make sure I follow your proposal."
+    },
+    {
+      "id": "disagree-in-meeting-finished",
+      "phrase": "Are you finished?",
+      "glossZh": "你说完了吗？",
+      "example": "Are you finished? I have a thought."
+    },
+    {
+      "id": "disagree-in-meeting-polite",
+      "phrase": "May I jump in?",
+      "glossZh": "我可以插一句吗？",
+      "example": "May I jump in for a second?"
+    },
+    {
+      "id": "disagree-in-meeting-different",
+      "phrase": "I see it a bit differently",
+      "glossZh": "我的看法有点不同",
+      "example": "I see it a bit differently."
+    },
+    {
+      "id": "disagree-in-meeting-appreciate",
+      "phrase": "I appreciate the thinking",
+      "glossZh": "我认可这个思路",
+      "example": "I appreciate the thinking behind this."
+    },
+    {
+      "id": "disagree-in-meeting-strength",
+      "phrase": "One strength is…",
+      "glossZh": "一个优点是……",
+      "example": "One strength is how fast we could ship."
+    },
+    {
+      "id": "disagree-in-meeting-concern",
+      "phrase": "My concern is…",
+      "glossZh": "我担心的是……",
+      "example": "My concern is the support load."
+    },
+    {
+      "id": "disagree-in-meeting-risk",
+      "phrase": "There's a risk that…",
+      "glossZh": "有个风险是……",
+      "example": "There's a risk that quality drops."
+    },
+    {
+      "id": "disagree-in-meeting-gap",
+      "phrase": "The gap I see is…",
+      "glossZh": "我看到的短板是……",
+      "example": "The gap I see is missing analytics."
+    },
+    {
+      "id": "disagree-in-meeting-alternative",
+      "phrase": "What if we… instead?",
+      "glossZh": "如果我们改做……呢？",
+      "example": "What if we phased the rollout instead?"
+    },
+    {
+      "id": "disagree-in-meeting-suggest",
+      "phrase": "I'd suggest…",
+      "glossZh": "我建议……",
+      "example": "I'd suggest a smaller pilot first."
+    },
+    {
+      "id": "disagree-in-meeting-hear",
+      "phrase": "I'd like to hear your take",
+      "glossZh": "想听听你的看法",
+      "example": "I'd like to hear your take on this."
+    },
+    {
+      "id": "disagree-in-meeting-thoughts",
+      "phrase": "What are your thoughts?",
+      "glossZh": "你们怎么看？",
+      "example": "What are your thoughts on the alternative?"
+    },
+    {
+      "id": "disagree-in-meeting-see-point",
+      "phrase": "I see your point",
+      "glossZh": "我理解你的意思",
+      "example": "I see your point about speed."
+    },
+    {
+      "id": "disagree-in-meeting-tradeoff",
+      "phrase": "There's a tradeoff",
+      "glossZh": "这里有取舍",
+      "example": "There's a tradeoff between speed and quality."
+    },
+    {
+      "id": "disagree-in-meeting-pros",
+      "phrase": "On the plus side…",
+      "glossZh": "好处是……",
+      "example": "On the plus side, we launch sooner."
+    },
+    {
+      "id": "disagree-in-meeting-cons",
+      "phrase": "On the downside…",
+      "glossZh": "坏处是……",
+      "example": "On the downside, support may spike."
+    },
+    {
+      "id": "disagree-in-meeting-weigh",
+      "phrase": "Let's weigh both options",
+      "glossZh": "我们权衡一下两个方案",
+      "example": "Let's weigh both options before deciding."
+    },
+    {
+      "id": "disagree-in-meeting-lean",
+      "phrase": "I lean toward…",
+      "glossZh": "我更倾向……",
+      "example": "I lean toward the phased approach."
+    },
+    {
+      "id": "disagree-in-meeting-decide",
+      "phrase": "Can we decide next?",
+      "glossZh": "下一步能定下来吗？",
+      "example": "Can we decide next after we list the pros and cons?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "disagree-in-meeting-s01",
+      "titleZh": "听完对方完整的方案介绍",
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "So my proposal is a full launch next Friday — all features, all regions.",
+          "glossZh": "我的方案是下周五全量上线——全功能、全地区。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "That maximizes marketing impact and keeps the roadmap simple.",
+          "glossZh": "这样营销声量最大，路线图也更简单。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let me make sure I follow — full launch Friday, no phased rollout.",
+          "glossZh": "我确认一下听懂了——周五全量，不分阶段。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Exactly. That's the plan.",
+          "glossZh": "没错。就是这个计划。"
+        }
+      ]
+    },
+    {
+      "id": "disagree-in-meeting-s02",
+      "titleZh": "礼貌开口，表示有不同想法",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "May I jump in for a second? Are you finished?",
+          "glossZh": "我可以插一句吗？你说完了吗？"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Go ahead.",
+          "glossZh": "请说。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I see it a bit differently.",
+          "glossZh": "谢谢。我的看法有点不同。"
+        }
+      ]
+    },
+    {
+      "id": "disagree-in-meeting-s03",
+      "titleZh": "先肯定方案可取之处",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I appreciate the thinking behind this — a single launch is cleaner to message.",
+          "glossZh": "我认可这个思路——一次上线对外传播更干净。"
+        },
+        {
+          "speaker": "You",
+          "text": "One strength is how fast we could ship and how big the splash would be.",
+          "glossZh": "一个优点是上线快，声量也会大。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Yeah — that's what I was optimizing for.",
+          "glossZh": "对——我就是在优化这一点。"
+        }
+      ]
+    },
+    {
+      "id": "disagree-in-meeting-s04",
+      "titleZh": "说出你担心的风险和短板",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "My concern is the support load if everything goes live at once.",
+          "glossZh": "我担心的是一次性全开后客服压力会很大。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's a risk that quality drops because QA coverage is thin on two regions.",
+          "glossZh": "有个风险是质量下滑，因为两个地区的测试覆盖偏薄。"
+        },
+        {
+          "speaker": "You",
+          "text": "The gap I see is missing analytics for the new onboarding funnel.",
+          "glossZh": "我看到的短板是新用户漏斗还缺数据分析。"
+        }
+      ]
+    },
+    {
+      "id": "disagree-in-meeting-s05",
+      "titleZh": "提出你认为更好的替代思路",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What if we phased the rollout instead — core markets Friday, the rest the week after?",
+          "glossZh": "如果我们改成分阶段上线呢——核心市场周五，其余下周？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd suggest a smaller pilot first, then expand once support is stable.",
+          "glossZh": "我建议先做小范围试点，客服稳定后再扩大。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Hmm. That slows marketing, but I hear the quality point.",
+          "glossZh": "嗯。营销会慢一点，但我听到质量这点了。"
+        }
+      ]
+    },
+    {
+      "id": "disagree-in-meeting-s06",
+      "titleZh": "倾听其他人对你想法的看法",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to hear your take on this. What are your thoughts?",
+          "glossZh": "想听听你们的看法。你们怎么看？"
+        },
+        {
+          "speaker": "Priya",
+          "text": "I see your point about support. A pilot would also help design validate the funnel.",
+          "glossZh": "我理解你说的客服压力。试点也有助设计验证漏斗。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "I see Alex's point about speed too. We shouldn't ignore launch momentum.",
+          "glossZh": "我也理解 Alex 说的速度。上线势能不能忽视。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "If we must phase, can core markets still go Friday?",
+          "glossZh": "如果一定要分阶段，核心市场还能周五上吗？"
+        }
+      ]
+    },
+    {
+      "id": "disagree-in-meeting-s07",
+      "titleZh": "一起权衡两种方案利弊",
+      "turns": [
+        {
+          "speaker": "Lead",
+          "text": "Let's weigh both options before deciding.",
+          "glossZh": "决定前我们权衡一下两个方案。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's a tradeoff between speed and quality. On the plus side, full launch ships sooner.",
+          "glossZh": "速度和质量有取舍。好处是全量更快上线。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "On the downside, support may spike and we lack analytics.",
+          "glossZh": "坏处是客服可能激增，而且缺数据分析。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "I lean toward the phased approach. Can we decide next — core Friday, rest next week?",
+          "glossZh": "我更倾向分阶段。下一步定下来——核心周五，其余下周？"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "dim-lc1",
+      "promptZh": "Alex 的原方案是？",
+      "options": ["下周五全量上线", "取消上线", "只上一个城市"],
+      "answerIndex": 0
+    },
+    {
+      "id": "dim-lc2",
+      "promptZh": "你先肯定了方案的什么优点？",
+      "options": ["成本最低", "上线快、声量大", "无需测试"],
+      "answerIndex": 1
+    },
+    {
+      "id": "dim-lc3",
+      "promptZh": "你提出的主要顾虑是？",
+      "options": ["差旅预算", "一次性全开后的客服压力", "会议室不够"],
+      "answerIndex": 1
+    },
+    {
+      "id": "dim-lc4",
+      "promptZh": "你的替代思路是？",
+      "options": ["分阶段上线 / 先试点", "外包给别的公司", "无限延期"],
+      "answerIndex": 0
+    },
+    {
+      "id": "dim-lc5",
+      "promptZh": "主持人最终更倾向？",
+      "options": ["立刻全量", "分阶段方案", "不做决定"],
+      "answerIndex": 1
+    }
+  ]
+}

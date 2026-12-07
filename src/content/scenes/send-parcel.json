@@ -1,0 +1,95 @@
+{
+  "id": "send-parcel",
+  "titleZh": "寄快递",
+  "wave": "A",
+  "vocab": [
+    { "id": "send-parcel-station", "phrase": "courier station / shipping office", "glossZh": "快递站点", "example": "Where is the nearest courier station?" },
+    { "id": "send-parcel-item", "phrase": "item to ship", "glossZh": "要寄出的物品", "example": "I'd like to ship this item." },
+    { "id": "send-parcel-address", "phrase": "delivery address", "glossZh": "收件地址", "example": "Here's the delivery address." },
+    { "id": "send-parcel-recipient", "phrase": "recipient / contact person", "glossZh": "收件人 / 联系人", "example": "The recipient is Wang Mei." },
+    { "id": "send-parcel-phone", "phrase": "contact phone", "glossZh": "联系电话", "example": "Her phone number is on this note." },
+    { "id": "send-parcel-weigh", "phrase": "weigh the package", "glossZh": "称重", "example": "We'll weigh the package first." },
+    { "id": "send-parcel-shipping-fee", "phrase": "shipping fee", "glossZh": "运费", "example": "The shipping fee is twelve dollars." },
+    { "id": "send-parcel-waybill", "phrase": "waybill / shipping label", "glossZh": "快递面单", "example": "Please fill out the waybill." },
+    { "id": "send-parcel-fill-in", "phrase": "fill in the form", "glossZh": "填写表格", "example": "Fill in the sender and recipient details." },
+    { "id": "send-parcel-prohibited", "phrase": "prohibited items", "glossZh": "禁寄品", "example": "Are there any prohibited items?" },
+    { "id": "send-parcel-batteries", "phrase": "batteries / liquids", "glossZh": "电池 / 液体", "example": "No batteries or liquids inside." },
+    { "id": "send-parcel-declare", "phrase": "declare the contents", "glossZh": "申报内物", "example": "Please declare the contents." },
+    { "id": "send-parcel-pay", "phrase": "pay the fee", "glossZh": "付款", "example": "I'll pay by card." },
+    { "id": "send-parcel-tracking", "phrase": "tracking number", "glossZh": "快递单号", "example": "Here's your tracking number." },
+    { "id": "send-parcel-receipt", "phrase": "receipt", "glossZh": "收据", "example": "Keep this receipt." },
+    { "id": "send-parcel-fragile", "phrase": "fragile", "glossZh": "易碎", "example": "Please mark it as fragile." },
+    { "id": "send-parcel-box", "phrase": "shipping box", "glossZh": "快递箱", "example": "Do you need a shipping box?" },
+    { "id": "send-parcel-estimate", "phrase": "delivery time", "glossZh": "送达时间", "example": "It should arrive in two to three days." }
+  ],
+  "steps": [
+    {
+      "id": "send-parcel-s01",
+      "titleZh": "到快递站点",
+      "turns": [
+        { "speaker": "You", "text": "Hi — is this the courier station? I'd like to send a parcel.", "glossZh": "你好——这里是快递站点吗？我想寄件。" },
+        { "speaker": "Staff", "text": "Yes. Please come to the counter.", "glossZh": "是的。请到柜台这边。" }
+      ]
+    },
+    {
+      "id": "send-parcel-s02",
+      "titleZh": "拿出要寄出的物品",
+      "turns": [
+        { "speaker": "You", "text": "Here's the item to ship. Do you need a shipping box?", "glossZh": "这是要寄的东西。需要快递箱吗？" },
+        { "speaker": "Staff", "text": "Your own box is fine. We'll tape it if needed.", "glossZh": "您自己的箱子可以。需要的话我们帮您封箱。" }
+      ]
+    },
+    {
+      "id": "send-parcel-s03",
+      "titleZh": "告知收件地址、联系人、电话",
+      "turns": [
+        { "speaker": "Staff", "text": "Delivery address, recipient, and contact phone, please.", "glossZh": "请提供收件地址、联系人和电话。" },
+        { "speaker": "You", "text": "Address is 18 Oak Street, Boston. Recipient: Wang Mei. Phone is on this note.", "glossZh": "地址是波士顿橡树街 18 号。收件人：王梅。电话写在这张纸条上。" },
+        { "speaker": "Staff", "text": "Got it. Wang Mei, 18 Oak Street.", "glossZh": "记下了。王梅，橡树街 18 号。" }
+      ]
+    },
+    {
+      "id": "send-parcel-s04",
+      "titleZh": "工作人员称重，确认运费",
+      "turns": [
+        { "speaker": "Staff", "text": "We'll weigh the package first… 1.8 kilos. Shipping fee is twelve dollars.", "glossZh": "先称重……1.8 公斤。运费十二美元。" },
+        { "speaker": "You", "text": "Twelve dollars. How long will delivery take?", "glossZh": "十二美元。大概多久到？" },
+        { "speaker": "Staff", "text": "Two to three days.", "glossZh": "两到三天。" }
+      ]
+    },
+    {
+      "id": "send-parcel-s05",
+      "titleZh": "填写快递面单",
+      "turns": [
+        { "speaker": "Staff", "text": "Please fill out the waybill — sender and recipient details.", "glossZh": "请填写面单——寄件人和收件人信息。" },
+        { "speaker": "You", "text": "Okay. I'll fill in the form. Please mark it as fragile.", "glossZh": "好。我来填。请标注易碎。" },
+        { "speaker": "Staff", "text": "Fragile sticker added.", "glossZh": "已贴上易碎标签。" }
+      ]
+    },
+    {
+      "id": "send-parcel-s06",
+      "titleZh": "确认物品是否属于禁寄品",
+      "turns": [
+        { "speaker": "Staff", "text": "Any prohibited items? Batteries, liquids, or aerosols?", "glossZh": "有禁寄品吗？电池、液体或喷雾？" },
+        { "speaker": "You", "text": "No. Just clothes and a small gift. No batteries or liquids.", "glossZh": "没有。只有衣服和一个小礼物。没有电池或液体。" },
+        { "speaker": "Staff", "text": "Please declare the contents on the form — clothing and gift.", "glossZh": "请在表格上申报内物——衣物和礼物。" }
+      ]
+    },
+    {
+      "id": "send-parcel-s07",
+      "titleZh": "付款，拿到快递单号",
+      "turns": [
+        { "speaker": "You", "text": "I'll pay by card.", "glossZh": "我刷卡支付。" },
+        { "speaker": "Staff", "text": "Payment received. Here's your tracking number and receipt. Keep them.", "glossZh": "付款成功。这是快递单号和收据。请收好。" },
+        { "speaker": "You", "text": "Tracking number saved. Thank you.", "glossZh": "单号存好了。谢谢。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "sp-lc1", "promptZh": "收件人是谁？", "options": ["Li Wei", "Wang Mei", "Oak Street"], "answerIndex": 1 },
+    { "id": "sp-lc2", "promptZh": "包裹多重、运费多少？", "options": ["1.8 公斤，十二美元", "2.8 公斤，二十美元", "0.8 公斤，五美元"], "answerIndex": 0 },
+    { "id": "sp-lc3", "promptZh": "预计几天能到？", "options": ["当天", "一周", "两到三天"], "answerIndex": 2 },
+    { "id": "sp-lc4", "promptZh": "禁寄品询问里提到了什么？", "options": ["食品和书籍", "电池、液体或喷雾", "衣物和礼物"], "answerIndex": 1 },
+    { "id": "sp-lc5", "promptZh": "付款后你会拿到什么？", "options": ["只有发票", "新的空箱子", "快递单号和收据"], "answerIndex": 2 }
+  ]
+}

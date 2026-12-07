@@ -1,0 +1,253 @@
+{
+  "id": "timezone-schedule",
+  "titleZh": "和海外同事确认时差，约定开会时间",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "tzs-hello",
+      "phrase": "Hope you're doing well",
+      "glossZh": "希望你一切都好",
+      "example": "Hi Sam — hope you're doing well."
+    },
+    {
+      "id": "tzs-timezone",
+      "phrase": "I'm in China Standard Time (UTC+8)",
+      "glossZh": "我在中国标准时间（UTC+8）",
+      "example": "I'm in China Standard Time (UTC+8)."
+    },
+    {
+      "id": "tzs-availability",
+      "phrase": "I'm generally free...",
+      "glossZh": "我通常……有空",
+      "example": "I'm generally free 9 a.m. to 12 p.m. my time."
+    },
+    {
+      "id": "tzs-window",
+      "phrase": "meeting window",
+      "glossZh": "可开会时段",
+      "example": "My best meeting window is mornings."
+    },
+    {
+      "id": "tzs-ask",
+      "phrase": "What times work on your side?",
+      "glossZh": "你那边什么时间方便？",
+      "example": "What times work on your side this week?"
+    },
+    {
+      "id": "tzs-your-zone",
+      "phrase": "What's your time zone?",
+      "glossZh": "你是哪个时区？",
+      "example": "What's your time zone again?"
+    },
+    {
+      "id": "tzs-overlap",
+      "phrase": "overlap / overlapping hours",
+      "glossZh": "重叠时段",
+      "example": "Looks like we have a two-hour overlap."
+    },
+    {
+      "id": "tzs-convert",
+      "phrase": "That would be... your time",
+      "glossZh": "换算成你当地时间是……",
+      "example": "That would be 6 p.m. your time."
+    },
+    {
+      "id": "tzs-propose",
+      "phrase": "How about...?",
+      "glossZh": "……怎么样？",
+      "example": "How about Wednesday at 10 a.m. my time?"
+    },
+    {
+      "id": "tzs-confirm-time",
+      "phrase": "Just to confirm both local times",
+      "glossZh": "确认一下双方当地时间",
+      "example": "Just to confirm both local times."
+    },
+    {
+      "id": "tzs-invite",
+      "phrase": "I'll send a calendar invite",
+      "glossZh": "我会发日历邀请",
+      "example": "I'll send a calendar invite with both time zones."
+    },
+    {
+      "id": "tzs-include-zones",
+      "phrase": "with both time zones listed",
+      "glossZh": "同时标注两个时区",
+      "example": "I'll include both time zones in the invite."
+    },
+    {
+      "id": "tzs-works",
+      "phrase": "That works for me",
+      "glossZh": "我这边可以",
+      "example": "That works for me."
+    },
+    {
+      "id": "tzs-dst",
+      "phrase": "Watch out for daylight saving",
+      "glossZh": "注意夏令时",
+      "example": "Watch out for daylight saving — it shifts next week."
+    },
+    {
+      "id": "tzs-duration",
+      "phrase": "thirty-minute sync",
+      "glossZh": "三十分钟同步会",
+      "example": "Let's keep it a thirty-minute sync."
+    },
+    {
+      "id": "tzs-link",
+      "phrase": "I'll add the meeting link",
+      "glossZh": "我会加上会议链接",
+      "example": "I'll add the meeting link in the invite."
+    }
+  ],
+  "steps": [
+    {
+      "id": "tzs-s01",
+      "titleZh": "给海外同事发消息打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Sam — hope you're doing well. Wanted to find a time for our project sync.",
+          "glossZh": "嗨 Sam——希望你一切都好。想约个项目同步时间。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Hi! Doing well, thanks. Happy to schedule something.",
+          "glossZh": "嗨！挺好的，谢谢。很乐意约一下。"
+        }
+      ]
+    },
+    {
+      "id": "tzs-s02",
+      "titleZh": "说明自己这边的时区和可开会时段",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm in China Standard Time (UTC+8). My best meeting window is 9 a.m. to 12 p.m. my time on weekdays.",
+          "glossZh": "我在中国标准时间（UTC+8）。工作日上午九点到十二点最方便开会。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm generally free those mornings for a thirty-minute sync.",
+          "glossZh": "那些上午我通常有空开三十分钟同步会。"
+        }
+      ]
+    },
+    {
+      "id": "tzs-s03",
+      "titleZh": "询问对方方便的时间段",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's your time zone again? What times work on your side this week?",
+          "glossZh": "你是哪个时区来着？这周你那边什么时间方便？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "I'm in Pacific Time (UTC−8). Afternoons work best — say 4 to 7 p.m. my time.",
+          "glossZh": "我在太平洋时间（UTC−8）。下午最好——大概我这边下午四点到七点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Thanks.",
+          "glossZh": "明白了。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "tzs-s04",
+      "titleZh": "两边比对时间，找出共同合适窗口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me map this… your 4 p.m. is 8 a.m. my next morning. Looks like we have a solid overlapping window.",
+          "glossZh": "我对一下……你下午四点是我第二天早上八点。我们有不错的重叠时段。"
+        },
+        {
+          "speaker": "You",
+          "text": "How about Wednesday at 10 a.m. my time? That would be 6 p.m. your time Tuesday evening — wait, let me double-check.",
+          "glossZh": "周三我这边上午十点怎么样？换算是你周二傍晚六点——等等，我再核对一下。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Actually Wednesday 10 a.m. CST is Tuesday 6 p.m. PT. That works for me.",
+          "glossZh": "其实周三上午十点中国时间就是周二傍晚六点太平洋时间。我可以。"
+        }
+      ]
+    },
+    {
+      "id": "tzs-s05",
+      "titleZh": "确认选定的时间，换算好双方当地时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to confirm both local times: Wednesday 10:00–10:30 a.m. China time, which is Tuesday 6:00–6:30 p.m. Pacific.",
+          "glossZh": "确认双方当地时间：中国时间周三上午 10:00–10:30，对应太平洋时间周二傍晚 6:00–6:30。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Confirmed. Watch out for daylight saving — we spring forward next month, but this slot is fine for now.",
+          "glossZh": "确认。注意夏令时——下个月会拨快一小时，不过这个档现在没问题。"
+        },
+        {
+          "speaker": "You",
+          "text": "Noted. That works for me too.",
+          "glossZh": "记下了。我这边也可以。"
+        }
+      ]
+    },
+    {
+      "id": "tzs-s06",
+      "titleZh": "发送会议邀约",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll send a calendar invite with both time zones listed, and I'll add the meeting link.",
+          "glossZh": "我会发日历邀请，同时标注两个时区，并加上会议链接。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Perfect. See you then!",
+          "glossZh": "太好了。到时见！"
+        },
+        {
+          "speaker": "You",
+          "text": "Invite's out. Talk soon.",
+          "glossZh": "邀请已发出。稍后再聊。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "tzs-lc1",
+      "promptZh": "学习者所在时区是？",
+      "options": ["太平洋时间", "中国标准时间 UTC+8", "伦敦时间"],
+      "answerIndex": 1
+    },
+    {
+      "id": "tzs-lc2",
+      "promptZh": "海外同事方便的时段是？",
+      "options": ["他当地下午 4–7 点", "凌晨开会", "全天任意"],
+      "answerIndex": 0
+    },
+    {
+      "id": "tzs-lc3",
+      "promptZh": "最终选定的中国时间是？",
+      "options": ["周一晚上", "周三上午 10:00–10:30", "周五中午"],
+      "answerIndex": 1
+    },
+    {
+      "id": "tzs-lc4",
+      "promptZh": "对应的太平洋时间是？",
+      "options": ["周二傍晚 6:00–6:30", "周三上午十点", "周日中午"],
+      "answerIndex": 0
+    },
+    {
+      "id": "tzs-lc5",
+      "promptZh": "邀约里会包含什么？",
+      "options": ["只写一个时区", "两个时区标注和会议链接", "不发邀请"],
+      "answerIndex": 1
+    }
+  ]
+}

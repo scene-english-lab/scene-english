@@ -1,0 +1,86 @@
+{
+  "id": "intl-parcel",
+  "titleZh": "寄国际快递",
+  "wave": "A",
+  "vocab": [
+    { "id": "intl-parcel-counter", "phrase": "international shipping counter", "glossZh": "国际快递柜台 / 网点", "example": "Where is the international shipping counter?" },
+    { "id": "intl-parcel-destination", "phrase": "destination country", "glossZh": "收件国家", "example": "The destination country is Canada." },
+    { "id": "intl-parcel-contents", "phrase": "contents / what's inside", "glossZh": "物品内容", "example": "The contents are clothes and a book." },
+    { "id": "intl-parcel-waybill", "phrase": "English waybill / shipping label", "glossZh": "英文面单", "example": "Please fill out the English waybill." },
+    { "id": "intl-parcel-customs", "phrase": "customs declaration", "glossZh": "报关 / 海关申报", "example": "Do I need a customs declaration?" },
+    { "id": "intl-parcel-declare", "phrase": "declare the value", "glossZh": "申报价值", "example": "Please declare the value of the items." },
+    { "id": "intl-parcel-shipping-fee", "phrase": "shipping fee / postage", "glossZh": "运费", "example": "What's the shipping fee to Canada?" },
+    { "id": "intl-parcel-transit-time", "phrase": "transit time / delivery time", "glossZh": "时效 / 运送时间", "example": "Transit time is five to seven business days." },
+    { "id": "intl-parcel-prohibited", "phrase": "prohibited items", "glossZh": "禁运物品", "example": "Are there any prohibited items?" },
+    { "id": "intl-parcel-batteries", "phrase": "batteries / liquids / aerosols", "glossZh": "电池 / 液体 / 喷雾", "example": "No batteries, liquids, or aerosols." },
+    { "id": "intl-parcel-weigh", "phrase": "weigh the package", "glossZh": "称重", "example": "We'll weigh the package first." },
+    { "id": "intl-parcel-pay", "phrase": "pay the fee", "glossZh": "付款", "example": "I'll pay by card." },
+    { "id": "intl-parcel-tracking", "phrase": "tracking number", "glossZh": "快递单号", "example": "Here's your tracking number." },
+    { "id": "intl-parcel-save", "phrase": "save / keep the tracking number", "glossZh": "保存单号", "example": "Please save the tracking number." },
+    { "id": "intl-parcel-fragile", "phrase": "fragile", "glossZh": "易碎", "example": "Please mark it as fragile." },
+    { "id": "intl-parcel-receipt", "phrase": "receipt", "glossZh": "收据", "example": "Keep this receipt with the tracking number." }
+  ],
+  "steps": [
+    {
+      "id": "intl-parcel-s01",
+      "titleZh": "到国际快递网点",
+      "turns": [
+        { "speaker": "You", "text": "Hi — is this the international shipping counter? I'd like to send a parcel abroad.", "glossZh": "你好——这里是国际快递柜台吗？我想寄国际件。" },
+        { "speaker": "Staff", "text": "Yes. Please come to counter three.", "glossZh": "是的。请到三号柜台。" }
+      ]
+    },
+    {
+      "id": "intl-parcel-s02",
+      "titleZh": "告知收件国家、物品内容",
+      "turns": [
+        { "speaker": "Staff", "text": "Destination country and contents, please.", "glossZh": "请告诉我收件国家和物品内容。" },
+        { "speaker": "You", "text": "Canada. The contents are clothes and a book — no batteries or liquids.", "glossZh": "加拿大。内容是衣服和一本书——没有电池或液体。" },
+        { "speaker": "Staff", "text": "Got it. Canada, clothing and a book.", "glossZh": "记下了。加拿大，衣物和书。" }
+      ]
+    },
+    {
+      "id": "intl-parcel-s03",
+      "titleZh": "填写英文面单",
+      "turns": [
+        { "speaker": "Staff", "text": "Please fill out the English waybill — sender, recipient, and address in English.", "glossZh": "请填写英文面单——寄件人、收件人和地址用英文写。" },
+        { "speaker": "You", "text": "Okay. I'll fill in the form. Please mark it as fragile.", "glossZh": "好。我来填。请标注易碎。" },
+        { "speaker": "Staff", "text": "Fragile sticker added.", "glossZh": "已贴上易碎标签。" }
+      ]
+    },
+    {
+      "id": "intl-parcel-s04",
+      "titleZh": "确认是否需要报关",
+      "turns": [
+        { "speaker": "You", "text": "Do I need a customs declaration for this?", "glossZh": "这个需要报关吗？" },
+        { "speaker": "Staff", "text": "Yes. Please declare the contents and the value — say about forty dollars.", "glossZh": "需要。请申报内容和价值——大约四十美元即可。" },
+        { "speaker": "You", "text": "Understood. I'll declare clothing and a book, value forty dollars.", "glossZh": "明白了。我申报衣物和书，价值四十美元。" }
+      ]
+    },
+    {
+      "id": "intl-parcel-s05",
+      "titleZh": "确认运费、时效、禁运要求",
+      "turns": [
+        { "speaker": "You", "text": "What's the shipping fee and transit time to Canada?", "glossZh": "寄到加拿大运费和时效分别是多少？" },
+        { "speaker": "Staff", "text": "Forty-eight dollars. Five to seven business days. No prohibited items — batteries, liquids, or aerosols.", "glossZh": "四十八美元。五到七个工作日。禁运电池、液体或喷雾。" },
+        { "speaker": "You", "text": "None of those. That works for me.", "glossZh": "那些都没有。可以。" }
+      ]
+    },
+    {
+      "id": "intl-parcel-s06",
+      "titleZh": "称重，付款，保存单号",
+      "turns": [
+        { "speaker": "Staff", "text": "We'll weigh the package… 2.1 kilos. Total is forty-eight dollars.", "glossZh": "先称重……2.1 公斤。合计四十八美元。" },
+        { "speaker": "You", "text": "I'll pay by card.", "glossZh": "我刷卡支付。" },
+        { "speaker": "Staff", "text": "Payment received. Here's your tracking number and receipt. Please save them.", "glossZh": "付款成功。这是单号和收据。请保存好。" },
+        { "speaker": "You", "text": "Tracking number saved. Thank you.", "glossZh": "单号存好了。谢谢。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "ip-lc1", "promptZh": "包裹寄往哪个国家？", "options": ["美国", "加拿大", "英国"], "answerIndex": 1 },
+    { "id": "ip-lc2", "promptZh": "物品内容是什么？", "options": ["衣服和一本书", "电池和液体", "食品和喷雾"], "answerIndex": 0 },
+    { "id": "ip-lc3", "promptZh": "是否需要报关？申报价值大约多少？", "options": ["不需要", "需要，约四十美元", "需要，约四百美元"], "answerIndex": 1 },
+    { "id": "ip-lc4", "promptZh": "运费和时效分别是多少？", "options": ["三十美元，两三天", "四十八美元，五到七个工作日", "六十美元，当天"], "answerIndex": 1 },
+    { "id": "ip-lc5", "promptZh": "付款后应保存什么？", "options": ["只有空箱子", "易碎标签", "快递单号和收据"], "answerIndex": 2 }
+  ]
+}

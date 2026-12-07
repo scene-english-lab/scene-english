@@ -1,0 +1,263 @@
+{
+  "id": "wedding-banquet",
+  "titleZh": "参加婚礼，赴宴",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "wed-venue",
+      "phrase": "wedding venue",
+      "glossZh": "婚礼场地",
+      "example": "The wedding venue is on the third floor."
+    },
+    {
+      "id": "wed-hotel",
+      "phrase": "banquet hall",
+      "glossZh": "宴会厅",
+      "example": "The banquet hall is down the hall."
+    },
+    {
+      "id": "wed-sign-in",
+      "phrase": "sign in / guest book",
+      "glossZh": "签到",
+      "example": "Please sign in at the desk."
+    },
+    {
+      "id": "wed-gift-money",
+      "phrase": "wedding gift / red envelope",
+      "glossZh": "礼金 / 红包",
+      "example": "We gave a red envelope as a wedding gift."
+    },
+    {
+      "id": "wed-register",
+      "phrase": "register the gift",
+      "glossZh": "随礼登记",
+      "example": "The host will register the gift."
+    },
+    {
+      "id": "wed-seat-card",
+      "phrase": "seat card / table number",
+      "glossZh": "席位卡 / 桌号",
+      "example": "Here's your seat card. You're at table eight."
+    },
+    {
+      "id": "wed-seat",
+      "phrase": "find your seat",
+      "glossZh": "找座位",
+      "example": "Let's find our seats."
+    },
+    {
+      "id": "wed-guest",
+      "phrase": "guest",
+      "glossZh": "宾客",
+      "example": "I don't know many guests here."
+    },
+    {
+      "id": "wed-ceremony",
+      "phrase": "wedding ceremony",
+      "glossZh": "婚礼仪式",
+      "example": "The ceremony starts at six."
+    },
+    {
+      "id": "wed-vows",
+      "phrase": "exchange vows",
+      "glossZh": "交换誓言",
+      "example": "They'll exchange vows on the stage."
+    },
+    {
+      "id": "wed-toast",
+      "phrase": "make a toast",
+      "glossZh": "敬酒",
+      "example": "Let's make a toast to the couple."
+    },
+    {
+      "id": "wed-couple",
+      "phrase": "the bride and groom",
+      "glossZh": "新郎新娘",
+      "example": "The bride and groom are coming to our table."
+    },
+    {
+      "id": "wed-congrats",
+      "phrase": "Congratulations!",
+      "glossZh": "恭喜！",
+      "example": "Congratulations to you both!"
+    },
+    {
+      "id": "wed-wish",
+      "phrase": "wish you a happy life together",
+      "glossZh": "祝你们幸福",
+      "example": "I wish you a happy life together."
+    },
+    {
+      "id": "wed-leave",
+      "phrase": "head out / say goodbye",
+      "glossZh": "离开 / 道别",
+      "example": "We'll head out after the banquet."
+    }
+  ],
+  "steps": [
+    {
+      "id": "wed-s01",
+      "titleZh": "抵达酒店婚礼场地",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're here. The wedding is in the banquet hall on the third floor.",
+          "glossZh": "到了。婚礼在三楼宴会厅。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Wedding of Chen & Lin · Third floor banquet hall",
+          "glossZh": "陈先生与林女士婚礼 · 三楼宴会厅"
+        }
+      ]
+    },
+    {
+      "id": "wed-s02",
+      "titleZh": "签到，随礼登记",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Welcome! Please sign the guest book here.",
+          "glossZh": "欢迎！请在这里签到。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Here's our red envelope. Should I write our names on it?",
+          "glossZh": "谢谢。这是我们的红包。需要写名字吗？"
+        },
+        {
+          "speaker": "Host",
+          "text": "Yes, please. I'll register the gift for you.",
+          "glossZh": "请写一下。我帮您登记礼金。"
+        }
+      ]
+    },
+    {
+      "id": "wed-s03",
+      "titleZh": "领取席位卡，找到座位",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Here's your seat card. You're at table eight, near the front.",
+          "glossZh": "这是您的席位卡。8 号桌，靠前。"
+        },
+        {
+          "speaker": "You",
+          "text": "Table eight. Let's find our seats.",
+          "glossZh": "8 号桌。我们去找座位。"
+        }
+      ]
+    },
+    {
+      "id": "wed-s04",
+      "titleZh": "入座，和身边宾客打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi, I'm Alex. I'm a friend of the groom. Nice to meet you.",
+          "glossZh": "你好，我是 Alex，新郎的朋友。很高兴认识你。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Nice to meet you too. Are you from work?",
+          "glossZh": "也很高兴认识你。你是他同事吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, we work together. This is my first time at a Chinese wedding banquet.",
+          "glossZh": "对，我们一起工作。这是我第一次参加中式婚宴。"
+        }
+      ]
+    },
+    {
+      "id": "wed-s05",
+      "titleZh": "观看婚礼仪式",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Please take your seats. The ceremony will begin in five minutes.",
+          "glossZh": "请入座。仪式五分钟后开始。"
+        },
+        {
+          "speaker": "You",
+          "text": "The bride and groom are exchanging vows. It's beautiful.",
+          "glossZh": "新郎新娘在交换誓言。很感人。"
+        }
+      ]
+    },
+    {
+      "id": "wed-s06",
+      "titleZh": "宴席上菜，用餐交谈",
+      "turns": [
+        {
+          "speaker": "Guest",
+          "text": "Try the fish — it's a traditional wedding dish.",
+          "glossZh": "尝尝鱼——这是传统婚宴菜。"
+        },
+        {
+          "speaker": "You",
+          "text": "It's delicious. Let's make a toast to the couple.",
+          "glossZh": "很好吃。我们向新人敬一杯。"
+        },
+        {
+          "speaker": "You",
+          "text": "Congratulations! I wish you a happy life together.",
+          "glossZh": "恭喜！祝你们生活幸福。"
+        }
+      ]
+    },
+    {
+      "id": "wed-s07",
+      "titleZh": "宴席结束，和新人道别离开",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thank you for having us. We'll head out now.",
+          "glossZh": "谢谢邀请。我们先走了。"
+        },
+        {
+          "speaker": "Bride",
+          "text": "Thanks for coming. Drive safe!",
+          "glossZh": "谢谢你来。路上小心！"
+        },
+        {
+          "speaker": "You",
+          "text": "Congratulations again. Have a wonderful evening.",
+          "glossZh": "再次恭喜。晚上愉快。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "wed-lc1",
+      "promptZh": "婚礼在酒店哪里举行？",
+      "options": ["一楼大堂", "三楼宴会厅", "顶楼露台"],
+      "answerIndex": 1
+    },
+    {
+      "id": "wed-lc2",
+      "promptZh": "签到时要做什么？",
+      "options": ["签到并随礼登记", "直接入座", "领取停车券"],
+      "answerIndex": 0
+    },
+    {
+      "id": "wed-lc3",
+      "promptZh": "客户坐在哪一桌？",
+      "options": ["3 号桌", "8 号桌", "10 号桌"],
+      "answerIndex": 1
+    },
+    {
+      "id": "wed-lc4",
+      "promptZh": "客户和新郎是什么关系？",
+      "options": ["同事/朋友", "亲戚", "邻居"],
+      "answerIndex": 0
+    },
+    {
+      "id": "wed-lc5",
+      "promptZh": "宴席结束时客户说了什么？",
+      "options": ["抱怨菜品", "道谢并道别", "询问婚礼花费"],
+      "answerIndex": 1
+    }
+  ]
+}

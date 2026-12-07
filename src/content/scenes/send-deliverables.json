@@ -1,0 +1,519 @@
+{
+  "id": "send-deliverables",
+  "titleZh": "客户交付物与商务证明函",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "sd-package",
+      "phrase": "delivery package",
+      "glossZh": "交付包",
+      "example": "I've assembled the delivery package."
+    },
+    {
+      "id": "sd-completeness",
+      "phrase": "check for completeness",
+      "glossZh": "检查完整性",
+      "example": "Let me check for completeness before sending."
+    },
+    {
+      "id": "sd-files",
+      "phrase": "deliverable files",
+      "glossZh": "交付文件",
+      "example": "All deliverable files are in the shared folder."
+    },
+    {
+      "id": "sd-cover-note",
+      "phrase": "cover note / email",
+      "glossZh": "配套说明 / 邮件",
+      "example": "I'll draft a short cover note with the email."
+    },
+    {
+      "id": "sd-checklist",
+      "phrase": "contents checklist",
+      "glossZh": "内容清单",
+      "example": "Here's the contents checklist for this delivery."
+    },
+    {
+      "id": "sd-include",
+      "phrase": "This package includes...",
+      "glossZh": "本包包含……",
+      "example": "This package includes the report, slides, and source files."
+    },
+    {
+      "id": "sd-version",
+      "phrase": "file version",
+      "glossZh": "文件版本",
+      "example": "Please use file version 1.2 labeled Final."
+    },
+    {
+      "id": "sd-how-to",
+      "phrase": "how to open / use",
+      "glossZh": "如何打开 / 使用",
+      "example": "Here's how to open and use the workbook."
+    },
+    {
+      "id": "sd-readme",
+      "phrase": "see the README",
+      "glossZh": "请查看说明文件",
+      "example": "See the README for setup steps."
+    },
+    {
+      "id": "sd-questions",
+      "phrase": "If you have any questions...",
+      "glossZh": "如有任何疑问……",
+      "example": "If you have any questions, reply to this thread."
+    },
+    {
+      "id": "sd-reach-out",
+      "phrase": "feel free to reach out",
+      "glossZh": "随时联系",
+      "example": "Feel free to reach out anytime."
+    },
+    {
+      "id": "sd-send",
+      "phrase": "I'm sending this over now",
+      "glossZh": "我现在发出",
+      "example": "I'm sending this over now via the shared link."
+    },
+    {
+      "id": "sd-await",
+      "phrase": "looking forward to your feedback",
+      "glossZh": "期待你的反馈",
+      "example": "Looking forward to your feedback."
+    },
+    {
+      "id": "sd-confirm-receipt",
+      "phrase": "Please confirm receipt",
+      "glossZh": "请确认已收到",
+      "example": "Please confirm receipt when you have a moment."
+    },
+    {
+      "id": "sd-access",
+      "phrase": "access link",
+      "glossZh": "访问链接",
+      "example": "The access link is in the email."
+    },
+    {
+      "id": "sd-expiry",
+      "phrase": "link expires in...",
+      "glossZh": "链接在……后过期",
+      "example": "The link expires in seven days."
+    },
+    {
+      "id": "sd-final",
+      "phrase": "final deliverables",
+      "glossZh": "最终交付物",
+      "example": "These are the final deliverables for Phase 1."
+    },
+    {
+      "id": "sd-format",
+      "phrase": "PDF and editable copies",
+      "glossZh": "PDF 与可编辑版本",
+      "example": "You'll find both PDF and editable copies."
+    },
+    {
+      "id": "bc-certificate",
+      "phrase": "certificate / formal letter",
+      "glossZh": "证明函",
+      "example": "The client asked for a formal letter."
+    },
+    {
+      "id": "bc-purpose",
+      "phrase": "purpose",
+      "glossZh": "用途",
+      "example": "What's the purpose of the letter?"
+    },
+    {
+      "id": "bc-addressed-to",
+      "phrase": "addressed to",
+      "glossZh": "致……",
+      "example": "The letter should be addressed to the bank."
+    },
+    {
+      "id": "bc-include",
+      "phrase": "include the following",
+      "glossZh": "写明以下内容",
+      "example": "Please include the following information."
+    },
+    {
+      "id": "bc-company-seal",
+      "phrase": "company seal",
+      "glossZh": "公章",
+      "example": "The letter needs the company seal."
+    },
+    {
+      "id": "bc-draft",
+      "phrase": "draft",
+      "glossZh": "起草",
+      "example": "I'll draft the letter today."
+    },
+    {
+      "id": "bc-internal-review",
+      "phrase": "internal review",
+      "glossZh": "内部审核",
+      "example": "Legal will do an internal review."
+    },
+    {
+      "id": "bc-pdf",
+      "phrase": "PDF version",
+      "glossZh": "PDF 版本",
+      "example": "Please export it as a PDF."
+    },
+    {
+      "id": "bc-letterhead",
+      "phrase": "company letterhead",
+      "glossZh": "公司信头纸",
+      "example": "Use the official company letterhead."
+    },
+    {
+      "id": "bc-confirm",
+      "phrase": "Please confirm it's correct",
+      "glossZh": "请确认无误",
+      "example": "Please confirm the content is correct."
+    },
+    {
+      "id": "bc-archive",
+      "phrase": "keep a copy on file",
+      "glossZh": "留存存档",
+      "example": "We'll keep a copy on file."
+    },
+    {
+      "id": "bc-revise",
+      "phrase": "make a revision",
+      "glossZh": "修改",
+      "example": "Can you make one revision to the amount?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "sd-s01",
+      "titleZh": "整理交付文件，检查完整性",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've assembled the delivery package. Let me check for completeness before sending.",
+          "glossZh": "交付包已整理好。发出前我先检查完整性。"
+        },
+        {
+          "speaker": "You",
+          "text": "All deliverable files are in the shared folder — report, slides, and source files.",
+          "glossZh": "所有交付文件都在共享文件夹——报告、幻灯片和源文件。"
+        }
+      ]
+    },
+    {
+      "id": "sd-s02",
+      "titleZh": "写配套消息 / 邮件",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll draft a short cover note with the email so the client knows what they're getting.",
+          "glossZh": "我写一封简短配套邮件，让客户清楚收到了什么。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Keep it clear — checklist plus how to use the files.",
+          "glossZh": "写清楚就好——清单，再加上使用方式。"
+        }
+      ]
+    },
+    {
+      "id": "sd-s03",
+      "titleZh": "告知客户交付内容清单",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Jordan — these are the final deliverables for Phase 1. Here's the contents checklist.",
+          "glossZh": "你好 Jordan——这些是第一阶段的最终交付物。这是内容清单。"
+        },
+        {
+          "speaker": "You",
+          "text": "This package includes the report, slides, and source files. You'll find both PDF and editable copies.",
+          "glossZh": "本包包含报告、幻灯片和源文件。有 PDF 也有可编辑版本。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Thanks — that checklist helps.",
+          "glossZh": "谢谢——有清单很有帮助。"
+        }
+      ]
+    },
+    {
+      "id": "sd-s04",
+      "titleZh": "说明文件版本、使用方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please use file version 1.2 labeled Final. Here's how to open and use the workbook — see the README for setup steps.",
+          "glossZh": "请使用标注为 Final 的 1.2 版本。工作簿打开与使用方法见 README 设置步骤。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Got it. Version 1.2 Final.",
+          "glossZh": "明白。1.2 Final 版本。"
+        }
+      ]
+    },
+    {
+      "id": "sd-s05",
+      "titleZh": "告知如有疑问随时联系",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "If you have any questions, reply to this thread. Feel free to reach out anytime.",
+          "glossZh": "如有任何疑问，直接回复本线程。随时联系。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Will do. Appreciate the clear handoff.",
+          "glossZh": "好的。感谢交接清楚。"
+        }
+      ]
+    },
+    {
+      "id": "sd-s06",
+      "titleZh": "发送，等待客户反馈",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm sending this over now via the shared link. The access link is in the email — it expires in seven days.",
+          "glossZh": "我现在通过共享链接发出。访问链接在邮件里——七天后过期。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please confirm receipt when you have a moment. Looking forward to your feedback.",
+          "glossZh": "有空时请确认已收到。期待你的反馈。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Received — I'll review and get back to you by Friday.",
+          "glossZh": "已收到——我周五前看完再回复。"
+        }
+      ]
+    },
+    {
+      "id": "bc-s01",
+      "titleZh": "收到客户需求，确认证明函用途",
+      "turns": [
+        {
+          "speaker": "Client",
+          "text": "Could you issue a formal letter confirming that we're your authorized distributor?",
+          "glossZh": "能出具一封正式证明函，确认我们是你们的授权经销商吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure. What's the purpose — is it for a bank or a tender?",
+          "glossZh": "可以。用途是什么——给银行还是投标？"
+        },
+        {
+          "speaker": "Client",
+          "text": "It's for a bank loan application.",
+          "glossZh": "用于银行贷款申请。"
+        }
+      ],
+      "chapterZh": "客户要求出具正式商务证明函"
+    },
+    {
+      "id": "bc-s02",
+      "titleZh": "确认证明里面需要写明的信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Which details should the letter include — distributor name, products, and contract period?",
+          "glossZh": "信里要写明哪些信息——经销商名称、产品和合同期限？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Yes, and please add our company registration number and the bank's name.",
+          "glossZh": "对，请加上我们的公司注册号和银行名称。"
+        }
+      ],
+      "chapterZh": "客户要求出具正式商务证明函"
+    },
+    {
+      "id": "bc-s03",
+      "titleZh": "起草证明内容，内部审核",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll draft the letter on company letterhead and send it to legal for review.",
+          "glossZh": "我在公司信头纸上起草，再发法务审核。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "The wording is fine. Please add a sentence that the relationship is still active.",
+          "glossZh": "措辞可以。请加一句说明合作关系仍然有效。"
+        }
+      ],
+      "chapterZh": "客户要求出具正式商务证明函"
+    },
+    {
+      "id": "bc-s04",
+      "titleZh": "加盖公章，导出正式文件",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The letter is approved. I'll get the company seal and stamp it.",
+          "glossZh": "信审核通过了。我去盖公章。"
+        },
+        {
+          "speaker": "Admin",
+          "text": "Seal applied. Do you need a scanned PDF as well?",
+          "glossZh": "盖好了。还需要扫描 PDF 吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, please export it as a PDF and keep the original.",
+          "glossZh": "要，请导出 PDF，原件留存。"
+        }
+      ],
+      "chapterZh": "客户要求出具正式商务证明函"
+    },
+    {
+      "id": "bc-s05",
+      "titleZh": "发给客户，确认内容无误",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've sent the sealed PDF. Please confirm the content is correct.",
+          "glossZh": "盖章版 PDF 已发。请确认内容无误。"
+        },
+        {
+          "speaker": "Client",
+          "text": "It looks correct. Could you change the bank name to our branch office?",
+          "glossZh": "看起来没问题。能把银行名称改成我们的分行吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "No problem. I'll make that revision and resend it today.",
+          "glossZh": "没问题。我修改后今天重发。"
+        }
+      ],
+      "chapterZh": "客户要求出具正式商务证明函"
+    },
+    {
+      "id": "bc-s06",
+      "titleZh": "留存存档",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "The revised letter is sent. I'll keep both versions on file.",
+          "glossZh": "修改版已发。两个版本我都会存档。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Thank you. The bank needs it by Friday.",
+          "glossZh": "谢谢。银行周五前要。"
+        },
+        {
+          "speaker": "You",
+          "text": "You'll have it in time. I'll confirm once it's archived.",
+          "glossZh": "来得及。存档后我再确认。"
+        }
+      ],
+      "chapterZh": "客户要求出具正式商务证明函"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "sd-lc1",
+      "promptZh": "交付包里包含哪些内容？",
+      "options": [
+        "只有一张截图",
+        "报告、幻灯片和源文件",
+        "空白文件夹"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sd-lc2",
+      "promptZh": "应使用哪个文件版本？",
+      "options": [
+        "草稿 0.1",
+        "1.2 Final",
+        "任意旧版"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sd-lc3",
+      "promptZh": "使用说明在哪里？",
+      "options": [
+        "README",
+        "便签纸",
+        "口头说说即可"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "sd-lc4",
+      "promptZh": "访问链接多久过期？",
+      "options": [
+        "一小时",
+        "七天",
+        "永不过期"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "sd-lc5",
+      "promptZh": "客户计划何时反馈？",
+      "options": [
+        "周五前",
+        "明年",
+        "不反馈"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bc-lc1",
+      "promptZh": "证明函的用途是什么？",
+      "options": [
+        "银行贷款申请",
+        "投标",
+        "签证申请"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bc-lc2",
+      "promptZh": "信里需要写明什么？",
+      "options": [
+        "经销商名称、产品和合同期",
+        "员工人数",
+        "股价"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bc-lc3",
+      "promptZh": "法务要求补充哪句话？",
+      "options": [
+        "合作关系仍然有效",
+        "公司地址",
+        "付款方式"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bc-lc4",
+      "promptZh": "客户要求修改什么？",
+      "options": [
+        "银行名称改为分行",
+        "公司注册号",
+        "合同期限"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bc-lc5",
+      "promptZh": "客户什么时候需要这份文件？",
+      "options": [
+        "周三",
+        "周五",
+        "下个月"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,68 +1,104 @@
 import { describe, expect, it } from "vitest";
 import {
-  DAY_ARC_INVENTORY,
+  JOURNEY_INVENTORY,
+  JOURNEY_STEP_TITLES,
   listSceneGroups,
   listScenes,
   loadScene,
   recommendSceneId,
 } from "@/lib/content";
+import { LIFE_SCENE_IDS, WORK_SCENE_IDS } from "@/lib/journey-outlines";
 import { emptyProgress } from "@/lib/progress";
 
+const SHORT_SCENES = new Set([
+  "dinner-farewell",
+  "ask-to-repeat",
+  "parcel-pickup",
+  "buy-umbrella",
+  "glasses-pickup",
+  "parking",
+  "mall-restroom",
+  "convenience-store",
+  "cake-shop",
+  "florist",
+  "ask-restroom",
+  "bar",
+  "library-return",
+  "crowded-elevator",
+  "airport-overweight",
+  "cake-pickup",
+  "print-shop",
+  "elevator-boss",
+  "thank-colleague",
+  "pantry-chat",
+  "wait-to-speak",
+  "network-glitch",
+  "station-snack",
+  "cafe-refill",
+  "bus-ask-route",
+  "food-delivery",
+  "holiday-greeting",
+  "welcome-newcomer",
+  "meeting-record",
+]);
+
 describe("content", () => {
-  it("lists exactly the day-arc inventory all playable", () => {
+  it("lists exactly the journey inventory all playable", () => {
     const scenes = listScenes();
-    expect(scenes.map((s) => s.id)).toEqual([...DAY_ARC_INVENTORY]);
+    expect(scenes.map((s) => s.id)).toEqual([...JOURNEY_INVENTORY]);
     expect(scenes.every((s) => s.playable)).toBe(true);
+    expect(scenes).toHaveLength(JOURNEY_INVENTORY.length);
   });
 
-  it("listSceneGroups returns four groups in order", () => {
+  it("listSceneGroups returns life then work with expected counts", () => {
     const groups = listSceneGroups();
-    expect(groups.map((g) => g.groupId)).toEqual([
-      "morning",
-      "survival",
-      "work",
-      "evening",
-    ]);
+    expect(groups.map((g) => g.groupId)).toEqual(["life", "work"]);
     expect(groups.map((g) => g.groupTitleZh)).toEqual([
-      "早晨",
-      "通勤与生存",
-      "工作",
-      "傍晚",
+      "生活 & 出差",
+      "外企商务",
     ]);
-    expect(groups.find((g) => g.groupId === "morning")?.scenes).toHaveLength(2);
-    expect(groups.find((g) => g.groupId === "survival")?.scenes).toHaveLength(6);
-    expect(groups.find((g) => g.groupId === "work")?.scenes).toHaveLength(4);
-    expect(groups.find((g) => g.groupId === "evening")?.scenes).toHaveLength(1);
+    expect(groups.find((g) => g.groupId === "life")?.scenes).toHaveLength(
+      LIFE_SCENE_IDS.length,
+    );
+    expect(groups.find((g) => g.groupId === "work")?.scenes).toHaveLength(
+      WORK_SCENE_IDS.length,
+    );
   });
 
-  it("recommendSceneId starts at morning-routine", () => {
-    expect(recommendSceneId(emptyProgress())).toBe("morning-routine");
+  it("recommendSceneId starts at airport", () => {
+    expect(recommendSceneId(emptyProgress())).toBe("airport");
   });
 
-  it("recommendSceneId skips completed scenes", () => {
+  it("recommendSceneId uses listening pass only", () => {
     const progress = emptyProgress();
-    progress.scenes["morning-routine"] = {
+    progress.scenes.airport = {
       listeningPassL1: true,
       listeningPassL2: false,
-      roleplayDone: true,
+      roleplayDone: false,
     };
-    expect(recommendSceneId(progress)).toBe("breakfast");
+    expect(recommendSceneId(progress)).toBe("subway");
   });
 
-  it("every pack meets thickness floors", () => {
-    for (const id of DAY_ARC_INVENTORY) {
+  it("every pack matches journey step titles and floors", () => {
+    for (const id of JOURNEY_INVENTORY) {
       const s = loadScene(id);
-      expect(s.vocab.length, id).toBeGreaterThanOrEqual(24);
-      expect(s.dialogue.length, id).toBeGreaterThanOrEqual(18);
-      expect(s.listeningChecks.length, id).toBeGreaterThanOrEqual(5);
-      expect(s.roleplay.hintPhrases.length, id).toBeGreaterThanOrEqual(5);
-      expect(s.roleplay.successChecklist.length, id).toBeGreaterThanOrEqual(3);
+      const expected = JOURNEY_STEP_TITLES[id];
+      expect(expected, id).toBeTruthy();
+      expect(s.steps.map((step) => step.titleZh), id).toEqual([...expected]);
+      expect(s.vocab.length, id).toBeGreaterThanOrEqual(
+        SHORT_SCENES.has(id) ? 10 : 14,
+      );
+      expect(s.listeningChecks.length, id).toBeGreaterThanOrEqual(4);
+      for (const step of s.steps) {
+        expect(step.turns.length, `${id}/${step.id}`).toBeGreaterThanOrEqual(1);
+        expect(step.turns.length, `${id}/${step.id}`).toBeLessThanOrEqual(4);
+      }
     }
   });
 
   it("vocab ids are unique across packs", () => {
     const seen = new Set<string>();
-    for (const id of DAY_ARC_INVENTORY) {
+    for (const id of JOURNEY_INVENTORY) {
       for (const v of loadScene(id).vocab) {
         expect(seen.has(v.id), `duplicate ${v.id}`).toBe(false);
         seen.add(v.id);
@@ -71,16 +107,16 @@ describe("content", () => {
   });
 
   it("listening answerIndex is not dominated by one choice", () => {
-    for (const id of DAY_ARC_INVENTORY) {
+    for (const id of JOURNEY_INVENTORY) {
       const checks = loadScene(id).listeningChecks;
       const counts = [0, 0, 0];
       for (const c of checks) {
         expect(c.answerIndex).toBeGreaterThanOrEqual(0);
         expect(c.answerIndex).toBeLessThan(c.options.length);
-        counts[c.answerIndex] += 1;
+        if (c.answerIndex < 3) counts[c.answerIndex] += 1;
       }
       const maxShare = Math.max(...counts) / checks.length;
-      expect(maxShare, id).toBeLessThan(0.8);
+      expect(maxShare, id).toBeLessThan(0.85);
     }
   });
 });

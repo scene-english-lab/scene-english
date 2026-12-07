@@ -1,0 +1,215 @@
+{
+  "id": "thank-colleague",
+  "titleZh": "同事在工作中帮了你，你当面表达感谢",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "tc-got-a-sec",
+      "phrase": "Do you have a second?",
+      "glossZh": "你有空吗？",
+      "example": "Hey Maya — do you have a second?"
+    },
+    {
+      "id": "tc-thank-you",
+      "phrase": "I just wanted to say thank you",
+      "glossZh": "我就是想当面说声谢谢",
+      "example": "I just wanted to say thank you in person."
+    },
+    {
+      "id": "tc-really-helped",
+      "phrase": "You really helped me with...",
+      "glossZh": "你在……上真的帮了我大忙",
+      "example": "You really helped me with the client deck."
+    },
+    {
+      "id": "tc-difference",
+      "phrase": "It made a big difference",
+      "glossZh": "这帮了大忙 / 影响很大",
+      "example": "Your feedback made a big difference."
+    },
+    {
+      "id": "tc-specific",
+      "phrase": "Especially when you...",
+      "glossZh": "尤其是你……的时候",
+      "example": "Especially when you stayed late to review the numbers."
+    },
+    {
+      "id": "tc-unblocked",
+      "phrase": "That unblocked me",
+      "glossZh": "那解开了我的阻塞",
+      "example": "That unblocked me on the proposal."
+    },
+    {
+      "id": "tc-owe",
+      "phrase": "I owe you one",
+      "glossZh": "我欠你一个人情",
+      "example": "I owe you one — seriously."
+    },
+    {
+      "id": "tc-return",
+      "phrase": "If you ever need a hand...",
+      "glossZh": "如果你哪天需要帮忙……",
+      "example": "If you ever need a hand, just say the word."
+    },
+    {
+      "id": "tc-happy-to",
+      "phrase": "I'd be happy to help",
+      "glossZh": "我很乐意帮忙",
+      "example": "I'd be happy to help anytime."
+    },
+    {
+      "id": "tc-appreciate",
+      "phrase": "I really appreciate it",
+      "glossZh": "我真心感谢",
+      "example": "I really appreciate it."
+    },
+    {
+      "id": "tc-means-a-lot",
+      "phrase": "That means a lot",
+      "glossZh": "这对我意义很大",
+      "example": "Hearing that means a lot."
+    },
+    {
+      "id": "tc-wrap",
+      "phrase": "Anyway — thanks again",
+      "glossZh": "总之——再次谢谢",
+      "example": "Anyway — thanks again."
+    },
+    {
+      "id": "tc-catch-up",
+      "phrase": "Catch you later",
+      "glossZh": "回头见",
+      "example": "Catch you later."
+    },
+    {
+      "id": "tc-generous",
+      "phrase": "That was really generous of you",
+      "glossZh": "你真的很大方/很给力",
+      "example": "That was really generous of you with your time."
+    },
+    {
+      "id": "tc-couldnt",
+      "phrase": "I couldn't have hit the deadline without you",
+      "glossZh": "没有你我赶不上截止日期",
+      "example": "I couldn't have hit the deadline without you."
+    }
+  ],
+  "steps": [
+    {
+      "id": "tc-s01",
+      "titleZh": "同事协助你完成工作之后",
+      "turns": [
+        {
+          "speaker": "Narrator",
+          "text": "Maya just helped you finish the client proposal before the deadline. You walk over to her desk.",
+          "glossZh": "Maya 刚帮你在截止前完成了客户方案。你走到她工位。"
+        },
+        {
+          "speaker": "You",
+          "text": "Hey Maya — do you have a second?",
+          "glossZh": "嗨 Maya——你有空吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Sure. What's up?",
+          "glossZh": "可以。怎么了？"
+        }
+      ]
+    },
+    {
+      "id": "tc-s02",
+      "titleZh": "当面主动向对方表达感谢",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I just wanted to say thank you in person. I really appreciate it.",
+          "glossZh": "我就是想当面说声谢谢。真心感谢。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Oh — of course. Happy it helped.",
+          "glossZh": "哦——当然。能帮上忙就好。"
+        }
+      ]
+    },
+    {
+      "id": "tc-s03",
+      "titleZh": "说明对方帮到你的地方带来的帮助",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "You really helped me with the client deck. Especially when you stayed late to review the numbers — that unblocked me.",
+          "glossZh": "客户汇报你真的帮了大忙。尤其是你加班帮我对数字——解开了我的阻塞。"
+        },
+        {
+          "speaker": "You",
+          "text": "It made a big difference. I couldn't have hit the deadline without you. That was really generous of you with your time.",
+          "glossZh": "影响很大。没有你我赶不上截止。你在时间上真的很给力。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Hearing that means a lot. Glad we got it out the door.",
+          "glossZh": "听你这么说意义很大。很高兴我们按时交出去了。"
+        }
+      ]
+    },
+    {
+      "id": "tc-s04",
+      "titleZh": "告知对方后续有需要你帮忙的地方可以开口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I owe you one — seriously. If you ever need a hand, just say the word. I'd be happy to help.",
+          "glossZh": "我欠你一个人情——真的。你哪天需要帮忙，直接说。我很乐意帮。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "I might take you up on that next sprint. Thanks.",
+          "glossZh": "下个迭代说不定真找你。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "tc-s05",
+      "titleZh": "友好收尾",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Anyway — thanks again. Catch you later.",
+          "glossZh": "总之——再次谢谢。回头见。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Anytime. See you at standup.",
+          "glossZh": "随时。站会见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "tc-lc1",
+      "promptZh": "学习者为什么当面感谢同事？",
+      "options": ["同事帮完成客户方案", "同事借了钱", "同事请假"],
+      "answerIndex": 0
+    },
+    {
+      "id": "tc-lc2",
+      "promptZh": "同事具体帮了什么？",
+      "options": ["订了午餐", "加班核对数字、审汇报", "修了电脑"],
+      "answerIndex": 1
+    },
+    {
+      "id": "tc-lc3",
+      "promptZh": "学习者如何回馈好意？",
+      "options": ["说欠人情，以后可找自己帮忙", "立刻发红包", "什么也不说"],
+      "answerIndex": 0
+    },
+    {
+      "id": "tc-lc4",
+      "promptZh": "收尾时学习者说了什么？",
+      "options": ["再次道谢并道别", "批评对方做得慢", "要求再加班"],
+      "answerIndex": 0
+    }
+  ]
+}

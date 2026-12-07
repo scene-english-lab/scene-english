@@ -1,0 +1,242 @@
+{
+  "id": "pantry-chat",
+  "titleZh": "在茶水间偶遇外籍同事闲聊",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "pc-hey",
+      "phrase": "Hey / Hi there",
+      "glossZh": "嗨 / 你好",
+      "example": "Hey — didn't expect to see you here."
+    },
+    {
+      "id": "pc-nod",
+      "phrase": "Good to see you",
+      "glossZh": "见到你真好",
+      "example": "Good to see you."
+    },
+    {
+      "id": "pc-hows-going",
+      "phrase": "How's it going?",
+      "glossZh": "最近怎么样？",
+      "example": "How's it going?"
+    },
+    {
+      "id": "pc-weekend",
+      "phrase": "Any plans for the weekend?",
+      "glossZh": "周末有什么计划吗？",
+      "example": "Any plans for the weekend?"
+    },
+    {
+      "id": "pc-weather",
+      "phrase": "Nice weather today",
+      "glossZh": "今天天气不错",
+      "example": "Nice weather today, right?"
+    },
+    {
+      "id": "pc-event",
+      "phrase": "Did you go to the…?",
+      "glossZh": "你去了……吗？",
+      "example": "Did you go to the all-hands yesterday?"
+    },
+    {
+      "id": "pc-company-news",
+      "phrase": "I heard about…",
+      "glossZh": "我听说……",
+      "example": "I heard about the team outing next month."
+    },
+    {
+      "id": "pc-listen",
+      "phrase": "Oh really?",
+      "glossZh": "哦，真的吗？",
+      "example": "Oh really? Tell me more."
+    },
+    {
+      "id": "pc-respond",
+      "phrase": "That sounds great / rough",
+      "glossZh": "听起来不错 / 挺不容易",
+      "example": "That sounds great — hope you have fun."
+    },
+    {
+      "id": "pc-relate",
+      "phrase": "Same here / I know the feeling",
+      "glossZh": "我也是 / 我懂那种感觉",
+      "example": "Same here — I've been buried in deadlines."
+    },
+    {
+      "id": "pc-brief",
+      "phrase": "Just grabbing a coffee",
+      "glossZh": "就来拿杯咖啡",
+      "example": "Just grabbing a coffee before my next call."
+    },
+    {
+      "id": "pc-wrap",
+      "phrase": "I should head back",
+      "glossZh": "我该回去了",
+      "example": "I should head back — good chatting."
+    },
+    {
+      "id": "pc-catch-later",
+      "phrase": "Catch you later",
+      "glossZh": "回头见",
+      "example": "Catch you later."
+    },
+    {
+      "id": "pc-nice-chat",
+      "phrase": "Nice chatting with you",
+      "glossZh": "跟你聊得很开心",
+      "example": "Nice chatting with you."
+    },
+    {
+      "id": "pc-busy",
+      "phrase": "Back to work",
+      "glossZh": "回去干活了",
+      "example": "Alright — back to work."
+    },
+    {
+      "id": "pc-take-care",
+      "phrase": "Take care",
+      "glossZh": "保重",
+      "example": "Take care — see you around."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pc-s01",
+      "titleZh": "在茶水间碰到，眼神示意打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hey — good to see you.",
+          "glossZh": "嗨——见到你真好。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Hey! Didn't expect to bump into you here.",
+          "glossZh": "嘿！没想到在这儿碰到你。"
+        }
+      ]
+    },
+    {
+      "id": "pc-s02",
+      "titleZh": "简单寒暄，问问近况、周末计划",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How's it going? Any plans for the weekend?",
+          "glossZh": "最近怎么样？周末有什么计划吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Pretty good. Might hike if the weather holds. You?",
+          "glossZh": "还不错。天气好的话可能去徒步。你呢？"
+        },
+        {
+          "speaker": "You",
+          "text": "Same here — just catching up on sleep, maybe a movie.",
+          "glossZh": "我也是——补补觉，也许看场电影。"
+        }
+      ]
+    },
+    {
+      "id": "pc-s03",
+      "titleZh": "聊聊天气、近期公司活动",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Nice weather today, right? Finally feels like spring.",
+          "glossZh": "今天天气不错吧？终于有点春天的感觉。"
+        },
+        {
+          "speaker": "You",
+          "text": "Did you go to the all-hands yesterday? I heard about the team outing next month.",
+          "glossZh": "你去昨天的全员会了吗？我听说下个月有团建。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yeah, I was there. The outing sounds fun — hope I can make it.",
+          "glossZh": "去了。团建听着不错——希望我能参加。"
+        }
+      ]
+    },
+    {
+      "id": "pc-s04",
+      "titleZh": "对方分享事情，认真倾听、适当回应",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "By the way, I just wrapped a tough client week — finally breathing again.",
+          "glossZh": "对了，我刚熬完艰难的客户周——总算能喘口气。"
+        },
+        {
+          "speaker": "You",
+          "text": "Oh really? That sounds rough. I know the feeling.",
+          "glossZh": "哦，真的吗？听起来挺不容易。我懂那种感觉。"
+        },
+        {
+          "speaker": "You",
+          "text": "Glad it's done — you earned a quiet weekend.",
+          "glossZh": "结束了就好——你该好好过个安静周末。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Thanks — that means a lot.",
+          "glossZh": "谢谢——这话挺暖的。"
+        }
+      ]
+    },
+    {
+      "id": "pc-s05",
+      "titleZh": "简单聊几句之后，礼貌告别，各自回去工作",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Well — just grabbing a coffee before my next call. I should head back.",
+          "glossZh": "好——下一通会前先拿杯咖啡。我该回去了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Nice chatting with you. Catch you later — take care.",
+          "glossZh": "跟你聊得很开心。回头见——保重。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "You too. Back to work — see you around.",
+          "glossZh": "你也是。回去干活——回头见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pc-lc1",
+      "promptZh": "偶遇时首先做什么？",
+      "options": ["假装没看见", "打招呼寒暄", "讨论薪资"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pc-lc2",
+      "promptZh": "寒暄时常问什么？",
+      "options": ["近况和周末计划", "对方密码", "竞品机密"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pc-lc3",
+      "promptZh": "对话里提到的公司活动是？",
+      "options": ["下个月团建", "今晚通宵加班", "强制裁员会"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pc-lc4",
+      "promptZh": "对方分享艰难客户周时，合适的回应是？",
+      "options": ["打断换话题", "共情并认真倾听", "嘲笑对方"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pc-lc5",
+      "promptZh": "闲聊结束后应如何收尾？",
+      "options": ["继续聊一小时", "礼貌告别回去工作", "拉对方开小会"],
+      "answerIndex": 1
+    }
+  ]
+}

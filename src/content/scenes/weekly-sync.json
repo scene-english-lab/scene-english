@@ -1,0 +1,349 @@
+{
+  "id": "weekly-sync",
+  "titleZh": "项目进度同步周会",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "weekly-sync-start",
+      "phrase": "Let's kick off the weekly sync",
+      "glossZh": "我们开始周会吧",
+      "example": "Let's kick off the weekly sync."
+    },
+    {
+      "id": "weekly-sync-round",
+      "phrase": "Let's go around",
+      "glossZh": "我们轮流说一下",
+      "example": "Let's go around with quick updates."
+    },
+    {
+      "id": "weekly-sync-module",
+      "phrase": "On my module…",
+      "glossZh": "我负责的模块……",
+      "example": "On my module, search is almost done."
+    },
+    {
+      "id": "weekly-sync-done",
+      "phrase": "I finished…",
+      "glossZh": "我完成了……",
+      "example": "I finished the search filters."
+    },
+    {
+      "id": "weekly-sync-shipped",
+      "phrase": "We shipped…",
+      "glossZh": "我们上线了……",
+      "example": "We shipped the empty states."
+    },
+    {
+      "id": "weekly-sync-delay",
+      "phrase": "We're delayed on…",
+      "glossZh": "我们在……上有延迟",
+      "example": "We're delayed on push notifications."
+    },
+    {
+      "id": "weekly-sync-risk",
+      "phrase": "There's a risk that…",
+      "glossZh": "有个风险是……",
+      "example": "There's a risk that QA won't finish by Friday."
+    },
+    {
+      "id": "weekly-sync-slip",
+      "phrase": "The date might slip",
+      "glossZh": "日期可能会往后推",
+      "example": "The date might slip by two days."
+    },
+    {
+      "id": "weekly-sync-question",
+      "phrase": "I have a question",
+      "glossZh": "我有个问题",
+      "example": "I have a question about the dependency."
+    },
+    {
+      "id": "weekly-sync-clarify",
+      "phrase": "Could you clarify…?",
+      "glossZh": "能澄清一下……吗？",
+      "example": "Could you clarify the blocker?"
+    },
+    {
+      "id": "weekly-sync-mitigate",
+      "phrase": "How do we mitigate this?",
+      "glossZh": "我们怎么应对？",
+      "example": "How do we mitigate this risk?"
+    },
+    {
+      "id": "weekly-sync-plan-b",
+      "phrase": "What's our backup plan?",
+      "glossZh": "备选方案是什么？",
+      "example": "What's our backup plan if QA slips?"
+    },
+    {
+      "id": "weekly-sync-update-plan",
+      "phrase": "Let's update the plan",
+      "glossZh": "我们更新一下计划",
+      "example": "Let's update the plan in the tracker."
+    },
+    {
+      "id": "weekly-sync-move",
+      "phrase": "Let's move… to…",
+      "glossZh": "把……挪到……",
+      "example": "Let's move push notifications to next week."
+    },
+    {
+      "id": "weekly-sync-priority",
+      "phrase": "Next week's priorities are…",
+      "glossZh": "下周重点是……",
+      "example": "Next week's priorities are QA and the release checklist."
+    },
+    {
+      "id": "weekly-sync-focus",
+      "phrase": "I'll focus on…",
+      "glossZh": "我会专注……",
+      "example": "I'll focus on fixing the P0 bugs."
+    },
+    {
+      "id": "weekly-sync-owner",
+      "phrase": "I'll own…",
+      "glossZh": "我来负责……",
+      "example": "I'll own the release checklist."
+    },
+    {
+      "id": "weekly-sync-anything-else",
+      "phrase": "Anything else before we close?",
+      "glossZh": "结束前还有别的吗？",
+      "example": "Anything else before we close?"
+    },
+    {
+      "id": "weekly-sync-notes",
+      "phrase": "I'll send the notes",
+      "glossZh": "我会发纪要",
+      "example": "I'll send the notes after the call."
+    },
+    {
+      "id": "weekly-sync-thanks",
+      "phrase": "Thanks everyone",
+      "glossZh": "谢谢大家",
+      "example": "Thanks everyone — see you next week."
+    }
+  ],
+  "steps": [
+    {
+      "id": "weekly-sync-s01",
+      "titleZh": "会议开始，轮流同步各自模块进度",
+      "turns": [
+        {
+          "speaker": "Lead",
+          "text": "Let's kick off the weekly sync. Let's go around with quick updates.",
+          "glossZh": "我们开始周会。轮流简要同步一下。"
+        },
+        {
+          "speaker": "You",
+          "text": "On my module, search is almost done — filters landed yesterday.",
+          "glossZh": "我负责的模块，搜索快好了——筛选昨天已上。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "On design, empty states shipped. Working on the release checklist UI.",
+          "glossZh": "设计这边，空状态已上线。在做发布检查清单界面。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "On notifications, still in progress — more on that in a second.",
+          "glossZh": "通知这边还在进行——稍后细说。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-sync-s02",
+      "titleZh": "汇报已经完成的工作成果",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I finished the search filters and the ranking tweak.",
+          "glossZh": "我完成了搜索筛选和排序微调。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "We shipped the empty states across home and search.",
+          "glossZh": "我们上线了首页和搜索的空状态。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Good progress. Thanks for calling those out.",
+          "glossZh": "进展不错。谢谢同步这些成果。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-sync-s03",
+      "titleZh": "主动同步延迟、风险点",
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "We're delayed on push notifications — the vendor token expired.",
+          "glossZh": "推送通知有延迟——供应商令牌过期了。"
+        },
+        {
+          "speaker": "You",
+          "text": "There's a risk that QA won't finish by Friday if notifications slip.",
+          "glossZh": "如果通知再拖，周五测完有风险。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "The date might slip by two days unless we get a new token today.",
+          "glossZh": "除非今天拿到新令牌，否则日期可能推两天。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-sync-s04",
+      "titleZh": "其他人提出疑问",
+      "turns": [
+        {
+          "speaker": "Priya",
+          "text": "I have a question — does search QA depend on notifications?",
+          "glossZh": "我有个问题——搜索测试依赖通知吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Only the deep-link tests. Everything else can proceed.",
+          "glossZh": "只有深链测试依赖。其他都能继续。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Could you clarify the blocker with the vendor?",
+          "glossZh": "能澄清一下供应商那边的阻塞吗？"
+        },
+        {
+          "speaker": "Alex",
+          "text": "They need a signed request from security before issuing a new token.",
+          "glossZh": "签发新令牌前，他们需要安全团队签过的申请。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-sync-s05",
+      "titleZh": "一起讨论风险应对办法",
+      "turns": [
+        {
+          "speaker": "Lead",
+          "text": "How do we mitigate this risk?",
+          "glossZh": "我们怎么应对这个风险？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd run search QA first and park deep-link tests until the token lands.",
+          "glossZh": "我会先跑搜索测试，深链测试等令牌到位再做。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "What's our backup plan if QA slips past Friday?",
+          "glossZh": "如果测试拖过周五，备选方案是什么？"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Ship search Monday; notifications go in a hotfix mid-week.",
+          "glossZh": "搜索周一上；通知周中热修补上。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-sync-s06",
+      "titleZh": "更新项目计划",
+      "turns": [
+        {
+          "speaker": "Lead",
+          "text": "Let's update the plan in the tracker now.",
+          "glossZh": "我们现在在跟踪表里更新计划。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's move push notifications to next week and keep search on Friday.",
+          "glossZh": "把推送通知挪到下周，搜索仍定周五。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'll update the design milestones to match.",
+          "glossZh": "我会把设计里程碑改成一致。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-sync-s07",
+      "titleZh": "确认下周重点任务",
+      "turns": [
+        {
+          "speaker": "Lead",
+          "text": "Next week's priorities are QA, the release checklist, and the vendor token.",
+          "glossZh": "下周重点是测试、发布检查清单，以及供应商令牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll focus on fixing the P0 bugs from search QA.",
+          "glossZh": "我会专注修搜索测试里的 P0 缺陷。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "I'll own the security request for the new token.",
+          "glossZh": "我来负责新令牌的安全申请。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'll own the release checklist UI polish.",
+          "glossZh": "我来负责发布检查清单界面打磨。"
+        }
+      ]
+    },
+    {
+      "id": "weekly-sync-s08",
+      "titleZh": "会议收尾",
+      "turns": [
+        {
+          "speaker": "Lead",
+          "text": "Anything else before we close?",
+          "glossZh": "结束前还有别的吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Nothing from me. I'll send the notes after the call.",
+          "glossZh": "我这边没有。会后我发纪要。"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Thanks everyone — see you next week.",
+          "glossZh": "谢谢大家——下周见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ws-lc1",
+      "promptZh": "你完成了什么？",
+      "options": ["搜索筛选和排序微调", "整站重构", "招聘面试"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ws-lc2",
+      "promptZh": "延迟出在哪一块？",
+      "options": ["空状态设计", "推送通知", "差旅报销"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ws-lc3",
+      "promptZh": "若测试拖过周五，备选方案是？",
+      "options": ["取消发布", "搜索周一上，通知周中热修", "全部延到下季度"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ws-lc4",
+      "promptZh": "计划如何调整？",
+      "options": ["推送挪到下周，搜索仍定周五", "全部提前到周三", "不做任何改动"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ws-lc5",
+      "promptZh": "Alex 下周负责什么？",
+      "options": ["设计打磨", "新令牌的安全申请", "写周报"],
+      "answerIndex": 1
+    }
+  ]
+}

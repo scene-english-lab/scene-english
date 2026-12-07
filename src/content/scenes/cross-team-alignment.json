@@ -1,0 +1,682 @@
+{
+  "id": "cross-team-alignment",
+  "titleZh": "跨部门需求对齐与方案评审",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "cross-team-alignment-on-time",
+      "phrase": "Thanks for joining on time",
+      "glossZh": "谢谢大家准时到会",
+      "example": "Thanks for joining on time."
+    },
+    {
+      "id": "cross-team-alignment-goal",
+      "phrase": "The goal of this meeting is…",
+      "glossZh": "本次会议目标是……",
+      "example": "The goal of this meeting is to align on requirements."
+    },
+    {
+      "id": "cross-team-alignment-agenda",
+      "phrase": "Here's the agenda",
+      "glossZh": "这是议程",
+      "example": "Here's the agenda for today."
+    },
+    {
+      "id": "cross-team-alignment-background",
+      "phrase": "Here's the background",
+      "glossZh": "这是背景",
+      "example": "Here's the background on the request."
+    },
+    {
+      "id": "cross-team-alignment-outcome",
+      "phrase": "The expected outcome is…",
+      "glossZh": "预期目标是……",
+      "example": "The expected outcome is a shared launch plan."
+    },
+    {
+      "id": "cross-team-alignment-concern",
+      "phrase": "I have a concern",
+      "glossZh": "我有个顾虑",
+      "example": "I have a concern about capacity."
+    },
+    {
+      "id": "cross-team-alignment-constraint",
+      "phrase": "We have a constraint",
+      "glossZh": "我们有个约束",
+      "example": "We have a constraint on API rate limits."
+    },
+    {
+      "id": "cross-team-alignment-clarify",
+      "phrase": "Could you clarify…?",
+      "glossZh": "能澄清一下……吗？",
+      "example": "Could you clarify the success metrics?"
+    },
+    {
+      "id": "cross-team-alignment-feasible",
+      "phrase": "Is this feasible?",
+      "glossZh": "这个可行吗？",
+      "example": "Is this feasible in two sprints?"
+    },
+    {
+      "id": "cross-team-alignment-timeline",
+      "phrase": "What's a realistic timeline?",
+      "glossZh": "现实的排期是怎样？",
+      "example": "What's a realistic timeline for design?"
+    },
+    {
+      "id": "cross-team-alignment-dependency",
+      "phrase": "We're dependent on…",
+      "glossZh": "我们依赖……",
+      "example": "We're dependent on legal review."
+    },
+    {
+      "id": "cross-team-alignment-blocked-by",
+      "phrase": "We're blocked by…",
+      "glossZh": "我们被……卡住",
+      "example": "We're blocked by the data migration."
+    },
+    {
+      "id": "cross-team-alignment-align",
+      "phrase": "Can we align on…?",
+      "glossZh": "我们能否对齐……？",
+      "example": "Can we align on the MVP scope?"
+    },
+    {
+      "id": "cross-team-alignment-compromise",
+      "phrase": "How about a compromise?",
+      "glossZh": "折中方案怎么样？",
+      "example": "How about a compromise — ship phase one first?"
+    },
+    {
+      "id": "cross-team-alignment-agree",
+      "phrase": "We're aligned on…",
+      "glossZh": "我们已对齐……",
+      "example": "We're aligned on the phased approach."
+    },
+    {
+      "id": "cross-team-alignment-action",
+      "phrase": "action item",
+      "glossZh": "待办事项",
+      "example": "Your action item is the API contract."
+    },
+    {
+      "id": "cross-team-alignment-owner",
+      "phrase": "Who owns…?",
+      "glossZh": "谁负责……？",
+      "example": "Who owns the design handoff?"
+    },
+    {
+      "id": "cross-team-alignment-due",
+      "phrase": "Due by…",
+      "glossZh": "截止到……",
+      "example": "Due by next Wednesday."
+    },
+    {
+      "id": "cross-team-alignment-recap",
+      "phrase": "To recap…",
+      "glossZh": "总结一下……",
+      "example": "To recap, we agreed on a phased launch."
+    },
+    {
+      "id": "cross-team-alignment-wrap",
+      "phrase": "That wraps it up",
+      "glossZh": "会议到此结束",
+      "example": "That wraps it up. Thanks everyone."
+    },
+    {
+      "id": "rq-review",
+      "phrase": "requirement review",
+      "glossZh": "需求评审",
+      "example": "The requirement review is on Thursday."
+    },
+    {
+      "id": "rq-background",
+      "phrase": "background",
+      "glossZh": "背景",
+      "example": "Let me explain the background of this request."
+    },
+    {
+      "id": "rq-goal",
+      "phrase": "goal",
+      "glossZh": "目标",
+      "example": "The goal is to reduce manual work."
+    },
+    {
+      "id": "rq-proposal",
+      "phrase": "proposal",
+      "glossZh": "方案",
+      "example": "The product team will walk through the proposal."
+    },
+    {
+      "id": "rq-scope",
+      "phrase": "scope",
+      "glossZh": "范围",
+      "example": "Let's keep the scope small for v1."
+    },
+    {
+      "id": "rq-technical-effort",
+      "phrase": "technical effort",
+      "glossZh": "技术难度",
+      "example": "Development will estimate the technical effort."
+    },
+    {
+      "id": "rq-timeline",
+      "phrase": "timeline",
+      "glossZh": "工期",
+      "example": "The timeline is six weeks."
+    },
+    {
+      "id": "rq-test-scope",
+      "phrase": "test scope",
+      "glossZh": "测试范围",
+      "example": "QA will define the test scope."
+    },
+    {
+      "id": "rq-launch-plan",
+      "phrase": "launch plan",
+      "glossZh": "上线推广",
+      "example": "Operations will prepare the launch plan."
+    },
+    {
+      "id": "rq-risk",
+      "phrase": "risk",
+      "glossZh": "风险",
+      "example": "What's the main risk for launch?"
+    },
+    {
+      "id": "rq-question",
+      "phrase": "I have a question about…",
+      "glossZh": "我对……有疑问",
+      "example": "I have a question about data migration."
+    },
+    {
+      "id": "rq-suggestion",
+      "phrase": "I'd suggest…",
+      "glossZh": "我建议……",
+      "example": "I'd suggest splitting this into two phases."
+    },
+    {
+      "id": "rq-approve",
+      "phrase": "approve the proposal",
+      "glossZh": "通过方案",
+      "example": "Can we approve the proposal today?"
+    },
+    {
+      "id": "rq-revise",
+      "phrase": "revise the plan",
+      "glossZh": "修改方案",
+      "example": "We'll revise the plan and recirculate it."
+    },
+    {
+      "id": "rq-action-items",
+      "phrase": "action items",
+      "glossZh": "待办事项",
+      "example": "Let me record the action items."
+    },
+    {
+      "id": "rq-share",
+      "phrase": "share the conclusion",
+      "glossZh": "同步结论",
+      "example": "I'll share the conclusion with the team."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cross-team-alignment-s01",
+      "titleZh": "准时进入会议，和参会人问好",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi everyone — thanks for joining on time.",
+          "glossZh": "大家好——谢谢准时到会。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Hey. Glad we could sync across teams.",
+          "glossZh": "嗨。很高兴能跨团队同步。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Morning. Ready when you are.",
+          "glossZh": "早。你们准备好了就开始。"
+        }
+      ]
+    },
+    {
+      "id": "cross-team-alignment-s02",
+      "titleZh": "主持人说明本次会议目标和议程",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "The goal of this meeting is to align on requirements for the loyalty launch.",
+          "glossZh": "本次会议目标是对齐会员上线的需求。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Here's the agenda: background, questions, feasibility, dependencies, then owners.",
+          "glossZh": "议程如下：背景、疑问、可行性、依赖，然后定负责人。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. We'll keep it focused.",
+          "glossZh": "好。我们尽量聚焦。"
+        }
+      ]
+    },
+    {
+      "id": "cross-team-alignment-s03",
+      "titleZh": "我方介绍需求背景、预期目标",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the background — growth wants a points system live by end of Q2.",
+          "glossZh": "背景是这样——增长希望积分体系在二季度末上线。"
+        },
+        {
+          "speaker": "You",
+          "text": "The expected outcome is a shared MVP scope and a launch plan everyone can commit to.",
+          "glossZh": "预期目标是共同的 MVP 范围和各方都能承诺的上线计划。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Thanks. Let's open it up for questions.",
+          "glossZh": "谢谢。现在开放提问。"
+        }
+      ]
+    },
+    {
+      "id": "cross-team-alignment-s04",
+      "titleZh": "其他团队提出疑问、顾虑和约束",
+      "turns": [
+        {
+          "speaker": "Priya",
+          "text": "I have a concern about capacity — design is already booked through May.",
+          "glossZh": "我对人力有顾虑——设计排期到五月都满了。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "We have a constraint on API rate limits for the rewards service.",
+          "glossZh": "奖励服务有 API 限流约束。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "Could you clarify the success metrics for the pilot?",
+          "glossZh": "能澄清一下试点的成功指标吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure — ten thousand active users redeeming points in the first month.",
+          "glossZh": "可以——首月一万活跃用户兑换积分。"
+        }
+      ]
+    },
+    {
+      "id": "cross-team-alignment-s05",
+      "titleZh": "大家一起讨论可行性和排期",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Is this feasible in two sprints for engineering?",
+          "glossZh": "工程两周冲刺能做完吗？"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Full scope — no. MVP with earn and redeem — maybe.",
+          "glossZh": "完整范围不行。只做赚分和兑分的 MVP——或许可以。"
+        },
+        {
+          "speaker": "Priya",
+          "text": "What's a realistic timeline for design if we cut partner logos?",
+          "glossZh": "如果砍掉合作方 Logo，设计的现实排期是怎样？"
+        },
+        {
+          "speaker": "You",
+          "text": "Then design can finish by mid-May, and eng by early June.",
+          "glossZh": "那样设计五月中完成，工程六月初完成。"
+        }
+      ]
+    },
+    {
+      "id": "cross-team-alignment-s06",
+      "titleZh": "确认各方依赖关系",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're dependent on legal review before we can show the terms in-app.",
+          "glossZh": "应用内展示条款前，我们依赖法务审核。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "And we're blocked by the data migration until Ops signs off.",
+          "glossZh": "在运维签字前，我们也被数据迁移卡住。"
+        },
+        {
+          "speaker": "Host",
+          "text": "So legal and Ops are on the critical path. Correct?",
+          "glossZh": "所以法务和运维在关键路径上。对吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Correct — design and eng wait on both.",
+          "glossZh": "对——设计和工程都等这两边。"
+        }
+      ]
+    },
+    {
+      "id": "cross-team-alignment-s07",
+      "titleZh": "协商达成一致方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can we align on an MVP — earn and redeem only, no partner logos?",
+          "glossZh": "能否对齐一个 MVP——只做赚分兑分，不做合作方 Logo？"
+        },
+        {
+          "speaker": "Priya",
+          "text": "How about a compromise — ship phase one in June, partners in July?",
+          "glossZh": "折中方案怎么样——六月上第一期，合作方七月再上？"
+        },
+        {
+          "speaker": "Alex",
+          "text": "That works for us. We're aligned on the phased approach.",
+          "glossZh": "我们没问题。分阶段方案已对齐。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Great. Phase one June, partners July.",
+          "glossZh": "很好。第一期六月，合作方七月。"
+        }
+      ]
+    },
+    {
+      "id": "cross-team-alignment-s08",
+      "titleZh": "记录每个人对应的待办事项和截止日",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Action items — Priya owns the design handoff. Due by next Wednesday.",
+          "glossZh": "待办——Priya 负责设计交接。截止下周三。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Alex owns the API contract. Due by Friday.",
+          "glossZh": "Alex 负责 API 契约。截止本周五。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll own the requirements doc update. Due by tomorrow EOD.",
+          "glossZh": "我负责更新需求文档。截止明天下班前。"
+        },
+        {
+          "speaker": "Legal",
+          "text": "I'll own the terms review. Due by next Monday.",
+          "glossZh": "我负责条款审核。截止下周一。"
+        }
+      ]
+    },
+    {
+      "id": "cross-team-alignment-s09",
+      "titleZh": "主持人总结结论，会议结束",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "To recap — MVP in June, partners in July, owners and due dates are set.",
+          "glossZh": "总结——六月 MVP，七月合作方，负责人和截止日期已定。"
+        },
+        {
+          "speaker": "Host",
+          "text": "That wraps it up. Thanks everyone.",
+          "glossZh": "会议到此结束。谢谢大家。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks all. We'll send notes after the call.",
+          "glossZh": "谢谢各位。会后发纪要。"
+        }
+      ]
+    },
+    {
+      "id": "rq-s01",
+      "titleZh": "需求发起方介绍方案背景和目标",
+      "turns": [
+        {
+          "speaker": "Requester",
+          "text": "This request comes from the sales team. They spend two hours a day on manual order entry.",
+          "glossZh": "这个需求来自销售团队。他们每天花两小时手工录单。"
+        },
+        {
+          "speaker": "Requester",
+          "text": "Our goal is to automate the process and cut that time in half.",
+          "glossZh": "目标是自动化流程，把时间减半。"
+        }
+      ],
+      "chapterZh": "内部评审新需求方案"
+    },
+    {
+      "id": "rq-s02",
+      "titleZh": "产品讲解方案细节",
+      "turns": [
+        {
+          "speaker": "Product",
+          "text": "The proposal is a simple upload page that maps Excel columns to our order system.",
+          "glossZh": "方案是一个简单上传页，把 Excel 列映射到订单系统。"
+        },
+        {
+          "speaker": "Product",
+          "text": "For v1, we'll support three order types and one approval step.",
+          "glossZh": "第一版支持三种订单类型和一步审批。"
+        }
+      ],
+      "chapterZh": "内部评审新需求方案"
+    },
+    {
+      "id": "rq-s03",
+      "titleZh": "开发评估技术难度、工期",
+      "turns": [
+        {
+          "speaker": "Developer",
+          "text": "The technical effort is medium. We can reuse the existing import service.",
+          "glossZh": "技术难度中等。可以复用现有的导入服务。"
+        },
+        {
+          "speaker": "Developer",
+          "text": "The timeline is six weeks if we keep the scope as described.",
+          "glossZh": "如果范围不变，工期六周。"
+        }
+      ],
+      "chapterZh": "内部评审新需求方案"
+    },
+    {
+      "id": "rq-s04",
+      "titleZh": "测试评估测试范围",
+      "turns": [
+        {
+          "speaker": "QA",
+          "text": "The test scope includes upload validation, mapping errors, and the approval flow.",
+          "glossZh": "测试范围包括上传校验、映射错误和审批流。"
+        },
+        {
+          "speaker": "QA",
+          "text": "We'll also need two weeks of regression testing before launch.",
+          "glossZh": "上线前还需要两周回归测试。"
+        }
+      ],
+      "chapterZh": "内部评审新需求方案"
+    },
+    {
+      "id": "rq-s05",
+      "titleZh": "运营评估上线后推广、风险",
+      "turns": [
+        {
+          "speaker": "Operations",
+          "text": "For launch, we'll run a training session and a two-week pilot with one sales region.",
+          "glossZh": "上线时我们做一次培训，并在一个销售区域试点两周。"
+        },
+        {
+          "speaker": "Operations",
+          "text": "The main risk is bad data in the Excel files. We need clear error messages.",
+          "glossZh": "主要风险是 Excel 数据质量。需要清晰的报错提示。"
+        }
+      ],
+      "chapterZh": "内部评审新需求方案"
+    },
+    {
+      "id": "rq-s06",
+      "titleZh": "大家提出疑问、优化建议",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have a question about data migration. Will old orders be affected?",
+          "glossZh": "我想问数据迁移。老订单会受影响吗？"
+        },
+        {
+          "speaker": "Product",
+          "text": "No, the old orders stay in the current system. Only new uploads use the new page.",
+          "glossZh": "不会，老订单留在现有系统。只有新上传走新页面。"
+        },
+        {
+          "speaker": "You",
+          "text": "Then I'd suggest splitting phase one and phase two so we can launch faster.",
+          "glossZh": "那我建议拆成两期，先快速上线。"
+        }
+      ],
+      "chapterZh": "内部评审新需求方案"
+    },
+    {
+      "id": "rq-s07",
+      "titleZh": "确定方案是否通过、修改方向",
+      "turns": [
+        {
+          "speaker": "Requester",
+          "text": "I agree with splitting the work. Phase one covers upload and validation.",
+          "glossZh": "我同意拆分。第一期做上传和校验。"
+        },
+        {
+          "speaker": "You",
+          "text": "So the proposal is approved with that change. Let's revise the plan.",
+          "glossZh": "那就按这个调整通过方案。我们修改计划。"
+        }
+      ],
+      "chapterZh": "内部评审新需求方案"
+    },
+    {
+      "id": "rq-s08",
+      "titleZh": "记录结论同步团队",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Action items: product revises the scope, dev confirms the six-week plan, QA adds regression time.",
+          "glossZh": "待办：产品改范围，开发确认六周计划，测试补回归时间。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll share the conclusion and the revised plan with everyone by tomorrow.",
+          "glossZh": "我明天前把结论和修改后的计划同步给大家。"
+        }
+      ],
+      "chapterZh": "内部评审新需求方案"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cta-lc1",
+      "promptZh": "会议目标是对齐什么？",
+      "options": [
+        "差旅政策",
+        "会员上线需求",
+        "招聘计划"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "cta-lc2",
+      "promptZh": "设计团队的顾虑是什么？",
+      "options": [
+        "人力排到五月已满",
+        "预算不足",
+        "办公室座位"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "cta-lc3",
+      "promptZh": "最终对齐的方案是？",
+      "options": [
+        "一次上全部功能",
+        "取消项目",
+        "六月第一期，七月合作方"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "cta-lc4",
+      "promptZh": "API 契约谁负责、何时截止？",
+      "options": [
+        "Alex，本周五",
+        "Priya，下周三",
+        "法务，下周一"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "cta-lc5",
+      "promptZh": "关键路径上有哪些依赖？",
+      "options": [
+        "市场和销售",
+        "法务和运维",
+        "HR 和财务"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rq-lc1",
+      "promptZh": "这个需求来自哪个团队？",
+      "options": [
+        "销售团队",
+        "财务团队",
+        "客服团队"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rq-lc2",
+      "promptZh": "开发评估的工期是多久？",
+      "options": [
+        "四周",
+        "六周",
+        "八周"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rq-lc3",
+      "promptZh": "上线前还需要多久回归测试？",
+      "options": [
+        "一周",
+        "两周",
+        "一个月"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "rq-lc4",
+      "promptZh": "运营认为主要风险是什么？",
+      "options": [
+        "Excel 数据质量",
+        "服务器容量",
+        "预算不足"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "rq-lc5",
+      "promptZh": "最终方案做了什么调整？",
+      "options": [
+        "拆成两期",
+        "取消审批流",
+        "延长到十周"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

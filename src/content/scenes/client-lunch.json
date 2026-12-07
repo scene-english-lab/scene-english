@@ -1,0 +1,269 @@
+{
+  "id": "client-lunch",
+  "titleZh": "线下和客户一起吃商务午餐",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "clunch-walk",
+      "phrase": "Shall we head to the restaurant?",
+      "glossZh": "我们一起去餐厅吧？",
+      "example": "Shall we head to the restaurant together?"
+    },
+    {
+      "id": "clunch-this-way",
+      "phrase": "It's just around the corner",
+      "glossZh": "就在拐角附近",
+      "example": "It's just around the corner — five minutes' walk."
+    },
+    {
+      "id": "clunch-seat",
+      "phrase": "Please have a seat",
+      "glossZh": "请坐",
+      "example": "Please have a seat. This spot has a nicer view."
+    },
+    {
+      "id": "clunch-smalltalk",
+      "phrase": "How was your morning?",
+      "glossZh": "上午还顺利吗？",
+      "example": "How was your morning getting across town?"
+    },
+    {
+      "id": "clunch-light",
+      "phrase": "keep it light for now",
+      "glossZh": "先轻松聊聊，不急着谈业务",
+      "example": "Let's keep it light for now — no deep business yet."
+    },
+    {
+      "id": "clunch-order",
+      "phrase": "What are you thinking of ordering?",
+      "glossZh": "你想点什么？",
+      "example": "What are you thinking of ordering?"
+    },
+    {
+      "id": "clunch-recommend",
+      "phrase": "The grilled salmon is popular here",
+      "glossZh": "这里烤三文鱼很受欢迎",
+      "example": "The grilled salmon is popular here."
+    },
+    {
+      "id": "clunch-allergy",
+      "phrase": "Any allergies I should know?",
+      "glossZh": "有没有需要注意的过敏？",
+      "example": "Any allergies I should know before we order?"
+    },
+    {
+      "id": "clunch-business",
+      "phrase": "How's business on your side?",
+      "glossZh": "你们那边业务怎么样？",
+      "example": "How's business on your side this quarter?"
+    },
+    {
+      "id": "clunch-listen",
+      "phrase": "That's interesting — tell me more",
+      "glossZh": "挺有意思——多说说",
+      "example": "That's interesting — tell me more about the expansion."
+    },
+    {
+      "id": "clunch-soft",
+      "phrase": "We can help with… if useful",
+      "glossZh": "如果有需要，我们可以在……上帮忙",
+      "example": "We can help with onboarding if useful — no hard sell."
+    },
+    {
+      "id": "clunch-no-push",
+      "phrase": "No pressure — just sharing context",
+      "glossZh": "不强迫——只是分享背景",
+      "example": "No pressure — just sharing context."
+    },
+    {
+      "id": "clunch-bill",
+      "phrase": "Shall I take care of the bill?",
+      "glossZh": "我来买单吧？",
+      "example": "Shall I take care of the bill?"
+    },
+    {
+      "id": "clunch-split",
+      "phrase": "We can split it if you prefer",
+      "glossZh": "如果你愿意也可以 AA",
+      "example": "We can split it if you prefer."
+    },
+    {
+      "id": "clunch-goodbye",
+      "phrase": "Thanks for joining me for lunch",
+      "glossZh": "谢谢一起吃午餐",
+      "example": "Thanks for joining me for lunch today."
+    },
+    {
+      "id": "clunch-follow",
+      "phrase": "Let's stay in touch this week",
+      "glossZh": "这周保持联系",
+      "example": "Let's stay in touch this week on the proposal."
+    }
+  ],
+  "steps": [
+    {
+      "id": "clunch-s01",
+      "titleZh": "和客户一同前往餐厅",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Shall we head to the restaurant together? It's just around the corner — five minutes' walk.",
+          "glossZh": "我们一起去餐厅吧？就在拐角附近——步行五分钟。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Sounds good. Lead the way.",
+          "glossZh": "好。你带路。"
+        }
+      ]
+    },
+    {
+      "id": "clunch-s02",
+      "titleZh": "入座之后简单轻松寒暄，不急于聊业务",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please have a seat. How was your morning getting across town?",
+          "glossZh": "请坐。上午跨城过来还顺利吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's keep it light for now — no deep business yet.",
+          "glossZh": "先轻松聊聊——不急着深聊业务。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Traffic was fine. Nice place — thanks for picking it.",
+          "glossZh": "路况还行。地方不错——谢谢你选的。"
+        }
+      ]
+    },
+    {
+      "id": "clunch-s03",
+      "titleZh": "服务员过来，轮流点餐",
+      "turns": [
+        {
+          "speaker": "Server",
+          "text": "Ready to order?",
+          "glossZh": "可以点餐了吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Any allergies I should know before we order? The grilled salmon is popular here.",
+          "glossZh": "点餐前有没有需要注意的过敏？这里烤三文鱼很受欢迎。"
+        },
+        {
+          "speaker": "Client",
+          "text": "No allergies. I'll try the salmon.",
+          "glossZh": "不过敏。我试试三文鱼。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll have the same. What are you thinking of ordering for a drink?",
+          "glossZh": "我也一样。喝的想点什么？"
+        }
+      ]
+    },
+    {
+      "id": "clunch-s04",
+      "titleZh": "用餐过程适度交流，了解客户业务情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How's business on your side this quarter?",
+          "glossZh": "这季度你们那边业务怎么样？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Busy — we're expanding into two new cities.",
+          "glossZh": "挺忙——要扩展到两个新城市。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's interesting — tell me more about the expansion.",
+          "glossZh": "挺有意思——多说说扩展计划。"
+        }
+      ]
+    },
+    {
+      "id": "clunch-s05",
+      "titleZh": "客户问到业务，适度介绍，不强行推销",
+      "turns": [
+        {
+          "speaker": "Client",
+          "text": "Could your team support multi-city rollouts?",
+          "glossZh": "你们团队能支持多城市上线吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "We can help with onboarding if useful — no hard sell. No pressure — just sharing context.",
+          "glossZh": "如果有需要，我们可以在入职培训上帮忙——不强推。不强迫——只是分享背景。"
+        }
+      ]
+    },
+    {
+      "id": "clunch-s06",
+      "titleZh": "用餐差不多结束，商量买单",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Shall I take care of the bill? We can split it if you prefer.",
+          "glossZh": "我来买单吧？如果你愿意也可以 AA。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Please, let me get this one next time. Thanks for lunch.",
+          "glossZh": "这次你请，下次我来。谢谢午餐。"
+        }
+      ]
+    },
+    {
+      "id": "clunch-s07",
+      "titleZh": "吃完一起起身，道别，约定后续联系",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for joining me for lunch today. Let's stay in touch this week on the proposal.",
+          "glossZh": "谢谢今天一起吃午餐。这周就方案保持联系。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Will do. Great chatting — see you soon.",
+          "glossZh": "好。聊得很愉快——回见。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "clunch-lc1",
+      "promptZh": "入座后首先应怎样交流？",
+      "options": ["立刻强推产品", "轻松寒暄不急着谈业务", "埋头看手机"],
+      "answerIndex": 1
+    },
+    {
+      "id": "clunch-lc2",
+      "promptZh": "餐厅里受欢迎的菜是？",
+      "options": ["烤三文鱼", "仅沙拉", "没有推荐"],
+      "answerIndex": 0
+    },
+    {
+      "id": "clunch-lc3",
+      "promptZh": "客户业务近况是？",
+      "options": ["业务收缩", "扩展到两个新城市", "全面停业"],
+      "answerIndex": 1
+    },
+    {
+      "id": "clunch-lc4",
+      "promptZh": "介绍业务时的态度是？",
+      "options": ["强硬推销", "适度介绍、不强行推销", "拒绝回答"],
+      "answerIndex": 1
+    },
+    {
+      "id": "clunch-lc5",
+      "promptZh": "道别时约定了什么？",
+      "options": ["这周就方案保持联系", "永不联系", "立刻签三年合同"],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "mall-restroom",
+  "titleZh": "在商场卫生间",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "mr-restroom",
+      "phrase": "restroom / bathroom",
+      "glossZh": "卫生间",
+      "example": "Where is the restroom?"
+    },
+    {
+      "id": "mr-sign",
+      "phrase": "restroom sign",
+      "glossZh": "卫生间标识",
+      "example": "Follow the restroom sign upstairs."
+    },
+    {
+      "id": "mr-men",
+      "phrase": "men's room",
+      "glossZh": "男卫生间",
+      "example": "The men's room is on the left."
+    },
+    {
+      "id": "mr-women",
+      "phrase": "women's room",
+      "glossZh": "女卫生间",
+      "example": "The women's room is on the right."
+    },
+    {
+      "id": "mr-enter",
+      "phrase": "go in / enter",
+      "glossZh": "进入",
+      "example": "I'll go in for a minute."
+    },
+    {
+      "id": "mr-sink",
+      "phrase": "sink / washbasin",
+      "glossZh": "洗手台",
+      "example": "Wash your hands at the sink."
+    },
+    {
+      "id": "mr-wash",
+      "phrase": "wash your hands",
+      "glossZh": "洗手",
+      "example": "Please wash your hands with soap."
+    },
+    {
+      "id": "mr-soap",
+      "phrase": "soap / hand soap",
+      "glossZh": "洗手液",
+      "example": "Use the hand soap by the sink."
+    },
+    {
+      "id": "mr-paper-towel",
+      "phrase": "paper towel",
+      "glossZh": "纸巾",
+      "example": "Take a paper towel to dry your hands."
+    },
+    {
+      "id": "mr-dryer",
+      "phrase": "hand dryer",
+      "glossZh": "干手器",
+      "example": "Or use the hand dryer."
+    },
+    {
+      "id": "mr-dry",
+      "phrase": "dry your hands",
+      "glossZh": "擦干手",
+      "example": "Dry your hands before you leave."
+    },
+    {
+      "id": "mr-mirror",
+      "phrase": "mirror",
+      "glossZh": "镜子",
+      "example": "There's a mirror above the sink."
+    },
+    {
+      "id": "mr-tidy",
+      "phrase": "tidy up / fix yourself up",
+      "glossZh": "整理仪容",
+      "example": "I'll tidy up in front of the mirror."
+    },
+    {
+      "id": "mr-leave",
+      "phrase": "leave / head out",
+      "glossZh": "离开",
+      "example": "I'm done. Time to leave."
+    },
+    {
+      "id": "mr-occupied",
+      "phrase": "occupied / in use",
+      "glossZh": "有人使用中",
+      "example": "Sorry — this stall is occupied."
+    },
+    {
+      "id": "mr-where",
+      "phrase": "Where is the restroom?",
+      "glossZh": "卫生间在哪里？",
+      "example": "Excuse me — where is the restroom?"
+    },
+    {
+      "id": "mr-floor",
+      "phrase": "on this floor",
+      "glossZh": "在这层",
+      "example": "The restroom is on this floor, near the elevators."
+    },
+    {
+      "id": "mr-excuse",
+      "phrase": "Excuse me",
+      "glossZh": "借过 / 打扰一下",
+      "example": "Excuse me — coming through."
+    }
+  ],
+  "steps": [
+    {
+      "id": "mr-s01",
+      "titleZh": "找到卫生间标识",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the restroom?",
+          "glossZh": "打扰一下——卫生间在哪里？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Follow the restroom sign. It's on this floor, near the elevators.",
+          "glossZh": "跟着卫生间标识走。就在这层，电梯附近。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I see the sign.",
+          "glossZh": "谢谢。我看到标识了。"
+        }
+      ]
+    },
+    {
+      "id": "mr-s02",
+      "titleZh": "进入卫生间",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Restroom · Please keep clean",
+          "glossZh": "卫生间 · 请保持清洁"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'll go in for a minute.",
+          "glossZh": "好——我进去一下。"
+        }
+      ]
+    },
+    {
+      "id": "mr-s03",
+      "titleZh": "使用洗手台洗手",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll wash my hands at the sink.",
+          "glossZh": "我在洗手台洗手。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Please wash your hands with soap.",
+          "glossZh": "请用洗手液洗手。"
+        }
+      ]
+    },
+    {
+      "id": "mr-s04",
+      "titleZh": "取用纸巾擦干",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll take a paper towel to dry my hands.",
+          "glossZh": "我拿纸巾擦干手。"
+        },
+        {
+          "speaker": "You",
+          "text": "Or I could use the hand dryer.",
+          "glossZh": "或者用干手器。"
+        }
+      ]
+    },
+    {
+      "id": "mr-s05",
+      "titleZh": "整理仪容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Quick check in the mirror — tidy up a bit.",
+          "glossZh": "照一下镜子——整理一下仪容。"
+        },
+        {
+          "speaker": "You",
+          "text": "Looks fine. Ready to go.",
+          "glossZh": "看起来还行。可以走了。"
+        }
+      ]
+    },
+    {
+      "id": "mr-s06",
+      "titleZh": "离开卫生间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "All done. Time to leave.",
+          "glossZh": "好了。该离开了。"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — coming through.",
+          "glossZh": "借过——我出去。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "mr-lc1",
+      "promptZh": "卫生间在哪里？",
+      "options": ["地下停车场", "这层电梯附近", "楼顶天台"],
+      "answerIndex": 1
+    },
+    {
+      "id": "mr-lc2",
+      "promptZh": "洗手时应使用什么？",
+      "options": ["洗手液", "只用水冲一下", "湿巾代替"],
+      "answerIndex": 0
+    },
+    {
+      "id": "mr-lc3",
+      "promptZh": "擦干手可以用什么？",
+      "options": ["衣袖", "别人的毛巾", "纸巾或干手器"],
+      "answerIndex": 2
+    },
+    {
+      "id": "mr-lc4",
+      "promptZh": "整理仪容时看哪里？",
+      "options": ["镜子", "手机相机", "窗外"],
+      "answerIndex": 0
+    },
+    {
+      "id": "mr-lc5",
+      "promptZh": "做完后应做什么？",
+      "options": ["在里面聊天", "离开卫生间", "把纸巾扔地上"],
+      "answerIndex": 1
+    }
+  ]
+}

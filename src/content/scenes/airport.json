@@ -1,0 +1,1084 @@
+{
+  "id": "airport",
+  "titleZh": "机场乘机（含超重 / 伴手礼 / 延误）",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "airport-terminal",
+      "phrase": "terminal",
+      "glossZh": "航站楼",
+      "example": "Which terminal for international flights?"
+    },
+    {
+      "id": "airport-board",
+      "phrase": "departure board",
+      "glossZh": "航班指示牌",
+      "example": "Check the departure board."
+    },
+    {
+      "id": "airport-airline",
+      "phrase": "airline",
+      "glossZh": "航空公司",
+      "example": "Which airline are you flying?"
+    },
+    {
+      "id": "airport-counter",
+      "phrase": "check-in counter",
+      "glossZh": "值机柜台",
+      "example": "The check-in counter is over there."
+    },
+    {
+      "id": "airport-line",
+      "phrase": "wait in line",
+      "glossZh": "排队",
+      "example": "Please wait in line."
+    },
+    {
+      "id": "airport-pass",
+      "phrase": "boarding pass",
+      "glossZh": "登机牌",
+      "example": "Here's your boarding pass."
+    },
+    {
+      "id": "airport-check-bag",
+      "phrase": "check my baggage",
+      "glossZh": "托运行李",
+      "example": "I'd like to check my baggage."
+    },
+    {
+      "id": "airport-gate",
+      "phrase": "gate",
+      "glossZh": "登机口",
+      "example": "Your gate is B12."
+    },
+    {
+      "id": "airport-security",
+      "phrase": "security checkpoint",
+      "glossZh": "安检",
+      "example": "Proceed to the security checkpoint."
+    },
+    {
+      "id": "airport-liquids",
+      "phrase": "liquids in a clear bag",
+      "glossZh": "液体放透明袋",
+      "example": "Put liquids in a clear bag."
+    },
+    {
+      "id": "airport-hall",
+      "phrase": "departure hall",
+      "glossZh": "候机大厅",
+      "example": "You're in the departure hall."
+    },
+    {
+      "id": "airport-status",
+      "phrase": "on time / delayed",
+      "glossZh": "准点/延误",
+      "example": "Is the flight on time?"
+    },
+    {
+      "id": "airport-boarding",
+      "phrase": "boarding",
+      "glossZh": "登机",
+      "example": "Boarding begins in ten minutes."
+    },
+    {
+      "id": "airport-group",
+      "phrase": "boarding group",
+      "glossZh": "登机组别",
+      "example": "Now boarding group three."
+    },
+    {
+      "id": "airport-seat",
+      "phrase": "aisle seat",
+      "glossZh": "过道座位",
+      "example": "I have an aisle seat."
+    },
+    {
+      "id": "airport-bin",
+      "phrase": "overhead bin",
+      "glossZh": "头顶行李舱",
+      "example": "Put your bag in the overhead bin."
+    },
+    {
+      "id": "airport-landed",
+      "phrase": "We've landed",
+      "glossZh": "飞机落地了",
+      "example": "We've landed. Please remain seated."
+    },
+    {
+      "id": "airport-claim",
+      "phrase": "baggage claim",
+      "glossZh": "行李提取处",
+      "example": "Follow signs to baggage claim."
+    },
+    {
+      "id": "airport-carousel",
+      "phrase": "baggage carousel",
+      "glossZh": "行李转盘",
+      "example": "Carousel 4 for Flight 208."
+    },
+    {
+      "id": "airport-exit",
+      "phrase": "arrivals exit",
+      "glossZh": "到达出口",
+      "example": "The arrivals exit is ahead."
+    },
+    {
+      "id": "airport-passport",
+      "phrase": "passport",
+      "glossZh": "护照",
+      "example": "May I see your passport?"
+    },
+    {
+      "id": "airport-carryon",
+      "phrase": "carry-on",
+      "glossZh": "随身行李",
+      "example": "Is this carry-on only?"
+    },
+    {
+      "id": "airport-overweight-check-in",
+      "phrase": "check-in counter",
+      "glossZh": "值机柜台",
+      "example": "Please go to the check-in counter."
+    },
+    {
+      "id": "airport-overweight-weigh",
+      "phrase": "weigh the luggage",
+      "glossZh": "称重",
+      "example": "Please put your bag on the scale to weigh it."
+    },
+    {
+      "id": "airport-overweight-overweight",
+      "phrase": "overweight / over the limit",
+      "glossZh": "超重",
+      "example": "Your bag is overweight by three kilos."
+    },
+    {
+      "id": "airport-overweight-allowance",
+      "phrase": "baggage allowance",
+      "glossZh": "行李额度",
+      "example": "The free baggage allowance is twenty-three kilos."
+    },
+    {
+      "id": "airport-overweight-fee",
+      "phrase": "overweight fee / excess baggage fee",
+      "glossZh": "超重收费",
+      "example": "What's the overweight fee per kilo?"
+    },
+    {
+      "id": "airport-overweight-rate",
+      "phrase": "rate / charge standard",
+      "glossZh": "收费标准",
+      "example": "Could you tell me the charge standard?"
+    },
+    {
+      "id": "airport-overweight-carry-on",
+      "phrase": "carry-on / hand luggage",
+      "glossZh": "手提行李",
+      "example": "Can I move some items to my carry-on?"
+    },
+    {
+      "id": "airport-overweight-repack",
+      "phrase": "repack / take items out",
+      "glossZh": "拿出部分物品 / 重新整理",
+      "example": "I'll take some items out and repack."
+    },
+    {
+      "id": "airport-overweight-pay",
+      "phrase": "pay the excess fee",
+      "glossZh": "支付超重费",
+      "example": "I'll pay the excess fee."
+    },
+    {
+      "id": "airport-overweight-scale",
+      "phrase": "scale",
+      "glossZh": "秤",
+      "example": "Please put it back on the scale."
+    },
+    {
+      "id": "airport-overweight-within-limit",
+      "phrase": "within the limit",
+      "glossZh": "在限额内",
+      "example": "Now it's within the limit."
+    },
+    {
+      "id": "airport-overweight-boarding-pass",
+      "phrase": "boarding pass",
+      "glossZh": "登机牌",
+      "example": "Here's your boarding pass."
+    },
+    {
+      "id": "airport-overweight-continue",
+      "phrase": "continue check-in",
+      "glossZh": "继续办理值机",
+      "example": "We can continue check-in now."
+    },
+    {
+      "id": "airport-overweight-tag",
+      "phrase": "baggage tag",
+      "glossZh": "行李牌",
+      "example": "I'll attach the baggage tag."
+    },
+    {
+      "id": "airport-overweight-kilo",
+      "phrase": "kilo / kilogram",
+      "glossZh": "公斤",
+      "example": "You're three kilos over."
+    },
+    {
+      "id": "airport-souvenir-shop",
+      "phrase": "duty-free / specialty shop",
+      "glossZh": "免税店 / 特产店",
+      "example": "I'm looking for a duty-free specialty shop."
+    },
+    {
+      "id": "airport-souvenir-souvenir",
+      "phrase": "souvenir / gift / local specialty",
+      "glossZh": "伴手礼 / 特产",
+      "example": "I'd like some local specialty souvenirs."
+    },
+    {
+      "id": "airport-souvenir-browse",
+      "phrase": "browse / look around",
+      "glossZh": "挑选 / 逛逛",
+      "example": "I'll browse for a bit."
+    },
+    {
+      "id": "airport-souvenir-expiry",
+      "phrase": "expiration date / shelf life",
+      "glossZh": "保质期",
+      "example": "What's the expiration date?"
+    },
+    {
+      "id": "airport-souvenir-checked",
+      "phrase": "checked baggage / check in",
+      "glossZh": "托运",
+      "example": "Can I put this in checked baggage?"
+    },
+    {
+      "id": "airport-souvenir-carry-on",
+      "phrase": "carry-on / hand luggage",
+      "glossZh": "随身行李",
+      "example": "Or should I keep it in carry-on?"
+    },
+    {
+      "id": "airport-souvenir-price",
+      "phrase": "price / how much",
+      "glossZh": "价格",
+      "example": "How much is this?"
+    },
+    {
+      "id": "airport-souvenir-pay",
+      "phrase": "pay / checkout",
+      "glossZh": "付款",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "airport-souvenir-pack",
+      "phrase": "pack / wrap / gift wrap",
+      "glossZh": "打包",
+      "example": "Could you pack it well, please?"
+    },
+    {
+      "id": "airport-souvenir-liquid",
+      "phrase": "liquid / cream limits",
+      "glossZh": "液体限制",
+      "example": "Are there liquid limits for carry-on?"
+    },
+    {
+      "id": "airport-souvenir-recommend",
+      "phrase": "What do you recommend?",
+      "glossZh": "有什么推荐？",
+      "example": "What do you recommend as a gift?"
+    },
+    {
+      "id": "airport-souvenir-tea",
+      "phrase": "tea / snacks / chocolate",
+      "glossZh": "茶叶 / 零食 / 巧克力",
+      "example": "I'll take the tea and local snacks."
+    },
+    {
+      "id": "airport-souvenir-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Here's your receipt."
+    },
+    {
+      "id": "airport-souvenir-total",
+      "phrase": "total",
+      "glossZh": "合计",
+      "example": "The total is forty-eight dollars."
+    },
+    {
+      "id": "airport-souvenir-bag",
+      "phrase": "shopping bag",
+      "glossZh": "购物袋",
+      "example": "Please put it in a shopping bag."
+    },
+    {
+      "id": "fd-notice",
+      "phrase": "flight delay notice",
+      "glossZh": "航班延误通知",
+      "example": "I just saw the flight delay notice on the board."
+    },
+    {
+      "id": "fd-counter",
+      "phrase": "service counter / airline desk",
+      "glossZh": "服务柜台 / 航司柜台",
+      "example": "I'll go to the airline service counter."
+    },
+    {
+      "id": "fd-line",
+      "phrase": "wait in line",
+      "glossZh": "排队",
+      "example": "Please wait in line for the next agent."
+    },
+    {
+      "id": "fd-excuse",
+      "phrase": "Excuse me — I have a question about my flight",
+      "glossZh": "打扰一下——想问一下我的航班",
+      "example": "Excuse me — I have a question about my flight."
+    },
+    {
+      "id": "fd-why",
+      "phrase": "Why is the flight delayed?",
+      "glossZh": "航班为什么延误？",
+      "example": "Why is the flight delayed?"
+    },
+    {
+      "id": "fd-etd",
+      "phrase": "What's the new estimated departure time?",
+      "glossZh": "预计新的起飞时间是？",
+      "example": "What's the new estimated departure time?"
+    },
+    {
+      "id": "fd-meal",
+      "phrase": "Is a meal voucher available?",
+      "glossZh": "有餐食券吗？",
+      "example": "Is a meal voucher available for this delay?"
+    },
+    {
+      "id": "fd-hotel",
+      "phrase": "hotel accommodation",
+      "glossZh": "住宿安排",
+      "example": "Do you provide hotel accommodation overnight?"
+    },
+    {
+      "id": "fd-rebook",
+      "phrase": "rebook / change to another flight",
+      "glossZh": "改签 / 换其他航班",
+      "example": "Can I rebook onto another flight?"
+    },
+    {
+      "id": "fd-options",
+      "phrase": "What other flight options do I have?",
+      "glossZh": "还有哪些航班可选？",
+      "example": "What other flight options do I have today?"
+    },
+    {
+      "id": "fd-confirm",
+      "phrase": "Please confirm the new flight details",
+      "glossZh": "请确认新的航班信息",
+      "example": "Please confirm the new flight details for me."
+    },
+    {
+      "id": "fd-gate",
+      "phrase": "new gate / boarding time",
+      "glossZh": "新登机口 / 登机时间",
+      "example": "What's the new gate and boarding time?"
+    },
+    {
+      "id": "fd-boarding-pass",
+      "phrase": "updated boarding pass",
+      "glossZh": "更新后的登机牌",
+      "example": "Here's your updated boarding pass."
+    },
+    {
+      "id": "fd-thanks",
+      "phrase": "Thanks for your help",
+      "glossZh": "谢谢您的帮助",
+      "example": "Thanks for your help and for explaining the options."
+    },
+    {
+      "id": "fd-weather",
+      "phrase": "due to weather / operational reasons",
+      "glossZh": "因天气 / 运行原因",
+      "example": "The delay is due to weather at the destination."
+    },
+    {
+      "id": "fd-overnight",
+      "phrase": "If it becomes an overnight delay…",
+      "glossZh": "如果变成过夜延误……",
+      "example": "If it becomes an overnight delay, can you arrange a hotel?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "airport-s01",
+      "titleZh": "抵达航站楼，查看航班指示牌",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — where is the departure board?",
+          "glossZh": "打扰一下——航班指示牌在哪里？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Straight ahead, near the entrance.",
+          "glossZh": "一直往前，在入口附近。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll find my flight.",
+          "glossZh": "谢谢。我去找航班。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s02",
+      "titleZh": "找到对应航司值机柜台，排队",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Which check-in counter is for Skyline Airlines?",
+          "glossZh": "Skyline 航空的值机柜台是哪一个？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Counters 20 to 24. Please wait in line.",
+          "glossZh": "20 到 24 号柜台。请排队。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s03",
+      "titleZh": "柜台办理值机、托运行李",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "Good morning. Passport and destination, please.",
+          "glossZh": "早上好。请出示护照和目的地。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's my passport. I'd like to check one bag.",
+          "glossZh": "这是护照。我想托运一件行李。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Any liquids or batteries in the checked bag?",
+          "glossZh": "托运行李里有液体或电池吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "No, just clothes.",
+          "glossZh": "没有，只有衣服。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s04",
+      "titleZh": "拿到登机牌，确认登机口、时间",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "Here's your boarding pass. Gate B12, boarding at 2:40.",
+          "glossZh": "这是登机牌。登机口 B12，2:40 登机。"
+        },
+        {
+          "speaker": "You",
+          "text": "Gate B12 at 2:40. Got it. Thank you.",
+          "glossZh": "B12，2:40。明白了。谢谢。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s05",
+      "titleZh": "前往安检区域，排队安检",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Security checkpoint. Laptops out. Liquids in a clear bag.",
+          "glossZh": "安检。取出笔记本。液体放透明袋。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll join the security line.",
+          "glossZh": "我去安检排队。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s06",
+      "titleZh": "安检完毕，进入候机大厅",
+      "turns": [
+        {
+          "speaker": "Officer",
+          "text": "You're all set. Have a good flight.",
+          "glossZh": "可以了。祝飞行愉快。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. Where is the departure hall?",
+          "glossZh": "谢谢。候机大厅怎么走？"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Through these doors, then follow the gate signs.",
+          "glossZh": "过这些门，再跟登机口指示走。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s07",
+      "titleZh": "查看大屏，确认航班状态",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is Flight 208 on time?",
+          "glossZh": "208 航班准点吗？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Yes — on time. Gate is still B12.",
+          "glossZh": "是的——准点。登机口还是 B12。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s08",
+      "titleZh": "听到广播，准备登机",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Now boarding Flight 208 to Boston, groups one and two.",
+          "glossZh": "208 飞往波士顿，现在登机组别一、二。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm group three. I'll wait nearby.",
+          "glossZh": "我是组别三。我在附近等。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s09",
+      "titleZh": "排队检票，登上飞机",
+      "turns": [
+        {
+          "speaker": "Gate agent",
+          "text": "Boarding pass and ID, please.",
+          "glossZh": "请出示登机牌和证件。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here you go.",
+          "glossZh": "给您。"
+        },
+        {
+          "speaker": "Gate agent",
+          "text": "Welcome aboard.",
+          "glossZh": "欢迎登机。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s10",
+      "titleZh": "找到座位，放置随身行李",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — is this seat 22A?",
+          "glossZh": "借过——这是 22A 吗？"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Yes. The overhead bin above is free.",
+          "glossZh": "是的。头顶行李舱是空的。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. I'll put my carry-on up here.",
+          "glossZh": "谢谢。我把随身行李放上面。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s11",
+      "titleZh": "飞机落地，等候下机",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "We've landed. Please remain seated until the seatbelt sign is off.",
+          "glossZh": "已落地。请坐好，等安全带指示灯熄灭。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll wait until we can get up.",
+          "glossZh": "我等可以起身再动。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s12",
+      "titleZh": "前往行李提取区，找行李转盘",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — which carousel for Flight 208?",
+          "glossZh": "打扰一下——208 航班是几号转盘？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Carousel 4.",
+          "glossZh": "4 号转盘。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-s13",
+      "titleZh": "拿到行李，走出航站楼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "That's my bag. Where is the arrivals exit?",
+          "glossZh": "那是我的行李。到达出口在哪？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Straight ahead, then left to the street.",
+          "glossZh": "一直往前，再左转出到外面。"
+        }
+      ],
+      "chapterZh": "机场乘机流程"
+    },
+    {
+      "id": "airport-overweight-s01",
+      "titleZh": "值机柜台称重发现行李超重",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "Please put your bag on the scale.",
+          "glossZh": "请把行李放上秤。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "I'm sorry — you're three kilos over the twenty-three-kilo allowance.",
+          "glossZh": "抱歉——超过二十三公斤额度三公斤。"
+        },
+        {
+          "speaker": "You",
+          "text": "Oh no. So my bag is overweight?",
+          "glossZh": "糟糕。所以行李超重了？"
+        }
+      ],
+      "chapterZh": "机场行李超重沟通"
+    },
+    {
+      "id": "airport-overweight-s02",
+      "titleZh": "询问工作人员超重收费标准",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the overweight fee? Could you tell me the charge standard?",
+          "glossZh": "超重费怎么收？收费标准是什么？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "It's fifteen dollars per kilo. So three kilos would be forty-five dollars.",
+          "glossZh": "每公斤十五美元。三公斤一共四十五美元。"
+        }
+      ],
+      "chapterZh": "机场行李超重沟通"
+    },
+    {
+      "id": "airport-overweight-s03",
+      "titleZh": "询问是否可以手提一部分物品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can I move some items into my carry-on instead?",
+          "glossZh": "我能不能把一部分物品放到手提行李里？"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Yes, as long as your carry-on still fits the size limit.",
+          "glossZh": "可以，只要手提行李仍符合尺寸限制。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — I'll take out a jacket and a pair of shoes.",
+          "glossZh": "好——我拿出一件外套和一双鞋。"
+        }
+      ],
+      "chapterZh": "机场行李超重沟通"
+    },
+    {
+      "id": "airport-overweight-s04",
+      "titleZh": "选择付费或者拿出部分物品",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "Would you rather pay the excess fee, or repack and weigh again?",
+          "glossZh": "您是付超重费，还是整理后再称一次？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll take some items out first. If it's still over, I'll pay.",
+          "glossZh": "我先拿出一些物品。如果还超，再付钱。"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Please put it back on the scale… Perfect — now within the limit.",
+          "glossZh": "请再放上秤……很好——现在在限额内了。"
+        }
+      ],
+      "chapterZh": "机场行李超重沟通"
+    },
+    {
+      "id": "airport-overweight-s05",
+      "titleZh": "处理完成，继续办理值机",
+      "turns": [
+        {
+          "speaker": "Agent",
+          "text": "All set. Here's your boarding pass and baggage tag.",
+          "glossZh": "办好了。这是您的登机牌和行李牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. I'll continue to security now.",
+          "glossZh": "谢谢。我现在去安检。"
+        }
+      ],
+      "chapterZh": "机场行李超重沟通"
+    },
+    {
+      "id": "airport-souvenir-s01",
+      "titleZh": "进入机场免税 / 特产店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm looking for local specialty souvenirs before my flight.",
+          "glossZh": "你好——登机前想买点当地特产伴手礼。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Welcome. Gifts and snacks are on the left; tea is at the back.",
+          "glossZh": "欢迎。礼品和零食在左边；茶叶在后面。"
+        }
+      ],
+      "chapterZh": "机场候机厅购买伴手礼"
+    },
+    {
+      "id": "airport-souvenir-s02",
+      "titleZh": "挑选特产伴手礼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What do you recommend as a gift?",
+          "glossZh": "伴手礼有什么推荐？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Our local tea and honey snacks are popular. Easy to pack.",
+          "glossZh": "本地茶叶和蜂蜜零食很受欢迎。也好打包。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll take one tea set and two boxes of snacks.",
+          "glossZh": "我要一套茶叶和两盒零食。"
+        }
+      ],
+      "chapterZh": "机场候机厅购买伴手礼"
+    },
+    {
+      "id": "airport-souvenir-s03",
+      "titleZh": "询问保质期、能否托运",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the shelf life? And can I put these in checked baggage?",
+          "glossZh": "保质期多久？能放托运行李吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Tea lasts eighteen months; snacks twelve months. Both are fine in checked bags — no liquid limits.",
+          "glossZh": "茶叶十八个月；零食十二个月。都能托运——没有液体限制。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I'll put them in checked baggage.",
+          "glossZh": "太好了。我放托运行李。"
+        }
+      ],
+      "chapterZh": "机场候机厅购买伴手礼"
+    },
+    {
+      "id": "airport-souvenir-s04",
+      "titleZh": "确认价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is the total?",
+          "glossZh": "一共多少钱？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Tea is twenty-eight, snacks ten each — forty-eight dollars total.",
+          "glossZh": "茶叶二十八，零食各十——一共四十八美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Forty-eight is fine.",
+          "glossZh": "四十八可以。"
+        }
+      ],
+      "chapterZh": "机场候机厅购买伴手礼"
+    },
+    {
+      "id": "airport-souvenir-s05",
+      "titleZh": "付款，打包好商品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll pay by card. Could you pack it well, please?",
+          "glossZh": "我刷卡。请帮我打包好。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure. Wrapped and in a shopping bag. Here's your receipt.",
+          "glossZh": "好的。已包好放进购物袋。这是收据。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Have a good day!",
+          "glossZh": "谢谢。祝顺利！"
+        }
+      ],
+      "chapterZh": "机场候机厅购买伴手礼"
+    },
+    {
+      "id": "fd-s01",
+      "titleZh": "看到航班延误通知，走到服务柜台",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Flight 208 to Seattle is delayed. Please check the departure board.",
+          "glossZh": "飞往西雅图的 208 航班延误。请查看航班显示屏。"
+        },
+        {
+          "speaker": "You",
+          "text": "I just saw the flight delay notice. I'll go to the airline service counter.",
+          "glossZh": "刚看到延误通知。我去航司服务柜台。"
+        }
+      ],
+      "chapterZh": "航班延误，和航司工作人员沟通"
+    },
+    {
+      "id": "fd-s02",
+      "titleZh": "排队轮到自己，上前询问工作人员",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Next, please.",
+          "glossZh": "下一位。"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — I have a question about my flight. I'm on Flight 208 to Seattle.",
+          "glossZh": "打扰一下——想问一下我的航班。我是飞西雅图的 208 航班。"
+        }
+      ],
+      "chapterZh": "航班延误，和航司工作人员沟通"
+    },
+    {
+      "id": "fd-s03",
+      "titleZh": "询问航班延误原因、预计起飞时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Why is the flight delayed? What's the new estimated departure time?",
+          "glossZh": "航班为什么延误？预计新的起飞时间是？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "The delay is due to weather at the destination. New ETD is 8:40 p.m.",
+          "glossZh": "因目的地天气延误。预计起飞时间改为晚上 8:40。"
+        }
+      ],
+      "chapterZh": "航班延误，和航司工作人员沟通"
+    },
+    {
+      "id": "fd-s04",
+      "titleZh": "询问是否提供餐食、住宿或者改签方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is a meal voucher available for this delay? If it becomes an overnight delay, can you arrange a hotel?",
+          "glossZh": "这次延误有餐食券吗？如果变成过夜延误，能安排住宿吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Can I rebook onto another flight?",
+          "glossZh": "我能改签其他航班吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "I can issue a meal voucher. Hotel applies only if we cancel overnight. Rebooking is possible.",
+          "glossZh": "可以发餐食券。住宿仅在过夜取消时提供。可以改签。"
+        }
+      ],
+      "chapterZh": "航班延误，和航司工作人员沟通"
+    },
+    {
+      "id": "fd-s05",
+      "titleZh": "了解改签其他航班的选项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What other flight options do I have today?",
+          "glossZh": "今天还有哪些航班可选？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "There's a 7:15 p.m. flight with seats, arriving one hour earlier than the delayed one.",
+          "glossZh": "晚上 7:15 有航班有座位，比延误航班早到一小时。"
+        }
+      ],
+      "chapterZh": "航班延误，和航司工作人员沟通"
+    },
+    {
+      "id": "fd-s06",
+      "titleZh": "确认新的航班信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please confirm the new flight details for me. What's the new gate and boarding time?",
+          "glossZh": "请帮我确认新的航班信息。新登机口和登机时间是？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're rebooked on Flight 214. Gate B12, boarding at 6:45 p.m. Here's your updated boarding pass.",
+          "glossZh": "已改签到 214 航班。登机口 B12，6:45 登机。这是更新后的登机牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it — Flight 214, Gate B12, boarding 6:45.",
+          "glossZh": "明白了——214 航班，B12 登机口，6:45 登机。"
+        }
+      ],
+      "chapterZh": "航班延误，和航司工作人员沟通"
+    },
+    {
+      "id": "fd-s07",
+      "titleZh": "感谢工作人员解答",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for your help and for explaining the options.",
+          "glossZh": "谢谢您的帮助，也谢谢说明这些选项。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're welcome. Have a good flight.",
+          "glossZh": "不客气。祝您旅途愉快。"
+        }
+      ],
+      "chapterZh": "航班延误，和航司工作人员沟通"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "air-lc1",
+      "promptZh": "登机口是哪个？",
+      "options": [
+        "B12",
+        "A5",
+        "C3"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "air-lc2",
+      "promptZh": "登机大约何时开始？",
+      "options": [
+        "1:40",
+        "2:40",
+        "3:40"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "air-lc3",
+      "promptZh": "安检时液体怎么放？",
+      "options": [
+        "随便口袋",
+        "托运箱底层",
+        "透明袋"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "air-lc4",
+      "promptZh": "208 航班行李在几号转盘？",
+      "options": [
+        "2",
+        "4",
+        "6"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "air-lc5",
+      "promptZh": "落地后应先做什么？",
+      "options": [
+        "坐好等指示灯熄灭",
+        "立刻站起来",
+        "打开应急门"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "airport-overweight-lc1",
+      "promptZh": "免费行李额度和超重多少？",
+      "options": [
+        "二十公斤，超两公斤",
+        "二十三公斤，超三公斤",
+        "三十公斤，超五公斤"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "airport-overweight-lc2",
+      "promptZh": "超重收费标准是？",
+      "options": [
+        "每公斤十五美元",
+        "统一五十美元",
+        "免费"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "airport-overweight-lc3",
+      "promptZh": "顾客想把物品放到哪里？",
+      "options": [
+        "寄回家里",
+        "手提行李",
+        "另外托运一件"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

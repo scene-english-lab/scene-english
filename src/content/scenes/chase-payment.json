@@ -1,0 +1,297 @@
+{
+  "id": "chase-payment",
+  "titleZh": "催客户回款",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "chase-payment-right-time",
+      "phrase": "Is this a good time to talk?",
+      "glossZh": "现在方便通话吗？",
+      "example": "Is this a good time to talk about the invoice?"
+    },
+    {
+      "id": "chase-payment-greeting",
+      "phrase": "Hope you're doing well",
+      "glossZh": "希望你一切顺利",
+      "example": "Hi Alex — hope you're doing well."
+    },
+    {
+      "id": "chase-payment-catch-up",
+      "phrase": "Just a quick catch-up",
+      "glossZh": "先简单寒暄一下",
+      "example": "Just a quick catch-up before we dive in."
+    },
+    {
+      "id": "chase-payment-delivered",
+      "phrase": "We've completed the delivery",
+      "glossZh": "我们已经完成交付",
+      "example": "We've completed the delivery for Phase 2."
+    },
+    {
+      "id": "chase-payment-service-done",
+      "phrase": "The service has been delivered",
+      "glossZh": "服务已经交付完成",
+      "example": "The service has been delivered as agreed."
+    },
+    {
+      "id": "chase-payment-invoice-number",
+      "phrase": "invoice number",
+      "glossZh": "发票编号",
+      "example": "I'm following up on invoice number INV-2048."
+    },
+    {
+      "id": "chase-payment-due-date",
+      "phrase": "payment due date",
+      "glossZh": "到期付款日",
+      "example": "The payment due date was March 15."
+    },
+    {
+      "id": "chase-payment-outstanding",
+      "phrase": "outstanding balance",
+      "glossZh": "未付余额",
+      "example": "There's an outstanding balance of $42,000."
+    },
+    {
+      "id": "chase-payment-finance-queue",
+      "phrase": "Where is this in your payment queue?",
+      "glossZh": "这笔款在你们排款进度里到哪了？",
+      "example": "Where is this in your payment queue?"
+    },
+    {
+      "id": "chase-payment-schedule",
+      "phrase": "payment schedule",
+      "glossZh": "付款排期",
+      "example": "Could you check your payment schedule?"
+    },
+    {
+      "id": "chase-payment-blocker",
+      "phrase": "Is there a blocker on payment?",
+      "glossZh": "付款有卡点吗？",
+      "example": "Is there a blocker on payment we can help with?"
+    },
+    {
+      "id": "chase-payment-missing-docs",
+      "phrase": "Are any documents missing?",
+      "glossZh": "还缺什么材料吗？",
+      "example": "Are any documents missing on your side?"
+    },
+    {
+      "id": "chase-payment-propose-date",
+      "phrase": "Could we target payment by…?",
+      "glossZh": "能否争取在……前付款？",
+      "example": "Could we target payment by Friday?"
+    },
+    {
+      "id": "chase-payment-agree-date",
+      "phrase": "Let's lock a payment date",
+      "glossZh": "我们敲定一个付款日",
+      "example": "Let's lock a payment date this week."
+    },
+    {
+      "id": "chase-payment-follow-up",
+      "phrase": "I'll follow up on…",
+      "glossZh": "我会在……跟进",
+      "example": "I'll follow up on Wednesday if needed."
+    },
+    {
+      "id": "chase-payment-checkpoint",
+      "phrase": "Let's set a follow-up checkpoint",
+      "glossZh": "我们设一个跟进节点",
+      "example": "Let's set a follow-up checkpoint for Thursday."
+    },
+    {
+      "id": "chase-payment-appreciate",
+      "phrase": "I appreciate your help",
+      "glossZh": "感谢你的协助",
+      "example": "I appreciate your help pushing this through."
+    },
+    {
+      "id": "chase-payment-confirm",
+      "phrase": "Just to confirm…",
+      "glossZh": "再确认一下……",
+      "example": "Just to confirm — payment lands Friday."
+    }
+  ],
+  "steps": [
+    {
+      "id": "chase-payment-s01",
+      "titleZh": "选择合适时间联系客户",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Alex — is this a good time to talk about invoice INV-2048?",
+          "glossZh": "嗨 Alex——现在方便聊一下发票 INV-2048 吗？"
+        },
+        {
+          "speaker": "Alex",
+          "text": "I've got ten minutes. Go ahead.",
+          "glossZh": "我有十分钟。说吧。"
+        }
+      ]
+    },
+    {
+      "id": "chase-payment-s02",
+      "titleZh": "礼貌问候，先简单寒暄",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hope you're doing well. Just a quick catch-up before we dive in.",
+          "glossZh": "希望你一切顺利。先简单寒暄一下再进入正题。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "All good here — busy quarter, but manageable.",
+          "glossZh": "挺好——这季度忙，但还扛得住。"
+        }
+      ]
+    },
+    {
+      "id": "chase-payment-s03",
+      "titleZh": "提及已交付完成的项目 / 服务",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We've completed the delivery for Phase 2 — the service has been delivered as agreed.",
+          "glossZh": "二期我们已经交付完成——服务按约定交付了。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Yes, the team was happy with the handoff.",
+          "glossZh": "对，团队对交接挺满意。"
+        }
+      ]
+    },
+    {
+      "id": "chase-payment-s04",
+      "titleZh": "告知发票编号、到期付款日",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm following up on invoice number INV-2048 — outstanding balance $42,000.",
+          "glossZh": "我跟进的是发票 INV-2048——未付余额 42,000 美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "The payment due date was March 15.",
+          "glossZh": "到期付款日是 3 月 15 日。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Got it — let me pull that up.",
+          "glossZh": "明白——我调出来看看。"
+        }
+      ]
+    },
+    {
+      "id": "chase-payment-s05",
+      "titleZh": "询问对方财务排款进度",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Where is this in your payment queue? Could you check your payment schedule?",
+          "glossZh": "这笔款在你们排款进度里到哪了？能看一下付款排期吗？"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Finance has it approved; it's waiting on this week's batch.",
+          "glossZh": "财务已审批；在等本周这一批出款。"
+        }
+      ]
+    },
+    {
+      "id": "chase-payment-s06",
+      "titleZh": "了解是否存在付款卡点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is there a blocker on payment we can help with? Are any documents missing?",
+          "glossZh": "付款有卡点我们能帮忙吗？还缺材料吗？"
+        },
+        {
+          "speaker": "Alex",
+          "text": "No missing docs — just the batch timing on our side.",
+          "glossZh": "材料不缺——只是我们这边批次时间。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. Thanks for clarifying.",
+          "glossZh": "明白了。谢谢说明。"
+        }
+      ]
+    },
+    {
+      "id": "chase-payment-s07",
+      "titleZh": "协商付款时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could we target payment by Friday? Let's lock a payment date.",
+          "glossZh": "能否争取周五前付款？我们敲定一个付款日。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Friday works if the batch runs as planned.",
+          "glossZh": "如果批次按计划跑，周五可以。"
+        },
+        {
+          "speaker": "You",
+          "text": "Just to confirm — payment lands Friday. I appreciate your help.",
+          "glossZh": "再确认一下——周五到账。感谢你推动。"
+        }
+      ]
+    },
+    {
+      "id": "chase-payment-s08",
+      "titleZh": "确认后续跟进节点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's set a follow-up checkpoint for Thursday afternoon.",
+          "glossZh": "我们设周四下午作为跟进节点。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll follow up on Thursday if the batch hasn't cleared yet.",
+          "glossZh": "如果批次还没出，我周四再跟进。"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Sounds fair. I'll ping you if anything slips.",
+          "glossZh": "合理。有变动我会找你。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cp-lc1",
+      "promptZh": "跟进的发票编号是？",
+      "options": ["INV-1001", "INV-2048", "PO-8899"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cp-lc2",
+      "promptZh": "到期付款日是？",
+      "options": ["3 月 15 日", "4 月 1 日", "昨天"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cp-lc3",
+      "promptZh": "财务侧当前状态是？",
+      "options": ["被拒付", "已审批，等本周批次", "尚未收到发票"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cp-lc4",
+      "promptZh": "是否存在缺材料的卡点？",
+      "options": ["缺合同扫描件", "不缺材料，只是批次时间", "缺银行账号"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cp-lc5",
+      "promptZh": "协商的目标付款日是？",
+      "options": ["今天立刻", "周五", "下月底"],
+      "answerIndex": 1
+    }
+  ]
+}

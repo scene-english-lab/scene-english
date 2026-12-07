@@ -1,0 +1,83 @@
+{
+  "id": "luggage-locker",
+  "titleZh": "在商场自助寄存柜存放行李",
+  "wave": "A",
+  "vocab": [
+    { "id": "luggage-locker-area", "phrase": "luggage locker area / bag storage", "glossZh": "自助寄存柜区域", "example": "Where is the luggage locker area?" },
+    { "id": "luggage-locker-scan", "phrase": "scan the QR code", "glossZh": "扫码", "example": "Scan the QR code to open a locker." },
+    { "id": "luggage-locker-open", "phrase": "open the locker door", "glossZh": "开启柜门", "example": "The locker door is open." },
+    { "id": "luggage-locker-put", "phrase": "put your bag in / store your luggage", "glossZh": "放入行李", "example": "Put your luggage inside carefully." },
+    { "id": "luggage-locker-close", "phrase": "close the door firmly", "glossZh": "关好柜门", "example": "Close the door firmly until it locks." },
+    { "id": "luggage-locker-confirm", "phrase": "storage confirmed / locked successfully", "glossZh": "寄存成功", "example": "Storage confirmed. Your locker is locked." },
+    { "id": "luggage-locker-size", "phrase": "small / medium / large locker", "glossZh": "小 / 中 / 大柜", "example": "I need a large locker." },
+    { "id": "luggage-locker-fee", "phrase": "storage fee / hourly rate", "glossZh": "寄存费用", "example": "What's the storage fee?" },
+    { "id": "luggage-locker-retrieve", "phrase": "retrieve / pick up your luggage", "glossZh": "取出行李", "example": "Scan again to retrieve your luggage." },
+    { "id": "luggage-locker-number", "phrase": "locker number", "glossZh": "柜号", "example": "Your locker number is A12." },
+    { "id": "luggage-locker-app", "phrase": "locker app / payment page", "glossZh": "寄存柜小程序 / 支付页", "example": "Pay on the locker app." },
+    { "id": "luggage-locker-done", "phrase": "I'm done shopping", "glossZh": "购物结束了", "example": "I'm done shopping. Time to get my bag." },
+    { "id": "luggage-locker-check", "phrase": "double-check nothing is left", "glossZh": "确认没有遗留", "example": "Double-check nothing is left inside." },
+    { "id": "luggage-locker-shut", "phrase": "shut the door after you", "glossZh": "取完关闭柜门", "example": "Please shut the door after you." },
+    { "id": "luggage-locker-busy", "phrase": "all lockers are full", "glossZh": "柜子已满", "example": "Sorry, all large lockers are full." },
+    { "id": "luggage-locker-receipt", "phrase": "digital receipt", "glossZh": "电子凭证", "example": "Keep the digital receipt on your phone." }
+  ],
+  "steps": [
+    {
+      "id": "luggage-locker-s01",
+      "titleZh": "找到自助寄存柜区域",
+      "turns": [
+        { "speaker": "You", "text": "Excuse me — where is the luggage locker area?", "glossZh": "打扰一下——自助寄存柜在哪里？" },
+        { "speaker": "Staff", "text": "Near the south entrance, next to the restrooms. Follow the bag storage signs.", "glossZh": "南门入口附近，洗手间旁边。跟着行李寄存标识走。" },
+        { "speaker": "You", "text": "Thanks. I'll head that way.", "glossZh": "谢谢。我往那边走。" }
+      ]
+    },
+    {
+      "id": "luggage-locker-s02",
+      "titleZh": "扫码开启柜门",
+      "turns": [
+        { "speaker": "Machine", "text": "Scan the QR code. Select locker size and pay.", "glossZh": "请扫码。选择柜型并支付。" },
+        { "speaker": "You", "text": "I'll take a large locker… payment done.", "glossZh": "我选大柜……支付完成。" },
+        { "speaker": "Machine", "text": "Locker A12 is open. Please store your items.", "glossZh": "A12 柜门已开。请放入物品。" }
+      ]
+    },
+    {
+      "id": "luggage-locker-s03",
+      "titleZh": "放入随身行李",
+      "turns": [
+        { "speaker": "You", "text": "Okay — put the suitcase in carefully. Phone and wallet stay with me.", "glossZh": "好——小心地把行李箱放进去。手机和钱包随身带。" }
+      ]
+    },
+    {
+      "id": "luggage-locker-s04",
+      "titleZh": "关好柜门，确认寄存成功",
+      "turns": [
+        { "speaker": "You", "text": "Close the door firmly until it locks…", "glossZh": "把门关紧直到上锁……" },
+        { "speaker": "Machine", "text": "Storage confirmed. Locker A12 is locked. Keep your digital receipt.", "glossZh": "寄存成功。A12 已锁好。请保存电子凭证。" },
+        { "speaker": "You", "text": "Got it. Locker A12 — receipt saved.", "glossZh": "好了。A12——凭证存好了。" }
+      ]
+    },
+    {
+      "id": "luggage-locker-s05",
+      "titleZh": "购物结束，扫码取出行李",
+      "turns": [
+        { "speaker": "You", "text": "I'm done shopping. Time to scan and retrieve my luggage from A12.", "glossZh": "购物结束了。扫码从 A12 取行李。" },
+        { "speaker": "Machine", "text": "Scan confirmed. Door opening. Please take your items.", "glossZh": "扫码成功。柜门打开。请取走物品。" },
+        { "speaker": "You", "text": "Suitcase is here. Double-check nothing is left inside.", "glossZh": "行李箱在。再确认里面没有遗留。" }
+      ]
+    },
+    {
+      "id": "luggage-locker-s06",
+      "titleZh": "取完关闭柜门",
+      "turns": [
+        { "speaker": "Sign", "text": "Please shut the door after you. Thank you.", "glossZh": "取完请关闭柜门。谢谢。" },
+        { "speaker": "You", "text": "Door closed. All set.", "glossZh": "门关上了。搞定。" }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    { "id": "ll-lc1", "promptZh": "寄存柜在商场什么位置？", "options": ["北门美食区", "南门入口附近，洗手间旁", "地下停车场"], "answerIndex": 1 },
+    { "id": "ll-lc2", "promptZh": "选的是哪种柜子、柜号是多少？", "options": ["小柜 B03", "中柜 C08", "大柜 A12"], "answerIndex": 2 },
+    { "id": "ll-lc3", "promptZh": "如何开启柜门？", "options": ["扫码并支付", "找保安开锁", "输入生日"], "answerIndex": 0 },
+    { "id": "ll-lc4", "promptZh": "寄存成功后应保存什么？", "options": ["纸质发票", "电子凭证", "柜门钥匙"], "answerIndex": 1 },
+    { "id": "ll-lc5", "promptZh": "取完行李后要做什么？", "options": ["把柜门开着", "立刻再付一次费", "关闭柜门"], "answerIndex": 2 }
+  ]
+}

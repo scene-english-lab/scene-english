@@ -50,8 +50,10 @@ export function reviewCard(
 export function getDueCards(
   cards: Record<string, SrsCard>,
   now = Date.now(),
+  options?: { sceneId?: string },
 ): SrsCard[] {
   return Object.values(cards)
     .filter((card) => card.dueAt <= now)
+    .filter((card) => !options?.sceneId || card.sceneId === options.sceneId)
     .sort((a, b) => a.dueAt - b.dueAt);
 }

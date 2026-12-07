@@ -1,0 +1,216 @@
+{
+  "id": "wait-to-speak",
+  "titleZh": "会议中，你想发言，但是别人正在讲",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "wts-listen",
+      "phrase": "listen quietly / hear them out",
+      "glossZh": "安静倾听 / 让对方说完",
+      "example": "I'll listen quietly and hear them out."
+    },
+    {
+      "id": "wts-finish",
+      "phrase": "let them finish",
+      "glossZh": "让对方把话说完",
+      "example": "I'll let them finish before I speak."
+    },
+    {
+      "id": "wts-pause",
+      "phrase": "wait for a pause",
+      "glossZh": "等停顿间隙",
+      "example": "I'll wait for a pause in the discussion."
+    },
+    {
+      "id": "wts-signal",
+      "phrase": "I'd like to add something",
+      "glossZh": "我想补充一点",
+      "example": "I'd like to add something when there's a gap."
+    },
+    {
+      "id": "wts-raise",
+      "phrase": "raise a hand / unmute briefly",
+      "glossZh": "举手 / 短暂取消静音示意",
+      "example": "I'll raise my hand to signal I'd like to speak."
+    },
+    {
+      "id": "wts-may",
+      "phrase": "May I jump in?",
+      "glossZh": "我可以插一句吗？",
+      "example": "May I jump in for a moment?"
+    },
+    {
+      "id": "wts-build",
+      "phrase": "Building on what you said…",
+      "glossZh": "承接你刚才说的……",
+      "example": "Building on what you said about timelines…"
+    },
+    {
+      "id": "wts-agree",
+      "phrase": "I agree with that point",
+      "glossZh": "我同意那个观点",
+      "example": "I agree with that point on prioritization."
+    },
+    {
+      "id": "wts-add",
+      "phrase": "I'd also add that…",
+      "glossZh": "我还想补充……",
+      "example": "I'd also add that we need buffer time."
+    },
+    {
+      "id": "wts-thought",
+      "phrase": "One thought I have is…",
+      "glossZh": "我有一个想法是……",
+      "example": "One thought I have is to split the rollout."
+    },
+    {
+      "id": "wts-data",
+      "phrase": "From the latest numbers…",
+      "glossZh": "根据最新数据……",
+      "example": "From the latest numbers, conversion is up 8%."
+    },
+    {
+      "id": "wts-ask",
+      "phrase": "What does everyone think?",
+      "glossZh": "大家怎么看？",
+      "example": "What does everyone think about this approach?"
+    },
+    {
+      "id": "wts-open",
+      "phrase": "I'd love to hear your take",
+      "glossZh": "想听听大家的看法",
+      "example": "I'd love to hear your take."
+    },
+    {
+      "id": "wts-thanks",
+      "phrase": "Thanks for letting me share",
+      "glossZh": "谢谢让我分享",
+      "example": "Thanks for letting me share that."
+    },
+    {
+      "id": "wts-floor",
+      "phrase": "I'll give the floor back",
+      "glossZh": "发言权交还给大家",
+      "example": "I'll give the floor back to the group."
+    }
+  ],
+  "steps": [
+    {
+      "id": "wts-s01",
+      "titleZh": "安静倾听对方把话说完",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "So my proposal is to launch the beta next Monday and gather feedback for two weeks.",
+          "glossZh": "所以我的提议是下周一发布测试版，收集两周反馈。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll listen quietly and let them finish.",
+          "glossZh": "我安静听着，让对方把话说完。"
+        }
+      ]
+    },
+    {
+      "id": "wts-s02",
+      "titleZh": "等停顿间隙，礼貌示意想要发言",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "…and that covers my main points.",
+          "glossZh": "……以上是我的主要观点。"
+        },
+        {
+          "speaker": "You",
+          "text": "May I jump in for a moment? I'd like to add something.",
+          "glossZh": "我可以插一句吗？我想补充一点。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Of course — go ahead.",
+          "glossZh": "当然——请说。"
+        }
+      ]
+    },
+    {
+      "id": "wts-s03",
+      "titleZh": "先简单承接对方刚刚的观点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Building on what you said about timelines — I agree with that point on prioritization.",
+          "glossZh": "承接你刚才关于时间线的说法——我同意优先排序那个观点。"
+        }
+      ]
+    },
+    {
+      "id": "wts-s04",
+      "titleZh": "再说出自己的想法和补充信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "One thought I have is to split the rollout. I'd also add that we need buffer time.",
+          "glossZh": "我有一个想法是分批上线。还想补充：我们需要缓冲时间。"
+        },
+        {
+          "speaker": "You",
+          "text": "From the latest numbers, conversion is up 8%, so a staged launch feels safer.",
+          "glossZh": "根据最新数据，转化率上升了 8%，所以分阶段发布更稳妥。"
+        }
+      ]
+    },
+    {
+      "id": "wts-s05",
+      "titleZh": "讲完之后，询问大家看法",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What does everyone think? I'd love to hear your take.",
+          "glossZh": "大家怎么看？想听听你们的看法。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks for letting me share — I'll give the floor back.",
+          "glossZh": "谢谢让我分享——发言权交还给大家。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Good points. Let's discuss the staged option.",
+          "glossZh": "说得好。我们讨论一下分阶段方案。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "wts-lc1",
+      "promptZh": "别人正在讲时，你首先应做什么？",
+      "options": ["立刻打断反驳", "安静倾听让对方说完", "挂断会议"],
+      "answerIndex": 1
+    },
+    {
+      "id": "wts-lc2",
+      "promptZh": "示意发言时用了哪句礼貌用语？",
+      "options": ["May I jump in?", "You're wrong.", "Stop talking."],
+      "answerIndex": 0
+    },
+    {
+      "id": "wts-lc3",
+      "promptZh": "发言开头如何承接对方观点？",
+      "options": ["直接否定全部内容", "Building on what you said…", "无视对方继续说自己的"],
+      "answerIndex": 1
+    },
+    {
+      "id": "wts-lc4",
+      "promptZh": "补充信息里提到转化率如何？",
+      "options": ["下降 8%", "持平", "上升 8%"],
+      "answerIndex": 2
+    },
+    {
+      "id": "wts-lc5",
+      "promptZh": "讲完之后询问大家时说了什么？",
+      "options": ["What does everyone think?", "Meeting over.", "Only I decide."],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": "product-launch",
+  "titleZh": "组织线上产品发布会",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "pl-livestream",
+      "phrase": "livestream platform",
+      "glossZh": "直播平台",
+      "example": "We'll use the company livestream platform."
+    },
+    {
+      "id": "pl-rehearse",
+      "phrase": "run a rehearsal",
+      "glossZh": "彩排",
+      "example": "Let's run a rehearsal before we go live."
+    },
+    {
+      "id": "pl-audio",
+      "phrase": "check the audio",
+      "glossZh": "检查音频",
+      "example": "Please check the audio and screen sharing."
+    },
+    {
+      "id": "pl-screen-share",
+      "phrase": "screen share",
+      "glossZh": "投屏 / 共享屏幕",
+      "example": "Test the slides and screen share."
+    },
+    {
+      "id": "pl-guest",
+      "phrase": "guest speaker",
+      "glossZh": "嘉宾",
+      "example": "The guest speaker will join by video."
+    },
+    {
+      "id": "pl-join-link",
+      "phrase": "join link",
+      "glossZh": "接入链接",
+      "example": "Send the guest speaker the join link."
+    },
+    {
+      "id": "pl-lobby",
+      "phrase": "open the lobby",
+      "glossZh": "开放观众入场",
+      "example": "Open the lobby fifteen minutes early."
+    },
+    {
+      "id": "pl-countdown",
+      "phrase": "countdown",
+      "glossZh": "倒计时",
+      "example": "We'll start the countdown at three."
+    },
+    {
+      "id": "pl-host",
+      "phrase": "host / moderator",
+      "glossZh": "主持人",
+      "example": "The host will introduce the agenda."
+    },
+    {
+      "id": "pl-highlight",
+      "phrase": "product highlights",
+      "glossZh": "产品亮点",
+      "example": "Each speaker will present one product highlight."
+    },
+    {
+      "id": "pl-demo",
+      "phrase": "live demo",
+      "glossZh": "现场演示",
+      "example": "We'll do a live demo of the new app."
+    },
+    {
+      "id": "pl-q-and-a",
+      "phrase": "Q&A session",
+      "glossZh": "问答环节",
+      "example": "We'll open a Q&A session at the end."
+    },
+    {
+      "id": "pl-question",
+      "phrase": "viewer question",
+      "glossZh": "观众提问",
+      "example": "We received a viewer question about pricing."
+    },
+    {
+      "id": "pl-wrap-up",
+      "phrase": "wrap up",
+      "glossZh": "收尾",
+      "example": "Let's wrap up with next week's webinar."
+    },
+    {
+      "id": "pl-recording",
+      "phrase": "recording",
+      "glossZh": "回放录制",
+      "example": "The recording will be available tomorrow."
+    },
+    {
+      "id": "pl-go-live",
+      "phrase": "go live",
+      "glossZh": "开始直播",
+      "example": "We go live at three o'clock."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pl-s01",
+      "titleZh": "提前调试直播平台、音频、画面",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let's test the livestream platform, the audio, and the camera before we go live.",
+          "glossZh": "直播前我们测试平台、音频和画面。"
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Audio is clear. The camera is on you now — can you see yourself?",
+          "glossZh": "音频清楚。镜头对着你——能看到自己吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, the picture is good. Let's move on.",
+          "glossZh": "能，画面不错。继续。"
+        }
+      ]
+    },
+    {
+      "id": "pl-s02",
+      "titleZh": "测试嘉宾连线、PPT 投屏",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can we test the guest speaker's video link and the slide screen share?",
+          "glossZh": "能测试嘉宾连线和 PPT 投屏吗？"
+        },
+        {
+          "speaker": "Guest",
+          "text": "I can hear you. My slides are ready to share.",
+          "glossZh": "我能听到你。幻灯片可以共享。"
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Screen share works. We're ready.",
+          "glossZh": "投屏正常。准备好了。"
+        }
+      ]
+    },
+    {
+      "id": "pl-s03",
+      "titleZh": "开放观众入场，等候开播",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Open the lobby now and show the countdown.",
+          "glossZh": "现在开放观众入场，显示倒计时。"
+        },
+        {
+          "speaker": "Moderator",
+          "text": "Viewers are joining. We have about two hundred people already.",
+          "glossZh": "观众正在进入。已经有两百人左右。"
+        }
+      ]
+    },
+    {
+      "id": "pl-s04",
+      "titleZh": "主持人开场，介绍活动流程",
+      "turns": [
+        {
+          "speaker": "Moderator",
+          "text": "Welcome to our product launch. Today we'll share three new features and end with Q&A.",
+          "glossZh": "欢迎参加产品发布会。今天介绍三个新功能，最后是问答。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks, everyone, for joining us online.",
+          "glossZh": "谢谢大家在线参加。"
+        }
+      ]
+    },
+    {
+      "id": "pl-s05",
+      "titleZh": "主讲人依次介绍产品亮点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "First, the new dashboard gives you all your project data in one place.",
+          "glossZh": "首先，新仪表盘把项目数据集中在一处。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Next, the mobile app now supports offline mode.",
+          "glossZh": "接下来，手机 App 现在支持离线模式。"
+        },
+        {
+          "speaker": "You",
+          "text": "And finally, our AI assistant can summarize meetings automatically.",
+          "glossZh": "最后，我们的 AI 助手可以自动总结会议。"
+        }
+      ]
+    },
+    {
+      "id": "pl-s06",
+      "titleZh": "开放观众提问环节",
+      "turns": [
+        {
+          "speaker": "Moderator",
+          "text": "We'll take a few questions now. Please type them in the chat.",
+          "glossZh": "现在回答几个问题。请在聊天区输入。"
+        },
+        {
+          "speaker": "You",
+          "text": "The first question is about pricing. The new plan is included for existing customers.",
+          "glossZh": "第一个问题关于价格。现有客户包含在新方案内。"
+        },
+        {
+          "speaker": "Moderator",
+          "text": "One more question: when will offline mode be available?",
+          "glossZh": "还有一个问题：离线模式什么时候上线？"
+        },
+        {
+          "speaker": "You",
+          "text": "It rolls out to all users by the end of this month.",
+          "glossZh": "本月底向所有用户开放。"
+        }
+      ]
+    },
+    {
+      "id": "pl-s07",
+      "titleZh": "收尾，预告后续活动",
+      "turns": [
+        {
+          "speaker": "Moderator",
+          "text": "That's all for today. Join us next week for a deeper product demo.",
+          "glossZh": "今天到这里。下周还有更深入的产品演示。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks again. The recording and slides will be sent to everyone.",
+          "glossZh": "再次感谢。回放和幻灯片会发给大家。"
+        }
+      ]
+    },
+    {
+      "id": "pl-s08",
+      "titleZh": "结束直播，导出回放",
+      "turns": [
+        {
+          "speaker": "Engineer",
+          "text": "We're offline. I'll export the recording now.",
+          "glossZh": "直播已结束。我现在导出回放。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. Please send me the file and the viewer count.",
+          "glossZh": "好。请把文件和观看人数发我。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pl-lc1",
+      "promptZh": "发布会前要测试什么？",
+      "options": ["音频和画面", "报名系统", "停车场"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pl-lc2",
+      "promptZh": "观众入场时显示什么？",
+      "options": ["倒计时", "广告", "问卷"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pl-lc3",
+      "promptZh": "今天介绍几个新功能？",
+      "options": ["两个", "三个", "五个"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pl-lc4",
+      "promptZh": "离线模式什么时候上线？",
+      "options": ["本月底", "下个季度", "明年"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pl-lc5",
+      "promptZh": "直播结束后要导出什么？",
+      "options": ["回放", "聊天记录", "报名名单"],
+      "answerIndex": 0
+    }
+  ]
+}

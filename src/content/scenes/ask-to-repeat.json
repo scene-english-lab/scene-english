@@ -1,0 +1,209 @@
+{
+  "id": "ask-to-repeat",
+  "titleZh": "会议上没听清，请求对方重复",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "atr-lost",
+      "phrase": "I lost you for a second",
+      "glossZh": "刚才有一瞬间没跟上",
+      "example": "Sorry — I lost you for a second."
+    },
+    {
+      "id": "atr-catch",
+      "phrase": "I didn't catch that",
+      "glossZh": "我没听清",
+      "example": "Sorry, I didn't catch that."
+    },
+    {
+      "id": "atr-interrupt",
+      "phrase": "Sorry to interrupt",
+      "glossZh": "抱歉打断一下",
+      "example": "Sorry to interrupt — could I ask something?"
+    },
+    {
+      "id": "atr-come-again",
+      "phrase": "Could you say that again?",
+      "glossZh": "能再说一遍吗？",
+      "example": "Could you say that again, please?"
+    },
+    {
+      "id": "atr-repeat",
+      "phrase": "Could you repeat the last part?",
+      "glossZh": "能把最后那部分重复一下吗？",
+      "example": "Could you repeat the last part about the deadline?"
+    },
+    {
+      "id": "atr-slower",
+      "phrase": "Could you slow down a little?",
+      "glossZh": "能稍慢一点吗？",
+      "example": "Could you slow down a little?"
+    },
+    {
+      "id": "atr-louder",
+      "phrase": "Could you speak up a bit?",
+      "glossZh": "能稍大声一点吗？",
+      "example": "Could you speak up a bit? The audio is low."
+    },
+    {
+      "id": "atr-mean",
+      "phrase": "Just to make sure I understand…",
+      "glossZh": "确认一下我理解得对不对……",
+      "example": "Just to make sure I understand — the deadline is Friday?"
+    },
+    {
+      "id": "atr-so-youre",
+      "phrase": "So you're saying…",
+      "glossZh": "所以你的意思是……",
+      "example": "So you're saying we ship on Monday?"
+    },
+    {
+      "id": "atr-got-it",
+      "phrase": "Got it, thanks",
+      "glossZh": "明白了，谢谢",
+      "example": "Got it, thanks for repeating that."
+    },
+    {
+      "id": "atr-please-continue",
+      "phrase": "Please continue",
+      "glossZh": "请继续",
+      "example": "Got it. Please continue."
+    },
+    {
+      "id": "atr-back-to",
+      "phrase": "Back to your point…",
+      "glossZh": "回到你刚才的观点……",
+      "example": "Back to your point on the budget."
+    },
+    {
+      "id": "atr-audio",
+      "phrase": "The audio cut out",
+      "glossZh": "声音断了一下",
+      "example": "Sorry — the audio cut out for a moment."
+    },
+    {
+      "id": "atr-clarify",
+      "phrase": "Could you clarify…?",
+      "glossZh": "能澄清一下……吗？",
+      "example": "Could you clarify who owns that task?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "atr-s01",
+      "titleZh": "对方正在发言，你没有跟上",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "So for Q3, we'll shift the launch to the second week of September, and marketing needs the assets by—",
+          "glossZh": "所以第三季度我们把上线改到九月第二周，市场部需要素材在——"
+        },
+        {
+          "speaker": "You",
+          "text": "(thinking) Wait — I lost you for a second. The audio cut out.",
+          "glossZh": "（心想）等等——刚才有一瞬间没跟上。声音断了一下。"
+        }
+      ]
+    },
+    {
+      "id": "atr-s02",
+      "titleZh": "礼貌打断，说明没有听清",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Sorry to interrupt — I didn't catch that. The audio cut out for a moment.",
+          "glossZh": "抱歉打断一下——我没听清。刚才声音断了一下。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "No problem. Where did you lose me?",
+          "glossZh": "没问题。你从哪一段开始没跟上？"
+        }
+      ]
+    },
+    {
+      "id": "atr-s03",
+      "titleZh": "请对方重复刚才的内容",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could you repeat the last part about the launch date and the asset deadline? Could you slow down a little?",
+          "glossZh": "能把上线日期和素材截止日期那部分再说一遍吗？能稍慢一点吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Sure. Launch is the second week of September. Marketing needs the assets by August 20.",
+          "glossZh": "好的。上线是九月第二周。市场部需要素材在 8 月 20 日前。"
+        }
+      ]
+    },
+    {
+      "id": "atr-s04",
+      "titleZh": "对方复述之后，确认理解正确",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to make sure I understand — so you're saying launch is mid-September, and assets are due August 20?",
+          "glossZh": "确认一下我理解得对不对——所以上线是九月中旬，素材截止是 8 月 20 日？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Exactly. Second week of September, assets by the 20th.",
+          "glossZh": "没错。九月第二周上线，素材 20 号前。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it, thanks for repeating that.",
+          "glossZh": "明白了，谢谢你重复说明。"
+        }
+      ]
+    },
+    {
+      "id": "atr-s05",
+      "titleZh": "继续跟进会议讨论",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please continue. Back to your point — who owns the asset handoff?",
+          "glossZh": "请继续。回到你刚才的点——素材交接谁负责？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Design owns it. I'll add that as an action item.",
+          "glossZh": "设计负责。我会记成待办。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. Could you clarify the owner on the notes too? Thanks.",
+          "glossZh": "好。会议记录里也标一下负责人吧？谢谢。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "atr-lc1",
+      "promptZh": "为什么需要对方重复？",
+      "options": ["不同意对方观点", "没听清 / 声音断了一下", "想结束会议"],
+      "answerIndex": 1
+    },
+    {
+      "id": "atr-lc2",
+      "promptZh": "上线时间定在什么时候？",
+      "options": ["八月第二周", "九月第二周", "十月第一周"],
+      "answerIndex": 1
+    },
+    {
+      "id": "atr-lc3",
+      "promptZh": "市场部需要素材的截止日期是？",
+      "options": ["8 月 20 日", "9 月 20 日", "8 月 2 日"],
+      "answerIndex": 0
+    },
+    {
+      "id": "atr-lc4",
+      "promptZh": "确认理解后，谁负责素材交接？",
+      "options": ["市场部", "设计", "你自己"],
+      "answerIndex": 1
+    }
+  ]
+}

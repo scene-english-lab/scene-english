@@ -13,6 +13,14 @@ export type DialogueTurn = {
   glossZh: string;
 };
 
+export type JourneyStep = {
+  id: string;
+  titleZh: string;
+  /** When set, groups this step under a chapter in listen/shadow UI. */
+  chapterZh?: string;
+  turns: DialogueTurn[];
+};
+
 export type ListeningCheck = {
   id: string;
   promptZh: string;
@@ -31,12 +39,13 @@ export type ScenePack = {
   titleZh: string;
   wave: Wave;
   vocab: VocabItem[];
-  dialogue: DialogueTurn[];
-  roleplay: RoleplayConfig;
+  steps: JourneyStep[];
   listeningChecks: ListeningCheck[];
+  /** Deferred — not used in session plan for journey packs. */
+  roleplay?: RoleplayConfig;
 };
 
-export type SceneGroupId = "morning" | "survival" | "work" | "evening";
+export type SceneGroupId = "life" | "work";
 
 export type SceneMeta = {
   id: string;

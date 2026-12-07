@@ -1,0 +1,197 @@
+{
+  "id": "bus-card-topup",
+  "titleZh": "公交卡充值",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "bct-topup",
+      "phrase": "top up a card",
+      "glossZh": "给卡充值",
+      "example": "I need to top up my transit card."
+    },
+    {
+      "id": "bct-transit-card",
+      "phrase": "transit card / bus card",
+      "glossZh": "公交卡",
+      "example": "Where can I top up my transit card?"
+    },
+    {
+      "id": "bct-service-point",
+      "phrase": "service point",
+      "glossZh": "充值网点",
+      "example": "There's a service point near the station."
+    },
+    {
+      "id": "bct-machine",
+      "phrase": "self-service machine",
+      "glossZh": "自助充值机",
+      "example": "You can use the self-service machine."
+    },
+    {
+      "id": "bct-place-card",
+      "phrase": "place your card on the reader",
+      "glossZh": "把卡放在读卡区",
+      "example": "Place your card on the reader."
+    },
+    {
+      "id": "bct-amount",
+      "phrase": "top-up amount",
+      "glossZh": "充值金额",
+      "example": "Choose a top-up amount."
+    },
+    {
+      "id": "bct-pay",
+      "phrase": "pay by mobile",
+      "glossZh": "手机支付",
+      "example": "You can pay by mobile."
+    },
+    {
+      "id": "bct-success",
+      "phrase": "top-up successful",
+      "glossZh": "充值成功",
+      "example": "The screen says top-up successful."
+    },
+    {
+      "id": "bct-balance",
+      "phrase": "check the balance",
+      "glossZh": "查看余额",
+      "example": "Check the balance before you leave."
+    },
+    {
+      "id": "bct-keep-card",
+      "phrase": "keep your card safe",
+      "glossZh": "收好卡",
+      "example": "Keep your card safe."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bct-s01",
+      "titleZh": "到充值网点 / 自助充值机",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "My transit card is low. Let's find a top-up machine.",
+          "glossZh": "公交卡余额不多了。找个充值机。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "There's a self-service machine by the entrance.",
+          "glossZh": "入口旁边有自助充值机。"
+        }
+      ]
+    },
+    {
+      "id": "bct-s02",
+      "titleZh": "拿出公交卡",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Welcome. Please place your card on the reader.",
+          "glossZh": "欢迎。请把卡放在读卡区。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card on the reader. It shows a balance of six yuan.",
+          "glossZh": "卡放上去了。显示余额六元。"
+        }
+      ]
+    },
+    {
+      "id": "bct-s03",
+      "titleZh": "选择充值金额",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please select a top-up amount: 20, 50, or 100.",
+          "glossZh": "请选择充值金额：20、50 或 100。"
+        },
+        {
+          "speaker": "You",
+          "text": "Fifty, please. That should last a couple of weeks.",
+          "glossZh": "充五十。应该够用两三周。"
+        }
+      ]
+    },
+    {
+      "id": "bct-s04",
+      "titleZh": "付款",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please scan the QR code to pay fifty yuan.",
+          "glossZh": "请扫码支付五十元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Payment sent. The machine is processing.",
+          "glossZh": "付款好了。机器正在处理。"
+        }
+      ]
+    },
+    {
+      "id": "bct-s05",
+      "titleZh": "确认充值成功，查看余额",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Top-up successful. Your new balance is fifty-six yuan.",
+          "glossZh": "充值成功。新余额五十六元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Fifty-six. That's correct.",
+          "glossZh": "五十六。没错。"
+        }
+      ]
+    },
+    {
+      "id": "bct-s06",
+      "titleZh": "收好卡片离开",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please take your card.",
+          "glossZh": "请取走您的卡。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card in my wallet. Ready to catch the bus.",
+          "glossZh": "卡放进钱包。可以去坐公交了。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bct-lc1",
+      "promptZh": "卡里原来有多少余额？",
+      "options": ["6 元", "20 元", "56 元"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bct-lc2",
+      "promptZh": "客户充了多少钱？",
+      "options": ["20", "50", "100"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bct-lc3",
+      "promptZh": "充值后余额多少？",
+      "options": ["50", "56", "106"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bct-lc4",
+      "promptZh": "怎么付款？",
+      "options": ["现金", "扫码支付", "银行卡"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bct-lc5",
+      "promptZh": "机器最后提醒客户做什么？",
+      "options": ["取走卡", "打印发票", "找工作人员"],
+      "answerIndex": 0
+    }
+  ]
+}

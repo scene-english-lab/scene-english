@@ -1,0 +1,276 @@
+{
+  "id": "partner-visit",
+  "titleZh": "商务出差，和当地合作方约线下拜访",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "pv-arrive",
+      "phrase": "I'll be arriving in...",
+      "glossZh": "我将抵达……",
+      "example": "I'll be arriving in Shanghai on Tuesday afternoon."
+    },
+    {
+      "id": "pv-flight",
+      "phrase": "my flight lands at...",
+      "glossZh": "我的航班在……落地",
+      "example": "My flight lands at 2:40 p.m."
+    },
+    {
+      "id": "pv-propose",
+      "phrase": "Would Wednesday morning work?",
+      "glossZh": "周三上午方便吗？",
+      "example": "Would Wednesday morning work for a visit?"
+    },
+    {
+      "id": "pv-slot",
+      "phrase": "suggested time slot",
+      "glossZh": "建议的时间段",
+      "example": "My suggested time slot is 10:00 to 11:30."
+    },
+    {
+      "id": "pv-convenient",
+      "phrase": "Would it be convenient to...?",
+      "glossZh": "……是否方便？",
+      "example": "Would it be convenient to host us at your office?"
+    },
+    {
+      "id": "pv-host",
+      "phrase": "host a visit",
+      "glossZh": "接待拜访",
+      "example": "Are you able to host a visit this week?"
+    },
+    {
+      "id": "pv-location",
+      "phrase": "confirm the meeting location",
+      "glossZh": "确认见面地点",
+      "example": "Could we confirm the meeting location?"
+    },
+    {
+      "id": "pv-address",
+      "phrase": "office address",
+      "glossZh": "公司地址",
+      "example": "Please send the office address and lobby instructions."
+    },
+    {
+      "id": "pv-agenda",
+      "phrase": "visit agenda",
+      "glossZh": "拜访议题",
+      "example": "Here's a short visit agenda for us to align on."
+    },
+    {
+      "id": "pv-topics",
+      "phrase": "topics to cover",
+      "glossZh": "要讨论的议题",
+      "example": "Main topics to cover: Q2 roadmap and joint marketing."
+    },
+    {
+      "id": "pv-prep",
+      "phrase": "I'll send materials ahead",
+      "glossZh": "我会提前发材料",
+      "example": "I'll send materials ahead so you're not surprised."
+    },
+    {
+      "id": "pv-on-my-way",
+      "phrase": "I'm on my way",
+      "glossZh": "我正在路上",
+      "example": "I'm on my way to your office now."
+    },
+    {
+      "id": "pv-eta",
+      "phrase": "ETA",
+      "glossZh": "预计到达时间",
+      "example": "My ETA is about fifteen minutes."
+    },
+    {
+      "id": "pv-wrap-up",
+      "phrase": "Thanks for hosting us",
+      "glossZh": "感谢接待",
+      "example": "Thanks for hosting us today."
+    },
+    {
+      "id": "pv-follow-up",
+      "phrase": "I'll follow up by email",
+      "glossZh": "我会邮件跟进",
+      "example": "I'll follow up by email with the action items."
+    },
+    {
+      "id": "pv-goodbye",
+      "phrase": "Safe travels",
+      "glossZh": "一路顺风",
+      "example": "Safe travels back to your hotel."
+    },
+    {
+      "id": "pv-in-town",
+      "phrase": "while I'm in town",
+      "glossZh": "趁我在本地期间",
+      "example": "While I'm in town, I'd love to stop by."
+    },
+    {
+      "id": "pv-reception",
+      "phrase": "check in at reception",
+      "glossZh": "前台签到",
+      "example": "I'll check in at reception and ask for you."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pv-s01",
+      "titleZh": "告知对方自己出差抵达时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Mei — I'll be arriving in Shanghai on Tuesday afternoon. My flight lands at 2:40 p.m.",
+          "glossZh": "你好 Mei——我将周二下午抵达上海。航班 2:40 落地。"
+        },
+        {
+          "speaker": "Partner",
+          "text": "Welcome! Glad you'll be in town.",
+          "glossZh": "欢迎！很高兴你来本地。"
+        }
+      ]
+    },
+    {
+      "id": "pv-s02",
+      "titleZh": "提议拜访时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "While I'm in town, I'd love to stop by. Would Wednesday morning work? My suggested slot is 10:00 to 11:30.",
+          "glossZh": "趁我在本地，想上门拜访。周三上午方便吗？建议 10:00 到 11:30。"
+        },
+        {
+          "speaker": "Partner",
+          "text": "Wednesday at ten works well for us.",
+          "glossZh": "周三十点对我们很合适。"
+        }
+      ]
+    },
+    {
+      "id": "pv-s03",
+      "titleZh": "确认对方是否方便接待",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Would it be convenient to host a visit at your office that morning?",
+          "glossZh": "那天上午在贵司接待拜访方便吗？"
+        },
+        {
+          "speaker": "Partner",
+          "text": "Yes — we're happy to host. Two of our leads will join.",
+          "glossZh": "可以——很乐意接待。两位负责人会一起参加。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. Looking forward to it.",
+          "glossZh": "太好了。很期待。"
+        }
+      ]
+    },
+    {
+      "id": "pv-s04",
+      "titleZh": "确认拜访地点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could we confirm the meeting location? Please send the office address and lobby instructions.",
+          "glossZh": "能确认一下见面地点吗？请发公司地址和前台指引。"
+        },
+        {
+          "speaker": "Partner",
+          "text": "Sure — 88 Century Avenue, 20th floor. Check in at reception and ask for me.",
+          "glossZh": "好——世纪大道 88 号 20 楼。前台签到后找我即可。"
+        }
+      ]
+    },
+    {
+      "id": "pv-s05",
+      "titleZh": "提前同步本次拜访议题",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's a short visit agenda. Main topics to cover: Q2 roadmap and joint marketing.",
+          "glossZh": "这是简短拜访议题。主要讨论：二季度路线图和联合营销。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll send materials ahead so you're not surprised.",
+          "glossZh": "我会提前发材料，避免你们措手不及。"
+        },
+        {
+          "speaker": "Partner",
+          "text": "Perfect. We'll review before Wednesday.",
+          "glossZh": "完美。我们周三前会先看。"
+        }
+      ]
+    },
+    {
+      "id": "pv-s06",
+      "titleZh": "出发前往对方公司",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm on my way to your office now. My ETA is about fifteen minutes.",
+          "glossZh": "我正在去贵司的路上。预计大约十五分钟到。"
+        },
+        {
+          "speaker": "Partner",
+          "text": "See you soon. I'll meet you at reception.",
+          "glossZh": "一会儿见。我在前台等你。"
+        }
+      ]
+    },
+    {
+      "id": "pv-s07",
+      "titleZh": "拜访结束，道别返程",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for hosting us today. I'll follow up by email with the action items.",
+          "glossZh": "感谢今天的接待。我会用邮件跟进待办事项。"
+        },
+        {
+          "speaker": "Partner",
+          "text": "Pleasure having you. Safe travels back to your hotel.",
+          "glossZh": "很高兴接待。一路顺风回酒店。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — talk soon.",
+          "glossZh": "谢谢——回头再聊。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pv-lc1",
+      "promptZh": "你哪天下午抵达上海？",
+      "options": ["周一", "周二", "周五"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pv-lc2",
+      "promptZh": "约定的拜访时间是？",
+      "options": ["周三 10:00–11:30", "周二晚上", "周四全天"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pv-lc3",
+      "promptZh": "办公地点在几楼？",
+      "options": ["10 楼", "20 楼", "30 楼"],
+      "answerIndex": 1
+    },
+    {
+      "id": "pv-lc4",
+      "promptZh": "拜访主要议题包括？",
+      "options": ["Q2 路线图和联合营销", "招聘面试", "办公室装修"],
+      "answerIndex": 0
+    },
+    {
+      "id": "pv-lc5",
+      "promptZh": "拜访结束后你会怎么跟进？",
+      "options": ["不再联系", "邮件跟进待办", "当场签字并购公司"],
+      "answerIndex": 1
+    }
+  ]
+}

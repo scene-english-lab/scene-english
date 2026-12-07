@@ -1,0 +1,507 @@
+{
+  "id": "bank-branch",
+  "titleZh": "银行网点办理业务与 ATM 取款",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "bank-branch",
+      "phrase": "bank branch",
+      "glossZh": "银行网点",
+      "example": "The bank branch opens at nine."
+    },
+    {
+      "id": "bank-number",
+      "phrase": "take a number",
+      "glossZh": "取号",
+      "example": "Take a number from the machine."
+    },
+    {
+      "id": "bank-service-type",
+      "phrase": "service type",
+      "glossZh": "业务类型",
+      "example": "Select the service type on the screen."
+    },
+    {
+      "id": "bank-waiting",
+      "phrase": "waiting area",
+      "glossZh": "等候区",
+      "example": "Please wait in the waiting area."
+    },
+    {
+      "id": "bank-call-number",
+      "phrase": "number is called",
+      "glossZh": "叫号",
+      "example": "Listen for your number to be called."
+    },
+    {
+      "id": "bank-counter",
+      "phrase": "counter / window",
+      "glossZh": "柜台 / 窗口",
+      "example": "Please go to counter three."
+    },
+    {
+      "id": "bank-open-account",
+      "phrase": "open an account",
+      "glossZh": "开户",
+      "example": "I'd like to open a bank account."
+    },
+    {
+      "id": "bank-transfer",
+      "phrase": "make a transfer",
+      "glossZh": "转账",
+      "example": "I need to make a transfer."
+    },
+    {
+      "id": "bank-id",
+      "phrase": "ID card / passport",
+      "glossZh": "身份证 / 护照",
+      "example": "Please show your ID card or passport."
+    },
+    {
+      "id": "bank-form",
+      "phrase": "fill out the form",
+      "glossZh": "填写单据",
+      "example": "Please fill out this form."
+    },
+    {
+      "id": "bank-signature",
+      "phrase": "sign here",
+      "glossZh": "在这里签名",
+      "example": "Sign here and here."
+    },
+    {
+      "id": "bank-receipt",
+      "phrase": "receipt",
+      "glossZh": "回执",
+      "example": "Please check the receipt."
+    },
+    {
+      "id": "bank-confirm",
+      "phrase": "Please confirm the details",
+      "glossZh": "请确认信息",
+      "example": "Please confirm the details on the screen."
+    },
+    {
+      "id": "bank-card",
+      "phrase": "bank card",
+      "glossZh": "银行卡",
+      "example": "Your bank card will be ready in ten minutes."
+    },
+    {
+      "id": "bank-fee",
+      "phrase": "service fee",
+      "glossZh": "手续费",
+      "example": "Is there a service fee?"
+    },
+    {
+      "id": "bank-leave",
+      "phrase": "keep the receipt",
+      "glossZh": "收好回执",
+      "example": "Keep the receipt for your records."
+    },
+    {
+      "id": "atm-machine",
+      "phrase": "ATM / cash machine",
+      "glossZh": "自动取款机",
+      "example": "There's an ATM next to the bank."
+    },
+    {
+      "id": "atm-surroundings",
+      "phrase": "check your surroundings",
+      "glossZh": "留意周边环境",
+      "example": "Check your surroundings before you withdraw cash."
+    },
+    {
+      "id": "atm-insert-card",
+      "phrase": "insert your card",
+      "glossZh": "插入银行卡",
+      "example": "Insert your card with the chip facing up."
+    },
+    {
+      "id": "atm-pin",
+      "phrase": "enter your PIN",
+      "glossZh": "输入密码",
+      "example": "Enter your PIN and press OK."
+    },
+    {
+      "id": "atm-cover",
+      "phrase": "cover the keypad",
+      "glossZh": "遮挡键盘",
+      "example": "Cover the keypad when you enter your PIN."
+    },
+    {
+      "id": "atm-withdraw",
+      "phrase": "withdraw cash",
+      "glossZh": "取款",
+      "example": "I'd like to withdraw cash."
+    },
+    {
+      "id": "atm-amount",
+      "phrase": "how much would you like",
+      "glossZh": "您要取多少",
+      "example": "How much would you like to withdraw?"
+    },
+    {
+      "id": "atm-cash",
+      "phrase": "count the cash",
+      "glossZh": "清点现金",
+      "example": "Count the cash before you leave."
+    },
+    {
+      "id": "atm-receipt",
+      "phrase": "print a receipt",
+      "glossZh": "打印凭条",
+      "example": "Do you want to print a receipt?"
+    },
+    {
+      "id": "atm-take-card",
+      "phrase": "take your card",
+      "glossZh": "取回银行卡",
+      "example": "Don't forget to take your card."
+    },
+    {
+      "id": "atm-balance",
+      "phrase": "check your balance",
+      "glossZh": "查询余额",
+      "example": "You can check your balance here."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bk-s01",
+      "titleZh": "抵达银行网点入口",
+      "turns": [
+        {
+          "speaker": "Sign",
+          "text": "Welcome. Business hours: 9:00 a.m. to 5:00 p.m.",
+          "glossZh": "欢迎。营业时间：上午 9 点到下午 5 点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good morning. I need to open an account and make a transfer.",
+          "glossZh": "早上好。我想开户，还要转账。"
+        }
+      ]
+    },
+    {
+      "id": "bk-s02",
+      "titleZh": "取号机取号，选择业务类型",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please select a service type: account services, transfers, or cards.",
+          "glossZh": "请选择业务类型：账户业务、转账或银行卡。"
+        },
+        {
+          "speaker": "You",
+          "text": "Account services. I'll take a number and wait.",
+          "glossZh": "账户业务。我取个号等一下。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Your number is A036. Please wait in the waiting area.",
+          "glossZh": "您的号码是 A036。请在等候区等待。"
+        }
+      ]
+    },
+    {
+      "id": "bk-s03",
+      "titleZh": "在等候区等待叫号",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Now serving number A034 at counter two.",
+          "glossZh": "现在请 A034 号到 2 号柜台。"
+        },
+        {
+          "speaker": "You",
+          "text": "A034. I'm next. I'll keep my documents ready.",
+          "glossZh": "A034。下一位是我。我把资料准备好。"
+        }
+      ]
+    },
+    {
+      "id": "bk-s04",
+      "titleZh": "到柜台，说明要办理的业务",
+      "turns": [
+        {
+          "speaker": "Teller",
+          "text": "Number A036? Good morning. What can I do for you?",
+          "glossZh": "A036 号？早上好。请问办理什么业务？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'd like to open a savings account and transfer some money to my family.",
+          "glossZh": "我想开一个储蓄账户，再给家人转一笔钱。"
+        }
+      ]
+    },
+    {
+      "id": "bk-s05",
+      "titleZh": "按要求出示证件、填写单据",
+      "turns": [
+        {
+          "speaker": "Teller",
+          "text": "Please show your ID card and fill out this form.",
+          "glossZh": "请出示身份证，填写这张表。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here's my ID. Which parts do I need to fill in?",
+          "glossZh": "这是我的身份证。需要填哪些部分？"
+        },
+        {
+          "speaker": "Teller",
+          "text": "Your name, address, and phone number. Then sign at the bottom.",
+          "glossZh": "姓名、地址和电话。然后在底部签名。"
+        }
+      ]
+    },
+    {
+      "id": "bk-s06",
+      "titleZh": "确认业务回执信息",
+      "turns": [
+        {
+          "speaker": "Teller",
+          "text": "Please confirm the account details and the transfer amount on the screen.",
+          "glossZh": "请在屏幕上确认账户信息和转账金额。"
+        },
+        {
+          "speaker": "You",
+          "text": "The name and amount are correct. Is there a service fee?",
+          "glossZh": "姓名和金额都对。有手续费吗？"
+        },
+        {
+          "speaker": "Teller",
+          "text": "This transfer is free. Here's your receipt and your new card.",
+          "glossZh": "这笔转账免费。这是回执和新卡。"
+        }
+      ]
+    },
+    {
+      "id": "bk-s07",
+      "titleZh": "收好银行卡、单据，离开网点",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thank you. I'll keep the receipt and the card.",
+          "glossZh": "谢谢。我会收好回执和银行卡。"
+        },
+        {
+          "speaker": "Teller",
+          "text": "You're welcome. Have a good day.",
+          "glossZh": "不客气。祝您愉快。"
+        }
+      ]
+    },
+    {
+      "id": "atm-s01",
+      "titleZh": "走到 ATM 机前，留意周边环境",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "There's an ATM inside the bank lobby. It looks safer than the one on the street.",
+          "glossZh": "银行大厅里有一台 ATM。比街边那台安全。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "ATM 24 hours · Please do not count cash in public.",
+          "glossZh": "ATM 24 小时 · 请勿在公共场所清点现金。"
+        }
+      ],
+      "chapterZh": "ATM 自助取款"
+    },
+    {
+      "id": "atm-s02",
+      "titleZh": "插入银行卡，输入密码",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Welcome. Please insert your card.",
+          "glossZh": "欢迎。请插入银行卡。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card in. Now I'll cover the keypad and enter my PIN.",
+          "glossZh": "卡插好了。我挡住键盘输入密码。"
+        }
+      ],
+      "chapterZh": "ATM 自助取款"
+    },
+    {
+      "id": "atm-s03",
+      "titleZh": "选择取款业务，输入取款金额",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please select a service: withdraw, balance, or transfer.",
+          "glossZh": "请选择业务：取款、余额查询或转账。"
+        },
+        {
+          "speaker": "You",
+          "text": "Withdraw. I'll take three hundred.",
+          "glossZh": "取款。我取三百。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Three hundred. Press confirm to continue.",
+          "glossZh": "三百。按确认继续。"
+        }
+      ],
+      "chapterZh": "ATM 自助取款"
+    },
+    {
+      "id": "atm-s04",
+      "titleZh": "等待出钞，清点现金",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Processing. Please take your cash.",
+          "glossZh": "处理中。请取走现金。"
+        },
+        {
+          "speaker": "You",
+          "text": "Three hundred. The amount is correct.",
+          "glossZh": "三百。金额没错。"
+        }
+      ],
+      "chapterZh": "ATM 自助取款"
+    },
+    {
+      "id": "atm-s05",
+      "titleZh": "选择打印凭条或者不打印",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Would you like a receipt?",
+          "glossZh": "需要打印凭条吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "No, thanks. I'll check the balance in the app.",
+          "glossZh": "不用，谢谢。我在 App 里查余额。"
+        }
+      ],
+      "chapterZh": "ATM 自助取款"
+    },
+    {
+      "id": "atm-s06",
+      "titleZh": "取回银行卡，收好现金离开",
+      "turns": [
+        {
+          "speaker": "Machine",
+          "text": "Please take your card.",
+          "glossZh": "请取回您的银行卡。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card back, cash in my bag. All done.",
+          "glossZh": "卡取回了，现金放进包里。都好了。"
+        }
+      ],
+      "chapterZh": "ATM 自助取款"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bk-lc1",
+      "promptZh": "这位客户要办理什么业务？",
+      "options": [
+        "开户和转账",
+        "挂失银行卡",
+        "兑换外币"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bk-lc2",
+      "promptZh": "客户的号码是多少？",
+      "options": [
+        "A034",
+        "A036",
+        "A063"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bk-lc3",
+      "promptZh": "柜员要求出示什么？",
+      "options": [
+        "工作证明",
+        "身份证",
+        "房产证"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "bk-lc4",
+      "promptZh": "这笔转账有手续费吗？",
+      "options": [
+        "免费",
+        "十元",
+        "按金额比例收取"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "bk-lc5",
+      "promptZh": "离开前客户要收好什么？",
+      "options": [
+        "回执和银行卡",
+        "存折和密码器",
+        "排队号码"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "atm-lc1",
+      "promptZh": "这台 ATM 在哪里？",
+      "options": [
+        "街边",
+        "银行大厅内",
+        "地铁站入口"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "atm-lc2",
+      "promptZh": "客户取了多少钱？",
+      "options": [
+        "200",
+        "300",
+        "500"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "atm-lc3",
+      "promptZh": "客户要不要打印凭条？",
+      "options": [
+        "要",
+        "不要",
+        "机器坏了打不了"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "atm-lc4",
+      "promptZh": "输入密码时应该怎么做？",
+      "options": [
+        "大声念出来",
+        "遮挡键盘",
+        "让旁边人帮忙"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "atm-lc5",
+      "promptZh": "离开前最后要取回什么？",
+      "options": [
+        "银行卡",
+        "凭条",
+        "身份证"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "escalate-risk",
+  "titleZh": "内部跨部门同步风险升级",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "escalate-risk-out-of-scope",
+      "phrase": "beyond my scope",
+      "glossZh": "超出我的处理范围",
+      "example": "This issue is beyond my scope to resolve alone."
+    },
+    {
+      "id": "escalate-risk-impact",
+      "phrase": "business impact",
+      "glossZh": "业务影响",
+      "example": "The business impact could delay the launch."
+    },
+    {
+      "id": "escalate-risk-tried",
+      "phrase": "What we've already tried…",
+      "glossZh": "我们已经尝试过……",
+      "example": "What we've already tried: restart, rollback, and hotfix."
+    },
+    {
+      "id": "escalate-risk-sync",
+      "phrase": "sync with…",
+      "glossZh": "和……同步",
+      "example": "I need to sync with my manager and their owner."
+    },
+    {
+      "id": "escalate-risk-manager",
+      "phrase": "my manager",
+      "glossZh": "我的主管",
+      "example": "I'll loop in my manager on this."
+    },
+    {
+      "id": "escalate-risk-counterpart",
+      "phrase": "their counterpart / owner",
+      "glossZh": "对方负责人",
+      "example": "Please loop in their counterpart on Ops."
+    },
+    {
+      "id": "escalate-risk-escalate",
+      "phrase": "escalate",
+      "glossZh": "升级",
+      "example": "We should escalate this to leadership."
+    },
+    {
+      "id": "escalate-risk-higher-level",
+      "phrase": "higher-level coordination",
+      "glossZh": "更高层级协调",
+      "example": "We need higher-level coordination across teams."
+    },
+    {
+      "id": "escalate-risk-propose",
+      "phrase": "propose a path forward",
+      "glossZh": "提出后续方案",
+      "example": "Let's propose a path forward together."
+    },
+    {
+      "id": "escalate-risk-mitigation",
+      "phrase": "mitigation plan",
+      "glossZh": "缓解方案",
+      "example": "Our mitigation plan includes a temporary workaround."
+    },
+    {
+      "id": "escalate-risk-owner",
+      "phrase": "follow-up owner",
+      "glossZh": "后续跟进责任人",
+      "example": "Who will be the follow-up owner?"
+    },
+    {
+      "id": "escalate-risk-document",
+      "phrase": "document the decision",
+      "glossZh": "记录决策",
+      "example": "Please document the decision in the ticket."
+    },
+    {
+      "id": "escalate-risk-timeline",
+      "phrase": "escalation timeline",
+      "glossZh": "升级时间线",
+      "example": "Agree on an escalation timeline by EOD."
+    },
+    {
+      "id": "escalate-risk-blocker",
+      "phrase": "cross-team blocker",
+      "glossZh": "跨团队卡点",
+      "example": "This is a cross-team blocker, not a single-bug fix."
+    },
+    {
+      "id": "escalate-risk-support",
+      "phrase": "request leadership support",
+      "glossZh": "请求领导层支持",
+      "example": "I'm requesting leadership support to unblock us."
+    }
+  ],
+  "steps": [
+    {
+      "id": "escalate-risk-s01",
+      "titleZh": "发现问题已经超出自己处理范围",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This issue is beyond my scope to resolve alone — it's a cross-team blocker.",
+          "glossZh": "这个问题超出我个人能处理的范围——是跨团队卡点。"
+        }
+      ]
+    },
+    {
+      "id": "escalate-risk-s02",
+      "titleZh": "整理问题、影响、已经尝试过的方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's a brief: API mismatch after the vendor update.",
+          "glossZh": "简要情况：供应商更新后出现 API 不匹配。"
+        },
+        {
+          "speaker": "You",
+          "text": "Business impact: launch could slip two days. What we've already tried: restart, rollback, and a hotfix.",
+          "glossZh": "业务影响：上线可能推迟两天。已尝试：重启、回滚和热修。"
+        }
+      ]
+    },
+    {
+      "id": "escalate-risk-s03",
+      "titleZh": "同步给自己主管和对方负责人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've synced with my manager and their Ops counterpart — both are on this thread.",
+          "glossZh": "我已同步给我的主管和对方运营负责人——双方都在这个讨论里。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Thanks. Let's keep both sides aligned.",
+          "glossZh": "谢谢。两边保持对齐。"
+        }
+      ]
+    },
+    {
+      "id": "escalate-risk-s04",
+      "titleZh": "说明需要更高层级协调支持",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We need higher-level coordination — I'm requesting leadership support to unblock us.",
+          "glossZh": "我们需要更高层级协调——我请求领导层支持来解卡。"
+        },
+        {
+          "speaker": "You",
+          "text": "We should escalate this rather than keep patching locally.",
+          "glossZh": "我们应该升级，而不是继续本地打补丁。"
+        }
+      ]
+    },
+    {
+      "id": "escalate-risk-s05",
+      "titleZh": "一起商议升级后的处理方案",
+      "turns": [
+        {
+          "speaker": "Manager",
+          "text": "Let's propose a path forward together.",
+          "glossZh": "我们一起提出后续方案。"
+        },
+        {
+          "speaker": "You",
+          "text": "Mitigation plan: freeze the vendor change, ship a temporary workaround, then retest.",
+          "glossZh": "缓解方案：冻结供应商变更，上临时绕过方案，再复测。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Agreed. We'll pause their rollout on our side.",
+          "glossZh": "同意。我们这边会暂停他们的上线。"
+        }
+      ]
+    },
+    {
+      "id": "escalate-risk-s06",
+      "titleZh": "记录后续跟进责任人",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Who will be the follow-up owner? I'll document the decision in the ticket.",
+          "glossZh": "谁做后续跟进责任人？我会把决策记进工单。"
+        },
+        {
+          "speaker": "Manager",
+          "text": "You're the follow-up owner. Escalation timeline: update by EOD.",
+          "glossZh": "你是跟进责任人。升级时间线：今天结束前更新。"
+        },
+        {
+          "speaker": "You",
+          "text": "Noted — I'll own the updates.",
+          "glossZh": "记下了——由我负责更新。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "escalate-risk-lc1",
+      "promptZh": "为什么要升级？",
+      "options": ["问题已超出个人处理范围", "想换个项目", "只是想开会"],
+      "answerIndex": 0
+    },
+    {
+      "id": "escalate-risk-lc2",
+      "promptZh": "已经尝试过哪些方案？",
+      "options": ["只发邮件", "重启、回滚和热修", "直接放弃"],
+      "answerIndex": 1
+    },
+    {
+      "id": "escalate-risk-lc3",
+      "promptZh": "需要同步给谁？",
+      "options": ["只有客户", "自己主管和对方负责人", "全体公司"],
+      "answerIndex": 1
+    },
+    {
+      "id": "escalate-risk-lc4",
+      "promptZh": "缓解方案包括什么？",
+      "options": ["立刻全面上线", "冻结变更、临时绕过再复测", "删除所有数据"],
+      "answerIndex": 1
+    },
+    {
+      "id": "escalate-risk-lc5",
+      "promptZh": "跟进责任人是谁？",
+      "options": ["对方供应商", "你（提出升级的人）", "未指定"],
+      "answerIndex": 1
+    }
+  ]
+}

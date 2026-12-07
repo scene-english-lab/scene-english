@@ -1,0 +1,301 @@
+{
+  "id": "handle-complaint",
+  "titleZh": "收到客户投诉，安抚并处理",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "hc-greet",
+      "phrase": "Thanks for reaching out",
+      "glossZh": "感谢联系我们",
+      "example": "Thanks for reaching out — how can I help?"
+    },
+    {
+      "id": "hc-listen",
+      "phrase": "I'm listening",
+      "glossZh": "我在听",
+      "example": "Please go ahead — I'm listening."
+    },
+    {
+      "id": "hc-uninterrupted",
+      "phrase": "Take your time",
+      "glossZh": "您慢慢说",
+      "example": "Take your time. I won't interrupt."
+    },
+    {
+      "id": "hc-restate",
+      "phrase": "Just to make sure I understand…",
+      "glossZh": "为确认我理解无误……",
+      "example": "Just to make sure I understand — the order arrived damaged."
+    },
+    {
+      "id": "hc-confirm",
+      "phrase": "Is that correct?",
+      "glossZh": "是这样吗？",
+      "example": "Is that correct?"
+    },
+    {
+      "id": "hc-sorry",
+      "phrase": "I'm sorry this happened",
+      "glossZh": "很抱歉发生这件事",
+      "example": "I'm sorry this happened."
+    },
+    {
+      "id": "hc-empathy",
+      "phrase": "I can see why you're frustrated",
+      "glossZh": "我能理解您为什么沮丧",
+      "example": "I can see why you're frustrated."
+    },
+    {
+      "id": "hc-expect",
+      "phrase": "What would you like us to do?",
+      "glossZh": "您希望我们怎么处理？",
+      "example": "What would you like us to do?"
+    },
+    {
+      "id": "hc-process",
+      "phrase": "Here's what we'll do next…",
+      "glossZh": "我们接下来会……",
+      "example": "Here's what we'll do next — we'll check with the warehouse."
+    },
+    {
+      "id": "hc-investigate",
+      "phrase": "look into / investigate",
+      "glossZh": "核查 / 调查",
+      "example": "We'll look into this today."
+    },
+    {
+      "id": "hc-eta",
+      "phrase": "You'll hear back by…",
+      "glossZh": "您会在……前收到反馈",
+      "example": "You'll hear back by tomorrow afternoon."
+    },
+    {
+      "id": "hc-update",
+      "phrase": "I'll keep you updated",
+      "glossZh": "我会及时同步进展",
+      "example": "I'll keep you updated as soon as I know more."
+    },
+    {
+      "id": "hc-promise",
+      "phrase": "I'll follow up promptly",
+      "glossZh": "我会及时跟进",
+      "example": "I'll follow up promptly with the result."
+    },
+    {
+      "id": "hc-result",
+      "phrase": "Here's what we found…",
+      "glossZh": "核查结果是……",
+      "example": "Here's what we found — and here's the fix."
+    },
+    {
+      "id": "hc-solution",
+      "phrase": "solution / resolution",
+      "glossZh": "解决方案",
+      "example": "Our solution is a full replacement plus a credit."
+    },
+    {
+      "id": "hc-resolve",
+      "phrase": "Does that resolve it for you?",
+      "glossZh": "这样能解决您的问题吗？",
+      "example": "Does that resolve it for you?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "hc-s01",
+      "titleZh": "收到客户消息 / 来电，主动问候",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — thanks for reaching out. How can I help today?",
+          "glossZh": "您好——感谢联系我们。今天有什么可以帮您？"
+        },
+        {
+          "speaker": "Customer",
+          "text": "I need to talk about my last order. Something went wrong.",
+          "glossZh": "我想说上次订单。出了问题。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s02",
+      "titleZh": "耐心倾听客户不满，不打断",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please go ahead — I'm listening. Take your time.",
+          "glossZh": "您请说——我在听。慢慢说。"
+        },
+        {
+          "speaker": "Customer",
+          "text": "The package arrived late, and two items were damaged. This is the second time.",
+          "glossZh": "包裹迟到了，还有两件破损。这已经是第二次了。"
+        },
+        {
+          "speaker": "You",
+          "text": "I hear you. Please continue if there's more.",
+          "glossZh": "我听到了。还有的话请继续。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s03",
+      "titleZh": "复述一遍客户遇到的问题，确认理解无误",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just to make sure I understand — the order was late, two items were damaged, and this is the second time.",
+          "glossZh": "为确认我理解无误——订单迟到、两件破损，而且是第二次。"
+        },
+        {
+          "speaker": "You",
+          "text": "Is that correct?",
+          "glossZh": "是这样吗？"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes, exactly.",
+          "glossZh": "对，就是这样。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s04",
+      "titleZh": "表达歉意，共情对方感受",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm sorry this happened — especially the second time.",
+          "glossZh": "很抱歉发生这件事——尤其是第二次了。"
+        },
+        {
+          "speaker": "You",
+          "text": "I can see why you're frustrated. That's not the experience we want for you.",
+          "glossZh": "我能理解您为什么沮丧。这不是我们希望您有的体验。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s05",
+      "titleZh": "询问客户期望的处理方式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What would you like us to do to make this right?",
+          "glossZh": "您希望我们怎么处理，才能弥补？"
+        },
+        {
+          "speaker": "Customer",
+          "text": "I'd like a replacement and a partial refund for the delay.",
+          "glossZh": "我想要换货，并就延误给部分退款。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s06",
+      "titleZh": "说明我们接下来核查的流程",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's what we'll do next — we'll look into the shipment with the warehouse and carrier.",
+          "glossZh": "我们接下来会——和仓库、承运方核查这票货。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll also check your previous ticket so we have the full history.",
+          "glossZh": "我也会查看您之前的工单，掌握完整记录。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s07",
+      "titleZh": "给出预估反馈时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "You'll hear back by tomorrow afternoon with an update.",
+          "glossZh": "明天下午前您会收到反馈。"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Okay. Please don't leave me waiting again.",
+          "glossZh": "好。请别再让我干等。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s08",
+      "titleZh": "承诺及时同步进展",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll keep you updated as soon as I know more — you won't have to chase us.",
+          "glossZh": "一有进展我就同步——您不用催我们。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll follow up promptly, even if we're still investigating.",
+          "glossZh": "即使还在核查，我也会及时跟进。"
+        }
+      ]
+    },
+    {
+      "id": "hc-s09",
+      "titleZh": "后续主动告知核查结果与解决方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — following up as promised. Here's what we found.",
+          "glossZh": "您好——按约定跟进。核查结果如下。"
+        },
+        {
+          "speaker": "You",
+          "text": "Our solution is a full replacement shipping today, plus a 20% credit for the delay.",
+          "glossZh": "方案是：今天发出全额换货，外加延误 20% 抵扣。"
+        },
+        {
+          "speaker": "You",
+          "text": "Does that resolve it for you?",
+          "glossZh": "这样能解决您的问题吗？"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes — thank you for handling this properly.",
+          "glossZh": "可以——谢谢认真处理。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "hc-lc1",
+      "promptZh": "倾听客户时应注意什么？",
+      "options": ["立刻打断辩解", "不打断，让对方说完", "挂断电话"],
+      "answerIndex": 1
+    },
+    {
+      "id": "hc-lc2",
+      "promptZh": "复述问题后要做什么？",
+      "options": ["确认理解是否正确", "直接拒绝赔偿", "转接财务"],
+      "answerIndex": 0
+    },
+    {
+      "id": "hc-lc3",
+      "promptZh": "客户期望的处理方式是？",
+      "options": ["只要道歉", "换货加部分退款", "取消账户"],
+      "answerIndex": 1
+    },
+    {
+      "id": "hc-lc4",
+      "promptZh": "预估反馈时间是？",
+      "options": ["下周", "明天下午前", "一个月后"],
+      "answerIndex": 1
+    },
+    {
+      "id": "hc-lc5",
+      "promptZh": "最终方案包括什么？",
+      "options": ["仅口头道歉", "仅优惠券", "全额换货加 20% 抵扣"],
+      "answerIndex": 2
+    }
+  ]
+}

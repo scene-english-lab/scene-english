@@ -1,0 +1,259 @@
+{
+  "id": "flight-delay",
+  "titleZh": "航班延误，和航司工作人员沟通",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "fd-notice",
+      "phrase": "flight delay notice",
+      "glossZh": "航班延误通知",
+      "example": "I just saw the flight delay notice on the board."
+    },
+    {
+      "id": "fd-counter",
+      "phrase": "service counter / airline desk",
+      "glossZh": "服务柜台 / 航司柜台",
+      "example": "I'll go to the airline service counter."
+    },
+    {
+      "id": "fd-line",
+      "phrase": "wait in line",
+      "glossZh": "排队",
+      "example": "Please wait in line for the next agent."
+    },
+    {
+      "id": "fd-excuse",
+      "phrase": "Excuse me — I have a question about my flight",
+      "glossZh": "打扰一下——想问一下我的航班",
+      "example": "Excuse me — I have a question about my flight."
+    },
+    {
+      "id": "fd-why",
+      "phrase": "Why is the flight delayed?",
+      "glossZh": "航班为什么延误？",
+      "example": "Why is the flight delayed?"
+    },
+    {
+      "id": "fd-etd",
+      "phrase": "What's the new estimated departure time?",
+      "glossZh": "预计新的起飞时间是？",
+      "example": "What's the new estimated departure time?"
+    },
+    {
+      "id": "fd-meal",
+      "phrase": "Is a meal voucher available?",
+      "glossZh": "有餐食券吗？",
+      "example": "Is a meal voucher available for this delay?"
+    },
+    {
+      "id": "fd-hotel",
+      "phrase": "hotel accommodation",
+      "glossZh": "住宿安排",
+      "example": "Do you provide hotel accommodation overnight?"
+    },
+    {
+      "id": "fd-rebook",
+      "phrase": "rebook / change to another flight",
+      "glossZh": "改签 / 换其他航班",
+      "example": "Can I rebook onto another flight?"
+    },
+    {
+      "id": "fd-options",
+      "phrase": "What other flight options do I have?",
+      "glossZh": "还有哪些航班可选？",
+      "example": "What other flight options do I have today?"
+    },
+    {
+      "id": "fd-confirm",
+      "phrase": "Please confirm the new flight details",
+      "glossZh": "请确认新的航班信息",
+      "example": "Please confirm the new flight details for me."
+    },
+    {
+      "id": "fd-gate",
+      "phrase": "new gate / boarding time",
+      "glossZh": "新登机口 / 登机时间",
+      "example": "What's the new gate and boarding time?"
+    },
+    {
+      "id": "fd-boarding-pass",
+      "phrase": "updated boarding pass",
+      "glossZh": "更新后的登机牌",
+      "example": "Here's your updated boarding pass."
+    },
+    {
+      "id": "fd-thanks",
+      "phrase": "Thanks for your help",
+      "glossZh": "谢谢您的帮助",
+      "example": "Thanks for your help and for explaining the options."
+    },
+    {
+      "id": "fd-weather",
+      "phrase": "due to weather / operational reasons",
+      "glossZh": "因天气 / 运行原因",
+      "example": "The delay is due to weather at the destination."
+    },
+    {
+      "id": "fd-overnight",
+      "phrase": "If it becomes an overnight delay…",
+      "glossZh": "如果变成过夜延误……",
+      "example": "If it becomes an overnight delay, can you arrange a hotel?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "fd-s01",
+      "titleZh": "看到航班延误通知，走到服务柜台",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Flight 208 to Seattle is delayed. Please check the departure board.",
+          "glossZh": "飞往西雅图的 208 航班延误。请查看航班显示屏。"
+        },
+        {
+          "speaker": "You",
+          "text": "I just saw the flight delay notice. I'll go to the airline service counter.",
+          "glossZh": "刚看到延误通知。我去航司服务柜台。"
+        }
+      ]
+    },
+    {
+      "id": "fd-s02",
+      "titleZh": "排队轮到自己，上前询问工作人员",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Next, please.",
+          "glossZh": "下一位。"
+        },
+        {
+          "speaker": "You",
+          "text": "Excuse me — I have a question about my flight. I'm on Flight 208 to Seattle.",
+          "glossZh": "打扰一下——想问一下我的航班。我是飞西雅图的 208 航班。"
+        }
+      ]
+    },
+    {
+      "id": "fd-s03",
+      "titleZh": "询问航班延误原因、预计起飞时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Why is the flight delayed? What's the new estimated departure time?",
+          "glossZh": "航班为什么延误？预计新的起飞时间是？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "The delay is due to weather at the destination. New ETD is 8:40 p.m.",
+          "glossZh": "因目的地天气延误。预计起飞时间改为晚上 8:40。"
+        }
+      ]
+    },
+    {
+      "id": "fd-s04",
+      "titleZh": "询问是否提供餐食、住宿或者改签方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Is a meal voucher available for this delay? If it becomes an overnight delay, can you arrange a hotel?",
+          "glossZh": "这次延误有餐食券吗？如果变成过夜延误，能安排住宿吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Can I rebook onto another flight?",
+          "glossZh": "我能改签其他航班吗？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "I can issue a meal voucher. Hotel applies only if we cancel overnight. Rebooking is possible.",
+          "glossZh": "可以发餐食券。住宿仅在过夜取消时提供。可以改签。"
+        }
+      ]
+    },
+    {
+      "id": "fd-s05",
+      "titleZh": "了解改签其他航班的选项",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What other flight options do I have today?",
+          "glossZh": "今天还有哪些航班可选？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "There's a 7:15 p.m. flight with seats, arriving one hour earlier than the delayed one.",
+          "glossZh": "晚上 7:15 有航班有座位，比延误航班早到一小时。"
+        }
+      ]
+    },
+    {
+      "id": "fd-s06",
+      "titleZh": "确认新的航班信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please confirm the new flight details for me. What's the new gate and boarding time?",
+          "glossZh": "请帮我确认新的航班信息。新登机口和登机时间是？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're rebooked on Flight 214. Gate B12, boarding at 6:45 p.m. Here's your updated boarding pass.",
+          "glossZh": "已改签到 214 航班。登机口 B12，6:45 登机。这是更新后的登机牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it — Flight 214, Gate B12, boarding 6:45.",
+          "glossZh": "明白了——214 航班，B12 登机口，6:45 登机。"
+        }
+      ]
+    },
+    {
+      "id": "fd-s07",
+      "titleZh": "感谢工作人员解答",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Thanks for your help and for explaining the options.",
+          "glossZh": "谢谢您的帮助，也谢谢说明这些选项。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "You're welcome. Have a good flight.",
+          "glossZh": "不客气。祝您旅途愉快。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "fd-lc1",
+      "promptZh": "延误原因是？",
+      "options": ["机械故障未说明", "目的地天气", "乘客迟到"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fd-lc2",
+      "promptZh": "原延误航班预计新起飞时间是？",
+      "options": ["晚上 8:40", "早上 6:00", "中午 12:00"],
+      "answerIndex": 0
+    },
+    {
+      "id": "fd-lc3",
+      "promptZh": "餐食券和住宿如何？",
+      "options": ["都没有", "可发餐食券；住宿仅过夜取消时提供", "只安排五星酒店"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fd-lc4",
+      "promptZh": "改签后的新航班是？",
+      "options": ["Flight 208", "Flight 214", "取消行程"],
+      "answerIndex": 1
+    },
+    {
+      "id": "fd-lc5",
+      "promptZh": "新登机口和登机时间是？",
+      "options": ["A1，晚上 9 点", "B12，6:45", "C3，中午"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "id": "coach-bus",
+  "titleZh": "乘坐长途大巴",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "cb-station",
+      "phrase": "coach station / bus terminal",
+      "glossZh": "汽车站",
+      "example": "I've arrived at the coach station."
+    },
+    {
+      "id": "cb-ticket",
+      "phrase": "bus ticket",
+      "glossZh": "车票",
+      "example": "I need to collect my bus ticket."
+    },
+    {
+      "id": "cb-kiosk",
+      "phrase": "self-service machine",
+      "glossZh": "自助机",
+      "example": "You can print your ticket at the self-service machine."
+    },
+    {
+      "id": "cb-window",
+      "phrase": "ticket window",
+      "glossZh": "售票窗口",
+      "example": "Or collect it at the ticket window."
+    },
+    {
+      "id": "cb-gate",
+      "phrase": "boarding gate",
+      "glossZh": "检票口",
+      "example": "Which boarding gate for Hangzhou?"
+    },
+    {
+      "id": "cb-departure",
+      "phrase": "departure time",
+      "glossZh": "发车时间",
+      "example": "What's the departure time?"
+    },
+    {
+      "id": "cb-queue",
+      "phrase": "line up / wait in line",
+      "glossZh": "排队等候",
+      "example": "Please line up at the gate."
+    },
+    {
+      "id": "cb-check-in",
+      "phrase": "have your ticket checked",
+      "glossZh": "检票",
+      "example": "Have your ticket checked before boarding."
+    },
+    {
+      "id": "cb-board",
+      "phrase": "board the coach",
+      "glossZh": "上车",
+      "example": "Time to board the coach."
+    },
+    {
+      "id": "cb-seat",
+      "phrase": "seat / seat number",
+      "glossZh": "座位 / 座位号",
+      "example": "My seat number is 12A."
+    },
+    {
+      "id": "cb-luggage",
+      "phrase": "luggage / baggage",
+      "glossZh": "行李",
+      "example": "Please put your luggage in the overhead rack."
+    },
+    {
+      "id": "cb-overhead",
+      "phrase": "overhead rack",
+      "glossZh": "行李架",
+      "example": "Stow your bag in the overhead rack."
+    },
+    {
+      "id": "cb-under-seat",
+      "phrase": "under the seat",
+      "glossZh": "座位下方",
+      "example": "Small bags can go under the seat."
+    },
+    {
+      "id": "cb-announcement",
+      "phrase": "arrival announcement",
+      "glossZh": "到站通知",
+      "example": "Listen for the arrival announcement."
+    },
+    {
+      "id": "cb-arrive",
+      "phrase": "We've arrived",
+      "glossZh": "到站了",
+      "example": "We've arrived at Hangzhou Station."
+    },
+    {
+      "id": "cb-get-off",
+      "phrase": "get off / alight",
+      "glossZh": "下车",
+      "example": "Please get off and collect your luggage."
+    },
+    {
+      "id": "cb-claim",
+      "phrase": "collect your luggage",
+      "glossZh": "拿行李",
+      "example": "Don't forget to collect your luggage from the hold."
+    },
+    {
+      "id": "cb-hold",
+      "phrase": "luggage hold",
+      "glossZh": "行李舱",
+      "example": "Large bags go in the luggage hold."
+    },
+    {
+      "id": "cb-which-gate",
+      "phrase": "Which gate for…?",
+      "glossZh": "去……是几号检票口？",
+      "example": "Which gate for Hangzhou?"
+    },
+    {
+      "id": "cb-help",
+      "phrase": "Excuse me, can you help me?",
+      "glossZh": "打扰一下，能帮我一下吗？",
+      "example": "Excuse me, can you help me find Gate 5?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "cb-s01",
+      "titleZh": "抵达汽车站",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I've arrived at the coach station. Where do I collect tickets?",
+          "glossZh": "我到汽车站了。在哪里取票？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Self-service machines are on the left. Windows are straight ahead.",
+          "glossZh": "自助机在左边。窗口一直往前走。"
+        }
+      ]
+    },
+    {
+      "id": "cb-s02",
+      "titleZh": "自助机或者窗口换取车票",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll print my ticket at the self-service machine.",
+          "glossZh": "我在自助机打印车票。"
+        },
+        {
+          "speaker": "Machine",
+          "text": "Scan ID or enter booking number. Collect ticket.",
+          "glossZh": "扫身份证或输入订单号。取票。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Ticket printed.",
+          "glossZh": "好了。票打出来了。"
+        }
+      ]
+    },
+    {
+      "id": "cb-s03",
+      "titleZh": "查看检票口和发车时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — which gate for Hangzhou? What's the departure time?",
+          "glossZh": "打扰一下——去杭州是几号检票口？发车时间是几点？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Gate 5. Departure at 2:30 p.m.",
+          "glossZh": "5 号检票口。下午 2:30 发车。"
+        },
+        {
+          "speaker": "You",
+          "text": "Gate 5 at 2:30. Thanks.",
+          "glossZh": "5 号口，2:30。谢谢。"
+        }
+      ]
+    },
+    {
+      "id": "cb-s04",
+      "titleZh": "到检票口排队等候",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Hangzhou coach — please line up at Gate 5.",
+          "glossZh": "开往杭州的大巴——请在 5 号检票口排队。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll wait in line at Gate 5.",
+          "glossZh": "我在 5 号口排队等着。"
+        }
+      ]
+    },
+    {
+      "id": "cb-s05",
+      "titleZh": "检票上车",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Ticket, please. Have it checked, then board.",
+          "glossZh": "请出示车票。检票后上车。"
+        },
+        {
+          "speaker": "You",
+          "text": "Here you go. Time to board.",
+          "glossZh": "给您。该上车了。"
+        }
+      ]
+    },
+    {
+      "id": "cb-s06",
+      "titleZh": "找到座位，放好行李",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Seat 12A — here it is.",
+          "glossZh": "12A 座——找到了。"
+        },
+        {
+          "speaker": "Driver",
+          "text": "Stow small bags in the overhead rack. Large luggage is in the hold.",
+          "glossZh": "小包放行李架。大件行李在行李舱。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — bag in the rack, ready to go.",
+          "glossZh": "好——包放好了，可以出发了。"
+        }
+      ]
+    },
+    {
+      "id": "cb-s07",
+      "titleZh": "大巴行驶，留意到站通知",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "Next stop: rest area. Final destination: Hangzhou Station.",
+          "glossZh": "下一站：服务区。终点：杭州汽车站。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll listen for the arrival announcement.",
+          "glossZh": "我会留意到站通知。"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Hangzhou is the last stop. About two hours.",
+          "glossZh": "杭州是终点站。大概两小时。"
+        }
+      ]
+    },
+    {
+      "id": "cb-s08",
+      "titleZh": "抵达目的地，下车拿行李",
+      "turns": [
+        {
+          "speaker": "Announcement",
+          "text": "We've arrived at Hangzhou Station. Please get off and collect your luggage.",
+          "glossZh": "杭州汽车站到了。请下车并领取行李。"
+        },
+        {
+          "speaker": "You",
+          "text": "This is my stop. I'll grab my bag from the hold.",
+          "glossZh": "到站了。我去行李舱拿包。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got my luggage. Done.",
+          "glossZh": "行李拿到了。好了。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cb-lc1",
+      "promptZh": "去杭州是几号检票口、几点发车？",
+      "options": ["3 号口，1:00", "5 号口，2:30", "8 号口，4:00"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cb-lc2",
+      "promptZh": "车票可以在哪里换取？",
+      "options": ["自助机或窗口", "只能车上买", "只能网上看"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cb-lc3",
+      "promptZh": "座位号是多少？",
+      "options": ["5B", "20C", "12A"],
+      "answerIndex": 2
+    },
+    {
+      "id": "cb-lc4",
+      "promptZh": "大件行李放在哪里？",
+      "options": ["行李舱", "座位上", "过道中间"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cb-lc5",
+      "promptZh": "到站后应做什么？",
+      "options": ["继续坐着", "下车并领取行李", "把票扔掉再走"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": "clarify-contract",
+  "titleZh": "合同条款有疑问，和对方商务对接人沟通确认",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "cc-reach-out",
+      "phrase": "I'm reaching out about the contract",
+      "glossZh": "我联系你是想核对合同",
+      "example": "I'm reaching out about a few contract details."
+    },
+    {
+      "id": "cc-clarify",
+      "phrase": "I'd like to clarify...",
+      "glossZh": "我想澄清一下……",
+      "example": "I'd like to clarify section 4.2."
+    },
+    {
+      "id": "cc-clause",
+      "phrase": "clause / section",
+      "glossZh": "条款 / 章节",
+      "example": "The payment clause in section 4.2 is unclear."
+    },
+    {
+      "id": "cc-unclear",
+      "phrase": "This wording is a bit unclear",
+      "glossZh": "这段表述有点不清楚",
+      "example": "This wording is a bit unclear on our side."
+    },
+    {
+      "id": "cc-my-reading",
+      "phrase": "My reading is that...",
+      "glossZh": "我的理解是……",
+      "example": "My reading is that payment is due within 30 days."
+    },
+    {
+      "id": "cc-understand",
+      "phrase": "As I understand it...",
+      "glossZh": "据我理解……",
+      "example": "As I understand it, renewals are automatic."
+    },
+    {
+      "id": "cc-intent",
+      "phrase": "What was the intended meaning?",
+      "glossZh": "原本想表达的含义是什么？",
+      "example": "What was the intended meaning of this clause?"
+    },
+    {
+      "id": "cc-confirm-align",
+      "phrase": "Are we aligned on this?",
+      "glossZh": "我们理解一致吗？",
+      "example": "Are we aligned on the payment terms?"
+    },
+    {
+      "id": "cc-same-page",
+      "phrase": "Just want to make sure we're on the same page",
+      "glossZh": "只是想确保我们理解一致",
+      "example": "Just want to make sure we're on the same page."
+    },
+    {
+      "id": "cc-propose",
+      "phrase": "Could we adjust the wording to...?",
+      "glossZh": "我们能否把表述改成……？",
+      "example": "Could we adjust the wording to 'net 30 from invoice'?"
+    },
+    {
+      "id": "cc-revise",
+      "phrase": "revise the language",
+      "glossZh": "修改措辞",
+      "example": "Happy to revise the language together."
+    },
+    {
+      "id": "cc-amendment",
+      "phrase": "send an updated draft",
+      "glossZh": "发送更新后的草稿",
+      "example": "I'll send an updated draft this afternoon."
+    },
+    {
+      "id": "cc-track-changes",
+      "phrase": "with track changes",
+      "glossZh": "带修订标记",
+      "example": "I'll mark edits with track changes."
+    },
+    {
+      "id": "cc-counterpart",
+      "phrase": "commercial counterpart",
+      "glossZh": "商务对接人",
+      "example": "Thanks for being our commercial counterpart on this."
+    },
+    {
+      "id": "cc-dispute",
+      "phrase": "There's a slight mismatch",
+      "glossZh": "有一点理解不一致",
+      "example": "There's a slight mismatch between our readings."
+    },
+    {
+      "id": "cc-final",
+      "phrase": "Once we agree, we'll update the contract",
+      "glossZh": "双方同意后我们会更新合同",
+      "example": "Once we agree, we'll update the contract."
+    },
+    {
+      "id": "cc-net-terms",
+      "phrase": "net 30 / payment terms",
+      "glossZh": "净 30 天 / 付款条款",
+      "example": "We prefer net 30 payment terms."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cc-s01",
+      "titleZh": "联系对方对接人，说明要核对合同细节",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi Alex — I'm reaching out about a few contract details before we sign. Do you have ten minutes?",
+          "glossZh": "嗨 Alex——签约前我想核对几处合同细节。你有十分钟吗？"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Sure. Happy to clarify — what's on your mind?",
+          "glossZh": "可以。乐意澄清——你想问什么？"
+        }
+      ]
+    },
+    {
+      "id": "cc-s02",
+      "titleZh": "指出合同里不清楚的条款位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to clarify section 4.2 — the payment clause. This wording is a bit unclear on our side.",
+          "glossZh": "我想澄清 4.2 节——付款条款。我们这边觉得这段表述有点不清楚。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Okay, I've got 4.2 open. Go ahead.",
+          "glossZh": "好，我打开了 4.2。请说。"
+        }
+      ]
+    },
+    {
+      "id": "cc-s03",
+      "titleZh": "说出自己理解的版本",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "My reading is that payment is due within 30 days of invoice — net 30. As I understand it, that starts when we receive the invoice, not when it's issued.",
+          "glossZh": "我的理解是发票后 30 天内付款——净 30 天。据我理解，是从我们收到发票起算，不是从开票日起算。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Hmm. That's not quite how we drafted it.",
+          "glossZh": "嗯。我们起草时不完全是这个意思。"
+        }
+      ]
+    },
+    {
+      "id": "cc-s04",
+      "titleZh": "询问对方条款真实含义",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Got it — what was the intended meaning of this clause on your side?",
+          "glossZh": "明白——你们这边这条原本想表达的含义是什么？"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "We meant net 30 from the invoice date, regardless of when it's opened. Same for renewals — they auto-renew unless notice is given 30 days prior.",
+          "glossZh": "我们指的是从开票日起净 30 天，不论何时打开邮件。续约也一样——除非提前 30 天通知，否则自动续约。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — that helps. There's a slight mismatch with how we read it.",
+          "glossZh": "谢谢——清楚多了。和我们的理解有一点不一致。"
+        }
+      ]
+    },
+    {
+      "id": "cc-s05",
+      "titleZh": "确认双方理解一致",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just want to make sure we're on the same page: net 30 from invoice date, and auto-renewal with 30 days' notice. Are we aligned on this?",
+          "glossZh": "确认我们理解一致：从开票日起净 30 天，自动续约需提前 30 天通知。我们对齐了吗？"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "On intent, yes. On the receive-vs-issue point, we still need clearer language.",
+          "glossZh": "意图上是的。但收到 vs 开票这一点，措辞还要写得更清楚。"
+        }
+      ]
+    },
+    {
+      "id": "cc-s06",
+      "titleZh": "如果有分歧，协商调整表述",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Could we adjust the wording to 'net 30 from invoice date'? Happy to revise the language together so both sides are protected.",
+          "glossZh": "我们能否改成「自开票日起净 30 天」？很乐意一起改措辞，好保护双方。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Agreed. Let's also add a line that invoices are emailed to finance@… on the issue date.",
+          "glossZh": "同意。再加一句：发票在开票日发到 finance@…。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. That closes the gap.",
+          "glossZh": "很好。这样就补上缺口了。"
+        }
+      ]
+    },
+    {
+      "id": "cc-s07",
+      "titleZh": "确认修改之后更新合同",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Once we agree, we'll update the contract. I'll send an updated draft this afternoon with track changes.",
+          "glossZh": "双方同意后我们会更新合同。我今天下午发带修订标记的更新草稿。"
+        },
+        {
+          "speaker": "Counterpart",
+          "text": "Great. I'll review and we can sign tomorrow if everything looks good.",
+          "glossZh": "好。我审完，若没问题明天可以签。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. Thanks for being our commercial counterpart on this.",
+          "glossZh": "听起来不错。谢谢你作为商务对接人配合。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cc-lc1",
+      "promptZh": "不清楚的条款在哪一节？",
+      "options": ["1.1 节", "4.2 节付款条款", "附录全部"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cc-lc2",
+      "promptZh": "对方原本的付款起算点是？",
+      "options": ["从开票日起净 30 天", "从收货日起算", "可以不付款"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cc-lc3",
+      "promptZh": "续约规则是什么？",
+      "options": ["永不续约", "提前 30 天通知否则自动续约", "每天续约"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cc-lc4",
+      "promptZh": "双方同意如何改表述？",
+      "options": ["删除付款条款", "写明自开票日起净 30 天并注明发票邮箱", "改用口头约定"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cc-lc5",
+      "promptZh": "更新合同后下一步是？",
+      "options": ["发带修订标记的草稿供审阅", "立刻强制签字", "取消合作"],
+      "answerIndex": 0
+    }
+  ]
+}

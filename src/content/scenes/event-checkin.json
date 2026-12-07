@@ -1,0 +1,275 @@
+{
+  "id": "event-checkin",
+  "titleZh": "商务活动签到接待",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "event-checkin-desk",
+      "phrase": "check-in desk / registration desk",
+      "glossZh": "签到处",
+      "example": "I'll wait at the check-in desk."
+    },
+    {
+      "id": "event-checkin-welcome",
+      "phrase": "Welcome — glad you could make it",
+      "glossZh": "欢迎——很高兴您能来",
+      "example": "Welcome — glad you could make it today."
+    },
+    {
+      "id": "event-checkin-greet",
+      "phrase": "Good morning / Good afternoon",
+      "glossZh": "早上好 / 下午好",
+      "example": "Good morning — are you here for the forum?"
+    },
+    {
+      "id": "event-checkin-name",
+      "phrase": "May I have your name?",
+      "glossZh": "请问您怎么称呼？",
+      "example": "May I have your name for check-in?"
+    },
+    {
+      "id": "event-checkin-sign",
+      "phrase": "Please sign in here",
+      "glossZh": "请在这里签到",
+      "example": "Please sign in here on the tablet."
+    },
+    {
+      "id": "event-checkin-badge",
+      "phrase": "Here's your name badge",
+      "glossZh": "这是您的名牌",
+      "example": "Here's your name badge — please wear it inside."
+    },
+    {
+      "id": "event-checkin-kit",
+      "phrase": "information pack / welcome kit",
+      "glossZh": "资料袋",
+      "example": "Here's your information pack."
+    },
+    {
+      "id": "event-checkin-seat",
+      "phrase": "Your seat is in…",
+      "glossZh": "您的座位在……",
+      "example": "Your seat is in Row C, seat 12."
+    },
+    {
+      "id": "event-checkin-direct",
+      "phrase": "Please head to…",
+      "glossZh": "请前往……",
+      "example": "Please head to Hall A through those doors."
+    },
+    {
+      "id": "event-checkin-escort",
+      "phrase": "I can walk you over",
+      "glossZh": "我可以带您过去",
+      "example": "I can walk you over to your seat."
+    },
+    {
+      "id": "event-checkin-refreshments",
+      "phrase": "Refreshments are over there",
+      "glossZh": "茶水在那边",
+      "example": "Refreshments are over there by the window."
+    },
+    {
+      "id": "event-checkin-restroom",
+      "phrase": "The restrooms are…",
+      "glossZh": "卫生间在……",
+      "example": "The restrooms are down the hall on the left."
+    },
+    {
+      "id": "event-checkin-coat",
+      "phrase": "coat check",
+      "glossZh": "衣帽间",
+      "example": "Coat check is next to the restrooms."
+    },
+    {
+      "id": "event-checkin-wifi",
+      "phrase": "Wi-Fi details are in the pack",
+      "glossZh": "Wi-Fi 信息在资料袋里",
+      "example": "Wi-Fi details are in the pack."
+    },
+    {
+      "id": "event-checkin-enjoy",
+      "phrase": "Enjoy the event",
+      "glossZh": "祝活动顺利",
+      "example": "Enjoy the event — let us know if you need anything."
+    },
+    {
+      "id": "event-checkin-assist",
+      "phrase": "Let me know if you need anything",
+      "glossZh": "有需要随时说",
+      "example": "Let me know if you need anything."
+    },
+    {
+      "id": "event-checkin-found",
+      "phrase": "You're all set",
+      "glossZh": "都办好了",
+      "example": "You're all set — badge and pack are ready."
+    },
+    {
+      "id": "event-checkin-queue",
+      "phrase": "Please form a line",
+      "glossZh": "请排队",
+      "example": "Please form a line at the check-in desk."
+    }
+  ],
+  "steps": [
+    {
+      "id": "event-checkin-s01",
+      "titleZh": "在签到处等候来宾",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll wait at the check-in desk. Badges and packs are ready.",
+          "glossZh": "我在签到处等候。名牌和资料袋都准备好了。"
+        },
+        {
+          "speaker": "Teammate",
+          "text": "Please form a line at the check-in desk if it gets busy.",
+          "glossZh": "人多时请在签到处排队。"
+        }
+      ]
+    },
+    {
+      "id": "event-checkin-s02",
+      "titleZh": "来宾抵达，上前问好",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Good morning — welcome. Glad you could make it today.",
+          "glossZh": "早上好——欢迎。很高兴您能来。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Morning. I'm here for the partnership forum.",
+          "glossZh": "早。我来参加伙伴论坛。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect — you're in the right place.",
+          "glossZh": "很好——您来对地方了。"
+        }
+      ]
+    },
+    {
+      "id": "event-checkin-s03",
+      "titleZh": "引导来宾签到",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "May I have your name for check-in?",
+          "glossZh": "请问您怎么称呼，方便签到？"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Jordan Lee, Apex Partners.",
+          "glossZh": "Jordan Lee，Apex Partners。"
+        },
+        {
+          "speaker": "You",
+          "text": "Found you. Please sign in here on the tablet.",
+          "glossZh": "找到了。请在平板上签到。"
+        }
+      ]
+    },
+    {
+      "id": "event-checkin-s04",
+      "titleZh": "给到名牌、资料袋",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's your name badge — please wear it inside.",
+          "glossZh": "这是您的名牌——场内请佩戴。"
+        },
+        {
+          "speaker": "You",
+          "text": "And here's your information pack. Wi-Fi details are inside.",
+          "glossZh": "这是资料袋。Wi-Fi 信息在里面。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Thanks. You're all set on your side?",
+          "glossZh": "谢谢。这边都办好了吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "You're all set — badge and pack are ready.",
+          "glossZh": "都办好了——名牌和资料袋齐了。"
+        }
+      ]
+    },
+    {
+      "id": "event-checkin-s05",
+      "titleZh": "指引来宾前往会场座位",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Please head to Hall A through those doors. Your seat is in Row C, seat 12.",
+          "glossZh": "请从那扇门进 A 厅。您的座位在 C 排 12 号。"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Is it easy to find?",
+          "glossZh": "好找吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "I can walk you over if you'd like.",
+          "glossZh": "需要的话我可以带您过去。"
+        }
+      ]
+    },
+    {
+      "id": "event-checkin-s06",
+      "titleZh": "告知茶水、卫生间位置",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Refreshments are over there by the window.",
+          "glossZh": "茶水在那边靠窗的位置。"
+        },
+        {
+          "speaker": "You",
+          "text": "The restrooms are down the hall on the left — coat check is next to them.",
+          "glossZh": "卫生间在走廊尽头左侧——衣帽间就在旁边。"
+        },
+        {
+          "speaker": "You",
+          "text": "Enjoy the event — let me know if you need anything.",
+          "glossZh": "祝活动顺利——有需要随时说。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "ec-lc1",
+      "promptZh": "接待人员在哪里等候？",
+      "options": ["停车场", "签到处", "酒店大堂酒吧"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ec-lc2",
+      "promptZh": "签到时需要客人做什么？",
+      "options": ["在平板上签到", "先交 Speeches", "先买票"],
+      "answerIndex": 0
+    },
+    {
+      "id": "ec-lc3",
+      "promptZh": "发给来宾的物品包括？",
+      "options": ["只有名片", "名牌和资料袋", "只有停车券"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ec-lc4",
+      "promptZh": "Jordan 的座位在哪？",
+      "options": ["B 厅第一排", "A 厅 C 排 12 号", "站票区"],
+      "answerIndex": 1
+    },
+    {
+      "id": "ec-lc5",
+      "promptZh": "卫生间在哪里？",
+      "options": ["走廊尽头左侧", "舞台正后方", "室外停车场"],
+      "answerIndex": 0
+    }
+  ]
+}

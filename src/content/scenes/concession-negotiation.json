@@ -1,0 +1,257 @@
+{
+  "id": "concession-negotiation",
+  "titleZh": "商务谈判，对方提出让步诉求",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "cn-concession",
+      "phrase": "concession",
+      "glossZh": "让步",
+      "example": "They're asking for a price concession."
+    },
+    {
+      "id": "cn-request",
+      "phrase": "We'd like you to…",
+      "glossZh": "我们希望你们……",
+      "example": "We'd like you to lower the price by five percent."
+    },
+    {
+      "id": "cn-note",
+      "phrase": "Let me note that down",
+      "glossZh": "我记一下",
+      "example": "Let me note that down before we respond."
+    },
+    {
+      "id": "cn-bottom-line",
+      "phrase": "bottom line",
+      "glossZh": "底线",
+      "example": "Our bottom line is a three percent discount."
+    },
+    {
+      "id": "cn-constraint",
+      "phrase": "We're constrained by…",
+      "glossZh": "我们受限于……",
+      "example": "We're constrained by our material costs."
+    },
+    {
+      "id": "cn-in-return",
+      "phrase": "In return, we'd need…",
+      "glossZh": "作为交换，我们需要……",
+      "example": "In return, we'd need a longer contract."
+    },
+    {
+      "id": "cn-trade-off",
+      "phrase": "trade-off",
+      "glossZh": "交换条件",
+      "example": "Let's find a fair trade-off."
+    },
+    {
+      "id": "cn-flexible",
+      "phrase": "We can be flexible on…",
+      "glossZh": "在……上我们可以灵活",
+      "example": "We can be flexible on the payment schedule."
+    },
+    {
+      "id": "cn-room",
+      "phrase": "there's some room",
+      "glossZh": "还有空间",
+      "example": "There's some room if you increase the volume."
+    },
+    {
+      "id": "cn-meet-halfway",
+      "phrase": "meet halfway",
+      "glossZh": "各让一步",
+      "example": "Can we meet halfway on the price?"
+    },
+    {
+      "id": "cn-agreement",
+      "phrase": "reach an agreement",
+      "glossZh": "达成一致",
+      "example": "I think we can reach an agreement today."
+    },
+    {
+      "id": "cn-pause",
+      "phrase": "take a short break",
+      "glossZh": "暂停一下",
+      "example": "Let's take a short break and review internally."
+    },
+    {
+      "id": "cn-write-up",
+      "phrase": "put it in writing",
+      "glossZh": "书面确认",
+      "example": "Let's put the agreement in writing."
+    },
+    {
+      "id": "cn-summary",
+      "phrase": "To summarize…",
+      "glossZh": "总结一下……",
+      "example": "To summarize, we agree on the price and timeline."
+    }
+  ],
+  "steps": [
+    {
+      "id": "cn-s01",
+      "titleZh": "听完对方提出的让步要求",
+      "turns": [
+        {
+          "speaker": "Client",
+          "text": "We'd like you to lower the price by five percent and extend the payment period to ninety days.",
+          "glossZh": "我们希望你们降价 5%，并把付款期延长到九十天。"
+        },
+        {
+          "speaker": "You",
+          "text": "I understand. Let me make sure I have the full picture before I respond.",
+          "glossZh": "明白。请让我先确认完整诉求再回应。"
+        }
+      ]
+    },
+    {
+      "id": "cn-s02",
+      "titleZh": "先记录对方诉求",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Let me note that down: five percent off and ninety-day payment terms.",
+          "glossZh": "我记一下：降价 5%，付款期九十天。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Yes, and we'd also like earlier delivery if possible.",
+          "glossZh": "对，如果可能的话，还希望提前交付。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Three requests: price, payment terms, and delivery.",
+          "glossZh": "明白。三个诉求：价格、付款条件和交付。"
+        }
+      ]
+    },
+    {
+      "id": "cn-s03",
+      "titleZh": "说明我方当前的底线和约束",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Our bottom line on price is a three percent discount. Material costs are up this year.",
+          "glossZh": "我们的价格底线是 3% 折扣。今年材料成本上涨。"
+        },
+        {
+          "speaker": "Client",
+          "text": "Three percent is less than we hoped for.",
+          "glossZh": "3% 比我们期望的低。"
+        },
+        {
+          "speaker": "You",
+          "text": "I understand. But we can be flexible on the payment schedule.",
+          "glossZh": "理解。但付款周期我们可以灵活。"
+        }
+      ]
+    },
+    {
+      "id": "cn-s04",
+      "titleZh": "提出交换条件，争取对等权益",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "In return for a larger discount, we'd need a two-year contract and a higher order volume.",
+          "glossZh": "如果要更大折扣，我们需要两年合同和更高的采购量。"
+        },
+        {
+          "speaker": "Client",
+          "text": "We could commit to two years if the price is right.",
+          "glossZh": "价格合适的话，两年可以承诺。"
+        }
+      ]
+    },
+    {
+      "id": "cn-s05",
+      "titleZh": "来回协商，试探双方可接受区间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What if we offer four percent off with a two-year contract and sixty-day payment?",
+          "glossZh": "如果我们给 4% 折扣、两年合同、六十天付款，怎么样？"
+        },
+        {
+          "speaker": "Client",
+          "text": "Four percent works, but we need ninety-day payment.",
+          "glossZh": "4% 可以，但我们需要九十天付款。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's meet halfway — seventy-five days, with the two-year commitment.",
+          "glossZh": "各让一步——七十五天，加两年承诺。"
+        }
+      ]
+    },
+    {
+      "id": "cn-s06",
+      "titleZh": "达成共识或者暂停谈判",
+      "turns": [
+        {
+          "speaker": "Client",
+          "text": "Seventy-five days is acceptable. Let's take a short break and check internally.",
+          "glossZh": "七十五天可以接受。我们暂停一下，内部确认。"
+        },
+        {
+          "speaker": "You",
+          "text": "Good. We'll do the same. I think we can reach an agreement today.",
+          "glossZh": "好。我们也内部确认。我觉得今天能达成一致。"
+        }
+      ]
+    },
+    {
+      "id": "cn-s07",
+      "titleZh": "确认谈判结果，后续文字同步",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "To summarize: four percent off, two-year contract, seventy-five-day payment, and delivery in April.",
+          "glossZh": "总结一下：4% 折扣、两年合同、七十五天付款、四月交付。"
+        },
+        {
+          "speaker": "Client",
+          "text": "That matches our understanding.",
+          "glossZh": "和我们的理解一致。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll put it in writing and send the summary this afternoon.",
+          "glossZh": "我写成文字，今天下午发总结。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "cn-lc1",
+      "promptZh": "对方最初要求降价多少？",
+      "options": ["3%", "5%", "10%"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cn-lc2",
+      "promptZh": "我方价格底线是多少？",
+      "options": ["3% 折扣", "4% 折扣", "不打折"],
+      "answerIndex": 0
+    },
+    {
+      "id": "cn-lc3",
+      "promptZh": "我方要求的交换条件包括什么？",
+      "options": ["预付款", "两年合同和更高采购量", "更换供应商"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cn-lc4",
+      "promptZh": "最终商定的折扣是多少？",
+      "options": ["3%", "4%", "5%"],
+      "answerIndex": 1
+    },
+    {
+      "id": "cn-lc5",
+      "promptZh": "最终商定的付款期是多久？",
+      "options": ["60 天", "75 天", "90 天"],
+      "answerIndex": 1
+    }
+  ]
+}

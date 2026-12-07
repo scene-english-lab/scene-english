@@ -1,0 +1,236 @@
+{
+  "id": "gift-shop",
+  "titleZh": "在礼品店挑选伴手礼送人",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "gift-shop",
+      "phrase": "gift shop",
+      "glossZh": "礼品店",
+      "example": "There's a gift shop near the station."
+    },
+    {
+      "id": "gift-souvenir",
+      "phrase": "souvenir",
+      "glossZh": "伴手礼",
+      "example": "I'm looking for a souvenir for a friend."
+    },
+    {
+      "id": "gift-for",
+      "phrase": "It's for a colleague",
+      "glossZh": "送给同事",
+      "example": "It's for a colleague who loves tea."
+    },
+    {
+      "id": "gift-budget",
+      "phrase": "budget",
+      "glossZh": "预算",
+      "example": "My budget is around one hundred."
+    },
+    {
+      "id": "gift-recommend",
+      "phrase": "What would you recommend?",
+      "glossZh": "你推荐什么？",
+      "example": "What would you recommend in this price range?"
+    },
+    {
+      "id": "gift-local",
+      "phrase": "local specialty",
+      "glossZh": "当地特产",
+      "example": "These are local specialties."
+    },
+    {
+      "id": "gift-style",
+      "phrase": "style / design",
+      "glossZh": "款式",
+      "example": "Do you have a different style?"
+    },
+    {
+      "id": "gift-wrap",
+      "phrase": "gift wrap",
+      "glossZh": "礼品包装",
+      "example": "Can you gift wrap it?"
+    },
+    {
+      "id": "gift-card",
+      "phrase": "gift card / message card",
+      "glossZh": "贺卡",
+      "example": "Could I add a message card?"
+    },
+    {
+      "id": "gift-write",
+      "phrase": "write a message",
+      "glossZh": "写贺词",
+      "example": "Could you write 'Happy Birthday' on the card?"
+    },
+    {
+      "id": "gift-price",
+      "phrase": "How much is this?",
+      "glossZh": "这个多少钱？",
+      "example": "How much is this tea set?"
+    },
+    {
+      "id": "gift-total",
+      "phrase": "total",
+      "glossZh": "总价",
+      "example": "The total is 128."
+    },
+    {
+      "id": "gift-pay",
+      "phrase": "pay here",
+      "glossZh": "这里付款",
+      "example": "You can pay here at the counter."
+    },
+    {
+      "id": "gift-bag",
+      "phrase": "gift bag",
+      "glossZh": "礼品袋",
+      "example": "Would you like a gift bag?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "gift-s01",
+      "titleZh": "走进礼品店",
+      "turns": [
+        {
+          "speaker": "Clerk",
+          "text": "Welcome! Are you looking for something in particular?",
+          "glossZh": "欢迎！您在找什么特别的吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Yes, I'm looking for a souvenir for a colleague.",
+          "glossZh": "是的，我想给同事挑个伴手礼。"
+        }
+      ]
+    },
+    {
+      "id": "gift-s02",
+      "titleZh": "告知店员送礼对象和预算",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It's for a colleague who likes tea. My budget is around one hundred.",
+          "glossZh": "送给喜欢茶的同事。预算大概一百左右。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Then I'd recommend our local tea sets. They're popular gifts.",
+          "glossZh": "那我推荐本地茶具。很受欢迎。"
+        }
+      ]
+    },
+    {
+      "id": "gift-s03",
+      "titleZh": "挑选礼品，查看款式",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "These look nice. Do you have a different style?",
+          "glossZh": "这些不错。有别的款式吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "We have a blue one and a red one. The blue one is 98.",
+          "glossZh": "有蓝色和红色。蓝色 98。"
+        },
+        {
+          "speaker": "You",
+          "text": "The blue one is perfect. I'll take it.",
+          "glossZh": "蓝色正好。我要这个。"
+        }
+      ]
+    },
+    {
+      "id": "gift-s04",
+      "titleZh": "询问是否可以包装、写贺卡",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can you gift wrap it? And could I add a message card?",
+          "glossZh": "能包装吗？可以附一张贺卡吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Of course. What would you like me to write?",
+          "glossZh": "当然。您想写什么？"
+        },
+        {
+          "speaker": "You",
+          "text": "Please write 'Thank you for your help.'",
+          "glossZh": "请写“谢谢你的帮助”。"
+        }
+      ]
+    },
+    {
+      "id": "gift-s05",
+      "titleZh": "确认价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is it in total, including the card?",
+          "glossZh": "连贺卡一共多少钱？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "The tea set is 98, and the card is free. The total is 98.",
+          "glossZh": "茶具 98，贺卡免费。一共 98。"
+        }
+      ]
+    },
+    {
+      "id": "gift-s06",
+      "titleZh": "付款，拿到包装好的礼物",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll pay by mobile. Could I have a gift bag as well?",
+          "glossZh": "我手机支付。能再给个礼品袋吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Here you go — wrapped, with the card and a gift bag.",
+          "glossZh": "给您——包装好了，带贺卡和礼品袋。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. It looks great.",
+          "glossZh": "谢谢。看起来很棒。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "gift-lc1",
+      "promptZh": "礼物送给谁？",
+      "options": ["家人", "同事", "老师"],
+      "answerIndex": 1
+    },
+    {
+      "id": "gift-lc2",
+      "promptZh": "店员的推荐是什么？",
+      "options": ["本地茶具", "明信片", "巧克力"],
+      "answerIndex": 0
+    },
+    {
+      "id": "gift-lc3",
+      "promptZh": "客户选了哪个颜色？",
+      "options": ["红色", "蓝色", "绿色"],
+      "answerIndex": 1
+    },
+    {
+      "id": "gift-lc4",
+      "promptZh": "贺卡免费吗？",
+      "options": ["免费", "10 元", "需买满 200"],
+      "answerIndex": 0
+    },
+    {
+      "id": "gift-lc5",
+      "promptZh": "总共付了多少钱？",
+      "options": ["88", "98", "108"],
+      "answerIndex": 1
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "airport-souvenir",
+  "titleZh": "机场候机厅购买伴手礼",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "airport-souvenir-shop",
+      "phrase": "duty-free / specialty shop",
+      "glossZh": "免税店 / 特产店",
+      "example": "I'm looking for a duty-free specialty shop."
+    },
+    {
+      "id": "airport-souvenir-souvenir",
+      "phrase": "souvenir / gift / local specialty",
+      "glossZh": "伴手礼 / 特产",
+      "example": "I'd like some local specialty souvenirs."
+    },
+    {
+      "id": "airport-souvenir-browse",
+      "phrase": "browse / look around",
+      "glossZh": "挑选 / 逛逛",
+      "example": "I'll browse for a bit."
+    },
+    {
+      "id": "airport-souvenir-expiry",
+      "phrase": "expiration date / shelf life",
+      "glossZh": "保质期",
+      "example": "What's the expiration date?"
+    },
+    {
+      "id": "airport-souvenir-checked",
+      "phrase": "checked baggage / check in",
+      "glossZh": "托运",
+      "example": "Can I put this in checked baggage?"
+    },
+    {
+      "id": "airport-souvenir-carry-on",
+      "phrase": "carry-on / hand luggage",
+      "glossZh": "随身行李",
+      "example": "Or should I keep it in carry-on?"
+    },
+    {
+      "id": "airport-souvenir-price",
+      "phrase": "price / how much",
+      "glossZh": "价格",
+      "example": "How much is this?"
+    },
+    {
+      "id": "airport-souvenir-pay",
+      "phrase": "pay / checkout",
+      "glossZh": "付款",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "airport-souvenir-pack",
+      "phrase": "pack / wrap / gift wrap",
+      "glossZh": "打包",
+      "example": "Could you pack it well, please?"
+    },
+    {
+      "id": "airport-souvenir-liquid",
+      "phrase": "liquid / cream limits",
+      "glossZh": "液体限制",
+      "example": "Are there liquid limits for carry-on?"
+    },
+    {
+      "id": "airport-souvenir-recommend",
+      "phrase": "What do you recommend?",
+      "glossZh": "有什么推荐？",
+      "example": "What do you recommend as a gift?"
+    },
+    {
+      "id": "airport-souvenir-tea",
+      "phrase": "tea / snacks / chocolate",
+      "glossZh": "茶叶 / 零食 / 巧克力",
+      "example": "I'll take the tea and local snacks."
+    },
+    {
+      "id": "airport-souvenir-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Here's your receipt."
+    },
+    {
+      "id": "airport-souvenir-total",
+      "phrase": "total",
+      "glossZh": "合计",
+      "example": "The total is forty-eight dollars."
+    },
+    {
+      "id": "airport-souvenir-bag",
+      "phrase": "shopping bag",
+      "glossZh": "购物袋",
+      "example": "Please put it in a shopping bag."
+    }
+  ],
+  "steps": [
+    {
+      "id": "airport-souvenir-s01",
+      "titleZh": "进入机场免税 / 特产店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm looking for local specialty souvenirs before my flight.",
+          "glossZh": "你好——登机前想买点当地特产伴手礼。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Welcome. Gifts and snacks are on the left; tea is at the back.",
+          "glossZh": "欢迎。礼品和零食在左边；茶叶在后面。"
+        }
+      ]
+    },
+    {
+      "id": "airport-souvenir-s02",
+      "titleZh": "挑选特产伴手礼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What do you recommend as a gift?",
+          "glossZh": "伴手礼有什么推荐？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Our local tea and honey snacks are popular. Easy to pack.",
+          "glossZh": "本地茶叶和蜂蜜零食很受欢迎。也好打包。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll take one tea set and two boxes of snacks.",
+          "glossZh": "我要一套茶叶和两盒零食。"
+        }
+      ]
+    },
+    {
+      "id": "airport-souvenir-s03",
+      "titleZh": "询问保质期、能否托运",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "What's the shelf life? And can I put these in checked baggage?",
+          "glossZh": "保质期多久？能放托运行李吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Tea lasts eighteen months; snacks twelve months. Both are fine in checked bags — no liquid limits.",
+          "glossZh": "茶叶十八个月；零食十二个月。都能托运——没有液体限制。"
+        },
+        {
+          "speaker": "You",
+          "text": "Great. I'll put them in checked baggage.",
+          "glossZh": "太好了。我放托运行李。"
+        }
+      ]
+    },
+    {
+      "id": "airport-souvenir-s04",
+      "titleZh": "确认价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is the total?",
+          "glossZh": "一共多少钱？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Tea is twenty-eight, snacks ten each — forty-eight dollars total.",
+          "glossZh": "茶叶二十八，零食各十——一共四十八美元。"
+        },
+        {
+          "speaker": "You",
+          "text": "Forty-eight is fine.",
+          "glossZh": "四十八可以。"
+        }
+      ]
+    },
+    {
+      "id": "airport-souvenir-s05",
+      "titleZh": "付款，打包好商品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll pay by card. Could you pack it well, please?",
+          "glossZh": "我刷卡。请帮我打包好。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure. Wrapped and in a shopping bag. Here's your receipt.",
+          "glossZh": "好的。已包好放进购物袋。这是收据。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks. Have a good day!",
+          "glossZh": "谢谢。祝顺利！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "airport-souvenir-lc1",
+      "promptZh": "店员推荐了什么？",
+      "options": [
+        "本地茶叶和蜂蜜零食",
+        "香水化妆品",
+        "电子产品"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "airport-souvenir-lc2",
+      "promptZh": "茶叶和零食的保质期分别是？",
+      "options": [
+        "六个月和三个月",
+        "十八个月和十二个月",
+        "两年和两年"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "airport-souvenir-lc3",
+      "promptZh": "这些商品能否托运？",
+      "options": [
+        "不能，必须随身",
+        "只能邮寄",
+        "可以托运，无液体限制"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "airport-souvenir-lc4",
+      "promptZh": "合计价格是多少？",
+      "options": [
+        "四十八美元",
+        "二十八美元",
+        "三十八美元"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "airport-souvenir-lc5",
+      "promptZh": "付款后店员做了什么？",
+      "options": [
+        "只给了收据",
+        "包好放进购物袋并给收据",
+        "直接装进托运行李"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

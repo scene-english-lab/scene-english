@@ -1,0 +1,267 @@
+{
+  "id": "dry-clean-fabric",
+  "titleZh": "干洗店咨询特殊面料清洗",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "dry-clean-fabric-shop",
+      "phrase": "dry cleaner's",
+      "glossZh": "干洗店",
+      "example": "I'd like to ask at the dry cleaner's."
+    },
+    {
+      "id": "dry-clean-fabric-garment",
+      "phrase": "garment / item",
+      "glossZh": "衣物",
+      "example": "I brought this garment in."
+    },
+    {
+      "id": "dry-clean-fabric-silk",
+      "phrase": "silk / wool / delicate fabric",
+      "glossZh": "丝绸 / 羊毛 / 特殊面料",
+      "example": "This is silk — a delicate fabric."
+    },
+    {
+      "id": "dry-clean-fabric-worry",
+      "phrase": "I'm worried it might get damaged",
+      "glossZh": "我担心会损坏",
+      "example": "I'm worried it might get damaged."
+    },
+    {
+      "id": "dry-clean-fabric-can-clean",
+      "phrase": "Can you clean this?",
+      "glossZh": "能不能清洗？",
+      "example": "Can you clean this fabric?"
+    },
+    {
+      "id": "dry-clean-fabric-risk",
+      "phrase": "risk / possible damage",
+      "glossZh": "风险 / 可能损坏",
+      "example": "What's the risk of cleaning it?"
+    },
+    {
+      "id": "dry-clean-fabric-method",
+      "phrase": "gentle / special cleaning",
+      "glossZh": "轻柔 / 特殊清洗",
+      "example": "We use a gentle special cleaning method."
+    },
+    {
+      "id": "dry-clean-fabric-price",
+      "phrase": "price / cost",
+      "glossZh": "价格",
+      "example": "How much will it cost?"
+    },
+    {
+      "id": "dry-clean-fabric-ready",
+      "phrase": "ready for pickup / pickup time",
+      "glossZh": "取件时间",
+      "example": "When will it be ready for pickup?"
+    },
+    {
+      "id": "dry-clean-fabric-insurance",
+      "phrase": "insurance / declared value",
+      "glossZh": "保价",
+      "example": "Do you offer insurance for high-value items?"
+    },
+    {
+      "id": "dry-clean-fabric-value",
+      "phrase": "declare the value",
+      "glossZh": "申报价值",
+      "example": "I'd like to declare the value."
+    },
+    {
+      "id": "dry-clean-fabric-hand-over",
+      "phrase": "hand over / leave with you",
+      "glossZh": "交给店员",
+      "example": "I'll hand it over to you."
+    },
+    {
+      "id": "dry-clean-fabric-ticket",
+      "phrase": "claim ticket / receipt",
+      "glossZh": "小票",
+      "example": "Keep your claim ticket."
+    },
+    {
+      "id": "dry-clean-fabric-careful",
+      "phrase": "Please be careful",
+      "glossZh": "请小心处理",
+      "example": "Please be careful with this fabric."
+    },
+    {
+      "id": "dry-clean-fabric-shrink",
+      "phrase": "shrink / color fade",
+      "glossZh": "缩水 / 褪色",
+      "example": "There's a small risk of shrink or color fade."
+    }
+  ],
+  "steps": [
+    {
+      "id": "dry-clean-fabric-s01",
+      "titleZh": "进店，拿出特殊面料衣物",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I brought this garment in. It's a special fabric.",
+          "glossZh": "你好——我带了这件衣服。是特殊面料。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Welcome. Let me take a look.",
+          "glossZh": "欢迎。我看一下。"
+        }
+      ]
+    },
+    {
+      "id": "dry-clean-fabric-s02",
+      "titleZh": "告知面料类型，担心损坏",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "It's silk with lace trim. I'm worried it might get damaged.",
+          "glossZh": "是带蕾丝的丝绸。我担心会弄坏。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "I understand. Silk is delicate — we'll treat it carefully.",
+          "glossZh": "理解。丝绸很娇贵——我们会小心处理。"
+        }
+      ]
+    },
+    {
+      "id": "dry-clean-fabric-s03",
+      "titleZh": "询问能不能清洗、风险",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Can you clean this? What's the risk?",
+          "glossZh": "能洗吗？有什么风险？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes, with gentle special cleaning. There's a small risk of shrink or slight color fade.",
+          "glossZh": "可以，用轻柔特殊清洗。有轻微缩水或褪色的风险。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay — as long as you're careful.",
+          "glossZh": "好——只要你们小心处理就行。"
+        }
+      ]
+    },
+    {
+      "id": "dry-clean-fabric-s04",
+      "titleZh": "确认价格、取件时间",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much will it cost? And when can I pick it up?",
+          "glossZh": "多少钱？什么时候能取？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Thirty-five dollars. Ready in three days — Friday afternoon.",
+          "glossZh": "三十五美元。三天好——周五下午可取。"
+        },
+        {
+          "speaker": "You",
+          "text": "Friday afternoon works for me.",
+          "glossZh": "周五下午可以。"
+        }
+      ]
+    },
+    {
+      "id": "dry-clean-fabric-s05",
+      "titleZh": "确认是否保价",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do you offer insurance? I'd like to declare the value — about two hundred dollars.",
+          "glossZh": "可以保价吗？我想申报价值——大约两百美元。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Yes. Declared-value insurance is five dollars extra. We'll note it on the ticket.",
+          "glossZh": "可以。保价另加五美元。我们会写在小票上。"
+        },
+        {
+          "speaker": "You",
+          "text": "Please add the insurance.",
+          "glossZh": "请加上保价。"
+        }
+      ]
+    },
+    {
+      "id": "dry-clean-fabric-s06",
+      "titleZh": "交给店员，收好小票",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll hand it over to you. Please be careful.",
+          "glossZh": "我交给您了。请小心。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Here's your claim ticket. Keep it for pickup on Friday.",
+          "glossZh": "这是取件小票。周五取件时请带上。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Thanks!",
+          "glossZh": "好了。谢谢！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "dry-clean-fabric-lc1",
+      "promptZh": "衣物是什么面料？",
+      "options": [
+        "带蕾丝的丝绸",
+        "纯棉牛仔",
+        "普通化纤"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "dry-clean-fabric-lc2",
+      "promptZh": "清洗可能有什么风险？",
+      "options": [
+        "完全无风险",
+        "轻微缩水或褪色",
+        "一定会破损"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "dry-clean-fabric-lc3",
+      "promptZh": "价格和取件时间是？",
+      "options": [
+        "二十美元，明天",
+        "五十美元，下周",
+        "三十五美元，周五下午"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "dry-clean-fabric-lc4",
+      "promptZh": "保价申报价值和加收费用是？",
+      "options": [
+        "两百美元，另加五美元",
+        "一百美元，免费",
+        "五百美元，另加二十美元"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "dry-clean-fabric-lc5",
+      "promptZh": "离开时顾客拿到了什么？",
+      "options": [
+        "优惠券",
+        "取件小票",
+        "会员卡"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}

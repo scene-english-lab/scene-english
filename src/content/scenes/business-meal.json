@@ -1,0 +1,319 @@
+{
+  "id": "business-meal",
+  "titleZh": "餐厅商务简餐流程",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "business-meal-entrance",
+      "phrase": "restaurant entrance",
+      "glossZh": "餐厅门口",
+      "example": "Let's meet at the restaurant entrance."
+    },
+    {
+      "id": "business-meal-host",
+      "phrase": "host / hostess",
+      "glossZh": "接待员",
+      "example": "The host will seat you."
+    },
+    {
+      "id": "business-meal-party",
+      "phrase": "party of…",
+      "glossZh": "……人用餐",
+      "example": "A party of three, please."
+    },
+    {
+      "id": "business-meal-table",
+      "phrase": "table for…",
+      "glossZh": "……人的位子",
+      "example": "A table for three, please."
+    },
+    {
+      "id": "business-meal-menu",
+      "phrase": "menu",
+      "glossZh": "菜单",
+      "example": "Here's the menu."
+    },
+    {
+      "id": "business-meal-recommend",
+      "phrase": "What do you recommend?",
+      "glossZh": "有什么推荐？",
+      "example": "What do you recommend today?"
+    },
+    {
+      "id": "business-meal-allergy",
+      "phrase": "I'm allergic to…",
+      "glossZh": "我对……过敏",
+      "example": "I'm allergic to peanuts."
+    },
+    {
+      "id": "business-meal-no",
+      "phrase": "No…, please / without…",
+      "glossZh": "请不要…… / 不要加……",
+      "example": "No cilantro, please."
+    },
+    {
+      "id": "business-meal-order",
+      "phrase": "I'd like to order…",
+      "glossZh": "我想点……",
+      "example": "I'd like to order the grilled fish."
+    },
+    {
+      "id": "business-meal-ready",
+      "phrase": "Are you ready to order?",
+      "glossZh": "可以点单了吗？",
+      "example": "Are you ready to order?"
+    },
+    {
+      "id": "business-meal-wait",
+      "phrase": "It'll be about… minutes",
+      "glossZh": "大约要等……分钟",
+      "example": "It'll be about fifteen minutes."
+    },
+    {
+      "id": "business-meal-chat",
+      "phrase": "How's the project going?",
+      "glossZh": "项目进展怎么样？",
+      "example": "How's the project going?"
+    },
+    {
+      "id": "business-meal-wave",
+      "phrase": "Excuse me — could we get the check?",
+      "glossZh": "打扰一下——能买单吗？",
+      "example": "Excuse me — could we get the check?"
+    },
+    {
+      "id": "business-meal-check",
+      "phrase": "the check / the bill",
+      "glossZh": "账单",
+      "example": "Could we have the check, please?"
+    },
+    {
+      "id": "business-meal-split",
+      "phrase": "split the bill",
+      "glossZh": "分开付 / AA",
+      "example": "Shall we split the bill?"
+    },
+    {
+      "id": "business-meal-card",
+      "phrase": "pay by card",
+      "glossZh": "刷卡支付",
+      "example": "I'll pay by card."
+    },
+    {
+      "id": "business-meal-tip",
+      "phrase": "tip / service charge",
+      "glossZh": "小费 / 服务费",
+      "example": "Is service charge included?"
+    },
+    {
+      "id": "business-meal-receipt",
+      "phrase": "receipt",
+      "glossZh": "收据",
+      "example": "Could I have a receipt, please?"
+    },
+    {
+      "id": "business-meal-water",
+      "phrase": "water, please",
+      "glossZh": "请来点水",
+      "example": "Could we have some water, please?"
+    },
+    {
+      "id": "business-meal-enjoy",
+      "phrase": "Enjoy your meal",
+      "glossZh": "请慢用",
+      "example": "Enjoy your meal."
+    }
+  ],
+  "steps": [
+    {
+      "id": "business-meal-s01",
+      "titleZh": "走到餐厅门口",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "We're here. This is the restaurant entrance.",
+          "glossZh": "到了。这是餐厅门口。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Good. Let's go in.",
+          "glossZh": "好。我们进去吧。"
+        }
+      ]
+    },
+    {
+      "id": "business-meal-s02",
+      "titleZh": "接待人员上前询问人数",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Hi — how many people today?",
+          "glossZh": "您好——今天几位？"
+        },
+        {
+          "speaker": "You",
+          "text": "A table for three, please.",
+          "glossZh": "三位，谢谢。"
+        },
+        {
+          "speaker": "Host",
+          "text": "Right this way.",
+          "glossZh": "请这边走。"
+        }
+      ]
+    },
+    {
+      "id": "business-meal-s03",
+      "titleZh": "入座，递上菜单",
+      "turns": [
+        {
+          "speaker": "Host",
+          "text": "Here you are. Here's the menu. Enjoy.",
+          "glossZh": "请坐。这是菜单。请慢慢看。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. Could we have some water, please?",
+          "glossZh": "谢谢。能先来点水吗？"
+        }
+      ]
+    },
+    {
+      "id": "business-meal-s04",
+      "titleZh": "询问推荐菜品、说明忌口",
+      "turns": [
+        {
+          "speaker": "Waiter",
+          "text": "Are you ready to order? Or do you have any questions?",
+          "glossZh": "可以点了吗？还是有什么想问的？"
+        },
+        {
+          "speaker": "You",
+          "text": "What do you recommend today?",
+          "glossZh": "今天有什么推荐？"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "The grilled fish and the steak are popular.",
+          "glossZh": "烤鱼和牛排比较受欢迎。"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm allergic to peanuts. And no cilantro, please.",
+          "glossZh": "我对花生过敏。另外请不要香菜。"
+        }
+      ]
+    },
+    {
+      "id": "business-meal-s05",
+      "titleZh": "完成点单，等待上菜",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like the grilled fish, please. And a side salad.",
+          "glossZh": "我要烤鱼，再加一份配菜沙拉。"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Got it. It'll be about fifteen minutes. Enjoy.",
+          "glossZh": "好的。大约十五分钟。请稍等。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. We'll wait.",
+          "glossZh": "谢谢。我们等着。"
+        }
+      ]
+    },
+    {
+      "id": "business-meal-s06",
+      "titleZh": "用餐期间和同事闲聊",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "How's the project going?",
+          "glossZh": "项目进展怎么样？"
+        },
+        {
+          "speaker": "You",
+          "text": "Pretty well. We're almost ready for the launch.",
+          "glossZh": "还不错。差不多要上线了。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Great. We can talk more after lunch.",
+          "glossZh": "很好。午饭后再细聊。"
+        }
+      ]
+    },
+    {
+      "id": "business-meal-s07",
+      "titleZh": "用餐结束，招手示意服务员",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Excuse me — could we get the check?",
+          "glossZh": "打扰一下——能买单吗？"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Of course. I'll bring it right away.",
+          "glossZh": "好的。马上给您。"
+        }
+      ]
+    },
+    {
+      "id": "business-meal-s08",
+      "titleZh": "核对账单，买单",
+      "turns": [
+        {
+          "speaker": "Waiter",
+          "text": "Here's the bill. Service charge is included.",
+          "glossZh": "这是账单。已含服务费。"
+        },
+        {
+          "speaker": "You",
+          "text": "Looks good. I'll pay by card. Could I have a receipt?",
+          "glossZh": "没问题。我刷卡。能给收据吗？"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Sure. Thank you. Have a nice day!",
+          "glossZh": "好的。谢谢。祝您愉快！"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bm-lc1",
+      "promptZh": "一共几位用餐？",
+      "options": ["两位", "三位", "四位"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bm-lc2",
+      "promptZh": "你对什么过敏、不要什么？",
+      "options": ["海鲜过敏，不要洋葱", "花生过敏，不要香菜", "牛奶过敏，不要辣椒"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bm-lc3",
+      "promptZh": "服务员推荐了什么？",
+      "options": ["披萨和意面", "汤和沙拉", "烤鱼和牛排"],
+      "answerIndex": 2
+    },
+    {
+      "id": "bm-lc4",
+      "promptZh": "上菜大约要等多久？",
+      "options": ["十五分钟", "五分钟", "半小时"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bm-lc5",
+      "promptZh": "买单时账单包含什么？",
+      "options": ["不含任何费用", "已含服务费", "还要另付小费"],
+      "answerIndex": 1
+    }
+  ]
+}

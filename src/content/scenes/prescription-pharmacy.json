@@ -1,0 +1,235 @@
+{
+  "id": "prescription-pharmacy",
+  "titleZh": "在药店购买处方药",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "rx-prescription",
+      "phrase": "prescription",
+      "glossZh": "处方",
+      "example": "I have a prescription from the doctor."
+    },
+    {
+      "id": "rx-pharmacist",
+      "phrase": "pharmacist",
+      "glossZh": "药师",
+      "example": "The pharmacist will check your prescription."
+    },
+    {
+      "id": "rx-review",
+      "phrase": "review the prescription",
+      "glossZh": "审核处方",
+      "example": "Please wait while I review the prescription."
+    },
+    {
+      "id": "rx-dosage",
+      "phrase": "dosage",
+      "glossZh": "剂量",
+      "example": "The dosage is one tablet twice a day."
+    },
+    {
+      "id": "rx-contraindication",
+      "phrase": "contraindication",
+      "glossZh": "用药禁忌",
+      "example": "Are there any contraindications with my other medicine?"
+    },
+    {
+      "id": "rx-allergy",
+      "phrase": "allergic to",
+      "glossZh": "对……过敏",
+      "example": "I'm allergic to penicillin."
+    },
+    {
+      "id": "rx-in-stock",
+      "phrase": "in stock",
+      "glossZh": "有库存",
+      "example": "Is this medicine in stock?"
+    },
+    {
+      "id": "rx-generic",
+      "phrase": "generic version",
+      "glossZh": "仿制药 / 同成分药",
+      "example": "Do you have a generic version?"
+    },
+    {
+      "id": "rx-checkout",
+      "phrase": "checkout counter",
+      "glossZh": "收银台",
+      "example": "Please pay at the checkout counter."
+    },
+    {
+      "id": "rx-take-with-food",
+      "phrase": "take it with food",
+      "glossZh": "随餐服用",
+      "example": "Take it with food to protect your stomach."
+    },
+    {
+      "id": "rx-side-effects",
+      "phrase": "side effects",
+      "glossZh": "副作用",
+      "example": "It may cause drowsiness as a side effect."
+    },
+    {
+      "id": "rx-finish-course",
+      "phrase": "finish the full course",
+      "glossZh": "吃完整个疗程",
+      "example": "Please finish the full course."
+    },
+    {
+      "id": "rx-refill",
+      "phrase": "refill",
+      "glossZh": "续配",
+      "example": "Can I get a refill next week?"
+    }
+  ],
+  "steps": [
+    {
+      "id": "rx-s01",
+      "titleZh": "带着处方前往药店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have a prescription from the doctor. Can I get it filled here?",
+          "glossZh": "我有医生的处方。能在这里配药吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes. Please take it to the pharmacist at the back counter.",
+          "glossZh": "可以。请拿到后面柜台的药师那里。"
+        }
+      ]
+    },
+    {
+      "id": "rx-s02",
+      "titleZh": "把处方给到药师审核",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Here's the prescription. It's for a throat infection.",
+          "glossZh": "这是处方。是喉咙感染。"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Thank you. Please wait a few minutes while I review it.",
+          "glossZh": "谢谢。请稍等几分钟，我审核一下。"
+        }
+      ]
+    },
+    {
+      "id": "rx-s03",
+      "titleZh": "药师核对处方信息、用药禁忌",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Are you allergic to any medicine?",
+          "glossZh": "您对什么药过敏吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "I'm allergic to penicillin. I'm also taking blood pressure medicine.",
+          "glossZh": "我对青霉素过敏。我还在吃降压药。"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "This prescription doesn't contain penicillin, and it's safe with your other medicine.",
+          "glossZh": "这个处方不含青霉素，和您的降压药也不冲突。"
+        }
+      ]
+    },
+    {
+      "id": "rx-s04",
+      "titleZh": "确认药品库存",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "We have the tablets in stock, but only the brand version.",
+          "glossZh": "片剂有库存，但只有原厂品牌。"
+        },
+        {
+          "speaker": "You",
+          "text": "That's fine. How many tablets are in a box?",
+          "glossZh": "可以。一盒多少片？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "Twelve tablets — enough for six days.",
+          "glossZh": "十二片——够吃六天。"
+        }
+      ]
+    },
+    {
+      "id": "rx-s05",
+      "titleZh": "收银台结算",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'll take one box. How much is it?",
+          "glossZh": "我要一盒。多少钱？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "It's 46. You can pay at the checkout counter.",
+          "glossZh": "46 元。请到收银台付款。"
+        }
+      ]
+    },
+    {
+      "id": "rx-s06",
+      "titleZh": "药师交代服用方法、注意事项",
+      "turns": [
+        {
+          "speaker": "Pharmacist",
+          "text": "Take one tablet twice a day, with food. Finish the full course.",
+          "glossZh": "每天两次，每次一片，随餐服用。吃完整个疗程。"
+        },
+        {
+          "speaker": "You",
+          "text": "Any side effects I should watch for?",
+          "glossZh": "有什么副作用要注意吗？"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "It may make you sleepy. Don't drive if you feel drowsy.",
+          "glossZh": "可能会犯困。如果困就不要开车。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Thanks for the clear instructions.",
+          "glossZh": "明白了。谢谢讲解。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "rx-lc1",
+      "promptZh": "处方应该交给谁？",
+      "options": ["收银员", "药师", "医生"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rx-lc2",
+      "promptZh": "客户对什么药过敏？",
+      "options": ["青霉素", "阿司匹林", "布洛芬"],
+      "answerIndex": 0
+    },
+    {
+      "id": "rx-lc3",
+      "promptZh": "一盒有多少片？",
+      "options": ["6 片", "12 片", "24 片"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rx-lc4",
+      "promptZh": "药应该怎么吃？",
+      "options": ["每天一次空腹", "每天两次随餐", "睡前一次"],
+      "answerIndex": 1
+    },
+    {
+      "id": "rx-lc5",
+      "promptZh": "可能的副作用是什么？",
+      "options": ["犯困", "头痛", "皮疹"],
+      "answerIndex": 0
+    }
+  ]
+}

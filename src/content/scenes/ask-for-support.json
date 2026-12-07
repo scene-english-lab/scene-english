@@ -1,0 +1,313 @@
+{
+  "id": "ask-for-support",
+  "titleZh": "请别的团队帮忙支持工作",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "afs-hello",
+      "phrase": "Do you have a minute?",
+      "glossZh": "你有一分钟吗？",
+      "example": "Hey Priya — do you have a minute?"
+    },
+    {
+      "id": "afs-context",
+      "phrase": "Quick context...",
+      "glossZh": "简单说一下背景……",
+      "example": "Quick context — we're launching the portal next week."
+    },
+    {
+      "id": "afs-need",
+      "phrase": "I need your help with...",
+      "glossZh": "我需要你帮忙……",
+      "example": "I need your help with the API review."
+    },
+    {
+      "id": "afs-specific",
+      "phrase": "Specifically, could you...?",
+      "glossZh": "具体来说，你能不能……？",
+      "example": "Specifically, could you review the auth endpoints?"
+    },
+    {
+      "id": "afs-urgent",
+      "phrase": "This is fairly urgent",
+      "glossZh": "这件事比较紧急",
+      "example": "This is fairly urgent — we need it by Thursday."
+    },
+    {
+      "id": "afs-deadline",
+      "phrase": "We need this by...",
+      "glossZh": "我们需要在……之前完成",
+      "example": "We need this by end of day Thursday."
+    },
+    {
+      "id": "afs-bandwidth",
+      "phrase": "Do you have bandwidth?",
+      "glossZh": "你现在排期还有空吗？",
+      "example": "Do you have bandwidth this week?"
+    },
+    {
+      "id": "afs-capacity",
+      "phrase": "How's your capacity looking?",
+      "glossZh": "你目前产能怎么样？",
+      "example": "How's your capacity looking through Friday?"
+    },
+    {
+      "id": "afs-alternative",
+      "phrase": "If you're stretched, we could...",
+      "glossZh": "如果你太忙，我们可以……",
+      "example": "If you're stretched, we could slim the scope."
+    },
+    {
+      "id": "afs-option",
+      "phrase": "Would it help if...?",
+      "glossZh": "如果……会不会好一点？",
+      "example": "Would it help if I drafted the checklist first?"
+    },
+    {
+      "id": "afs-tradeoff",
+      "phrase": "We can deprioritize...",
+      "glossZh": "我们可以把……优先级调低",
+      "example": "We can deprioritize the nice-to-haves."
+    },
+    {
+      "id": "afs-confirm",
+      "phrase": "So just to confirm...",
+      "glossZh": "确认一下……",
+      "example": "So just to confirm — you'll review by Thursday noon?"
+    },
+    {
+      "id": "afs-thanks",
+      "phrase": "I really appreciate it",
+      "glossZh": "真心感谢",
+      "example": "I really appreciate it — this unblocks us."
+    },
+    {
+      "id": "afs-owe",
+      "phrase": "I owe you one",
+      "glossZh": "我欠你一个人情",
+      "example": "I owe you one — thanks again."
+    },
+    {
+      "id": "afs-blocker",
+      "phrase": "We're blocked without...",
+      "glossZh": "没有……我们就卡住了",
+      "example": "We're blocked without the security sign-off."
+    },
+    {
+      "id": "afs-estimate",
+      "phrase": "It should take about...",
+      "glossZh": "大概需要……",
+      "example": "It should take about two hours."
+    },
+    {
+      "id": "afs-async",
+      "phrase": "Happy to do this async",
+      "glossZh": "异步处理也行",
+      "example": "Happy to do this async if that's easier."
+    },
+    {
+      "id": "afs-ping",
+      "phrase": "Mind if I ping you...?",
+      "glossZh": "我可以……再提醒你吗？",
+      "example": "Mind if I ping you Wednesday if I haven't heard back?"
+    },
+    {
+      "id": "afs-scope",
+      "phrase": "We can keep the scope small",
+      "glossZh": "我们可以把范围收小",
+      "example": "We can keep the scope small — just the critical paths."
+    },
+    {
+      "id": "afs-grateful",
+      "phrase": "Thanks for being flexible",
+      "glossZh": "谢谢你灵活配合",
+      "example": "Thanks for being flexible on timing."
+    }
+  ],
+  "steps": [
+    {
+      "id": "afs-s01",
+      "titleZh": "找到对方同事，礼貌打招呼",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hey Priya — do you have a minute?",
+          "glossZh": "嗨 Priya——你有一分钟吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Sure, what's up?",
+          "glossZh": "当然，怎么了？"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks — I wanted to ask about some support from your team.",
+          "glossZh": "谢谢——想跟你聊聊你们团队能不能给点支持。"
+        }
+      ]
+    },
+    {
+      "id": "afs-s02",
+      "titleZh": "说明自己这边的项目背景",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Quick context — we're launching the client portal next week, and security review is on the critical path.",
+          "glossZh": "简单说背景——我们下周要上线客户门户，安全评审在关键路径上。"
+        },
+        {
+          "speaker": "You",
+          "text": "We're blocked without a sign-off on the auth endpoints.",
+          "glossZh": "没有认证接口的签字放行，我们就卡住了。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Okay, I see why you're asking. What do you need exactly?",
+          "glossZh": "好，明白你为什么来找我。你具体需要什么？"
+        }
+      ]
+    },
+    {
+      "id": "afs-s03",
+      "titleZh": "清晰说明我需要对方提供什么支持",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I need your help with a focused API review. Specifically, could you check the login and token refresh flows?",
+          "glossZh": "我需要你帮忙做一次聚焦的 API 评审。具体来说，能不能看登录和 token 刷新流程？"
+        },
+        {
+          "speaker": "You",
+          "text": "It should take about two hours. Happy to do this async — I can send a checklist and a staging link.",
+          "glossZh": "大概两小时。异步也行——我可以发清单和预发环境链接。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "That scope sounds manageable. When do you need it?",
+          "glossZh": "范围听起来可控。你什么时候要？"
+        }
+      ]
+    },
+    {
+      "id": "afs-s04",
+      "titleZh": "说明这个需求的时间紧急程度",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "This is fairly urgent — we need this by end of day Thursday so we can still hit Monday's launch.",
+          "glossZh": "比较紧急——周四下班前需要，这样周一还能赶上线。"
+        },
+        {
+          "speaker": "You",
+          "text": "If Thursday slips, we lose the launch window.",
+          "glossZh": "如果周四赶不上，上线窗口就没了。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Got it. Let me think about my week.",
+          "glossZh": "明白。我看看这周安排。"
+        }
+      ]
+    },
+    {
+      "id": "afs-s05",
+      "titleZh": "询问对方当前排期是否有空",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Do you have bandwidth this week? How's your capacity looking through Friday?",
+          "glossZh": "你这周还有空吗？到周五产能怎么样？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Honestly, I'm pretty loaded — two other reviews and an incident follow-up.",
+          "glossZh": "说实话挺满的——还有两个评审和一个故障复盘。"
+        },
+        {
+          "speaker": "You",
+          "text": "Understood. No pressure — I don't want to dump this on you blindly.",
+          "glossZh": "理解。不硬压——我不想盲目甩给你。"
+        }
+      ]
+    },
+    {
+      "id": "afs-s06",
+      "titleZh": "如果对方压力大，一起商量替代方案",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "If you're stretched, we could keep the scope small — just the critical paths — and skip the nice-to-haves.",
+          "glossZh": "如果你太忙，我们可以把范围收小——只看关键路径，非必需的先跳过。"
+        },
+        {
+          "speaker": "You",
+          "text": "Would it help if I drafted the checklist and marked P0 items first?",
+          "glossZh": "如果我先写好清单并标出 P0，会不会好一点？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yes. We can deprioritize the secondary endpoints. If you send the P0 list today, I can do a two-hour pass Wednesday morning.",
+          "glossZh": "可以。次要接口优先级先调低。你今天把 P0 清单发来，我周三上午抽两小时看。"
+        },
+        {
+          "speaker": "You",
+          "text": "Perfect. Thanks for being flexible.",
+          "glossZh": "太好了。谢谢你灵活配合。"
+        }
+      ]
+    },
+    {
+      "id": "afs-s07",
+      "titleZh": "确认对方答应支持，表达感谢",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "So just to confirm — you'll review the P0 auth flows Wednesday morning, and we'll aim to finish by Thursday noon?",
+          "glossZh": "确认一下——你周三上午评审 P0 认证流程，我们争取周四中午前完成？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yes. Mind if I ping you if something blocks me mid-review?",
+          "glossZh": "对。评审中途卡住的话，我可以找你吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Please do. I really appreciate it — this unblocks us. I owe you one.",
+          "glossZh": "务必找我。真心感谢——这能解开我们的阻塞。我欠你一个人情。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "afs-lc1",
+      "promptZh": "学习者需要对方支持什么？",
+      "options": ["认证相关 API 评审", "改 Logo", "订会议室"],
+      "answerIndex": 0
+    },
+    {
+      "id": "afs-lc2",
+      "promptZh": "最迟什么时候需要完成？",
+      "options": ["下个月", "周四下班前", "没有期限"],
+      "answerIndex": 1
+    },
+    {
+      "id": "afs-lc3",
+      "promptZh": "对方一开始产能如何？",
+      "options": ["完全空闲", "已离职", "排期很满"],
+      "answerIndex": 2
+    },
+    {
+      "id": "afs-lc4",
+      "promptZh": "双方最终的替代方案是？",
+      "options": ["取消上线", "只看 P0 关键路径，周三上午两小时", "换别的公司"],
+      "answerIndex": 1
+    },
+    {
+      "id": "afs-lc5",
+      "promptZh": "确认后学习者如何收尾？",
+      "options": ["确认安排并表达感谢", "没有道谢就走了", "要求对方加班到深夜"],
+      "answerIndex": 0
+    }
+  ]
+}

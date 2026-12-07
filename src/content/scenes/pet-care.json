@@ -1,0 +1,826 @@
+{
+  "id": "pet-care",
+  "titleZh": "宠物就诊、购物与美容",
+  "wave": "A",
+  "vocab": [
+    {
+      "id": "pet-clinic-vet",
+      "phrase": "vet / veterinary clinic",
+      "glossZh": "宠物医院 / 兽医诊所",
+      "example": "I'm taking my dog to the vet."
+    },
+    {
+      "id": "pet-clinic-appointment",
+      "phrase": "appointment",
+      "glossZh": "预约",
+      "example": "I have an appointment at three."
+    },
+    {
+      "id": "pet-clinic-check-in",
+      "phrase": "check in / register",
+      "glossZh": "登记 / 报到",
+      "example": "I'd like to check in for my appointment."
+    },
+    {
+      "id": "pet-clinic-pet-name",
+      "phrase": "pet's name",
+      "glossZh": "宠物名字",
+      "example": "My dog's name is Milo."
+    },
+    {
+      "id": "pet-clinic-waiting-room",
+      "phrase": "waiting room",
+      "glossZh": "候诊区",
+      "example": "Please take a seat in the waiting room."
+    },
+    {
+      "id": "pet-clinic-called",
+      "phrase": "Your name will be called",
+      "glossZh": "会叫到你的名字",
+      "example": "We'll call your name when the doctor is ready."
+    },
+    {
+      "id": "pet-clinic-symptoms",
+      "phrase": "symptoms",
+      "glossZh": "症状",
+      "example": "What symptoms has your pet been showing?"
+    },
+    {
+      "id": "pet-clinic-not-eating",
+      "phrase": "not eating / throwing up",
+      "glossZh": "不吃东西 / 呕吐",
+      "example": "He's not eating and threw up twice."
+    },
+    {
+      "id": "pet-clinic-exam",
+      "phrase": "exam / checkup",
+      "glossZh": "检查",
+      "example": "I'd like to do a quick exam."
+    },
+    {
+      "id": "pet-clinic-test",
+      "phrase": "blood test / X-ray",
+      "glossZh": "抽血化验 / 拍 X 光",
+      "example": "We may need a blood test."
+    },
+    {
+      "id": "pet-clinic-diagnosis",
+      "phrase": "diagnosis / treatment plan",
+      "glossZh": "诊断 / 治疗方案",
+      "example": "Here's the treatment plan I recommend."
+    },
+    {
+      "id": "pet-clinic-medication",
+      "phrase": "medication / medicine",
+      "glossZh": "药物",
+      "example": "Give this medication twice a day."
+    },
+    {
+      "id": "pet-clinic-dosage",
+      "phrase": "dosage / how often",
+      "glossZh": "剂量 / 服用频率",
+      "example": "What's the dosage?"
+    },
+    {
+      "id": "pet-clinic-cost",
+      "phrase": "How much will this cost?",
+      "glossZh": "大概要多少钱？",
+      "example": "How much will the exam and medicine cost?"
+    },
+    {
+      "id": "pet-clinic-pay",
+      "phrase": "pay at the front desk",
+      "glossZh": "在前台缴费",
+      "example": "You can pay at the front desk."
+    },
+    {
+      "id": "pet-clinic-care",
+      "phrase": "care instructions",
+      "glossZh": "护理 / 喂养注意事项",
+      "example": "Any special care instructions at home?"
+    },
+    {
+      "id": "pet-clinic-follow-up",
+      "phrase": "follow-up visit",
+      "glossZh": "复诊",
+      "example": "Come back for a follow-up in a week."
+    },
+    {
+      "id": "pet-clinic-leash",
+      "phrase": "keep on a leash",
+      "glossZh": "拴好牵引绳",
+      "example": "Please keep your dog on a leash."
+    },
+    {
+      "id": "pet-store-enter",
+      "phrase": "pet store / pet shop",
+      "glossZh": "宠物店",
+      "example": "I'm looking for the pet store."
+    },
+    {
+      "id": "pet-store-pet",
+      "phrase": "I have a… / my dog / my cat",
+      "glossZh": "我家有…… / 我的狗 / 我的猫",
+      "example": "I have a two-year-old corgi."
+    },
+    {
+      "id": "pet-store-food",
+      "phrase": "dog food / cat food / kibble",
+      "glossZh": "狗粮 / 猫粮 / 干粮",
+      "example": "I need a bag of dog food."
+    },
+    {
+      "id": "pet-store-treats",
+      "phrase": "treats / snacks",
+      "glossZh": "零食 / 奖励零食",
+      "example": "Do you have soft training treats?"
+    },
+    {
+      "id": "pet-store-toys",
+      "phrase": "toys / chew toy",
+      "glossZh": "玩具 / 磨牙玩具",
+      "example": "I'm looking for a durable chew toy."
+    },
+    {
+      "id": "pet-store-recommend",
+      "phrase": "What do you recommend?",
+      "glossZh": "你推荐什么？",
+      "example": "What do you recommend for a small dog?"
+    },
+    {
+      "id": "pet-store-feeding",
+      "phrase": "feeding instructions / how much to feed",
+      "glossZh": "喂食说明 / 喂多少",
+      "example": "How much should I feed per day?"
+    },
+    {
+      "id": "pet-store-suitable",
+      "phrase": "suitable for… / good for…",
+      "glossZh": "适合…… / 对……好",
+      "example": "Is this suitable for puppies?"
+    },
+    {
+      "id": "pet-store-allergy",
+      "phrase": "grain-free / sensitive stomach",
+      "glossZh": "无谷 / 肠胃敏感",
+      "example": "He has a sensitive stomach."
+    },
+    {
+      "id": "pet-store-price",
+      "phrase": "How much is this? / What's the price?",
+      "glossZh": "这个多少钱？",
+      "example": "How much is this bag?"
+    },
+    {
+      "id": "pet-store-checkout",
+      "phrase": "check out / pay at the counter",
+      "glossZh": "结账 / 去柜台付款",
+      "example": "I'd like to check out, please."
+    },
+    {
+      "id": "pet-store-bag",
+      "phrase": "Could you bag these?",
+      "glossZh": "能帮我装袋吗？",
+      "example": "Could you bag these for me?"
+    },
+    {
+      "id": "pet-store-size",
+      "phrase": "small breed / large bag",
+      "glossZh": "小型犬 / 大包装",
+      "example": "Do you have a smaller bag for small breeds?"
+    },
+    {
+      "id": "pet-store-brand",
+      "phrase": "brand / this formula",
+      "glossZh": "品牌 / 这个配方",
+      "example": "Is this formula okay to switch to gradually?"
+    },
+    {
+      "id": "pet-store-total",
+      "phrase": "What's the total?",
+      "glossZh": "一共多少？",
+      "example": "What's the total?"
+    },
+    {
+      "id": "pet-store-thanks",
+      "phrase": "Thanks for your help",
+      "glossZh": "谢谢帮忙",
+      "example": "Thanks for your help. We'll take these."
+    },
+    {
+      "id": "pet-grooming-shop",
+      "phrase": "pet shop / grooming salon",
+      "glossZh": "宠物店 / 美容店",
+      "example": "I'd like to bring my dog to the grooming salon."
+    },
+    {
+      "id": "pet-grooming-bath",
+      "phrase": "bath / wash",
+      "glossZh": "洗澡",
+      "example": "Can I book a bath for my dog?"
+    },
+    {
+      "id": "pet-grooming-trim",
+      "phrase": "trim / haircut",
+      "glossZh": "修剪 / 美容剪毛",
+      "example": "A bath and a trim, please."
+    },
+    {
+      "id": "pet-grooming-service",
+      "phrase": "grooming service / package",
+      "glossZh": "美容项目 / 套餐",
+      "example": "Which grooming package do you recommend?"
+    },
+    {
+      "id": "pet-grooming-temperament",
+      "phrase": "temperament / habits",
+      "glossZh": "习性 / 性格",
+      "example": "He's friendly but a bit nervous around clippers."
+    },
+    {
+      "id": "pet-grooming-allergy",
+      "phrase": "allergies / sensitive skin",
+      "glossZh": "过敏 / 皮肤敏感",
+      "example": "He has sensitive skin — no strong fragrance, please."
+    },
+    {
+      "id": "pet-grooming-price",
+      "phrase": "price / how much",
+      "glossZh": "价格",
+      "example": "How much is a bath and trim?"
+    },
+    {
+      "id": "pet-grooming-duration",
+      "phrase": "how long will it take?",
+      "glossZh": "需要多久？",
+      "example": "How long will it take?"
+    },
+    {
+      "id": "pet-grooming-contact",
+      "phrase": "leave a contact number",
+      "glossZh": "留下联系方式",
+      "example": "I'll leave my phone number."
+    },
+    {
+      "id": "pet-grooming-wait",
+      "phrase": "wait / we'll call you",
+      "glossZh": "等候 / 我们会通知你",
+      "example": "We'll call you when he's ready."
+    },
+    {
+      "id": "pet-grooming-ready",
+      "phrase": "ready for pickup",
+      "glossZh": "可以取宠了",
+      "example": "Your dog is ready for pickup."
+    },
+    {
+      "id": "pet-grooming-check",
+      "phrase": "check the result / look over",
+      "glossZh": "检查效果",
+      "example": "Let me check the trim."
+    },
+    {
+      "id": "pet-grooming-pay",
+      "phrase": "pay and leave",
+      "glossZh": "付款离开",
+      "example": "I'll pay by card and head out."
+    },
+    {
+      "id": "pet-grooming-breed",
+      "phrase": "breed / size",
+      "glossZh": "品种 / 体型",
+      "example": "He's a medium-sized poodle mix."
+    },
+    {
+      "id": "pet-grooming-nail",
+      "phrase": "nail trim",
+      "glossZh": "剪指甲",
+      "example": "Please include a nail trim."
+    },
+    {
+      "id": "pet-grooming-calm",
+      "phrase": "keep him calm",
+      "glossZh": "让他保持安静",
+      "example": "Please keep him calm during the trim."
+    }
+  ],
+  "steps": [
+    {
+      "id": "pet-clinic-s01",
+      "titleZh": "抵达宠物医院",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Okay, Milo — we're at the veterinary clinic.",
+          "glossZh": "好了，Milo——我们到宠物医院了。"
+        },
+        {
+          "speaker": "Sign",
+          "text": "Please keep pets on a leash. Check in at the front desk.",
+          "glossZh": "请给宠物拴好牵引绳。请到前台登记。"
+        }
+      ],
+      "chapterZh": "宠物医院带宠物就诊"
+    },
+    {
+      "id": "pet-clinic-s02",
+      "titleZh": "前台登记信息",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to check in. I have a three o'clock appointment for Milo.",
+          "glossZh": "你好——我来登记。三点预约，宠物叫 Milo。"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Got it. Dog, right? Any new phone number or address to update?",
+          "glossZh": "好的。是狗吧？电话或地址有要更新的吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Same info as last time. Thanks.",
+          "glossZh": "还是上次的信息。谢谢。"
+        }
+      ],
+      "chapterZh": "宠物医院带宠物就诊"
+    },
+    {
+      "id": "pet-clinic-s03",
+      "titleZh": "等候叫号",
+      "turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "Please take a seat in the waiting room. We'll call your name.",
+          "glossZh": "请在候诊区坐一下。到时候会叫你的名字。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. We'll wait here.",
+          "glossZh": "好的。我们在这儿等。"
+        }
+      ],
+      "chapterZh": "宠物医院带宠物就诊"
+    },
+    {
+      "id": "pet-clinic-s04",
+      "titleZh": "进入诊室，和医生描述宠物症状",
+      "turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "Milo? You can come into exam room two.",
+          "glossZh": "Milo？请进二号诊室。"
+        },
+        {
+          "speaker": "Vet",
+          "text": "Hi. What symptoms has Milo been showing?",
+          "glossZh": "你好。Milo 有什么症状？"
+        },
+        {
+          "speaker": "You",
+          "text": "He's not eating well, and he threw up twice this morning.",
+          "glossZh": "他不太吃东西，今天早上还吐了两次。"
+        },
+        {
+          "speaker": "Vet",
+          "text": "How long has this been going on?",
+          "glossZh": "这种情况多久了？"
+        }
+      ],
+      "chapterZh": "宠物医院带宠物就诊"
+    },
+    {
+      "id": "pet-clinic-s05",
+      "titleZh": "听从医生建议做检查",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Since yesterday afternoon.",
+          "glossZh": "从昨天下午开始。"
+        },
+        {
+          "speaker": "Vet",
+          "text": "I'd like to do a quick exam and a blood test, just to be safe.",
+          "glossZh": "我想先做个简单检查，再抽个血化验，保险一点。"
+        },
+        {
+          "speaker": "You",
+          "text": "Okay. Please go ahead.",
+          "glossZh": "好的。请检查吧。"
+        }
+      ],
+      "chapterZh": "宠物医院带宠物就诊"
+    },
+    {
+      "id": "pet-clinic-s06",
+      "titleZh": "确认诊疗方案和费用",
+      "turns": [
+        {
+          "speaker": "Vet",
+          "text": "Nothing serious. I'll prescribe medicine for his stomach. Come back for a follow-up in a week if he's not better.",
+          "glossZh": "没什么大问题。我开点护胃药。如果没好转，一周后再来复诊。"
+        },
+        {
+          "speaker": "You",
+          "text": "How much will the exam and medicine cost?",
+          "glossZh": "检查和药大概多少钱？"
+        },
+        {
+          "speaker": "Vet",
+          "text": "About one twenty for today, including the blood test.",
+          "glossZh": "今天大概一百二十，含化验。"
+        }
+      ],
+      "chapterZh": "宠物医院带宠物就诊"
+    },
+    {
+      "id": "pet-clinic-s07",
+      "titleZh": "缴费，拿药，询问喂养注意事项",
+      "turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "You can pay at the front desk. Here's the medicine.",
+          "glossZh": "请在前台缴费。药在这里。"
+        },
+        {
+          "speaker": "You",
+          "text": "What's the dosage? And any special care instructions at home?",
+          "glossZh": "剂量怎么给？家里有什么喂养注意事项吗？"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Give one pill twice a day with food. Keep him on a light diet for two days — no treats.",
+          "glossZh": "一天两次，每次一粒，跟饭一起吃。清淡饮食两天——别给零食。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. Light diet, no treats. I'll pay by card.",
+          "glossZh": "明白了。清淡饮食，不给零食。我刷卡。"
+        }
+      ],
+      "chapterZh": "宠物医院带宠物就诊"
+    },
+    {
+      "id": "pet-clinic-s08",
+      "titleZh": "带宠物离开",
+      "turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "All set. Feel better, Milo. Call us if anything changes.",
+          "glossZh": "好了。Milo 快点好起来。有变化随时打电话。"
+        },
+        {
+          "speaker": "You",
+          "text": "Thanks so much. Let's go home, Milo.",
+          "glossZh": "非常感谢。走吧 Milo，回家。"
+        }
+      ],
+      "chapterZh": "宠物医院带宠物就诊"
+    },
+    {
+      "id": "pet-store-s01",
+      "titleZh": "走进宠物店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'm looking for pet supplies. Is someone free to help?",
+          "glossZh": "你好——我想买宠物用品。有人空吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Sure. Welcome in. What are you shopping for today?",
+          "glossZh": "当然。欢迎光临。今天想买什么？"
+        }
+      ],
+      "chapterZh": "去宠物店购买宠物用品"
+    },
+    {
+      "id": "pet-store-s02",
+      "titleZh": "告知店员自家宠物情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I have a two-year-old corgi. Small breed, active, and he has a sensitive stomach.",
+          "glossZh": "我家有只两岁的柯基。小型犬，活泼，肠胃比较敏感。"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Got it. We can look at gentle formulas and soft treats.",
+          "glossZh": "明白了。我们可以看看温和配方和软零食。"
+        }
+      ],
+      "chapterZh": "去宠物店购买宠物用品"
+    },
+    {
+      "id": "pet-store-s03",
+      "titleZh": "挑选粮、零食、玩具",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I need a bag of dog food, some soft training treats, and a durable chew toy.",
+          "glossZh": "我要一袋狗粮、一些训练用软零食，再加一个耐咬的磨牙玩具。"
+        },
+        {
+          "speaker": "You",
+          "text": "What do you recommend for a small dog with a sensitive stomach?",
+          "glossZh": "对肠胃敏感的小型犬，你推荐什么？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "This grain-free formula is popular. Pair it with soft treats and a durable chew toy.",
+          "glossZh": "这个无谷配方很多人买。可以搭配软零食和一个耐咬磨牙玩具。"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's take that food, these treats, and the blue chew toy. Smaller bag, please.",
+          "glossZh": "那就这款粮、这些零食，还有这个蓝色磨牙玩具。要小包装。"
+        }
+      ],
+      "chapterZh": "去宠物店购买宠物用品"
+    },
+    {
+      "id": "pet-store-s04",
+      "titleZh": "询问喂食方法、适用情况",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much should I feed per day? And is this suitable if I switch brands?",
+          "glossZh": "每天喂多少？如果换品牌，这个合适吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "For a corgi his size, about one cup twice a day. Switch gradually over a week — mix old and new food.",
+          "glossZh": "按他这个体型的柯基，大约一天两餐、每餐一杯。换粮用一周左右循序渐进——新旧粮混着喂。"
+        },
+        {
+          "speaker": "You",
+          "text": "And the treats — okay every day?",
+          "glossZh": "零食呢——可以每天吃吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "A few for training is fine. Don't replace meals with treats.",
+          "glossZh": "训练时几颗没问题。别用零食代替正餐。"
+        }
+      ],
+      "chapterZh": "去宠物店购买宠物用品"
+    },
+    {
+      "id": "pet-store-s05",
+      "titleZh": "确认价格",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is this bag? And what's the price on the toy and treats?",
+          "glossZh": "这袋粮多少钱？玩具和零食呢？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Food is one hundred twenty-eight. Treats eighteen. Toy twenty-five. Total comes to one seventy-one before tax.",
+          "glossZh": "粮一百二十八。零食十八。玩具二十五。税前一共一百七十一。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sounds good. We'll take these.",
+          "glossZh": "行。就要这些。"
+        }
+      ],
+      "chapterZh": "去宠物店购买宠物用品"
+    },
+    {
+      "id": "pet-store-s06",
+      "titleZh": "结账带走商品",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'd like to check out, please. Could you bag these for me?",
+          "glossZh": "请帮我结账。能装袋吗？"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Of course. Card or cash? What's the total — one hundred seventy-one plus tax is one eighty-five.",
+          "glossZh": "当然。刷卡还是现金？一共——一百七十一加税是一百八十五。"
+        },
+        {
+          "speaker": "You",
+          "text": "Card, please. Thanks for your help.",
+          "glossZh": "刷卡。谢谢帮忙。"
+        }
+      ],
+      "chapterZh": "去宠物店购买宠物用品"
+    },
+    {
+      "id": "pet-grooming-s01",
+      "titleZh": "带宠物到宠物店",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Hi — I'd like to bring my dog in for grooming.",
+          "glossZh": "你好——我想带狗狗来做美容。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Welcome. Please come in. What's his name?",
+          "glossZh": "欢迎。请进。狗狗叫什么名字？"
+        },
+        {
+          "speaker": "You",
+          "text": "Momo. He's a medium-sized poodle mix.",
+          "glossZh": "叫 Momo。中等体型的泰迪混血。"
+        }
+      ],
+      "chapterZh": "宠物店给宠物洗澡美容"
+    },
+    {
+      "id": "pet-grooming-s02",
+      "titleZh": "和店员说明项目：洗澡、修剪",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "A bath and a trim, please. Nail trim too if possible.",
+          "glossZh": "洗澡加修剪。可以的话也剪一下指甲。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sure — bath, haircut, and nail trim. Any style preference?",
+          "glossZh": "好——洗澡、剪毛和剪指甲。有造型偏好吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Just a neat, short trim. Nothing fancy.",
+          "glossZh": "整齐短一点就行。不用花哨。"
+        }
+      ],
+      "chapterZh": "宠物店给宠物洗澡美容"
+    },
+    {
+      "id": "pet-grooming-s03",
+      "titleZh": "告知宠物习性、过敏情况",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Any habits or allergies we should know?",
+          "glossZh": "有什么习性或过敏情况需要我们知道吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "He's friendly but nervous around clippers. Sensitive skin — no strong fragrance, please.",
+          "glossZh": "他很友好，但怕推子。皮肤敏感——请不要用刺激香味的产品。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Got it. Mild shampoo, and we'll keep him calm.",
+          "glossZh": "记下了。用温和洗护，并让他保持安静。"
+        }
+      ],
+      "chapterZh": "宠物店给宠物洗澡美容"
+    },
+    {
+      "id": "pet-grooming-s04",
+      "titleZh": "确认价格、时长",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How much is that, and how long will it take?",
+          "glossZh": "多少钱？要多久？"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Sixty-five dollars. About ninety minutes.",
+          "glossZh": "六十五美元。大约九十分钟。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sixty-five for ninety minutes. That works.",
+          "glossZh": "六十五美元，九十分钟。可以。"
+        }
+      ],
+      "chapterZh": "宠物店给宠物洗澡美容"
+    },
+    {
+      "id": "pet-grooming-s05",
+      "titleZh": "留下联系方式，等候",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Please leave a contact number. We'll call when he's ready.",
+          "glossZh": "请留个联系电话。好了我们会打给你。"
+        },
+        {
+          "speaker": "You",
+          "text": "Sure — here's my number. I'll wait nearby.",
+          "glossZh": "好——这是我的号码。我就在附近等。"
+        }
+      ],
+      "chapterZh": "宠物店给宠物洗澡美容"
+    },
+    {
+      "id": "pet-grooming-s06",
+      "titleZh": "通知取宠，检查效果，付款离开",
+      "turns": [
+        {
+          "speaker": "Staff",
+          "text": "Hi — Momo is ready for pickup.",
+          "glossZh": "你好——Momo 可以接了。"
+        },
+        {
+          "speaker": "You",
+          "text": "He looks great. Let me check the trim… perfect. I'll pay by card.",
+          "glossZh": "看起来很好。我看一下修剪效果……很棒。我刷卡。"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Payment received. Have a nice day!",
+          "glossZh": "付款成功。祝你们愉快！"
+        },
+        {
+          "speaker": "You",
+          "text": "Thank you. We're heading out.",
+          "glossZh": "谢谢。我们走了。"
+        }
+      ],
+      "chapterZh": "宠物店给宠物洗澡美容"
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "pc-lc1",
+      "promptZh": "预约时间是几点？",
+      "options": [
+        "三点",
+        "两点",
+        "四点"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "pc-lc2",
+      "promptZh": "Milo 的主要症状是什么？",
+      "options": [
+        "腿瘸了",
+        "不太吃东西还呕吐",
+        "一直叫"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "pc-lc3",
+      "promptZh": "医生建议做哪些检查？",
+      "options": [
+        "只拍 X 光",
+        "立刻手术",
+        "简单检查加抽血"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "id": "pc-lc4",
+      "promptZh": "今天费用大约多少？",
+      "options": [
+        "一百二十",
+        "八十",
+        "二百"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "pc-lc5",
+      "promptZh": "用药和喂养要注意什么？",
+      "options": [
+        "一天一次空腹吃",
+        "一天两次随餐，清淡两天不给零食",
+        "随便吃零食"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ps-lc1",
+      "promptZh": "说话人养的是什么宠物？",
+      "options": [
+        "两岁柯基",
+        "幼猫",
+        "大型犬"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "id": "ps-lc2",
+      "promptZh": "宠物有什么特殊情况？",
+      "options": [
+        "怕水",
+        "肠胃敏感",
+        "不会坐下"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "id": "ps-lc3",
+      "promptZh": "店员建议每天怎么喂粮？",
+      "options": [
+        "一天一餐随便倒",
+        "只喂零食",
+        "一天两餐、每餐约一杯"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

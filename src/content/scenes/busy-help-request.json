@@ -1,0 +1,253 @@
+{
+  "id": "busy-help-request",
+  "titleZh": "收到同事发来的求助，但是自己很忙",
+  "wave": "B",
+  "vocab": [
+    {
+      "id": "bhr-reply",
+      "phrase": "Got your message",
+      "glossZh": "收到你的消息了",
+      "example": "Got your message — thanks for pinging me."
+    },
+    {
+      "id": "bhr-polite",
+      "phrase": "Happy to help when I can",
+      "glossZh": "有空很乐意帮忙",
+      "example": "Happy to help when I can."
+    },
+    {
+      "id": "bhr-swamped",
+      "phrase": "I'm swamped right now",
+      "glossZh": "我现在手头很忙",
+      "example": "I'm swamped right now with a deadline."
+    },
+    {
+      "id": "bhr-urgent-task",
+      "phrase": "I'm on a tight deadline",
+      "glossZh": "我正赶紧急截止",
+      "example": "I'm on a tight deadline until 3 p.m."
+    },
+    {
+      "id": "bhr-how-urgent",
+      "phrase": "How urgent is this?",
+      "glossZh": "这件事有多紧急？",
+      "example": "How urgent is this on your side?"
+    },
+    {
+      "id": "bhr-blocker",
+      "phrase": "Is this blocking you?",
+      "glossZh": "这会卡住你吗？",
+      "example": "Is this blocking you right now?"
+    },
+    {
+      "id": "bhr-later",
+      "phrase": "Can I get back to you later?",
+      "glossZh": "我能不能稍后回复你？",
+      "example": "Can I get back to you later this afternoon?"
+    },
+    {
+      "id": "bhr-schedule",
+      "phrase": "Let's reconnect at…",
+      "glossZh": "我们……再对接",
+      "example": "Let's reconnect at 4 p.m."
+    },
+    {
+      "id": "bhr-refer",
+      "phrase": "Have you tried asking…?",
+      "glossZh": "你试过找……吗？",
+      "example": "Have you tried asking Sam? He's closer to that code."
+    },
+    {
+      "id": "bhr-recommend",
+      "phrase": "I'd recommend reaching out to…",
+      "glossZh": "我建议你联系……",
+      "example": "I'd recommend reaching out to Sam or the on-call."
+    },
+    {
+      "id": "bhr-cc",
+      "phrase": "I can loop them in",
+      "glossZh": "我可以把他们拉进来",
+      "example": "I can loop Sam in on this thread."
+    },
+    {
+      "id": "bhr-confirm",
+      "phrase": "Does that work?",
+      "glossZh": "这样可以吗？",
+      "example": "Does that work for you?"
+    },
+    {
+      "id": "bhr-ack",
+      "phrase": "Just confirming you saw this",
+      "glossZh": "确认你看到回复了",
+      "example": "Just confirming you saw this — shout if not."
+    },
+    {
+      "id": "bhr-follow-up",
+      "phrase": "I'll follow up when I'm free",
+      "glossZh": "我有空再跟进",
+      "example": "I'll follow up when I'm free after 4."
+    },
+    {
+      "id": "bhr-thanks",
+      "phrase": "Thanks for understanding",
+      "glossZh": "感谢理解",
+      "example": "Thanks for understanding."
+    },
+    {
+      "id": "bhr-still-help",
+      "phrase": "I still want to help",
+      "glossZh": "我还是想帮忙",
+      "example": "I still want to help — just need a bit of time."
+    }
+  ],
+  "steps": [
+    {
+      "id": "bhr-s01",
+      "titleZh": "看到同事消息，先礼貌回复",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "Hey — could you help me debug this deploy error?",
+          "glossZh": "嘿——能帮我看看这个部署报错吗？"
+        },
+        {
+          "speaker": "You",
+          "text": "Got your message — thanks for pinging me. Happy to help when I can.",
+          "glossZh": "收到消息了——谢谢找我。有空很乐意帮忙。"
+        }
+      ]
+    },
+    {
+      "id": "bhr-s02",
+      "titleZh": "告知对方自己当下手头任务紧急",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "I'm swamped right now — I'm on a tight deadline until 3 p.m.",
+          "glossZh": "我现在手头很忙——三点前有个紧急截止。"
+        },
+        {
+          "speaker": "You",
+          "text": "I still want to help — just need a bit of clarity on timing.",
+          "glossZh": "我还是想帮忙——只是需要先弄清时间。"
+        }
+      ]
+    },
+    {
+      "id": "bhr-s03",
+      "titleZh": "询问对方事情紧急程度",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "How urgent is this on your side? Is this blocking you right now?",
+          "glossZh": "你那边有多紧急？现在会卡住你吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "It depends — if it's not today, I can wait a few hours.",
+          "glossZh": "看情况——如果不是今天必须，我可以等几小时。"
+        }
+      ]
+    },
+    {
+      "id": "bhr-s04",
+      "titleZh": "如果不急，约定稍后帮他处理",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "If it's not blocking you hard, can I get back to you later?",
+          "glossZh": "如果不是硬卡住，我能不能稍后回复你？"
+        },
+        {
+          "speaker": "You",
+          "text": "Let's reconnect at 4 p.m. — I'll dig in then.",
+          "glossZh": "我们下午四点再对接——到时我来看。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "4 works. Thanks for understanding.",
+          "glossZh": "四点可以。感谢理解。"
+        }
+      ]
+    },
+    {
+      "id": "bhr-s05",
+      "titleZh": "如果很紧急，帮忙推荐其他可以协助的同事",
+      "turns": [
+        {
+          "speaker": "Colleague",
+          "text": "Actually — wait. It is blocking the release. I need someone now.",
+          "glossZh": "其实——等等。这卡住发版了。我现在就需要人。"
+        },
+        {
+          "speaker": "You",
+          "text": "Got it. I'd recommend reaching out to Sam — he's closer to that code.",
+          "glossZh": "明白。我建议你联系 Sam——他更熟那段代码。"
+        },
+        {
+          "speaker": "You",
+          "text": "I can loop him in on this thread right now.",
+          "glossZh": "我现在就可以把他拉进这个对话。"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Please do — that would help a lot.",
+          "glossZh": "拜托了——那就太好了。"
+        }
+      ]
+    },
+    {
+      "id": "bhr-s06",
+      "titleZh": "确认对方收到回复，后续有空再跟进",
+      "turns": [
+        {
+          "speaker": "You",
+          "text": "Just confirming you saw this — Sam's on it, and does that work?",
+          "glossZh": "确认你看到回复了——Sam 在跟，这样可以吗？"
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Yes, saw it. Thanks!",
+          "glossZh": "看到了。谢谢！"
+        },
+        {
+          "speaker": "You",
+          "text": "I'll follow up when I'm free after 4 in case you still need me.",
+          "glossZh": "四点后我有空再跟进，万一你还需要我。"
+        }
+      ]
+    }
+  ],
+  "listeningChecks": [
+    {
+      "id": "bhr-lc1",
+      "promptZh": "收到求助后先做什么？",
+      "options": ["已读不回", "礼貌回复", "直接拒绝并拉黑"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bhr-lc2",
+      "promptZh": "自己忙时如何说明？",
+      "options": ["谎称不在", "说明手头有紧急截止", "假装没看见"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bhr-lc3",
+      "promptZh": "不急时约定几点再对接？",
+      "options": ["上午十点", "下午四点", "半夜"],
+      "answerIndex": 1
+    },
+    {
+      "id": "bhr-lc4",
+      "promptZh": "很紧急时推荐谁协助？",
+      "options": ["Sam", "CEO", "前台"],
+      "answerIndex": 0
+    },
+    {
+      "id": "bhr-lc5",
+      "promptZh": "确认对方收到后还要做什么？",
+      "options": ["立刻下班", "有空再跟进", "删除聊天记录"],
+      "answerIndex": 1
+    }
+  ]
+}
